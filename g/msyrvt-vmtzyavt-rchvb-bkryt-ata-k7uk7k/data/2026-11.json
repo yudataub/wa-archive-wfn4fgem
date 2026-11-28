@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "מסירות ומציאות רחוב בקרית אתא",
- "updated": "2026-11-26T16:02:27.545Z",
+ "updated": "2026-11-28T13:53:07.943Z",
  "messages": [
   {
    "id": "AC3FEAB35E20BF1B54A035C71EE56663",
@@ -1959,6 +1959,26 @@
     }
    ],
    "drive": null
+  },
+  {
+   "id": "ACACD2DBAD66288A02CF61F39B106FB1",
+   "sender": "מירה בוחבוט",
+   "text": "",
+   "ts": 1795873972000,
+   "date": "2026-11-28",
+   "time": "15:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "188KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/16z5yNU53Hgums1ia0Scv8GOFSG-6o7yx/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=16z5yNU53Hgums1ia0Scv8GOFSG-6o7yx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509709704"
   }
  ]
 }

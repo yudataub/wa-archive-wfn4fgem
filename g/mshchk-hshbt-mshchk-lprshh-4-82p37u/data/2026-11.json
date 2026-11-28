@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "משחק השבת - משחק לפרשה 4",
- "updated": "2026-11-27T07:55:16.050Z",
+ "updated": "2026-11-28T15:49:09.719Z",
  "messages": [
   {
    "id": "3EB0558F2ABC77FD130083",
@@ -215,6 +215,26 @@
    "date": "2026-11-27",
    "time": "09:54",
    "files": [],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB00422A4A65D53B88370",
+   "sender": "עמי חניא",
+   "text": "היום היום היום היום היום \n\n🎯חידון OrQuiz בנושא: כסף!!💙\n\n📆 מוצאי שבת פרשת וישלח, 28.11.26, י\"ח כסלו\n🕗 מתחילים ב-18:45 בדיוק!\n\nלקבוצת העדכונים:\n\nהתחברות לחידון:\n🔗 https://orquiz-game.clap.co.il/player.html?code=0000",
+   "ts": 1795880920000,
+   "date": "2026-11-28",
+   "time": "17:48",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "436KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1B8W4HNWG5aZ7o_bnkhHi7V034D6cd7DN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1B8W4HNWG5aZ7o_bnkhHi7V034D6cd7DN&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972546702328"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "המחשות לדף היומי",
- "updated": "2026-11-27T04:05:53.423Z",
+ "updated": "2026-11-28T16:10:43.985Z",
  "messages": [
   {
    "id": "3A11138124EF6AE54E3D",
@@ -1040,6 +1040,26 @@
      "path": "https://drive.google.com/file/d/1mG6lyz5rr_8X0cn2GFZc-m4qe-hR_xpp/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1mG6lyz5rr_8X0cn2GFZc-m4qe-hR_xpp&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AB2744722204396C0BF",
+   "sender": ".",
+   "text": "״אקראי בעלמא״ (ערכין יא, ב).",
+   "ts": 1795882206000,
+   "date": "2026-11-28",
+   "time": "18:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "119KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1bPgHuLSXiOZ-8ZniQAGnVspsZp-1l8-1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1bPgHuLSXiOZ-8ZniQAGnVspsZp-1l8-1&sz=w1200"
     }
    ],
    "drive": null,

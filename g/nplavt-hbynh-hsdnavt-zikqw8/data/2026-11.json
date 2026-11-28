@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-11-26T07:42:47.612Z",
+ "updated": "2026-11-28T18:37:33.944Z",
  "messages": [
   {
    "id": "3EB0ACDC9E12640E1E2FFA",
@@ -686,6 +686,26 @@
    "files": [],
    "drive": null,
    "phone": "972549260040"
+  },
+  {
+   "id": "3EB0A867C22AE65DA3B53D",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\n*שקופית זום עם כותרת וסופגניה אישית*\nרוצים את הפרומפט?\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 28/11/2026\nhttps://www.lomdot.org/dailyprompt\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\n🍩 שירה",
+   "ts": 1795891049000,
+   "date": "2026-11-28",
+   "time": "20:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "210KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1t2N-ZUcVA36kJSRwOutxLbjeqP1AAXet/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1t2N-ZUcVA36kJSRwOutxLbjeqP1AAXet&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
   }
  ]
 }
