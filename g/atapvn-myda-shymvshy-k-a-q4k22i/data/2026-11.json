@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "אתאפון-מידע שימושי ק.אתא",
- "updated": "2026-11-28T20:37:59.436Z",
+ "updated": "2026-11-28T22:08:06.571Z",
  "messages": [
   {
    "id": "3A1360C74E1D1E477058",
@@ -6461,7 +6461,8 @@
      "path": "https://drive.google.com/file/d/1uxP1J6Tz-XFtIy0uNQtyqftelMDEKIdd/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/2A9F92C4941F02A656C4_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1uxP1J6Tz-XFtIy0uNQtyqftelMDEKIdd&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1uxP1J6Tz-XFtIy0uNQtyqftelMDEKIdd&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-atapvn-myda-shymvshy-k-a-q4k22i-2/v/2026-11/2A9F92C4941F02A656C4_0.mp4"
     }
    ],
    "drive": null,
@@ -6502,7 +6503,8 @@
      "path": "https://drive.google.com/file/d/1pWeT5E6utbQo7b1bzSHZA5w8ElX-pj5S/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/A5B8A6E160E3B910D130114043BFC05E_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1pWeT5E6utbQo7b1bzSHZA5w8ElX-pj5S&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1pWeT5E6utbQo7b1bzSHZA5w8ElX-pj5S&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-atapvn-myda-shymvshy-k-a-q4k22i-2/v/2026-11/A5B8A6E160E3B910D130114043BFC05E_0.mp4"
     }
    ],
    "drive": null,
@@ -6526,6 +6528,86 @@
    ],
    "drive": null,
    "phone": "972559326761"
+  },
+  {
+   "id": "A5A3E010B57E971B5AF438C288CE2DE9",
+   "sender": "גיא אפיק Dj",
+   "text": "",
+   "ts": 1795903418000,
+   "date": "2026-11-29",
+   "time": "00:03",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "154KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1iiuqIRJ7yAX9l3nlb1b3IqNpkXQmu8_F/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1iiuqIRJ7yAX9l3nlb1b3IqNpkXQmu8_F&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548047828"
+  },
+  {
+   "id": "A59890BF44BC1173E0CF3F2B1CC4816D",
+   "sender": "Bar Refael Ifrach Daat Books",
+   "text": "",
+   "ts": 1795903675000,
+   "date": "2026-11-29",
+   "time": "00:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "136KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1OeTG3mJT8CHvhBi0cQ-MI8IeLBadCyji/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1OeTG3mJT8CHvhBi0cQ-MI8IeLBadCyji&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524743120"
+  },
+  {
+   "id": "A522C3ED57FF34A8708977F822EBD4CE",
+   "sender": "Bar Refael Ifrach Daat Books",
+   "text": "",
+   "ts": 1795903682000,
+   "date": "2026-11-29",
+   "time": "00:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "116KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13wSYUW4ZGELL18hzaiA9u2w8RBya6TeX/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13wSYUW4ZGELL18hzaiA9u2w8RBya6TeX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524743120"
+  },
+  {
+   "id": "A5FA5494DFA08786AD362FC1E865A95C",
+   "sender": "Bar Refael Ifrach Daat Books",
+   "text": "",
+   "ts": 1795903683000,
+   "date": "2026-11-29",
+   "time": "00:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "121KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ruw56SnOKfhHXdhXaeRbnMggd2R7mrH9/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ruw56SnOKfhHXdhXaeRbnMggd2R7mrH9&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524743120"
   }
  ]
 }

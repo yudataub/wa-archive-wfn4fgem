@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "רבני בי\"ס",
- "updated": "2026-11-28T20:57:29.894Z",
+ "updated": "2026-11-28T22:15:06.672Z",
  "messages": [
   {
    "id": "A5AF650F80AEA0198E59FF2B86ACA998",
@@ -8448,6 +8448,25 @@
    ],
    "drive": null,
    "phone": "972506095150"
+  },
+  {
+   "id": "AC1AF1FBFC4AEAA7EC4C2765BE4145CA",
+   "sender": "ידידיה",
+   "text": "",
+   "ts": 1795904083000,
+   "date": "2026-11-29",
+   "time": "00:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "59KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/AC1AF1FBFC4AEAA7EC4C2765BE4145CA_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523114680"
   }
  ]
 }

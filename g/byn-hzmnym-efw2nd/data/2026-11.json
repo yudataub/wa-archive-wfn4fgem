@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "בין הזמנים 🏖",
- "updated": "2026-11-28T15:40:39.597Z",
+ "updated": "2026-11-28T21:56:36.396Z",
  "messages": [
   {
    "id": "AC5D2886C85E031412514E3311E19538",
@@ -3163,6 +3163,47 @@
    ],
    "drive": null,
    "phone": "972528229604"
+  },
+  {
+   "id": "ACE57BB73DFC73B76A855E4D2FC4134E",
+   "sender": "ריקי",
+   "text": "פנוי לשבת חנוכה 11/12\n053-2842047",
+   "ts": 1795902235000,
+   "date": "2026-11-28",
+   "time": "23:43",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "6.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/14PhzxHZ9FQtT8kRpa7iXefGpkC1aECjI/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/ACE57BB73DFC73B76A855E4D2FC4134E_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=14PhzxHZ9FQtT8kRpa7iXefGpkC1aECjI&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972532842047"
+  },
+  {
+   "id": "AC77B474B60FFD2CB5BE2BEEDA3204F0",
+   "sender": "משפחת צוויג",
+   "text": "שבת חנוכה משפחתית באווירה שמורה, מרחבים פתוחים ותחושת נופש חלומית בישוב התורני שבי דרום. עד 10 מיטות- ניתן להוסיף מזרנים🕎🕎",
+   "ts": 1795902986000,
+   "date": "2026-11-28",
+   "time": "23:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "116KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1DGyGrEiE1fiB3sWurgJkzp1dwha7dygg/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1DGyGrEiE1fiB3sWurgJkzp1dwha7dygg&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534624813"
   }
  ]
 }

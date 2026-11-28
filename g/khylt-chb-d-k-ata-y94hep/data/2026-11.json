@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "קהילת חב\"ד ק.אתא",
- "updated": "2026-11-28T20:17:59.149Z",
+ "updated": "2026-11-28T22:12:36.636Z",
  "messages": [
   {
    "id": "AC190EED7E337EA7AA7A82860301DFFC",
@@ -2752,7 +2752,8 @@
      "path": "https://drive.google.com/file/d/1R3xODEYfwWNf-DTuaGkbAH0f2HZqIAAE/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/A5595B45FFC5C08EFB827F5AD73EF8F7_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1R3xODEYfwWNf-DTuaGkbAH0f2HZqIAAE&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1R3xODEYfwWNf-DTuaGkbAH0f2HZqIAAE&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-chb-d-k-ata-y94hep-2/v/2026-11/A5595B45FFC5C08EFB827F5AD73EF8F7_0.mp4"
     }
    ],
    "drive": null,
@@ -2804,7 +2805,8 @@
      "path": "https://drive.google.com/file/d/1hqykA0jJSsxkfDLQS499RCxYNUby_Zih/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/ACCCA22EB99E4A379FDD5F85BCDFDEBC_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1hqykA0jJSsxkfDLQS499RCxYNUby_Zih&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1hqykA0jJSsxkfDLQS499RCxYNUby_Zih&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-chb-d-k-ata-y94hep-2/v/2026-11/ACCCA22EB99E4A379FDD5F85BCDFDEBC_0.mp4"
     }
    ],
    "drive": null,
@@ -2976,7 +2978,8 @@
      "path": "https://drive.google.com/file/d/1c-ofo0VlhVu9oR2RNtZCfL6NmX1pNAK9/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/ACCEBBEFE851034F201029B257F27CA7_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1c-ofo0VlhVu9oR2RNtZCfL6NmX1pNAK9&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1c-ofo0VlhVu9oR2RNtZCfL6NmX1pNAK9&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-chb-d-k-ata-y94hep-2/v/2026-11/ACCEBBEFE851034F201029B257F27CA7_0.mp4"
     }
    ],
    "drive": null,
@@ -3101,6 +3104,25 @@
    ],
    "drive": null,
    "phone": "972546328697"
+  },
+  {
+   "id": "ACF6001FBA389DF8CE853001EBC10D4C",
+   "sender": "תומר וירט",
+   "text": "",
+   "ts": 1795903930000,
+   "date": "2026-11-29",
+   "time": "00:12",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "25KB",
+     "type": "image/webp",
+     "path": "media/2026-11/ACF6001FBA389DF8CE853001EBC10D4C_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507146770"
   }
  ]
 }

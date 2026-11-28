@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "🕎בית מדרש קהילתי ק.אתא✡️",
- "updated": "2026-11-28T20:54:29.876Z",
+ "updated": "2026-11-28T21:53:36.362Z",
  "messages": [
   {
    "id": "AC766E9745AEAD82DE14821E17AEB47A",
@@ -4042,7 +4042,8 @@
      "path": "https://drive.google.com/file/d/19f-o-tS_4Opp50hU0NQP4RL2S-3wbUfa/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/A5A7D8FC0142498C114280924EF45CD5_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=19f-o-tS_4Opp50hU0NQP4RL2S-3wbUfa&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=19f-o-tS_4Opp50hU0NQP4RL2S-3wbUfa&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byt-mdrsh-khylty-k-ata-v7gamj-2/v/2026-11/A5A7D8FC0142498C114280924EF45CD5_0.mp4"
     }
    ],
    "drive": null,
@@ -4104,11 +4105,33 @@
      "path": "https://drive.google.com/file/d/1w_WrMD-cPKNrM2BoBegkB-uBAhupP2D7/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/AC5AE876017A6F7618D8464C2FBC580B_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1w_WrMD-cPKNrM2BoBegkB-uBAhupP2D7&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1w_WrMD-cPKNrM2BoBegkB-uBAhupP2D7&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byt-mdrsh-khylty-k-ata-v7gamj-2/v/2026-11/AC5AE876017A6F7618D8464C2FBC580B_0.mp4"
     }
    ],
    "drive": null,
    "phone": "972522822589"
+  },
+  {
+   "id": "AC11262EACA0AD78B188360837196780",
+   "sender": "מי שמאמין לא מפחד",
+   "text": "*אם העיזים הם חיל הרגלים - הטרקטור הזה הוא הטנק🚜*\n\nבגבעת אור מאיר הצליחו בשנתיים האחרונות לגאול אלפי דונמים בעזרת עבודה מאומצת של מרעה וסיורים יומיומיים.🐑🐏\n\nאבל הנוכחות של העדר באה והולכת. לפני עונת החריש המתקרבת - המטרה של תושבי הגבעה היא לקבוע עובדות בשטח בצורה ברורה; הטרקטור החקלאי עובד שעות נוספות, להספיק לחרוש כמה שיותר שטחים ולהגדיל את האחיזה בקרקע.🌱\n\n*כדי שהמהלך הזה ימשיך - אנחנו חייבים אתכם איתנו! שותפות חודשית, אפילו קטנה - תסייע לנו להמשיך ולגאול עוד אדמות💪🏻👇*\nhttps://noarhagevaot.co.il/give/or-meir?a=153",
+   "ts": 1795902802000,
+   "date": "2026-11-28",
+   "time": "23:53",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "9.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1WzwZ7BDQ3CMU8E-zbx0O71iRTjHMHreb/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/AC11262EACA0AD78B188360837196780_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1WzwZ7BDQ3CMU8E-zbx0O71iRTjHMHreb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524709727"
   }
  ]
 }

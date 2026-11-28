@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "קהילת קרית אתא",
- "updated": "2026-11-28T20:03:46.578Z",
+ "updated": "2026-11-28T21:16:30.159Z",
  "messages": [
   {
    "id": "ACD6A1BB90E48FE309B240C9727A28B2",
@@ -8728,6 +8728,27 @@
    ],
    "drive": null,
    "phone": "972538282761"
+  },
+  {
+   "id": "A5DAEC8A7679E1B733C8E4F589E6CA48",
+   "sender": "אשר חברוני עיסוי שיקומי אורטופדי רפואה משלימה משולבת",
+   "text": "קלוד קיבל משימה, לכתוב שיר, להלחין, לעבד, ליצור קליפ, זמרת, והפקה מוזיקלית הלאה, כל זה כתחזית לעתיד הקרוב של מכלול היכולות שלו...  \n\nמעבר לרמה הגבוהה של הקליפ, תקשיבו טוב גם למילים 😉\n\nלזמרת קוראים קלאודיה",
+   "ts": 1795900571000,
+   "date": "2026-11-28",
+   "time": "23:16",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "66.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1T8caR0goasj1vooxT5RuMBg6QXCHnb87/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/A5DAEC8A7679E1B733C8E4F589E6CA48_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1T8caR0goasj1vooxT5RuMBg6QXCHnb87&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527004699"
   }
  ]
 }
