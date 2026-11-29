@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-11-26T09:23:59.273Z",
+ "updated": "2026-11-29T18:29:16.059Z",
  "messages": [
   {
    "id": "AC4B029FD18855A02311A633613AB94A",
@@ -685,6 +685,57 @@
    ],
    "drive": null,
    "phone": "972506924904"
+  },
+  {
+   "id": "3EB07CAA603A50A8C048AE",
+   "sender": "פרטי",
+   "text": "",
+   "ts": 1795945408000,
+   "date": "2026-11-29",
+   "time": "11:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "271KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1JQ6EBkBNI83aN3GEaAPldNFvYJjuW2Sn/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1JQ6EBkBNI83aN3GEaAPldNFvYJjuW2Sn&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527637341"
+  },
+  {
+   "id": "AC5763A06612ED8EAA15807E01D9DDB0",
+   "sender": "מוריה טל",
+   "text": "ימין אורד מחפשים מורה מתמטיקה מחליף דובר צרפתי ועברית, מתחילת פברואר עד סוף שנה 📝",
+   "ts": 1795976879000,
+   "date": "2026-11-29",
+   "time": "20:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "174KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1aceF2CSX9UppbQ6dYaW36szEVnz9t3rH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1aceF2CSX9UppbQ6dYaW36szEVnz9t3rH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548835520"
+  },
+  {
+   "id": "AC1EEFFF21F9451FB2FEBF49EA915632",
+   "sender": "מוריה טל",
+   "text": "אולפנת הראל בנהריה מחפשת סטודנטית למתמטיקה!\nימי שני בין 09:00-11:00\nימי חמישי בין 11:00-13:00\n\n*ניתן לעבות מעט את המשרה.",
+   "ts": 1795976951000,
+   "date": "2026-11-29",
+   "time": "20:29",
+   "files": [],
+   "drive": null,
+   "phone": "972548835520"
   }
  ]
 }

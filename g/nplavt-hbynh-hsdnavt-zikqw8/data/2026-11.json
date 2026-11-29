@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-11-28T18:37:33.944Z",
+ "updated": "2026-11-29T17:10:09.792Z",
  "messages": [
   {
    "id": "3EB0ACDC9E12640E1E2FFA",
@@ -702,6 +702,57 @@
      "path": "https://drive.google.com/file/d/1t2N-ZUcVA36kJSRwOutxLbjeqP1AAXet/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1t2N-ZUcVA36kJSRwOutxLbjeqP1AAXet&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB0AEDEE8B92F15998265",
+   "sender": "מרים",
+   "text": "",
+   "ts": 1795971582000,
+   "date": "2026-11-29",
+   "time": "18:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "105KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14vqOuxYVuftWtp3TNsAPdMZr7S_7EJzc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14vqOuxYVuftWtp3TNsAPdMZr7S_7EJzc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522548451"
+  },
+  {
+   "id": "3EB09BF7577CFC8C54BA09",
+   "sender": "מרים",
+   "text": "יש!!!",
+   "ts": 1795971591000,
+   "date": "2026-11-29",
+   "time": "18:59",
+   "files": [],
+   "drive": null,
+   "phone": "972522548451"
+  },
+  {
+   "id": "3EB0256434043F886D766B",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום התרגשתי. מייקל, הסוכן שבניתי כדי לשמור על פרטיות ואבטחה, קפץ באמצע עבודה ועצר אותי. כתבתי על זה בבלוג:\nhttps://www.lomdot.org/post/michael\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\n🕶️ שירה",
+   "ts": 1795972184000,
+   "date": "2026-11-29",
+   "time": "19:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "260KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/10in2zYw8xn5p94nIsuAIcsu4YIyQG6Oi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=10in2zYw8xn5p94nIsuAIcsu4YIyQG6Oi&sz=w1200"
     }
    ],
    "drive": null,

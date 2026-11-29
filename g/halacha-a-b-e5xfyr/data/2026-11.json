@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-11-26T08:13:52.433Z",
+ "updated": "2026-11-29T04:06:44.197Z",
  "messages": [
   {
    "id": "AC889E2D6CA27588DFC3FA5B47D2CC12",
@@ -1863,6 +1863,44 @@
    "files": [],
    "drive": null,
    "phone": "972547426770"
+  },
+  {
+   "id": "AC554EFE2C3E805A6F4138B658BB7627",
+   "sender": "אוהד אהרון",
+   "text": "",
+   "ts": 1795925186000,
+   "date": "2026-11-29",
+   "time": "06:06",
+   "files": [
+    {
+     "name": "הלכות_חנוכה_כיתה_א_מעודכן2-3bdae0ba.pdf",
+     "size": "2.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1dkHjWe1iQAO4duqP7tzXu22-opk_Q6Aj/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526228186"
+  },
+  {
+   "id": "ACD9F8AE5CF4426C33A090DC57144603",
+   "sender": "אוהד אהרון",
+   "text": "",
+   "ts": 1795925190000,
+   "date": "2026-11-29",
+   "time": "06:06",
+   "files": [
+    {
+     "name": "הלכות_חנוכה_כיתה_א_מעודכן2-f5acfead.pptx",
+     "size": "13.2MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1nP10nRIBzHUl0HHfuaowwnAFZG8awAR-/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526228186"
   }
  ]
 }

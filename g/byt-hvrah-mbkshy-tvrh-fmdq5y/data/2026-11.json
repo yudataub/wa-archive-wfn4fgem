@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "בית הוראה מבקשי תורה",
- "updated": "2026-11-27T09:36:27.774Z",
+ "updated": "2026-11-29T05:26:15.365Z",
  "messages": [
   {
    "id": "2A8AD7B8AE97E0E8468D",
@@ -82,6 +82,26 @@
      "path": "https://drive.google.com/file/d/1ydmyGP9GIczpAt09nUD1QMSmamMkBaVF/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1ydmyGP9GIczpAt09nUD1QMSmamMkBaVF&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972584433613"
+  },
+  {
+   "id": "2AB81454A5A15D17F148",
+   "sender": "בית הוראה מבקשי תורה",
+   "text": "*קישור ישיר לשליחת שאלה לבית ההוראה* https://wa.me/972584433613\n\n*יום טוב!*",
+   "ts": 1795929962000,
+   "date": "2026-11-29",
+   "time": "07:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "321KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CdUNDRWPsLMxyyt31SLtSOnnQfTJtY0I/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CdUNDRWPsLMxyyt31SLtSOnnQfTJtY0I&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "בית מדרש 👨‍💻",
- "updated": "2026-11-26T08:39:22.781Z",
+ "updated": "2026-11-29T09:11:24.893Z",
  "messages": [
   {
    "id": "AC972BFA0283F0AB2DE5A495C0AE56F5",
@@ -451,6 +451,17 @@
      "thumb": "https://drive.google.com/thumbnail?id=1-8TXwNb36bSymPPwvjcfngCKYnvsGdkl&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "ACEEB537E049714F7002732CF8205C31",
+   "sender": "יעקב בקר",
+   "text": "שלום ללמודים\nביום שני בשעה 11\nהרב  רפאלי יעביר את\nשיעורו\nבשעה 10 כרגיל הרב\nדיסקין\nתודה",
+   "ts": 1795943468000,
+   "date": "2026-11-29",
+   "time": "11:11",
+   "files": [],
    "drive": null,
    "phone": "972549991157"
   }

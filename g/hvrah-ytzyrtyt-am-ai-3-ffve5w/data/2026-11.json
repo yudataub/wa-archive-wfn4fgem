@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "הוראה יצירתית עם ai 3️⃣",
- "updated": "2026-11-28T20:46:29.689Z",
+ "updated": "2026-11-29T17:06:09.727Z",
  "messages": [
   {
    "id": "3EB0D8AB2D3E8886F6F2F8",
@@ -627,6 +627,26 @@
      "type": "image/jpeg",
      "path": "media/2026-11/3EB0531E91A6892D42D3BC_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB056F4AD018706F685EE",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום התרגשתי. מייקל, הסוכן שבניתי כדי לשמור על פרטיות ואבטחה, קפץ באמצע עבודה ועצר אותי. כתבתי על זה בבלוג:\nhttps://www.lomdot.org/post/michael\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\n🕶️ שירה",
+   "ts": 1795971953000,
+   "date": "2026-11-29",
+   "time": "19:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "260KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PakLDqJAN3fDqdrUNoel6VbS8etwm8VE/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PakLDqJAN3fDqdrUNoel6VbS8etwm8VE&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "חומרים על חומש דברים",
- "updated": "2026-11-28T19:11:47.840Z",
+ "updated": "2026-11-29T20:30:59.801Z",
  "messages": [
   {
    "id": "AC32B8340E71EB6432DB6F5ABADB2704",
@@ -4774,6 +4774,173 @@
    "files": [],
    "drive": null,
    "phone": "972529287007"
+  },
+  {
+   "id": "3AEDF0A840C65B8D1665",
+   "sender": "רניחן אילוז",
+   "text": "שלום, אני זקוקה לדף חזרה + מבחן בשמואל פרקים א-ה.\nתודה",
+   "ts": 1795943616000,
+   "date": "2026-11-29",
+   "time": "11:13",
+   "files": [],
+   "drive": null,
+   "phone": "972587165525"
+  },
+  {
+   "id": "AC555B4A4CDA5E17D13E0E851CE05810",
+   "sender": "ינון ביטון",
+   "text": "מצטרף",
+   "ts": 1795946451000,
+   "date": "2026-11-29",
+   "time": "12:00",
+   "files": [],
+   "drive": null,
+   "phone": "972505947771"
+  },
+  {
+   "id": "ACADF2F49E9494A77A29F1BFF152917C",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "שלחתי פה לא מזמן",
+   "ts": 1795946854000,
+   "date": "2026-11-29",
+   "time": "12:07",
+   "files": [],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "ACC2AE84A5F46118CFD563E7BD54278E",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "",
+   "ts": 1795946872000,
+   "date": "2026-11-29",
+   "time": "12:07",
+   "files": [
+    {
+     "name": "דף מיקוד למבחן פרקים א-ה.pdf",
+     "size": "197KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ZDEEagc-VunXg2XOOoLEqZYiFeJsnCuY/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "AC38F5F6CEE6BDC746C131822E193D27",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "",
+   "ts": 1795946873000,
+   "date": "2026-11-29",
+   "time": "12:07",
+   "files": [
+    {
+     "name": "מבחן בנביא פרקים א-ה.docx",
+     "size": "55KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1dZwnnnQoqXlLUKJKUq7TkU_DPmH6DDjy/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "AC9ABCDA06D455B3E25DE16F3BB72266",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "",
+   "ts": 1795946874000,
+   "date": "2026-11-29",
+   "time": "12:07",
+   "files": [
+    {
+     "name": "מבחן בנביא פרקים א-ה.pdf",
+     "size": "478KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1UyEu1594mQBr09VnKMyYymTX5LUEc8w_/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "3A6F8BCD7CA267E6DC3D",
+   "sender": "לאה",
+   "text": "יש דף חזרה?",
+   "ts": 1795947254000,
+   "date": "2026-11-29",
+   "time": "12:14",
+   "files": [],
+   "drive": null,
+   "phone": "972559950085"
+  },
+  {
+   "id": "3A2A7361783953C2939E",
+   "sender": "לאה",
+   "text": "ויש מחוון עם תשובות?",
+   "ts": 1795947260000,
+   "date": "2026-11-29",
+   "time": "12:14",
+   "files": [],
+   "drive": null,
+   "phone": "972559950085"
+  },
+  {
+   "id": "ACF473CFB7FC00467E563A9B34BDF15E",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "בכיתה ו אני עושה דף מיקוד. לא דף חזרה של שאלות תשובות.",
+   "ts": 1795949459000,
+   "date": "2026-11-29",
+   "time": "12:50",
+   "files": [],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "3EB0053433E959D849D737",
+   "sender": "אפרת סויסה",
+   "text": "מישהו מכיר קבוצה של חומרי לימוד בהלכה לכיתה ו' לפי הספר של הלכות בהירות- הוצאת סולמות? אשמח לקישור..",
+   "ts": 1795981707000,
+   "date": "2026-11-29",
+   "time": "21:48",
+   "files": [],
+   "drive": null,
+   "phone": "972526389955"
+  },
+  {
+   "id": "3EB0D4C14781FC3ABE10C9",
+   "sender": "אפרת סויסה",
+   "text": "לא נפתח לי שום סרטון??",
+   "ts": 1795981995000,
+   "date": "2026-11-29",
+   "time": "21:53",
+   "files": [],
+   "drive": null,
+   "phone": "972526389955"
+  },
+  {
+   "id": "AC6AD2EDED1B2799497481479F8C8166",
+   "sender": "קובי",
+   "text": "https://drive.google.com/file/d/1W-YFathKvzJDYdjie38-ft9RdPz6Rzz4/view?usp=sharing",
+   "ts": 1795983025000,
+   "date": "2026-11-29",
+   "time": "22:10",
+   "files": [],
+   "drive": null,
+   "phone": "972522916682"
+  },
+  {
+   "id": "ACCECFA7E66D7DF03D34A87E614AE481",
+   "sender": "יסכה זמירי",
+   "text": "מוזר, זה ביוטיוב 🤷🏻‍♀️",
+   "ts": 1795984248000,
+   "date": "2026-11-29",
+   "time": "22:30",
+   "files": [],
+   "drive": null,
+   "phone": "972542230280"
   }
  ]
 }

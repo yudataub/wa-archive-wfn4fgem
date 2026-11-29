@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "במדבר ושמואל א",
- "updated": "2026-11-28T23:18:07.474Z",
+ "updated": "2026-11-29T19:22:21.636Z",
  "messages": [
   {
    "id": "3ABA6F4004D764B6E168",
@@ -4859,6 +4859,91 @@
    "files": [],
    "drive": null,
    "phone": "972586399578"
+  },
+  {
+   "id": "ACEDEE1251C8E1E00BCAD26EC5A3235B",
+   "sender": "מוריה קור",
+   "text": "למישהו יש את הקובץ הזה?",
+   "ts": 1795933639000,
+   "date": "2026-11-29",
+   "time": "08:27",
+   "files": [],
+   "drive": null,
+   "phone": "972545968565"
+  },
+  {
+   "id": "A5082CF7C6683A764E2F03635DEBD482",
+   "sender": "Michal Biton",
+   "text": "",
+   "ts": 1795933716000,
+   "date": "2026-11-29",
+   "time": "08:28",
+   "files": [
+    {
+     "name": "בהעלותך מיכל ביטון 2024.pdf",
+     "size": "3.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ySVf9ZA0yQYZfTaOaj6RC1L_amV1TDFz/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "4917640585779"
+  },
+  {
+   "id": "2A1440FB726A3A5CCDA3",
+   "sender": "העצמטיקה",
+   "text": "אשמח לסרטונים עבור חומש במדבר ושופטים",
+   "ts": 1795934007000,
+   "date": "2026-11-29",
+   "time": "08:33",
+   "files": [],
+   "drive": null,
+   "phone": "972532864689"
+  },
+  {
+   "id": "AC86FB1F0ED616B5C63FA0C4AA580F5E",
+   "sender": "פנינה כ\"ץ",
+   "text": "תודה רבה מיכל. אהבתי",
+   "ts": 1795936907000,
+   "date": "2026-11-29",
+   "time": "09:21",
+   "files": [],
+   "drive": null,
+   "phone": "972509452770"
+  },
+  {
+   "id": "2A0268C04187B8F0D68B",
+   "sender": "העצמטיקה",
+   "text": "?🙏",
+   "ts": 1795939615000,
+   "date": "2026-11-29",
+   "time": "10:06",
+   "files": [],
+   "drive": null,
+   "phone": "972532864689"
+  },
+  {
+   "id": "ACEE87D89828BD0EC43F724491615D1D",
+   "sender": "הדר🍂",
+   "text": "רואה שאין במצגות, לא למדתם אישה סוטה?",
+   "ts": 1795979624000,
+   "date": "2026-11-29",
+   "time": "21:13",
+   "files": [],
+   "drive": null,
+   "phone": "972526588681"
+  },
+  {
+   "id": "A599602439B7FCCF946908505AC8D09A",
+   "sender": "מתן - עולם של תוכן",
+   "text": "",
+   "ts": 1795980139000,
+   "date": "2026-11-29",
+   "time": "21:22",
+   "files": [],
+   "drive": null,
+   "phone": "972543979764"
   }
  ]
 }

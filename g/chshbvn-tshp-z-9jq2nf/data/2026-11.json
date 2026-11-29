@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "חשבון תשפ\"ז🍭🥰",
- "updated": "2026-11-24T09:53:24.119Z",
+ "updated": "2026-11-29T13:52:09.283Z",
  "messages": [
   {
    "id": "AC4D373CD82459D059CFE78CC57B8E50",
@@ -456,6 +456,113 @@
    "ts": 1795514003000,
    "date": "2026-11-24",
    "time": "11:53",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "AC9B1BA99F520B377B5F5B4C3383267F",
+   "sender": "מלכה טרבלסי",
+   "text": "פלוחים \nתכנית עבודה בעקבות מיפוי",
+   "ts": 1795955087000,
+   "date": "2026-11-29",
+   "time": "14:24",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "AC7759D2D83EDDA1BB0314EE5674B971",
+   "sender": "מלכה טרבלסי",
+   "text": "פרטני",
+   "ts": 1795955238000,
+   "date": "2026-11-29",
+   "time": "14:27",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "ACB32A01E218AC11657E93D8F14CC63E",
+   "sender": "מלכה טרבלסי",
+   "text": "מה הציפיות שלי מהילד שאני לוקחת לפרטני",
+   "ts": 1795955331000,
+   "date": "2026-11-29",
+   "time": "14:28",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "AC19C8C5B5C06760984B21F661635B39",
+   "sender": "מלכה טרבלסי",
+   "text": "כרטיסי כניסה ויציאה",
+   "ts": 1795955338000,
+   "date": "2026-11-29",
+   "time": "14:28",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "ACFA284F5FB98F4AEED9D940FDDF3A2F",
+   "sender": "מלכה טרבלסי",
+   "text": "כל שבוע",
+   "ts": 1795955342000,
+   "date": "2026-11-29",
+   "time": "14:29",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "AC222AE543C2B6B78667B21EDFF2BBC7",
+   "sender": "מלכה טרבלסי",
+   "text": "בימים הקרובים להגיש לי",
+   "ts": 1795956098000,
+   "date": "2026-11-29",
+   "time": "14:41",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "3EB0368BC1974CB4DAC0E8",
+   "sender": "מלכה טרבלסי",
+   "text": "DOC-20261028-WA0066.docx",
+   "ts": 1795960286000,
+   "date": "2026-11-29",
+   "time": "15:51",
+   "files": [
+    {
+     "name": "DOC-20261028-WA0066.docx",
+     "size": "28KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1CoDmP4CwiOowRqQyQ5h8_hAORWqx4bkO/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "3EB06C13D206F53A20F6FA",
+   "sender": "מלכה טרבלסי",
+   "text": "נא להעביר אליי - אני אוספת חשבון",
+   "ts": 1795960313000,
+   "date": "2026-11-29",
+   "time": "15:51",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "3EB087B6DCE0C2ED25F038",
+   "sender": "מלכה טרבלסי",
+   "text": "תודה רבה",
+   "ts": 1795960316000,
+   "date": "2026-11-29",
+   "time": "15:51",
    "files": [],
    "drive": null,
    "phone": "972528686062"

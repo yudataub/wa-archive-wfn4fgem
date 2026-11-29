@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "כלים שלובים | AI ודיגיטל בהוראה 2# 🛟",
- "updated": "2026-11-22T06:54:00.880Z",
+ "updated": "2026-11-29T17:53:02.680Z",
  "messages": [
   {
    "id": "A51324D8FF87BC729910E609F0A0C419",
@@ -120,6 +120,66 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972507115008"
+  },
+  {
+   "id": "3EB07D347601DFE194340B",
+   "sender": "שני",
+   "text": "נפגשים הערב ב20:00\nאל תפספסו\nוובינר נוסף מבית כלים שלובים🦋\nבניית משחקים ואמצעי המחשה בעזרת בינה מלאכותית",
+   "ts": 1795940529000,
+   "date": "2026-11-29",
+   "time": "10:22",
+   "files": [],
+   "drive": null,
+   "phone": "972507115008"
+  },
+  {
+   "id": "3EB08D69949DDE2D8934F9",
+   "sender": "שני",
+   "text": "קישור למפגש https://us02web.zoom.us/meeting/register/WkcxKSBbTjuCR-lmRE80wA#/registration\n\nלהצטרפות לקהילה",
+   "ts": 1795940531000,
+   "date": "2026-11-29",
+   "time": "10:22",
+   "files": [
+    {
+     "name": "הזמנה ללמידה וובינר 29.11.pdf",
+     "size": "415KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Vo82tU68va2z-p21gkQQG0UtjFJ6XJ2Y/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507115008"
+  },
+  {
+   "id": "3EB01EBFA756E4E9FDB7B2",
+   "sender": "שני",
+   "text": "",
+   "ts": 1795940631000,
+   "date": "2026-11-29",
+   "time": "10:23",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "87KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/3EB01EBFA756E4E9FDB7B2_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507115008"
+  },
+  {
+   "id": "3EB07BE2F1814C21ABCF3C",
+   "sender": "שני",
+   "text": "מתחילים ב 20:00!!\nתצטרפו אלינו 🙂\nקישור למפגש \nhttps://us02web.zoom.us/meeting/register/WkcxKSBbTjuCR-lmRE80wA#/registration",
+   "ts": 1795974781000,
+   "date": "2026-11-29",
+   "time": "19:53",
+   "files": [],
    "drive": null,
    "phone": "972507115008"
   }

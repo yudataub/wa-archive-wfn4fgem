@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "רעיונות פוגשים בינה",
- "updated": "2026-11-28T06:47:21.113Z",
+ "updated": "2026-11-29T12:05:13.820Z",
  "messages": [
   {
    "id": "A531A47E0E0ACE55B3CB85B1CDE02DA7",
@@ -7480,6 +7480,48 @@
    ],
    "drive": null,
    "phone": "972528986867"
+  },
+  {
+   "id": "A5510C2DB686D95AFE9C9D0034A46BC3",
+   "sender": "תמר חמאדה",
+   "text": "*זה קורה היום! מפגש חשיפה – אירועי שעת הקוד*\n\nבוקר טוב לכולם ולכולן,\nבשעה הקרובה נשלחים מיילים עם פרטי ההתחברות לכל מי שנרשם לוובינר החשיפה שלנו שיתקיים הערב.\n\nמתי? יום ראשון, 29.11.2026\nשעות: 18:00–19:15\n\nלפני שנפגשים – מוזמנים לצפות בטיזר המפגש:\nhttps://youtu.be/UNv5iIzckKs?si=7767jYgj31kOmZ-Z\n\nרוצים להיכנס לאווירה? הורידו את רקע הזום הרשמי למפגש:\nhttps://drive.google.com/file/d/1QcvZa5a-6qNjCiyUsgEm-7EfhBjCY-Lf/view\n\nקישור הצטרפות למפגש בזום:\nhttps://edu-il.zoom.us/j/86554411502?pwd=EZA7JpG8oqX1kkcDnznZ1QNsVKXCeF.1\n\nשימו לב: חדר הזום מוגבל ל-1,000 משתתפים – הכניסה על בסיס כל הקודם זוכה, מומלץ להקדים ולהתחבר.\n\nנתראה בוובינר!\nצוות פיתוח מקצועי",
+   "ts": 1795937921000,
+   "date": "2026-11-29",
+   "time": "09:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "218KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1IhupfODNwhHiw5GYZusJUlWt-FXH1Hd-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1IhupfODNwhHiw5GYZusJUlWt-FXH1Hd-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A5251C078B16518B33E2B45A2766D85E",
+   "sender": "תמר חמאדה",
+   "text": "https://survey.gov.il/he/hour_of_code_webinar_registration\n\nניתן להמשיך להירשם עד השעה 13:00",
+   "ts": 1795940402000,
+   "date": "2026-11-29",
+   "time": "10:20",
+   "files": [],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A5BF104E49B22458B7848BBF1E3D72D7",
+   "sender": "תמר חמאדה",
+   "text": "שימו לב שיכול להיות שהמיילים שנשלחו נכנסו לתיבת הספאם",
+   "ts": 1795953900000,
+   "date": "2026-11-29",
+   "time": "14:05",
+   "files": [],
+   "drive": null,
+   "phone": "972505848342"
   }
  ]
 }

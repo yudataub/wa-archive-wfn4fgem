@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "מסירות ומציאות רחוב בקרית אתא",
- "updated": "2026-11-28T13:53:07.943Z",
+ "updated": "2026-11-29T08:50:54.571Z",
  "messages": [
   {
    "id": "AC3FEAB35E20BF1B54A035C71EE56663",
@@ -1979,6 +1979,37 @@
    ],
    "drive": null,
    "phone": "972509709704"
+  },
+  {
+   "id": "AC1B7139194F331AC529C66C731AF0FB",
+   "sender": "🌀סברינה שטיינר🌀",
+   "text": "חולצות מכופתרות במצב מצוין מידה M",
+   "ts": 1795942189000,
+   "date": "2026-11-29",
+   "time": "10:49",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "393KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1_17_V9-fHGsytFRvP8wLIYgWcKfbVcXM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1_17_V9-fHGsytFRvP8wLIYgWcKfbVcXM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526714233"
+  },
+  {
+   "id": "ACD8AB17AB73013DA97192ACC56D54F1",
+   "sender": "Racheli Amittai רחלי אמתי",
+   "text": "האם יש מישהו שנוסע היום ל\"צמאה\" ויכול להעביר חבילה קטנה?",
+   "ts": 1795942242000,
+   "date": "2026-11-29",
+   "time": "10:50",
+   "files": [],
+   "drive": null,
+   "phone": "972528397104"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "הלכה כתה ו'",
- "updated": "2026-11-28T18:05:33.397Z",
+ "updated": "2026-11-29T12:12:55.147Z",
  "messages": [
   {
    "id": "ACC205B39F07623B24C19608A8E0F001",
@@ -1036,6 +1036,58 @@
    "files": [],
    "drive": null,
    "phone": "972526201908"
+  },
+  {
+   "id": "3EB0D08E04B7064B5E09A2",
+   "sender": "ישראל ויסקוט",
+   "text": "משימה אינטראקטיבית בהלכות חנוכה \nקיצושע פרק צ'\n* משוב לילדים על תשובות נכונות - מעודד למידה\n* אפשרות למורה למעקב בזמן אמת בכיתה\n* שאלות ידע, לשון ומושגים\nחלק א - סעיפים א-יא\nhttps://wayground.com/admin/quiz/6b05d6de6a90cfe981a1206d?source=quiz_share\n\nחלק ב - סעיפים יב-יז\nhttps://wayground.com/admin/quiz/6b05d8437e8fee9cf8b63f51?source=quiz_share\n\nחלק ג - סעיפים יח-מד\nhttps://wayground.com/admin/quiz/6b05d839c2fc7733df648961?source=quiz_share\n\nהסברים לשימוש באתר קויזיז QUIZIZZ-WAYGROUND\nhttps://sites.google.com/view/ner-itai/%D7%A2%D7%9C-quizizz-wayground",
+   "ts": 1795931765000,
+   "date": "2026-11-29",
+   "time": "07:56",
+   "files": [],
+   "drive": null,
+   "phone": "972508738650"
+  },
+  {
+   "id": "3EB0D64DB17B91636F51AF",
+   "sender": "מוריה🌹",
+   "text": "יש למישהו מבחן על הזכרת גשמים ושאילת גשמים?",
+   "ts": 1795954149000,
+   "date": "2026-11-29",
+   "time": "14:09",
+   "files": [],
+   "drive": null,
+   "phone": "972548540291"
+  },
+  {
+   "id": "AC9B8EE7CA74BD5E3C0F1E94748DA32F",
+   "sender": "מיכל",
+   "text": "",
+   "ts": 1795954333000,
+   "date": "2026-11-29",
+   "time": "14:12",
+   "files": [
+    {
+     "name": "bochen_hazkarat_geshamim_full_page_261129_141154.pdf",
+     "size": "45KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/12i_aeIqHdqt2mTIHKl-TXXV45VvfGAkz/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539452198"
+  },
+  {
+   "id": "AC7B6EA556558BDA200C5BBAF3BB2F4D",
+   "sender": "מיכל",
+   "text": "",
+   "ts": 1795954357000,
+   "date": "2026-11-29",
+   "time": "14:12",
+   "files": [],
+   "drive": null,
+   "phone": "972539452198"
   }
  ]
 }

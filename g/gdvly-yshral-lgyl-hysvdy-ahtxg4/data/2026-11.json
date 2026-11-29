@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "גדולי ישראל לגיל היסודי",
- "updated": "2026-11-28T18:51:01.915Z",
+ "updated": "2026-11-29T17:34:40.097Z",
  "messages": [
   {
    "id": "ACEB9B32BF16BB4C7F7855467466FB1D",
@@ -765,6 +765,107 @@
    "files": [],
    "drive": null,
    "phone": "972547426770"
+  },
+  {
+   "id": "ACB293D1BB57C1C5D694EECB8C1ACA35",
+   "sender": "תאיר דוידי🦋",
+   "text": "יש דפי חברותות?",
+   "ts": 1795938849000,
+   "date": "2026-11-29",
+   "time": "09:54",
+   "files": [],
+   "drive": null,
+   "phone": "972532324016"
+  },
+  {
+   "id": "ACA09B7CDFBD929A197C3B0CD0A2F564",
+   "sender": "תאיר דוידי🦋",
+   "text": "או דפי לימוד?",
+   "ts": 1795938851000,
+   "date": "2026-11-29",
+   "time": "09:54",
+   "files": [],
+   "drive": null,
+   "phone": "972532324016"
+  },
+  {
+   "id": "A570FA502F9C5D9C617DCE434C7F1C81",
+   "sender": "אלישיב רבהון",
+   "text": "יש פה מהלך לחנוכה בשילוב סיפורים על הרב נריה זצל",
+   "ts": 1795939204000,
+   "date": "2026-11-29",
+   "time": "10:00",
+   "files": [],
+   "drive": null,
+   "phone": "972587665750"
+  },
+  {
+   "id": "A52A100D738DE59721B93CFB67E45947",
+   "sender": "אלישיב רבהון",
+   "text": "",
+   "ts": 1795939207000,
+   "date": "2026-11-29",
+   "time": "10:00",
+   "files": [
+    {
+     "name": "שיעור לחנוכה- מסירות נפש בעבודת ה'.docx",
+     "size": "299KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1_fcQAwtOiC3IqkwiEY_jxOlSpkqcvHJM/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587665750"
+  },
+  {
+   "id": "3EB0B3EDFDC4CBBF371127",
+   "sender": "רעות",
+   "text": "למישהו יש שיעור לחנוכה לכיתה א?",
+   "ts": 1795971326000,
+   "date": "2026-11-29",
+   "time": "18:55",
+   "files": [],
+   "drive": null,
+   "phone": "972559797518"
+  },
+  {
+   "id": "AC20E55E914A3209E0C86EF3B43F9B82",
+   "sender": "אוהד אהרון",
+   "text": "",
+   "ts": 1795973669000,
+   "date": "2026-11-29",
+   "time": "19:34",
+   "files": [
+    {
+     "name": "הלכות_חנוכה_כיתה_א_מעודכן2-3bdae0ba.pdf",
+     "size": "2.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1fD6Pl24MnNrG-1FW61Wh4o1Zh63FSQGG/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526228186"
+  },
+  {
+   "id": "ACE2D5A22A4DD3627F08D32DA13F3114",
+   "sender": "אוהד אהרון",
+   "text": "",
+   "ts": 1795973678000,
+   "date": "2026-11-29",
+   "time": "19:34",
+   "files": [
+    {
+     "name": "הלכות_חנוכה_כיתה_א_מעודכן2-f5acfead.pptx",
+     "size": "13.2MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/11bG5G9L7-5mKI7IZw6gJbKaVDM_gjFvo/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526228186"
   }
  ]
 }

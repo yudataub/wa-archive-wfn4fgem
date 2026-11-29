@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "זמני תפילות קרית אתא",
- "updated": "2026-11-24T15:38:45.867Z",
+ "updated": "2026-11-29T13:29:03.173Z",
  "messages": [
   {
    "id": "A58D49FC11838D5AFE1EDF1CC599EFDA",
@@ -30,6 +30,54 @@
      "thumb": "https://drive.google.com/thumbnail?id=18fF6OihSpFH1Q7RJnBmGJDHKugakaKJP&sz=w1200"
     }
    ],
+   "drive": null
+  },
+  {
+   "id": "A55F7B92B2ADBD0C28D2103BC97BAC29",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1795958811000,
+   "date": "2026-11-29",
+   "time": "15:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "152KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1eUfNZL2RtGkCdSW23yR5OSP19DU4kpfj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1eUfNZL2RtGkCdSW23yR5OSP19DU4kpfj&sz=w1200"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "A503F4E873F4FD3E9CBB6EEFA22083C0",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1795958923000,
+   "date": "2026-11-29",
+   "time": "15:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "152KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PeLc7PTSNNfYBAmtKeDR27PDDz5llHHz/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PeLc7PTSNNfYBAmtKeDR27PDDz5llHHz&sz=w1200"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "A56883E40DD78B51073571C0F497A0A8",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "ציבור יקר האם יצא לכם להיכנס לאפליקציה החדשה לעדכן מעניינים לראות שהכל תקין זהו היום הכל בידכם",
+   "ts": 1795958942000,
+   "date": "2026-11-29",
+   "time": "15:29",
+   "files": [],
    "drive": null
   }
  ]

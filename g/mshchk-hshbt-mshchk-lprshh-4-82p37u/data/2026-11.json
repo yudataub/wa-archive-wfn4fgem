@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "משחק השבת - משחק לפרשה 4",
- "updated": "2026-11-28T15:49:09.719Z",
+ "updated": "2026-11-29T11:44:18.062Z",
  "messages": [
   {
    "id": "3EB0558F2ABC77FD130083",
@@ -233,6 +233,27 @@
      "path": "https://drive.google.com/file/d/1B8W4HNWG5aZ7o_bnkhHi7V034D6cd7DN/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1B8W4HNWG5aZ7o_bnkhHi7V034D6cd7DN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "ACD24378063EA9BA2D139D47225C0217",
+   "sender": "עמי חניא",
+   "text": "משחק לחנוכה לכל המשפחה 🕎\nסרט על ימי המכבים, ובין הפרקים חידות שפותרים יחד כדי להתקדם בסיפור. כשעה של משחק, בבית, מול מחשב אחד.\nלפרטים ולרכישה: https://hanukkahplay.com/ami",
+   "ts": 1795952640000,
+   "date": "2026-11-29",
+   "time": "13:44",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "15.4MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1fXBvllVsX0h9nACuK_dG4rQKisIOmxLT/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/ACD24378063EA9BA2D139D47225C0217_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1fXBvllVsX0h9nACuK_dG4rQKisIOmxLT&sz=w1200"
     }
    ],
    "drive": null,

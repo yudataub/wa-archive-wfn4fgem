@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "הרצאות מהכורסא - מנויים 1",
- "updated": "2026-11-22T14:23:49.613Z",
+ "updated": "2026-11-29T15:09:47.212Z",
  "messages": [
   {
    "id": "3EB06B97166CDE6C89C003",
@@ -158,6 +158,26 @@
      "path": "https://drive.google.com/file/d/1h63dxO1-FKWgUf0ASa4SbYt_k_L9-g9f/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1h63dxO1-FKWgUf0ASa4SbYt_k_L9-g9f&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505630220"
+  },
+  {
+   "id": "3EB026AFB80FB7FE9514A6",
+   "sender": "הרצאות מהכורסא",
+   "text": "שלום ושבוע טוב לכולן ולכולם 🌷\n\nשלחנו לכם את המייל השבועי, ויש בו חדשות והפתעות שלא כדאי לפספס.\n\n🎨 מה הקשר בין לונדון המפויחת של המאה ה־19 לאבירים, פיות ונסיכות? *סדרה חדשה* ומסקרנת עלתה לאתר.\n\n*לצפייה בסדרה החדשה \"פחם וזהב\" עם ד\"ר נעמה שולמן:*\nhttps://bit.ly/4jj6849\n\n🎹 המקומות למופע של אירנה פרידלנד התמלאו תוך שעות, אז *נפתח מופע נוסף. גם הוא ללא תשלום.*\n\n👟 וגם *השבוע בקהילה*: תרגול תנועה עם לונה גלילי ומפגש AI עם רון יחזקאל.\n\n📩 כל הפרטים וקישורי ההרשמה למפגשים מחכים לכם במייל ששלחנו היום.\n\nמוזמנים לפתוח ולהתעדכן.\nשבוע טוב וצפייה מהנה 🌷",
+   "ts": 1795964976000,
+   "date": "2026-11-29",
+   "time": "17:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "367KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1EtS03wqq273tLsOKr0onpdeAeKZjrgGK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1EtS03wqq273tLsOKr0onpdeAeKZjrgGK&sz=w1200"
     }
    ],
    "drive": null,
