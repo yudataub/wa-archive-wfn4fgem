@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "לוח החסד של רכסים",
- "updated": "2026-11-29T20:29:38.462Z",
+ "updated": "2026-11-29T21:18:15.901Z",
  "messages": [
   {
    "id": "AC65353DCF42E0F5D847351D086EED1A",
@@ -9913,6 +9913,26 @@
    "files": [],
    "drive": null,
    "phone": "972533622964"
+  },
+  {
+   "id": "A5D1D4FAD01E35D02795FD637FE061D2",
+   "sender": "אברהם בויאר",
+   "text": "",
+   "ts": 1795987077000,
+   "date": "2026-11-29",
+   "time": "23:17",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "472KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rMviEeMy2FvoMi48d_JahU4hiU0O3pkp/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rMviEeMy2FvoMi48d_JahU4hiU0O3pkp&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527192102"
   }
  ]
 }

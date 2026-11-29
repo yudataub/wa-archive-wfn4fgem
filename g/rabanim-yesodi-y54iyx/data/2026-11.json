@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "רבני בי\"ס",
- "updated": "2026-11-29T21:05:09.036Z",
+ "updated": "2026-11-29T21:51:46.439Z",
  "messages": [
   {
    "id": "A5AF650F80AEA0198E59FF2B86ACA998",
@@ -8719,6 +8719,67 @@
    "files": [],
    "drive": null,
    "phone": "972524591311"
+  },
+  {
+   "id": "A59AEE1580AB4698EA1BAC8C1513E1BA",
+   "sender": "הראל מקייס",
+   "text": "זה הסיפור. מתוך ''עיר ומלואה''",
+   "ts": 1795986455000,
+   "date": "2026-11-29",
+   "time": "23:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "112KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1hS3loPP_aTgqB3gBaD5AxjZcbAMyxMdv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1hS3loPP_aTgqB3gBaD5AxjZcbAMyxMdv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524591311"
+  },
+  {
+   "id": "A5BD725A0D993DFB1947AABB8C75F567",
+   "sender": "הראל מקייס",
+   "text": "",
+   "ts": 1795986543000,
+   "date": "2026-11-29",
+   "time": "23:09",
+   "files": [
+    {
+     "name": "שתי_המנורות_של_חנוכה_מחזה_לבית_ספר-d13b2117.docx",
+     "size": "40KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1FQtgssBoBEp1rC1SZrxBA07zQYcW6zFP/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524591311"
+  },
+  {
+   "id": "A5AE8A11531A0F14357F32AA316AAFA0",
+   "sender": "הראל מקייס",
+   "text": "בהצלחה!!",
+   "ts": 1795986574000,
+   "date": "2026-11-29",
+   "time": "23:09",
+   "files": [],
+   "drive": null,
+   "phone": "972524591311"
+  },
+  {
+   "id": "AC7ECF0678DE3079CDF87B14AE91A2E8",
+   "sender": "Zohar",
+   "text": "תודה רבה הרב הראל!",
+   "ts": 1795989086000,
+   "date": "2026-11-29",
+   "time": "23:51",
+   "files": [],
+   "drive": null,
+   "phone": "972528308161"
   }
  ]
 }

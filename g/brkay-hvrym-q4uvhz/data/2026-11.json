@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "ברקאי הורים",
- "updated": "2026-11-29T20:30:29.800Z",
+ "updated": "2026-11-29T21:16:07.644Z",
  "messages": [
   {
    "id": "3EB096D60C2080A4777F31",
@@ -708,6 +708,25 @@
      "size": "54KB",
      "type": "image/jpeg",
      "path": "media/2026-11/A57FFEAB457CBCC97B94736ED823AC4E_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A5981181B656ABB787D33CD5A43A317F",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "תודה להורים יקרים נוספים",
+   "ts": 1795986955000,
+   "date": "2026-11-29",
+   "time": "23:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "41KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/A5981181B656ABB787D33CD5A43A317F_1.jpg",
      "skipped": ""
     }
    ],

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "שמות 2 ויהושע",
- "updated": "2026-11-29T18:23:15.967Z",
+ "updated": "2026-11-29T23:02:01.111Z",
  "messages": [
   {
    "id": "AC39FA6E0A9136D6CD9E458C7007A9BC",
@@ -3261,7 +3261,8 @@
      "path": "https://drive.google.com/file/d/1PqrqOdLvQjJiTDmaR55vQuOCg38qjZGX/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/ACF720CF0A29AB39545D5A1AAAB7DBEC_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1PqrqOdLvQjJiTDmaR55vQuOCg38qjZGX&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1PqrqOdLvQjJiTDmaR55vQuOCg38qjZGX&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-shemot-2-b7xdhk/v/2026-11/ACF720CF0A29AB39545D5A1AAAB7DBEC_0.mp4"
     }
    ],
    "drive": null,
@@ -3389,6 +3390,237 @@
    "files": [],
    "drive": null,
    "phone": "972547855675"
+  },
+  {
+   "id": "ACC1C6C3AC13F846B50B7D53059D2599",
+   "sender": "שירה אסולין",
+   "text": "?",
+   "ts": 1795986932000,
+   "date": "2026-11-29",
+   "time": "23:15",
+   "files": [],
+   "drive": null,
+   "phone": "972586342815"
+  },
+  {
+   "id": "AC8F97DA57A0BC754796F0461FCC6408",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987295000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "דפי עבודה",
+     "size": "192KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1dYFewnifvFjmpgFJ8HP40oBbRDiwR2KA/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC9F5F595B3148F2A4B3B7ADCC56CE23",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987297000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "שמות עבודה.pdf",
+     "size": "60KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1iNym9vu_C8XRxB_2WPv_7z90tQSkuI3e/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC959ED029A2EF0C9B97FBB406A7399C",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987298000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "סיכום עם שאלות.pdf",
+     "size": "143KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Qq8A0PZ_kz9TlpO-cu1mSa7_aqY2VfGo/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "ACB9632CA1D8A54E3227AF5CF0B316A0",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987298000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "משחק סדר מאורעות הפרשה.pdf",
+     "size": "350KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1IE5KbSPbR-c5EZygYGzsgT7AosjfKDoG/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC5EED4B774186C8EC8654F3CD55AC3A",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987299000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "סיכום לפרשת שמות.pdf",
+     "size": "365KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1at49xZAzoNlOD50WMJi3W2Bwok-W05W8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC6F82845F7B314F291DDA698696A58F",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987300000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "סיכום הפרשה.pdf",
+     "size": "1.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ukCapZf46TubY7-xg2avPExD3AQzHFQk/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC4C975008E77A7BD4935A17E10ABAD9",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987301000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "סיכום פרשת שמות משחק זיכרון.pdf",
+     "size": "95KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1FKrpzrnEXPRZAYC5YLW5uWoR3DdJLJFw/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC65226D0CB07331D93F0E4704BDA790",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987301000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "סיכום לפרשת שמות.pptx",
+     "size": "4.5MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1EogZrW3w6Yw99Y1iXnc5eE19X5YjXoSU/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC73A284FEE43BE5B06B896B062F103B",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987302000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "משימות סיכום פרשת שמות.pdf",
+     "size": "1.5MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1MVcm6zyWVt1w1FB6KCh42ecH5MBIZAZF/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC8A0343D66A8FDC8D19D1BF67D14262",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1795987303000,
+   "date": "2026-11-29",
+   "time": "23:21",
+   "files": [
+    {
+     "name": ".שמות דפי עבודה וסיכום מיכל ביטון.pdf",
+     "size": "1.9MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1otBPhWp8Q7kWB8p8J9DMMmPer0np-1gl/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "ACF4B25A79422E4AFDDD3B2148BFE4C5",
+   "sender": "אלי מילר",
+   "text": "מבחן על פרק א במשניות סוכה\nיש למישהו?",
+   "ts": 1795992940000,
+   "date": "2026-11-30",
+   "time": "00:55",
+   "files": [],
+   "drive": null,
+   "phone": "972559738202"
+  },
+  {
+   "id": "4AA65383811276296A35",
+   "sender": "Avigail",
+   "text": "עבודה מסכמת בנביא יהושוע לפרקים א-ו למי שמעוניין 🙏",
+   "ts": 1795993303000,
+   "date": "2026-11-30",
+   "time": "01:01",
+   "files": [
+    {
+     "name": "עֲבוֹדָה מְסַכֶּמֶת בַּנָּבִיא.docx",
+     "size": "13KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/18Bsvn_X_sWkLUk27XLEGfmQZGvU1BIKt/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972535834186"
   }
  ]
 }
