@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "רבני בי\"ס",
- "updated": "2026-11-28T22:15:06.672Z",
+ "updated": "2026-11-28T23:28:07.621Z",
  "messages": [
   {
    "id": "A5AF650F80AEA0198E59FF2B86ACA998",
@@ -8467,6 +8467,25 @@
    ],
    "drive": null,
    "phone": "972523114680"
+  },
+  {
+   "id": "3EB08B2570221E35D16DE8",
+   "sender": "אלישיב רבהון",
+   "text": "רבנים יקרים מוזמנים להשתמש בשמחה- דפי לימוד לחנוכה ועם סיפורים על הרב נריה זצל",
+   "ts": 1795908480000,
+   "date": "2026-11-29",
+   "time": "01:28",
+   "files": [
+    {
+     "name": "שיעור לחנוכה- מסירות נפש בעבודת ה'.docx",
+     "size": "299KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1cc73XsCCxrPlGmtE-TTbSDJRl0DkRWtL/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587665750"
   }
  ]
 }
