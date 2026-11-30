@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "גמרא כתה ה מפמ\"ר בחמ\"ד",
- "updated": "2026-11-23T17:05:19.416Z",
+ "updated": "2026-11-30T14:22:00.626Z",
  "messages": [
   {
    "id": "AC39824DFBED44EC548D71CE76675CE2",
@@ -54,6 +54,25 @@
    "files": [],
    "drive": null,
    "phone": "972544741118"
+  },
+  {
+   "id": "AC9DE056A1057B7EAF91CF20D058E944",
+   "sender": "אלקנה שטראוס",
+   "text": "*לפרסום עם קישורים חמים:*\nhttps://drive.google.com/file/d/1nQoMiVEer7Gemb5K1-FdBmuR2yROCsWK/view?usp=sharing",
+   "ts": 1796048495000,
+   "date": "2026-11-30",
+   "time": "16:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "91KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/AC9DE056A1057B7EAF91CF20D058E944_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972527710613"
   }
  ]
 }

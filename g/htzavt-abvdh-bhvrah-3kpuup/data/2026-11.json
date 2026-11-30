@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-11-29T18:29:16.059Z",
+ "updated": "2026-11-30T15:49:09.023Z",
  "messages": [
   {
    "id": "AC4B029FD18855A02311A633613AB94A",
@@ -736,6 +736,46 @@
    "files": [],
    "drive": null,
    "phone": "972548835520"
+  },
+  {
+   "id": "ACD63C59FFBBA9BC334B25FA4EB6EC1E",
+   "sender": "חנה יורב",
+   "text": "",
+   "ts": 1796027874000,
+   "date": "2026-11-30",
+   "time": "10:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "181KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15twgRRTkdl4WGmJxRs73QyxEA8jh1XFG/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15twgRRTkdl4WGmJxRs73QyxEA8jh1XFG&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544419837"
+  },
+  {
+   "id": "AC06341A572D833843C2FFA22A763C8F",
+   "sender": "יובל",
+   "text": "",
+   "ts": 1796053737000,
+   "date": "2026-11-30",
+   "time": "17:48",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "306KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1IkMKuUcwUkKZubA81Lr_KZPqgFQvs21S/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1IkMKuUcwUkKZubA81Lr_KZPqgFQvs21S&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702322"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "מועדון תרבות קרית אתא מעודכן",
- "updated": "2026-11-29T13:27:33.135Z",
+ "updated": "2026-11-30T14:55:31.130Z",
  "messages": [
   {
    "id": "3A17F0D9CC7FA299B3EA",
@@ -495,6 +495,27 @@
      "path": "https://drive.google.com/file/d/11885PdGhI-5MyfrUIGbiRM01eHdWay5q/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=11885PdGhI-5MyfrUIGbiRM01eHdWay5q&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522346593"
+  },
+  {
+   "id": "3A3D6D950521BDCC0D4E",
+   "sender": "חגית סייג",
+   "text": "מחר פותחים עונת תיאטרון חדשה בקרית אתא!\n\n4 הצגות מעולות במחירים נגישים, ממש קרוב לבית.\n\nנפגשים בהצגה \n ״מקומות שמורים״- תיאטרון באר שבע\n🗓️ יום שלישי, 1.12.26\n🕣 בשעה 20:30\n📍 אולם המתנ״ס העירוני, רח׳ פלמ״ח 11, קרית אתא\n\nלהרשמה לחצו כאן⁠￼\nhttps://katzr.net/f5c1c1\n052-2346593\nמחכים לכם באולם! 🙏🎭\n\nמעוניינים לקנות כרטיס להצגה הראשונה -שלחו הודעה ונחזור אליכם עם הפרטים\n0522346593",
+   "ts": 1796050506000,
+   "date": "2026-11-30",
+   "time": "16:55",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "6.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1DMiDWL8_SMjbTUkhFD8dZvAugRCLspGn/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/3A3D6D950521BDCC0D4E_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1DMiDWL8_SMjbTUkhFD8dZvAugRCLspGn&sz=w1200"
     }
    ],
    "drive": null,

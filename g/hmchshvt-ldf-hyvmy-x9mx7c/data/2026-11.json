@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "המחשות לדף היומי",
- "updated": "2026-11-29T04:15:20.523Z",
+ "updated": "2026-11-30T04:09:28.053Z",
  "messages": [
   {
    "id": "3A11138124EF6AE54E3D",
@@ -1080,6 +1080,26 @@
      "path": "https://drive.google.com/file/d/17gU0rcIhPOfgnovHwMuQnlB9Qx5Ofa6k/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=17gU0rcIhPOfgnovHwMuQnlB9Qx5Ofa6k&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A547ECDE63DF1D2D16C",
+   "sender": ".",
+   "text": "״וחד גברא עביד בהו״ (ערכין יג, ב).",
+   "ts": 1796011758000,
+   "date": "2026-11-30",
+   "time": "06:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "143KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1KBufg4TbCgKufS41kayGSmQr-MwBk5lV/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1KBufg4TbCgKufS41kayGSmQr-MwBk5lV&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "רבני העל-יסודי",
- "updated": "2026-11-29T10:59:10.464Z",
+ "updated": "2026-11-30T08:35:37.591Z",
  "messages": [
   {
    "id": "A501B677F98CB40F70285E1B9B2DF99F",
@@ -2274,6 +2274,88 @@
    "files": [],
    "drive": null,
    "phone": "972524591311"
+  },
+  {
+   "id": "ACFBACEA0496597E821215380582A902",
+   "sender": "אליהו ממן",
+   "text": "",
+   "ts": 1796027726000,
+   "date": "2026-11-30",
+   "time": "10:35",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "19.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1qAWk5Lxe3DUzVUePoAKvDwMIHM_q131i/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/ACFBACEA0496597E821215380582A902_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1qAWk5Lxe3DUzVUePoAKvDwMIHM_q131i&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526004052"
+  },
+  {
+   "id": "ACFC1B41693FCFFFCBA140DF58D606B1",
+   "sender": "אליהו ממן",
+   "text": "",
+   "ts": 1796027726000,
+   "date": "2026-11-30",
+   "time": "10:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "294KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1jruJkPaG2Wus30gbrQK1O_bLvXih52y9/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1jruJkPaG2Wus30gbrQK1O_bLvXih52y9&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526004052"
+  },
+  {
+   "id": "AC95697EF12E106C7AE231F484A156E1",
+   "sender": "אליהו ממן",
+   "text": "",
+   "ts": 1796027727000,
+   "date": "2026-11-30",
+   "time": "10:35",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "15.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1xfF1H0fis3YVZb1hodTGxAchvymHwxR5/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/AC95697EF12E106C7AE231F484A156E1_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1xfF1H0fis3YVZb1hodTGxAchvymHwxR5&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526004052"
+  },
+  {
+   "id": "ACB2EE577840D1B64762F9A0C38BC440",
+   "sender": "אליהו ממן",
+   "text": "",
+   "ts": 1796027727000,
+   "date": "2026-11-30",
+   "time": "10:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "473KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1_7N3M4jdOw3GOuOScsITIucLu1QMOrHs/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1_7N3M4jdOw3GOuOScsITIucLu1QMOrHs&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526004052"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "בראשית 2 לך לך",
- "updated": "2026-11-29T20:36:38.582Z",
+ "updated": "2026-11-30T12:10:38.851Z",
  "messages": [
   {
    "id": "AC66E4946617C8FB336CE4EC7F52B84E",
@@ -2591,6 +2591,108 @@
    "ts": 1795984581000,
    "date": "2026-11-29",
    "time": "22:36",
+   "files": [],
+   "drive": null,
+   "phone": "972526228186"
+  },
+  {
+   "id": "AC6650E737BC549915E32304AFA4459D",
+   "sender": "רחלי",
+   "text": "אפשר לשלוח שוב?",
+   "ts": 1796012645000,
+   "date": "2026-11-30",
+   "time": "06:24",
+   "files": [],
+   "drive": null,
+   "phone": "972549492770"
+  },
+  {
+   "id": "ACEB6A06BDF8006F0AD6EA1825DA2EB2",
+   "sender": "כנרת אזולאי",
+   "text": "בוקר טוב\nהייתה לי מדבקה עגולה יפה של סיום פרשת בראשית. אשמח למי יש ובמקביל ממשיכה לחפש.\nתודה",
+   "ts": 1796014480000,
+   "date": "2026-11-30",
+   "time": "06:54",
+   "files": [],
+   "drive": null,
+   "phone": "972504438818"
+  },
+  {
+   "id": "ACE6DB8068036CE050485AC48576494D",
+   "sender": "כנרת אזולאי",
+   "text": "",
+   "ts": 1796014673000,
+   "date": "2026-11-30",
+   "time": "06:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "124KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1MvxqJailzOp31rtx0JU8pEwi2rpmCWsf/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1MvxqJailzOp31rtx0JU8pEwi2rpmCWsf&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504438818"
+  },
+  {
+   "id": "AC00D33C4FEDB9F2716BAFF2CAD25E62",
+   "sender": "כנרת אזולאי",
+   "text": "מצאתי. תודה",
+   "ts": 1796014677000,
+   "date": "2026-11-30",
+   "time": "06:57",
+   "files": [],
+   "drive": null,
+   "phone": "972504438818"
+  },
+  {
+   "id": "ACAF6ACDCD3042CF7191171A8D0D2D88",
+   "sender": "shalompks8",
+   "text": "",
+   "ts": 1796025031000,
+   "date": "2026-11-30",
+   "time": "09:50",
+   "files": [
+    {
+     "name": "מצגת תמונות חומש-מוכנות לחומש.pptx",
+     "size": "1.7MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/14howI2XGwAAV9hrTMtj8SdKDwqEaQpW3/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523115761"
+  },
+  {
+   "id": "ACFE63D7CFC552757DA94AC7D61D5B17",
+   "sender": "אוהד אהרון",
+   "text": "",
+   "ts": 1796040602000,
+   "date": "2026-11-30",
+   "time": "14:10",
+   "files": [
+    {
+     "name": "brit_cutting_worksheet-ff09d7cc.pdf",
+     "size": "328KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1FwAr_NKV8BLFD5si6F3S_fTvD6QHrMBN/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526228186"
+  },
+  {
+   "id": "AC4EF88F99076F3E20BA36AD525C8613",
+   "sender": "אוהד אהרון",
+   "text": "דף פעילות ברית בין הבתרים",
+   "ts": 1796040620000,
+   "date": "2026-11-30",
+   "time": "14:10",
    "files": [],
    "drive": null,
    "phone": "972526228186"

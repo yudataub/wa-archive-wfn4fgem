@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "משרות במערכת החינוך (ביסודי וק. יסודי)#️⃣🔍",
- "updated": "2026-11-29T19:08:21.360Z",
+ "updated": "2026-11-30T20:03:57.658Z",
  "messages": [
   {
    "id": "ACC6568ECDEB7F48FEA2636611698041",
@@ -2182,6 +2182,109 @@
    "files": [],
    "drive": null,
    "phone": "972533961905"
+  },
+  {
+   "id": "AC67078B248692E80E19B552B0E9C04D",
+   "sender": "אונית",
+   "text": "",
+   "ts": 1796042623000,
+   "date": "2026-11-30",
+   "time": "14:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "78KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/AC67078B248692E80E19B552B0E9C04D_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524000675"
+  },
+  {
+   "id": "3A161F5A1733D76E9150",
+   "sender": "שירה זיו",
+   "text": "ממד עוז בראש העין",
+   "ts": 1796056442000,
+   "date": "2026-11-30",
+   "time": "18:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "206KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/12g27KmSedhwvRzwRCtS2_0T6zPbu8NiN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=12g27KmSedhwvRzwRCtS2_0T6zPbu8NiN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525322443"
+  },
+  {
+   "id": "ACE330CAA83ED6A616EACB33F5009DD5",
+   "sender": ".",
+   "text": "משהי מכירה מוסד לימודים שמחפש מזכירה באזור המרכז?",
+   "ts": 1796068044000,
+   "date": "2026-11-30",
+   "time": "21:47",
+   "files": [],
+   "drive": null,
+   "phone": "972547318368"
+  },
+  {
+   "id": "AC588A6E849C86A081BA8AF5E756B973",
+   "sender": ".",
+   "text": "איך מצטרפים לקרן השתלמות?",
+   "ts": 1796068252000,
+   "date": "2026-11-30",
+   "time": "21:50",
+   "files": [],
+   "drive": null,
+   "phone": "972587743333"
+  },
+  {
+   "id": "AC3574850B68C1543AFEA63BD5D999FE",
+   "sender": "מיטל מזרחי",
+   "text": "",
+   "ts": 1796068259000,
+   "date": "2026-11-30",
+   "time": "21:50",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "198KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/132XsA5-gVwy1ovQvFlI7IQzZalP3JCIU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=132XsA5-gVwy1ovQvFlI7IQzZalP3JCIU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972556688709"
+  },
+  {
+   "id": "AC1BFA68799998BC4D9BC42C9ACD5429",
+   "sender": "אילה",
+   "text": "איפה?",
+   "ts": 1796068994000,
+   "date": "2026-11-30",
+   "time": "22:03",
+   "files": [],
+   "drive": null,
+   "phone": "972555580021"
+  },
+  {
+   "id": "3ACD812329385DE6747B",
+   "sender": "פריאל",
+   "text": "בת ים",
+   "ts": 1796069032000,
+   "date": "2026-11-30",
+   "time": "22:03",
+   "files": [],
+   "drive": null,
+   "phone": "972528079134"
   }
  ]
 }

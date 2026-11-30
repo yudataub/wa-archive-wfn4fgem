@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "על AI ובינה מלאכותית #1 • Digital-ID",
- "updated": "2026-11-29T19:39:00.595Z",
+ "updated": "2026-11-30T15:10:08.454Z",
  "messages": [
   {
    "id": "3A80BFA1218B8EF5BA1A",
@@ -500,6 +500,82 @@
    "files": [],
    "drive": null,
    "phone": "972533681485"
+  },
+  {
+   "id": "3EB0A1C359C471CB5D762A",
+   "sender": "יוסף שלום גלבך",
+   "text": "שלום וברכה\nאיזו בינה מלאכותית תעזור לי לקנות דברים טובים וזולים באליאקספרס ובאמאזון?\n\nהקודקס אומר לי שהוא לא יכול לבדוק זה ופה ושם\n\nתודה מראש",
+   "ts": 1796044639000,
+   "date": "2026-11-30",
+   "time": "15:17",
+   "files": [],
+   "drive": null,
+   "phone": "972527690971"
+  },
+  {
+   "id": "3A693C71FF5AE8B88746",
+   "sender": "•",
+   "text": "Instinct?",
+   "ts": 1796048098000,
+   "date": "2026-11-30",
+   "time": "16:14",
+   "files": [],
+   "drive": null,
+   "phone": "972537207335"
+  },
+  {
+   "id": "A5D63DFF458C12BBD58096C6F55C23E3",
+   "sender": "Liran Hasson",
+   "text": "ראיתי שיש סקילים מוכנים לזה בקלוד",
+   "ts": 1796050961000,
+   "date": "2026-11-30",
+   "time": "17:02",
+   "files": [],
+   "drive": null,
+   "phone": "972545586620"
+  },
+  {
+   "id": "A5C513733ABE296E6F507E59F9953628",
+   "sender": "Liran Hasson",
+   "text": "חפש ב skills IL",
+   "ts": 1796050971000,
+   "date": "2026-11-30",
+   "time": "17:02",
+   "files": [],
+   "drive": null,
+   "phone": "972545586620"
+  },
+  {
+   "id": "3EB037D3733C159CE7397C",
+   "sender": "יוסף שלום גלבך",
+   "text": "תודהההה",
+   "ts": 1796051148000,
+   "date": "2026-11-30",
+   "time": "17:05",
+   "files": [],
+   "drive": null,
+   "phone": "972527690971"
+  },
+  {
+   "id": "A51C4219317D1617622FF80BA923B5A0",
+   "sender": "יעקב יתח",
+   "text": "",
+   "ts": 1796051389000,
+   "date": "2026-11-30",
+   "time": "17:09",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "72.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/16buyjzGkAHmbY9CSTrmzZqRNkV8gYlBB/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-11/A51C4219317D1617622FF80BA923B5A0_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=16buyjzGkAHmbY9CSTrmzZqRNkV8gYlBB&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505727510"
   }
  ]
 }

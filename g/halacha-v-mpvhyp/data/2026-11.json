@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "הלכה כתה ו'",
- "updated": "2026-11-29T21:50:16.414Z",
+ "updated": "2026-11-30T14:18:53.939Z",
  "messages": [
   {
    "id": "ACC205B39F07623B24C19608A8E0F001",
@@ -1099,6 +1099,110 @@
    "files": [],
    "drive": null,
    "phone": "972526389955"
+  },
+  {
+   "id": "AC2E19A8C169794982A45F2226DA5381",
+   "sender": "Sion Mejahez",
+   "text": "יש למשהו אולי מבחן על הלכות חנוכה המתבסס על קיצוש ערוך החדש?",
+   "ts": 1796027649000,
+   "date": "2026-11-30",
+   "time": "10:34",
+   "files": [],
+   "drive": null,
+   "phone": "972545536618"
+  },
+  {
+   "id": "AC58CED2E13C6CEEFDF659CC9B664DDB",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "",
+   "ts": 1796030158000,
+   "date": "2026-11-30",
+   "time": "11:15",
+   "files": [
+    {
+     "name": "דף עבודה חנוכה על פי קצשוע מקור חיים החדש.pdf",
+     "size": "200KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/17AdJ2YblpyJLEPO-WDzUoiKY0rhC0T4R/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "ACD36DF197E7F16BD2662F65738F8E13",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "לא אני הכנתית אבל דף מושלם. מותאם לקיצור שולחן ערוך החדש. הבנות עבדו עצמאית. היה מעולה.",
+   "ts": 1796030207000,
+   "date": "2026-11-30",
+   "time": "11:16",
+   "files": [],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "AC6B229BCC0AD0B5CE4D89FDC5998455",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "ומשחק שדרכו ךמדנו את המושגים. \nכשהפכו זוג העתקנו למחברת את המושג וההסבר.",
+   "ts": 1796030451000,
+   "date": "2026-11-30",
+   "time": "11:20",
+   "files": [],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "AC4C7AFE505B3497B4E3CD2D6398CE84",
+   "sender": "הדס דילר 🇮🇱",
+   "text": "",
+   "ts": 1796030516000,
+   "date": "2026-11-30",
+   "time": "11:21",
+   "files": [
+    {
+     "name": "chanukah_memory_game_v3.html",
+     "size": "13KB",
+     "type": "text/html",
+     "path": "https://drive.google.com/file/d/1NEuepx-azV0xMUykB9RxCr8GEu3eQxlQ/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545630812"
+  },
+  {
+   "id": "ACEB285477E6E2244C51389FE0C8F382",
+   "sender": "💜תהילה רחל נביאים💜",
+   "text": "תודה רבה!",
+   "ts": 1796037985000,
+   "date": "2026-11-30",
+   "time": "13:26",
+   "files": [],
+   "drive": null,
+   "phone": "972527767229"
+  },
+  {
+   "id": "AC3F2BF4DEB4C979D3DFB9DC21D21AF3",
+   "sender": "שמרית ניסים",
+   "text": "האם יש קישור לקצ\"ש מהדורה לתלמיד?",
+   "ts": 1796048218000,
+   "date": "2026-11-30",
+   "time": "16:16",
+   "files": [],
+   "drive": null,
+   "phone": "972523431077"
+  },
+  {
+   "id": "3A5BA43A658E7856F718",
+   "sender": "בת חן",
+   "text": "רק למי שמשלם על כך ל אתר וויזדי/יבנה",
+   "ts": 1796048322000,
+   "date": "2026-11-30",
+   "time": "16:18",
+   "files": [],
+   "drive": null,
+   "phone": "972506544492"
   }
  ]
 }

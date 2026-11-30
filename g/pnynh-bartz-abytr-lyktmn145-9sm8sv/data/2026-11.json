@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "פנינה בארץ / אביתר ליכטמן145",
- "updated": "2026-11-29T11:23:17.724Z",
+ "updated": "2026-11-30T10:56:23.729Z",
  "messages": [
   {
    "id": "A5AFE99C2CAA0539C3CCAD22F49F2CC7",
@@ -364,6 +364,97 @@
    "date": "2026-11-29",
    "time": "13:23",
    "files": [],
+   "drive": null,
+   "phone": "972547728242"
+  },
+  {
+   "id": "A5C0ED37370C35ADDDFE07A3F5B29C17",
+   "sender": "אביתר ליכטמן הרצאות",
+   "text": "*עוד לא סגרתם הרצאה לחנוכה (תאריכים אחרונים)? לי' בטבת או לט\"ו בשבט?*\n\n*מוזמנים להעביר הלאה לרכזות ורכזים בסביבתכם - ההרצאות מותאמות לקהל שלכם*\n\nמגוון הרצאות מרגשות, מרתקות ומחברות לאורך מעגל השנה. בעקבות סיפורי מורשת והסטוריה, סיפורי גיבורים עלומים, עצים הסטוריים מיוחדים, שירים והסיפורים שמאחוריהם ועוד.\n\nהשיחות מלוות במצגת, ומותאמות בדיוק לקהל שלכם. \n\nלפרטים נוספים, הרצאות נוספות שלא מופיעות כאן והזמנות - אביתר 0547728242",
+   "ts": 1796036162000,
+   "date": "2026-11-30",
+   "time": "12:56",
+   "files": [],
+   "drive": null,
+   "phone": "972547728242"
+  },
+  {
+   "id": "A576641265828C18764E3860C9F0B472",
+   "sender": "אביתר ליכטמן הרצאות",
+   "text": "",
+   "ts": 1796036163000,
+   "date": "2026-11-30",
+   "time": "12:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "475KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yZMPZTybYjDiO3QVVxCMCE91zlWYnr4t/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yZMPZTybYjDiO3QVVxCMCE91zlWYnr4t&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547728242"
+  },
+  {
+   "id": "A5ED74309086A78CAFD4B723079DF5BA",
+   "sender": "אביתר ליכטמן הרצאות",
+   "text": "",
+   "ts": 1796036165000,
+   "date": "2026-11-30",
+   "time": "12:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1LZy3JMVgK_kBqKnXkH4RlRKZe1sBGxDS/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1LZy3JMVgK_kBqKnXkH4RlRKZe1sBGxDS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547728242"
+  },
+  {
+   "id": "A540AC52014AC5A30B7ED70136286F6B",
+   "sender": "אביתר ליכטמן הרצאות",
+   "text": "",
+   "ts": 1796036166000,
+   "date": "2026-11-30",
+   "time": "12:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "226KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1LixDETQjc_2i944qca_66Zgu2wEwkWWV/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1LixDETQjc_2i944qca_66Zgu2wEwkWWV&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547728242"
+  },
+  {
+   "id": "A595ABA2D4A1CFF477330B4371812077",
+   "sender": "אביתר ליכטמן הרצאות",
+   "text": "",
+   "ts": 1796036167000,
+   "date": "2026-11-30",
+   "time": "12:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "232KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1aeA1cMPPjT2drdhcARQ3rbdApiFvsUgI/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1aeA1cMPPjT2drdhcARQ3rbdApiFvsUgI&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972547728242"
   }

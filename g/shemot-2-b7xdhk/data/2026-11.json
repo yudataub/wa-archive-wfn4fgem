@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "שמות 2 ויהושע",
- "updated": "2026-11-29T23:36:01.659Z",
+ "updated": "2026-11-30T13:24:16.697Z",
  "messages": [
   {
    "id": "AC39FA6E0A9136D6CD9E458C7007A9BC",
@@ -3632,6 +3632,124 @@
    "files": [],
    "drive": null,
    "phone": "972526187708"
+  },
+  {
+   "id": "ACBCA6C103F56EFE0853D1D8AA4C44D0",
+   "sender": "אסתר מרשה",
+   "text": "בטח בשמחה!",
+   "ts": 1796042360000,
+   "date": "2026-11-30",
+   "time": "14:39",
+   "files": [],
+   "drive": null,
+   "phone": "972549738106"
+  },
+  {
+   "id": "AC5D52909E31128034CE0648E1AC61AC",
+   "sender": "אסתר מרשה",
+   "text": "",
+   "ts": 1796042383000,
+   "date": "2026-11-30",
+   "time": "14:39",
+   "files": [
+    {
+     "name": "תעודת זהות למכה - דף עבודה להדפסה",
+     "size": "260KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1sw5hkvbTzoWVVWhS8azr4P9I5L-tNvTH/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549738106"
+  },
+  {
+   "id": "AC56A6329ABE214FD97431087BF6B177",
+   "sender": "אסתר מרשה",
+   "text": "",
+   "ts": 1796042384000,
+   "date": "2026-11-30",
+   "time": "14:39",
+   "files": [
+    {
+     "name": "יומן מסע בארץ מצרים - כריכה ודף פנים להדפסה",
+     "size": "398KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1VI-BxnRt5OOy27nnfDdwFaCdlB1I93ep/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549738106"
+  },
+  {
+   "id": "AC5CA6DCF2B1BC3539DAC610492FE276",
+   "sender": "אסתר מרשה",
+   "text": "",
+   "ts": 1796042384000,
+   "date": "2026-11-30",
+   "time": "14:39",
+   "files": [
+    {
+     "name": "קומיקס עשרת המכות - דף עבודה להדפסה",
+     "size": "169KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1-8OILGPVdk_1gSi_k4W8g6d6wqlSVJVe/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549738106"
+  },
+  {
+   "id": "ACC9E2618B3B0531AC162D7DDC3652E1",
+   "sender": "אסתר מרשה",
+   "text": "",
+   "ts": 1796042385000,
+   "date": "2026-11-30",
+   "time": "14:39",
+   "files": [
+    {
+     "name": "יומן מסע מצרים - דף כתיבה",
+     "size": "350KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1sSRztSqca3TapDMjFNNrDF2KMQ5Lix24/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549738106"
+  },
+  {
+   "id": "ACF02E5A332D0B1697E97CA9277C172C",
+   "sender": "𓉱",
+   "text": "היי, אפשר בבקשה קישור לקבוצה? \nהקישור שבתיאור לא עדכני.",
+   "ts": 1796044575000,
+   "date": "2026-11-30",
+   "time": "15:16",
+   "files": [],
+   "drive": null,
+   "phone": "972507433014"
+  },
+  {
+   "id": "3EB0A5664E770FD3F98A64",
+   "sender": "רעיה צוביירי",
+   "text": "",
+   "ts": 1796045034000,
+   "date": "2026-11-30",
+   "time": "15:23",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "368KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1BWOQWxDyRKV0RDspRQTpxkqB0yLxGoPJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1BWOQWxDyRKV0RDspRQTpxkqB0yLxGoPJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508642369"
   }
  ]
 }

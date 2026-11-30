@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "בית המדרש למלמדים - תוכן",
- "updated": "2026-11-29T07:47:29.666Z",
+ "updated": "2026-11-30T14:22:30.664Z",
  "messages": [
   {
    "id": "3EB03D40A6FBE713212CB9",
@@ -319,6 +319,85 @@
    "files": [],
    "drive": null,
    "phone": "972528990409"
+  },
+  {
+   "id": "3EB0A0064B2C689C8D233D",
+   "sender": "יהודה ויינר",
+   "text": "שלום לכל החברים,\nמצ\"ב שלושת הימים הראשונים של מסע ההכנה לקראת חנוכה.\nממליצים בחום להירשם ולקבל למייל כל יום את היום הנוכחי.",
+   "ts": 1796047622000,
+   "date": "2026-11-30",
+   "time": "16:07",
+   "files": [
+    {
+     "name": "מסע חנוכה - יום 1 - להדפסה.pdf",
+     "size": "815KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1FR43SIRhJI-pLM6tgtd-VI-SZnupMMyy/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "3EB005C370618D4C68E277",
+   "sender": "יהודה ויינר",
+   "text": "",
+   "ts": 1796047623000,
+   "date": "2026-11-30",
+   "time": "16:07",
+   "files": [
+    {
+     "name": "מסע חנוכה - יום 3 - להדפסה.pdf",
+     "size": "877KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/14hhzpM2BE-twyC52t6crbbTKV-Y1kD_p/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "3EB02335CD7F93F2188DBA",
+   "sender": "יהודה ויינר",
+   "text": "",
+   "ts": 1796047623000,
+   "date": "2026-11-30",
+   "time": "16:07",
+   "files": [
+    {
+     "name": "מסע חנוכה - יום 2 - להדפסה.pdf",
+     "size": "858KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1-oRJx6qnzBVEUe8WzO1EmBDn2DGDIZdY/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "3EB0A03BFB71D419BDB83C",
+   "sender": "יהודה ויינר",
+   "text": "אם עדיין לא הצטרפתם, מוזמנים ללחוץ כאן: https://bit.ly/4j5PPaT",
+   "ts": 1796047651000,
+   "date": "2026-11-30",
+   "time": "16:07",
+   "files": [],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "3AF400A3DBB53796ED37",
+   "sender": "שמעון דהן",
+   "text": "אם עדיין לא הצטרפתם, מוזמנים ללחוץ כאן: https://bit.ly/4j5PPaT",
+   "ts": 1796048545000,
+   "date": "2026-11-30",
+   "time": "16:22",
+   "files": [],
+   "drive": null,
+   "phone": "972524669073"
   }
  ]
 }

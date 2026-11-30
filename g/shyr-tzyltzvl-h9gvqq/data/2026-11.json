@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "שיר צילצול🎼",
- "updated": "2026-11-29T09:28:32.064Z",
+ "updated": "2026-11-30T18:14:32.295Z",
  "messages": [
   {
    "id": "AC4DAE7BFFFCA6D70913DEAB96DD340F",
@@ -1287,6 +1287,66 @@
    "files": [],
    "drive": null,
    "phone": "972527235118"
+  },
+  {
+   "id": "3EB0856293C12CAE022F61",
+   "sender": "אלירן פרארי",
+   "text": "",
+   "ts": 1796062369000,
+   "date": "2026-11-30",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "הודעה קולית.mp3",
+     "size": "1.5MB",
+     "type": "audio/mpeg",
+     "path": "https://drive.google.com/file/d/1VqK6siO6NO5PKijXluBTlb247qmE7BiA/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533345585"
+  },
+  {
+   "id": "3EB0E6955CE52D803A87DE",
+   "sender": "אלירן פרארי",
+   "text": "",
+   "ts": 1796062370000,
+   "date": "2026-11-30",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "הודעה קולית.mp3",
+     "size": "1.1MB",
+     "type": "audio/mpeg",
+     "path": "https://drive.google.com/file/d/1FJkuCfH157Lxy8nT3_NGgGqkIR4QLaoM/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533345585"
+  },
+  {
+   "id": "3EB00D8DEF4E97A8E991AF",
+   "sender": "אלירן פרארי",
+   "text": "מוזמנים להשתמש😊",
+   "ts": 1796062375000,
+   "date": "2026-11-30",
+   "time": "20:12",
+   "files": [],
+   "drive": null,
+   "phone": "972533345585"
+  },
+  {
+   "id": "AC4B91B3626F1F264ADC2A6BBF740C54",
+   "sender": "נתן",
+   "text": "https://drive.google.com/drive/folders/167hXPAQ8a0ctZThFwGbOWglLR7-Gispp",
+   "ts": 1796062447000,
+   "date": "2026-11-30",
+   "time": "20:14",
+   "files": [],
+   "drive": null,
+   "phone": "972528308062"
   }
  ]
 }
