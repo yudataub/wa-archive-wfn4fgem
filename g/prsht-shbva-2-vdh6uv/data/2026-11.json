@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "פרשת שבוע 2🌻",
- "updated": "2026-11-30T20:56:03.517Z",
+ "updated": "2026-11-30T21:16:40.578Z",
  "messages": [
   {
    "id": "AC4A9299F56C82293B694E4C241D040C",
@@ -4640,6 +4640,25 @@
    "files": [],
    "drive": null,
    "phone": "972523484363"
+  },
+  {
+   "id": "3EB0369A577A94D853CA50",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1796073391000,
+   "date": "2026-11-30",
+   "time": "23:16",
+   "files": [
+    {
+     "name": "וישב-חידון-א-ב-כרמית-גרמאי.pdf",
+     "size": "324KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1qXEQGrd0jpvYAqiLikv7f7nC5kXzXFZu/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "רבני בי\"ס",
- "updated": "2026-11-30T20:51:03.432Z",
+ "updated": "2026-11-30T21:54:47.706Z",
  "messages": [
   {
    "id": "A5AF650F80AEA0198E59FF2B86ACA998",
@@ -8838,7 +8838,8 @@
      "path": "https://drive.google.com/file/d/1VT00i33VBuzCcde7yadnwvX-yB6n8ErF/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/A565F187A5A55F73726F332B4619F32A_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1VT00i33VBuzCcde7yadnwvX-yB6n8ErF&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1VT00i33VBuzCcde7yadnwvX-yB6n8ErF&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-2/v/2026-11/A565F187A5A55F73726F332B4619F32A_0.mp4"
     }
    ],
    "drive": null,
@@ -9135,7 +9136,8 @@
      "path": "https://drive.google.com/file/d/1iiVL2PLpkREFM2m7W3VV3HyIgCEZt-EU/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/A5160A90B53D139D96BFD38A11589BE9_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1iiVL2PLpkREFM2m7W3VV3HyIgCEZt-EU&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1iiVL2PLpkREFM2m7W3VV3HyIgCEZt-EU&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-2/v/2026-11/A5160A90B53D139D96BFD38A11589BE9_0.mp4"
     }
    ],
    "drive": null,
@@ -9178,7 +9180,8 @@
      "path": "https://drive.google.com/file/d/1sylQUHtHGqlvZeo6d0bOFK0fDYjtKbLh/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/A53DADD8D37F9882752E23C4BA48111E_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1sylQUHtHGqlvZeo6d0bOFK0fDYjtKbLh&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1sylQUHtHGqlvZeo6d0bOFK0fDYjtKbLh&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-2/v/2026-11/A53DADD8D37F9882752E23C4BA48111E_0.mp4"
     }
    ],
    "drive": null,
@@ -9221,11 +9224,34 @@
      "path": "https://drive.google.com/file/d/1E-bn_QqC4b6h82OvDVhbXj8jH4kSm2pa/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-11/A5E79B5121F68FADCEC18B09190DFBA2_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1E-bn_QqC4b6h82OvDVhbXj8jH4kSm2pa&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1E-bn_QqC4b6h82OvDVhbXj8jH4kSm2pa&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-2/v/2026-11/A5E79B5121F68FADCEC18B09190DFBA2_0.mp4"
     }
    ],
    "drive": null,
    "phone": "972547891440"
+  },
+  {
+   "id": "A54531952A24750D5EDE8A18AA89B95E",
+   "sender": "אליהו טרבלסי",
+   "text": "גוגל אומני",
+   "ts": 1796074268000,
+   "date": "2026-11-30",
+   "time": "23:31",
+   "files": [],
+   "drive": null,
+   "phone": "972544518399"
+  },
+  {
+   "id": "ACEE6E79CBF8E8E52F0BB1ED240EA181",
+   "sender": "Zohar",
+   "text": "לילה טוב!",
+   "ts": 1796075685000,
+   "date": "2026-11-30",
+   "time": "23:54",
+   "files": [],
+   "drive": null,
+   "phone": "972528308161"
   }
  ]
 }
