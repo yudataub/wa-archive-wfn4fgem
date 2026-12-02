@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חומרים על חומש דברים",
- "updated": "2026-12-01T19:21:48.490Z",
+ "updated": "2026-12-02T18:58:44.144Z",
  "messages": [
   {
    "id": "3A0425904A6AA6DC0A5C",
@@ -186,6 +186,58 @@
    "files": [],
    "drive": null,
    "phone": "972585803058"
+  },
+  {
+   "id": "AC1D6F624C680F8AD298159117955B7B",
+   "sender": "yochai🤩❤💚",
+   "text": "יש למישהו משהו יפה לפרקים י יא?",
+   "ts": 1796237221000,
+   "date": "2026-12-02",
+   "time": "20:47",
+   "files": [],
+   "drive": null,
+   "phone": "972503737325"
+  },
+  {
+   "id": "3EB01C95513D980EB31BFC",
+   "sender": "מינה גורליק",
+   "text": "אפשר לשלוח שוב בבבקשה?",
+   "ts": 1796237575000,
+   "date": "2026-12-02",
+   "time": "20:52",
+   "files": [],
+   "drive": null,
+   "phone": "972547770194"
+  },
+  {
+   "id": "AC4AB38B69D75B43AD5B368A937A1AAE",
+   "sender": "שרית בטשוילי",
+   "text": "",
+   "ts": 1796237644000,
+   "date": "2026-12-02",
+   "time": "20:54",
+   "files": [
+    {
+     "name": "שמואל ב פרק ג.pptx",
+     "size": "3.5MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/16ezvgcCXqtobPB1Z41SGa24_tWJx6SrO/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506588647"
+  },
+  {
+   "id": "3EB091AABCE001EE5BEB8D",
+   "sender": "מינה גורליק",
+   "text": "🙏",
+   "ts": 1796237910000,
+   "date": "2026-12-02",
+   "time": "20:58",
+   "files": [],
+   "drive": null,
+   "phone": "972547770194"
   }
  ]
 }

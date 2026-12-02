@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-11-30T22:02:17.858Z",
+ "updated": "2026-12-02T14:46:20.936Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -13,6 +13,79 @@
    "files": [],
    "drive": null,
    "phone": "972556834055"
+  },
+  {
+   "id": "AC0A9B5856A7101DF631BC9F7A12EFD5",
+   "sender": "איריס בר טל",
+   "text": "https://gan-mekadem.lovable.app",
+   "ts": 1796218818000,
+   "date": "2026-12-02",
+   "time": "15:40",
+   "files": [],
+   "drive": null,
+   "phone": "972524031418"
+  },
+  {
+   "id": "AC4467CE72053AF4148A2196084672E7",
+   "sender": "איריס בר טל",
+   "text": "",
+   "ts": 1796218820000,
+   "date": "2026-12-02",
+   "time": "15:40",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "335KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1tmNPfYl2he5f3lxR37w2VouYi7t6ECnz/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1tmNPfYl2he5f3lxR37w2VouYi7t6ECnz&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524031418"
+  },
+  {
+   "id": "ACBE19C55D920811CF49ABB9264E3D70",
+   "sender": "איריס בר טל",
+   "text": "*מתחם יפהפה בלב צפת*\n*32 מיטות,אפשרות למזרונים*\n*שבתות חתן,חלאקה,*\n*בריתות,חינה ואירועים קטנים*",
+   "ts": 1796218830000,
+   "date": "2026-12-02",
+   "time": "15:40",
+   "files": [],
+   "drive": null,
+   "phone": "972524031418"
+  },
+  {
+   "id": "ACDE4E5D61928FF52E7C19C5E3E8445A",
+   "sender": "איריס בר טל",
+   "text": "* *פנוי שבת ראשונה של חנוכה*",
+   "ts": 1796218903000,
+   "date": "2026-12-02",
+   "time": "15:41",
+   "files": [],
+   "drive": null,
+   "phone": "972524031418"
+  },
+  {
+   "id": "2A746B2D07203735D05E",
+   "sender": "סולמות ופיגומים",
+   "text": "פנוי שבת ראשונה של חנוכה \nצפת העתיקה \n0587470665",
+   "ts": 1796222776000,
+   "date": "2026-12-02",
+   "time": "16:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "204KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zdypQm6upEbrpyRXpn3JXt8uGFVeFots/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zdypQm6upEbrpyRXpn3JXt8uGFVeFots&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534332141"
   }
  ]
 }

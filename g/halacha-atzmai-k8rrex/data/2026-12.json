@@ -1,0 +1,69 @@
+{
+ "month": "2026-12",
+ "group": "לומד עצמאי בהלכה",
+ "updated": "2026-12-02T14:03:43.197Z",
+ "messages": [
+  {
+   "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
+   "sender": "אלקנה שטראוס",
+   "text": "תפני אותה אלי",
+   "ts": 1796216483000,
+   "date": "2026-12-02",
+   "time": "15:01",
+   "files": [],
+   "drive": null,
+   "phone": "972527710613"
+  },
+  {
+   "id": "AC97983745ACFE6A76A9507EA0EBEA13",
+   "sender": "חיה קיסוס",
+   "text": "מכינים שרשרת הלכות, נכון ולא נכון",
+   "ts": 1796218192000,
+   "date": "2026-12-02",
+   "time": "15:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "345KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1jzkWxtNM9LjqBa6gPxWR6CAYI4Dd2RvQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1jzkWxtNM9LjqBa6gPxWR6CAYI4Dd2RvQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972543119363"
+  },
+  {
+   "id": "AC82BE076FE8C5342ED51EC928F1F40F",
+   "sender": "חיה קיסוס",
+   "text": "מכינים שרשרת הלכות חנוכה, נכון ולא נכון",
+   "ts": 1796218327000,
+   "date": "2026-12-02",
+   "time": "15:32",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "195KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1lSHwnFDqnTwV1uWIWhiUzr1fovO_m018/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1lSHwnFDqnTwV1uWIWhiUzr1fovO_m018&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972543119363"
+  },
+  {
+   "id": "3EB04D8C51537DFF6D44AA",
+   "sender": "ryhen97",
+   "text": "מקסים!👆🏽",
+   "ts": 1796220210000,
+   "date": "2026-12-02",
+   "time": "16:03",
+   "files": [],
+   "drive": null,
+   "phone": "972524599871"
+  }
+ ]
+}

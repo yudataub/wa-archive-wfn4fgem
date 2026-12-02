@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חידות תמונה - עמי חניא",
- "updated": "2026-12-01T09:29:34.492Z",
+ "updated": "2026-12-02T16:44:52.868Z",
  "messages": [
   {
    "id": "3EB06786E6A69D53FE69E0",
@@ -31,6 +31,57 @@
      "thumb": "https://drive.google.com/thumbnail?id=1R9bmy2r7uMBfHt7c3dLHtfChL2fo3ZK-&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB015C04B5D5245997E05",
+   "sender": "עמי חניא",
+   "text": "רמת קושי: קשה\nנושא: חנוכה\n\nחוברות חנוכה: https://clap.co.il/aGJ\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1796197437000,
+   "date": "2026-12-02",
+   "time": "09:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "277KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-cTpo9ftapK1SgEF1rtlLr45yYyue04y/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-cTpo9ftapK1SgEF1rtlLr45yYyue04y&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB0839802EA1152C7903D",
+   "sender": "עמי חניא",
+   "text": "רמת קושי: קלה\nנושא: חנוכה\n\nחוברות חנוכה: https://clap.co.il/aGJ\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1796229864000,
+   "date": "2026-12-02",
+   "time": "18:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "347KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/16A8L0XU5WsEu9-qOEUFRyDx6_GBhcURJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=16A8L0XU5WsEu9-qOEUFRyDx6_GBhcURJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB011882FA470BAD46D26",
+   "sender": "עמי חניא",
+   "text": "ותודה @133599286308994 על הרעיון הנהדר!!!",
+   "ts": 1796229868000,
+   "date": "2026-12-02",
+   "time": "18:44",
+   "files": [],
    "drive": null,
    "phone": "972546702328"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מעלים בקודש - נעם תשפז",
- "updated": "2026-12-01T20:04:54.705Z",
+ "updated": "2026-12-02T20:03:22.038Z",
  "messages": [
   {
    "id": "3EB0E25F3BA8B54AD2F986",
@@ -40,6 +40,37 @@
      "path": "https://drive.google.com/file/d/1W1bYD2nq4_epNt3z8XXQLeu8_VWOW-oF/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1W1bYD2nq4_epNt3z8XXQLeu8_VWOW-oF&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB07F5F175D3647F0E06B",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "🌙 *סיכום יומי – צוות נעם* 🌙\n📆 יום רביעי, 2.12.2026\n━━━━━━━━━━━━\n\n*📅 מחר – יום חמישי*\n🔄 מחר יש מערכת מיוחדת: מלכה מחליפה את תמר א' בשעה 4 (כיתה ג1), וחדווה\nבשעה 6 (כיתה ד1). מי שמושפעת – לוודא שהיא יודעת. _(מלי)_\n\n*📚 חומרים לכיתה*\n📖 פורסמה תמונה של חוברות \"אהבה ושמחה\" – להסתכל ולהשתמש בהן בכיתה לפי הצורך.\n\n━━━━━━━━━━━━\nערב טוב ולילה רגוע 💙",
+   "ts": 1796241776000,
+   "date": "2026-12-02",
+   "time": "22:02",
+   "files": [],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB08F415D17162C78F61D",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "",
+   "ts": 1796241781000,
+   "date": "2026-12-02",
+   "time": "22:03",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "266KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1oVSfqukNN8rEqR_jsvYIcHLmsnGzqqQb/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1oVSfqukNN8rEqR_jsvYIcHLmsnGzqqQb&sz=w1200"
     }
    ],
    "drive": null,

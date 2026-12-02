@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-01T05:44:39.184Z",
+ "updated": "2026-12-02T04:14:58.829Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -17,6 +17,66 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3AEBBB8B5477F5B8B40A_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A5B75E03F1CA423D64E",
+   "sender": ".",
+   "text": "״כשתמלא סאתו״ (רש״י ערכין טו, א).",
+   "ts": 1796184864000,
+   "date": "2026-12-02",
+   "time": "06:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "115KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/16ufSMk5qwS85MhaQBcQbDoy8SFSFEAUb/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=16ufSMk5qwS85MhaQBcQbDoy8SFSFEAUb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A9726E06A7B0181B3F9",
+   "sender": ".",
+   "text": "״פרנסה לדגים״ (רש״י ערכין טו, א).",
+   "ts": 1796184866000,
+   "date": "2026-12-02",
+   "time": "06:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "100KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1E1KIo5lyq6d60wQcz8dF-_3VOSuONCVB/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1E1KIo5lyq6d60wQcz8dF-_3VOSuONCVB&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AD43304B3FC255345A0",
+   "sender": ".",
+   "text": "״נורא בי פלניא״ (ערכין טו, ב).",
+   "ts": 1796184868000,
+   "date": "2026-12-02",
+   "time": "06:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "173KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1bvgmj-j5e0NARfwFm-srNjPxBbzA0nrj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1bvgmj-j5e0NARfwFm-srNjPxBbzA0nrj&sz=w1200"
     }
    ],
    "drive": null,
