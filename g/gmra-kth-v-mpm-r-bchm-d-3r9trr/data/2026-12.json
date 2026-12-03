@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ו' מפמ\"ר בחמ\"ד",
- "updated": "2026-12-01T09:48:04.915Z",
+ "updated": "2026-12-03T10:43:26.743Z",
  "messages": [
   {
    "id": "AC0B37F0ADB0F69E4228DE416C11F062",
@@ -13,6 +13,74 @@
    "files": [],
    "drive": null,
    "phone": "972546228770"
+  },
+  {
+   "id": "3EB0E647E7E5313C2E81D1",
+   "sender": "בני בוסקילה",
+   "text": "",
+   "ts": 1796287925000,
+   "date": "2026-12-03",
+   "time": "10:52",
+   "files": [
+    {
+     "name": "סוגיית_חנוכה_במסכת_שבת.pptx",
+     "size": "18.5MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1CRS6dU5z7177ltl_eYheXs_9IRCE2_va/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586500722"
+  },
+  {
+   "id": "3EB0332E7AD7F3353CF0B5",
+   "sender": "בני בוסקילה",
+   "text": "למעוניינים ללמוד עם התלמידים סוגיית חנוכה- חלק מהסוגיה.",
+   "ts": 1796287945000,
+   "date": "2026-12-03",
+   "time": "10:52",
+   "files": [],
+   "drive": null,
+   "phone": "972586500722"
+  },
+  {
+   "id": "3EB098B9E2D526541D3DA3",
+   "sender": "בני בוסקילה",
+   "text": "",
+   "ts": 1796288002000,
+   "date": "2026-12-03",
+   "time": "10:53",
+   "files": [
+    {
+     "name": "דף עבודה סוגיית חנוכה.docx",
+     "size": "31KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/12EIP8_5AU2-0nyxXUFZVQTxooWMFAemR/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586500722"
+  },
+  {
+   "id": "3EB0A1DCBAB9CF4BF96AAD",
+   "sender": "בני בוסקילה",
+   "text": "",
+   "ts": 1796294583000,
+   "date": "2026-12-03",
+   "time": "12:43",
+   "files": [
+    {
+     "name": "סוגיית חנוכה.pptx",
+     "size": "18.6MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1asXECnQ_3yxogfU_CTBDsHulr0HTtQTw/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586500722"
   }
  ]
 }

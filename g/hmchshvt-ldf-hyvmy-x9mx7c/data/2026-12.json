@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-02T04:14:58.829Z",
+ "updated": "2026-12-03T05:27:14.961Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -77,6 +77,46 @@
      "path": "https://drive.google.com/file/d/1bvgmj-j5e0NARfwFm-srNjPxBbzA0nrj/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1bvgmj-j5e0NARfwFm-srNjPxBbzA0nrj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA2F41AA752269386E8",
+   "sender": ".",
+   "text": "״דמיתאמרא באפי תלתא״ (ערכין טז, א).",
+   "ts": 1796275618000,
+   "date": "2026-12-03",
+   "time": "07:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "155KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Wsfq2S1NInT5no8eU2LFEsi6HVtqIFfZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Wsfq2S1NInT5no8eU2LFEsi6HVtqIFfZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A9826C01ABAC0A51FBD",
+   "sender": ".",
+   "text": "״ויפזר ממונו״ (ערכין טז, א).",
+   "ts": 1796275619000,
+   "date": "2026-12-03",
+   "time": "07:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "175KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1nyflmmWWR3lBKMqwJRS0QU6j5FLxmFnW/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1nyflmmWWR3lBKMqwJRS0QU6j5FLxmFnW&sz=w1200"
     }
    ],
    "drive": null,

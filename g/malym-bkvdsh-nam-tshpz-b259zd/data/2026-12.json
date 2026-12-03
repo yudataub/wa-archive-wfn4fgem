@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מעלים בקודש - נעם תשפז",
- "updated": "2026-12-02T20:03:22.038Z",
+ "updated": "2026-12-03T20:06:06.296Z",
  "messages": [
   {
    "id": "3EB0E25F3BA8B54AD2F986",
@@ -71,6 +71,37 @@
      "path": "https://drive.google.com/file/d/1oVSfqukNN8rEqR_jsvYIcHLmsnGzqqQb/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1oVSfqukNN8rEqR_jsvYIcHLmsnGzqqQb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB0AC57FBB9038EC4AA2E",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "🌙 *סיכום יומי – צוות נעם* 🌙\n📆 יום חמישי, 3.12.2026\n━━━━━━━━━━━━\n\n*✅ מה צריך לעשות*\n▫️ אין משימות פתוחות מהיום\n\n_הערה: בקבוצה פורסמה רק תמונה של \"חוברות אהבה ושמחה\" (בלי טקסט נלווה),\nולכן אי אפשר לדעת אם יש בה משימה. כדאי לבדוק בקבוצה._\n\n━━━━━━━━━━━━\nערב טוב ולילה רגוע 💙",
+   "ts": 1796328333000,
+   "date": "2026-12-03",
+   "time": "22:05",
+   "files": [],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB0F333B2D6DE391F0363",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "",
+   "ts": 1796328337000,
+   "date": "2026-12-03",
+   "time": "22:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "184KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1YkvhDgqvbgb5aX3ENlyL5sST7ZR-WdJd/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1YkvhDgqvbgb5aX3ENlyL5sST7ZR-WdJd&sz=w1200"
     }
    ],
    "drive": null,

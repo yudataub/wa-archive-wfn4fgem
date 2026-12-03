@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון AI פרקטי #1",
- "updated": "2026-12-01T18:21:29.126Z",
+ "updated": "2026-12-03T13:59:54.869Z",
  "messages": [
   {
    "id": "3EB0650EF2DB91A0B22B54",
@@ -51,6 +51,26 @@
    "date": "2026-12-01",
    "time": "20:21",
    "files": [],
+   "drive": null,
+   "phone": "972504649722"
+  },
+  {
+   "id": "3EB0BBE49FF2525CCE2246",
+   "sender": "בר שאלתיאל",
+   "text": "*הודעה משמחת!*\nאנחנו כל הזמן עובדים לשפר את החוויה שלכם במועדון, והחל מהיום הגדלנו משמעותית את *הקרדיטים שלכם בעוזר האישי בוואטסאפ, והם שווים פי 5!*\nזאת אומרת, שעל כל הודעה שהייתם שולחים בחינם, יש לכם עכשיו 5 הודעות :)\n\n-----\n*האם אתם יודעים את זה?*\nהידעתם? לחצו לגלות 👈 https://youtu.be/amWgGSKXUbc\n\n-----\n*כל מה שחדש השבוע במועדון* 👇\nhttps://ai-practi-03-12.lovable.app\n\n-----\n*הורדתם כבר את האפליקציה*? אם לא, זה ממש נוח ומאפשר להנות מהתכנים הרבה יותר 👇\nhttps://practice-ai.co.il/app\n\nשיהיה לכם סופ״ש נפלא, \n\nבר וכל צוות המועדון",
+   "ts": 1796306369000,
+   "date": "2026-12-03",
+   "time": "15:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "252KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1YIr-nW5ttTryEWL9hbzJQBoRG2BUTQIu/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1YIr-nW5ttTryEWL9hbzJQBoRG2BUTQIu&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972504649722"
   }

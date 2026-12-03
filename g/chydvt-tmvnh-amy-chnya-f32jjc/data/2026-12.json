@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חידות תמונה - עמי חניא",
- "updated": "2026-12-02T16:44:52.868Z",
+ "updated": "2026-12-03T12:56:20.203Z",
  "messages": [
   {
    "id": "3EB06786E6A69D53FE69E0",
@@ -82,6 +82,46 @@
    "date": "2026-12-02",
    "time": "18:44",
    "files": [],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB016F91148B1950D3007",
+   "sender": "עמי חניא",
+   "text": "חידה שמופיעה בחוברת חנוכה!\nרמת קושי: קשה\nנושא: חנוכה\n\nחוברות חנוכה: https://clap.co.il/aGJ\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1796283252000,
+   "date": "2026-12-03",
+   "time": "09:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "290KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1vT7tlSfd6Ql0yqK1FsHzuXMOGMZ9cyfx/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1vT7tlSfd6Ql0yqK1FsHzuXMOGMZ9cyfx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "ACB6E39676A895A9A4C6E226CA77E565",
+   "sender": "עמי חניא",
+   "text": "רמת קושי: בינונית\nנושא: חנוכה\n\nחוברות חנוכה: https://clap.co.il/aGJ\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1796302562000,
+   "date": "2026-12-03",
+   "time": "14:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "350KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1GDo_cQZU2HGm2iN0_SMi13E1_JWGkYMC/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1GDo_cQZU2HGm2iN0_SMi13E1_JWGkYMC&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972546702328"
   }
