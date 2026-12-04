@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת קרית אתא",
- "updated": "2026-12-02T14:56:21.135Z",
+ "updated": "2026-12-04T14:05:04.633Z",
  "messages": [
   {
    "id": "ACCDB15F8B3BDF03B1D00F83D8E21DF4",
@@ -75,6 +75,309 @@
    ],
    "drive": null,
    "phone": "972545585873"
+  },
+  {
+   "id": "AC8DA21268D90423006F6D5DDB58C1E9",
+   "sender": "Ynur",
+   "text": "למכירה 2 כרטיסים לפסטיגל להיות ב16.00. מי שמעוניין בפרטי",
+   "ts": 1796362182000,
+   "date": "2026-12-04",
+   "time": "07:29",
+   "files": [],
+   "drive": null,
+   "phone": "972502227687"
+  },
+  {
+   "id": "AC7EEF3AC233BC26A985C40C53BE663E",
+   "sender": "👣",
+   "text": "בוקר טוב, מישהו מכיר בעל מקצוע שעוסק בהתקנת כיור למטבח ?",
+   "ts": 1796365291000,
+   "date": "2026-12-04",
+   "time": "08:21",
+   "files": [],
+   "drive": null,
+   "phone": "972523201279"
+  },
+  {
+   "id": "ACDF2CC65FC8577F3A33D8E430AA4EC7",
+   "sender": "זהבה גוטמן",
+   "text": "",
+   "ts": 1796366697000,
+   "date": "2026-12-04",
+   "time": "08:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "416KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1eslkRw-EMcL1aGJYSW8EYaGsTIXI80jO/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1eslkRw-EMcL1aGJYSW8EYaGsTIXI80jO&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527361718"
+  },
+  {
+   "id": "AC30FFCA96C5DAEE1867DD487D1A83D2",
+   "sender": "סיון אבישג",
+   "text": "עקב×2\nראה×3\nשופטים\nכי תצא\nניצבים\n\nמי מצטרף אלינו?",
+   "ts": 1796380542000,
+   "date": "2026-12-04",
+   "time": "12:35",
+   "files": [],
+   "drive": null,
+   "phone": "972505939334"
+  },
+  {
+   "id": "AC4C4637D45469ABB22C48A2BE06FB0A",
+   "sender": "מלכה סגרון",
+   "text": "",
+   "ts": 1796384866000,
+   "date": "2026-12-04",
+   "time": "13:47",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "90KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC4C4637D45469ABB22C48A2BE06FB0A_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506856674"
+  },
+  {
+   "id": "ACB9B464F9B6FD33F968229D4CF9C29B",
+   "sender": "מלכה סגרון",
+   "text": "",
+   "ts": 1796384866000,
+   "date": "2026-12-04",
+   "time": "13:47",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "405KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/17BLnLnP8Pjg9C8432Ycq4JkZbvA-eMJS/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=17BLnLnP8Pjg9C8432Ycq4JkZbvA-eMJS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506856674"
+  },
+  {
+   "id": "ACA3EC32A9D82A9CCFC2FE8361371ED1",
+   "sender": "זהבה גוטמן",
+   "text": "",
+   "ts": 1796385063000,
+   "date": "2026-12-04",
+   "time": "13:51",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "65KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1jXpCPxdSw7pzHGUEWPKIYtx91Jt4otuN/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972527361718"
+  },
+  {
+   "id": "3A542D8ED3F0D5928E94",
+   "sender": "🌸Noa Amar🌸",
+   "text": "*הוקפץ מסוק קרב לאירוע*\n*ירי פעיל של כוחותינו במרחב*",
+   "ts": 1796387034000,
+   "date": "2026-12-04",
+   "time": "14:23",
+   "files": [],
+   "drive": null,
+   "phone": "972523976808"
+  },
+  {
+   "id": "3A3A6186BFB56883762E",
+   "sender": "🌸Noa Amar🌸",
+   "text": "*חשש בישראל: החשודים ניסו לנצל מזג אוויר ולחדור למרחב*",
+   "ts": 1796387035000,
+   "date": "2026-12-04",
+   "time": "14:23",
+   "files": [],
+   "drive": null,
+   "phone": "972523976808"
+  },
+  {
+   "id": "AC7FFD903E62FCD3F491A3BDF5EB9A98",
+   "sender": "Maor Ori Malianker",
+   "text": "",
+   "ts": 1796387053000,
+   "date": "2026-12-04",
+   "time": "14:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "361KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gTFcB1wr52TaIbcqw28LZ4eDkP3tjpOu/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gTFcB1wr52TaIbcqw28LZ4eDkP3tjpOu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546815016"
+  },
+  {
+   "id": "AC54DE12F8B1638E655E9402CF9B572E",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "הותר לפרסום: אסף חנוכה, בן 52 מקריית אתא, הוא הנאשם בחמישה ניסיונות רצח בפיגוע הדריסה בכפר קאסם\n\n*לי עייש - משטרה ופלילים i24*",
+   "ts": 1796391624000,
+   "date": "2026-12-04",
+   "time": "15:40",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "AC936B0AD0B698B68DBAC2AF07D49624",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "מכירים?",
+   "ts": 1796391632000,
+   "date": "2026-12-04",
+   "time": "15:40",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "3A951E318C0CE1C92A0D",
+   "sender": "אמילי  שמש",
+   "text": "לי יעיש היא שמאל קצוני ,אין לסמוך על הדווחים שלה",
+   "ts": 1796391733000,
+   "date": "2026-12-04",
+   "time": "15:42",
+   "files": [],
+   "drive": null,
+   "phone": "972504427889"
+  },
+  {
+   "id": "AC19E1072245C599B47E5FF835C06BFF",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "מה זה קשור לשאלה ?",
+   "ts": 1796391755000,
+   "date": "2026-12-04",
+   "time": "15:42",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "3A53035CF65FC29D0E21",
+   "sender": "אמילי  שמש",
+   "text": "מה התגובה ההזויה?",
+   "ts": 1796391796000,
+   "date": "2026-12-04",
+   "time": "15:43",
+   "files": [],
+   "drive": null,
+   "phone": "972504427889"
+  },
+  {
+   "id": "3A4462501B0B6A9E828E",
+   "sender": "אמילי  שמש",
+   "text": "למה את חושבת שהתייחסתי לשאלה שלך",
+   "ts": 1796391815000,
+   "date": "2026-12-04",
+   "time": "15:43",
+   "files": [],
+   "drive": null,
+   "phone": "972504427889"
+  },
+  {
+   "id": "AC6C4F931C401648F0D72CF3EA6EA036",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "מה זה משנה לך מי פירסם",
+   "ts": 1796391858000,
+   "date": "2026-12-04",
+   "time": "15:44",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "3AFD9135C66A31EE05CD",
+   "sender": "אמילי  שמש",
+   "text": "לחלוטין חשוב ;יש דיווחים של עיתונאים שמאל שאינם דווחי אמת",
+   "ts": 1796391941000,
+   "date": "2026-12-04",
+   "time": "15:45",
+   "files": [],
+   "drive": null,
+   "phone": "972504427889"
+  },
+  {
+   "id": "AC5ADE95BE461AF02F311DE0C53FB184",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "",
+   "ts": 1796392024000,
+   "date": "2026-12-04",
+   "time": "15:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "118KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1AND8c8fl4sA1I98_pBZYBAQsU8E0bZfz/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1AND8c8fl4sA1I98_pBZYBAQsU8E0bZfz&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "AC18E1739184FFF3D76F75AE8210BE57",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "גם זה פייק?",
+   "ts": 1796392031000,
+   "date": "2026-12-04",
+   "time": "15:47",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "AC90519D72B0AB945680BF744A3F1D80",
+   "sender": "נריה ממן",
+   "text": "אחלה חנוכה כן ירבו 😂",
+   "ts": 1796392947000,
+   "date": "2026-12-04",
+   "time": "16:02",
+   "files": [],
+   "drive": null,
+   "phone": "972537118255"
+  },
+  {
+   "id": "AC7BF891B5DFF1EDCF2FC7A4C3EF1A2D",
+   "sender": "רתם  🙏🏼",
+   "text": "חג שמח 🎊החורף כבר כאן, ואנחנו מכינים לכם לילה שיחמם את כל העמק 🔥\nהמרפסת לובשת רייב חורפי של מוזיקה!\n\nמיינסטרים, טראנס, היפ הופ ונוסטלגיה!\nמתרגשים לארח את אגדות הטראנס 🌀\nאסטרל פרוג'קשן שייקחו אותנו למסע בזמן אל הצלילים שעליהם גדלנו! \n\nמצפה לכם לילה עם שלל הפתעות ופינוקים בסטייל שלנו 🎉\nלפרטים וכרטיסים במחיר מיוחד > https://bopo.mirpeset-group.com/bopo.html?event=winterrave&ref=x9riw9",
+   "ts": 1796393082000,
+   "date": "2026-12-04",
+   "time": "16:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "166KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1mcHeBdFQsxTX0-ZfKMzB_aLaJMocLuHZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1mcHeBdFQsxTX0-ZfKMzB_aLaJMocLuHZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972549778816"
   }
  ]
 }

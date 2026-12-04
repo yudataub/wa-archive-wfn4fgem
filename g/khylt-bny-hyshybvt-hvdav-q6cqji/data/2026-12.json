@@ -1,0 +1,88 @@
+{
+ "month": "2026-12",
+ "group": "קהילת בני הישיבות-הודעות",
+ "updated": "2026-12-04T12:56:03.542Z",
+ "messages": [
+  {
+   "id": "ACE2065A6591534228848589AFF83762",
+   "sender": "בני קרמר",
+   "text": "מנחה בשעה 12:30",
+   "ts": 1796377577000,
+   "date": "2026-12-04",
+   "time": "11:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "91KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACE2065A6591534228848589AFF83762_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972552750802"
+  },
+  {
+   "id": "AC2C280ABD552124DD386A5E8225A4B0",
+   "sender": "יעקב קרלינסקי",
+   "text": "",
+   "ts": 1796378250000,
+   "date": "2026-12-04",
+   "time": "11:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "374KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1g1panCPhemVTEMALPyL4dwCuhpiEdVuW/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1g1panCPhemVTEMALPyL4dwCuhpiEdVuW&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972552748485"
+  },
+  {
+   "id": "AC3D5BD73040997D8EBD7DC4180E06B2",
+   "sender": "חזקי סולומונס",
+   "text": "יש מנחה ב15 איפה שהוא?",
+   "ts": 1796381858000,
+   "date": "2026-12-04",
+   "time": "12:57",
+   "files": [],
+   "drive": null,
+   "phone": "972587161155"
+  },
+  {
+   "id": "A591E1367EE381BE8AF1D91B0202630E",
+   "sender": "מוישי ולדמן",
+   "text": "מצטרף לשאלה",
+   "ts": 1796386300000,
+   "date": "2026-12-04",
+   "time": "14:11",
+   "files": [],
+   "drive": null,
+   "phone": "972507924828"
+  },
+  {
+   "id": "AC1469067FF5EC3F46944FD057135E6F",
+   "sender": "יעקב קרלינסקי",
+   "text": "",
+   "ts": 1796388951000,
+   "date": "2026-12-04",
+   "time": "14:55",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "231KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1b_qqdoVuBxNLR9ydFz_wiluCa-iQhYbs/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1b_qqdoVuBxNLR9ydFz_wiluCa-iQhYbs&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972552748485"
+  }
+ ]
+}

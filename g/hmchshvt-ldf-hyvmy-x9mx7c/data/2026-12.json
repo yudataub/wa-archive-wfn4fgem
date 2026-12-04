@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-03T05:27:14.961Z",
+ "updated": "2026-12-04T05:03:01.642Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -119,6 +119,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1nyflmmWWR3lBKMqwJRS0QU6j5FLxmFnW&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A53C98BDC943C2E9DE6",
+   "sender": ".",
+   "text": "״תוקפא״ (ערכין יז, א).",
+   "ts": 1796360357000,
+   "date": "2026-12-04",
+   "time": "06:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "114KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14GcKt9EI9wYMQ3icjm_EWPwH21b3U8i0/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14GcKt9EI9wYMQ3icjm_EWPwH21b3U8i0&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A04B5162E7C28A7B517",
+   "sender": ".",
+   "text": "0545910541",
+   "ts": 1796360573000,
+   "date": "2026-12-04",
+   "time": "07:02",
+   "files": [],
    "drive": null,
    "phone": "972587445550"
   }

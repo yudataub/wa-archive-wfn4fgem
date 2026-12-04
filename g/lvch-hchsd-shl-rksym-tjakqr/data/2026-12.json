@@ -1,1 +1,384 @@
-{"month":"2026-12","group":"לוח החסד של רכסים","updated":"2026-12-02T14:14:20.433Z","messages":[{"id":"AC9A6A891DE6D1664B05CD1F6410874E","sender":"אריאל","text":"*גם היום* \n\n*מטריות*\n*משחקים*\n*בגדי תינוקות וילדים חדשים*\n*כובעים וצעיפים*\n*גרבי ילדים*\n*ועוד הרבה דבר מגניבים*\n\n*-ראשון בין 16:00-18:00*\n*-שני בוקר בין 10:00-12:00*\n*-רביעי בין 19:00-21:00*\n\n*נוף הכרמל 13 סניף קרית אתא*\n\nכנסו לקבוצה של הקריות","ts":1796216364000,"date":"2026-12-02","time":"14:59","files":[{"name":"וידאו.mp4","size":"1.5MB","type":"video/mp4","path":"https://drive.google.com/file/d/1ozcs6d-VcG3IWGAHadALO1BIwwYO3gb1/view?usp=drivesdk","skipped":"","spool":"2026-12/AC9A6A891DE6D1664B05CD1F6410874E_0.mp4","thumb":"https://drive.google.com/thumbnail?id=1ozcs6d-VcG3IWGAHadALO1BIwwYO3gb1&sz=w1200","mirror":"https://yudataub.github.io/wa-vid-lvch-hchsd-shl-rksym-tjakqr/v/2026-12/AC9A6A891DE6D1664B05CD1F6410874E_0.mp4"}],"drive":null,"phone":"972525302839"},{"id":"A5E156F6F51E11F5DF9B2329ACA07276","sender":"zohar elbaz","text":"מס' של חגי טוויל","ts":1796220815000,"date":"2026-12-02","time":"16:13","files":[],"drive":null,"phone":"972585009904"},{"id":"A56841C8718FB1BF1D8AC9497B25E221","sender":"zohar elbaz","text":"אשמח","ts":1796220818000,"date":"2026-12-02","time":"16:13","files":[],"drive":null,"phone":"972585009904"},{"id":"ACFA7132E9C08F972E0D97F8E29091C8","sender":"אריאל מנצור מורה נהיגה","text":"📇 חגי טוויל\n+972 52-715-8965","ts":1796220860000,"date":"2026-12-02","time":"16:14","files":[],"drive":null,"phone":"972542415060"}]}
+{
+ "month": "2026-12",
+ "group": "לוח החסד של רכסים",
+ "updated": "2026-12-04T12:36:33.219Z",
+ "messages": [
+  {
+   "id": "AC9A6A891DE6D1664B05CD1F6410874E",
+   "sender": "אריאל",
+   "text": "*גם היום* \n\n*מטריות*\n*משחקים*\n*בגדי תינוקות וילדים חדשים*\n*כובעים וצעיפים*\n*גרבי ילדים*\n*ועוד הרבה דבר מגניבים*\n\n*-ראשון בין 16:00-18:00*\n*-שני בוקר בין 10:00-12:00*\n*-רביעי בין 19:00-21:00*\n\n*נוף הכרמל 13 סניף קרית אתא*\n\nכנסו לקבוצה של הקריות",
+   "ts": 1796216364000,
+   "date": "2026-12-02",
+   "time": "14:59",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "1.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1ozcs6d-VcG3IWGAHadALO1BIwwYO3gb1/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC9A6A891DE6D1664B05CD1F6410874E_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1ozcs6d-VcG3IWGAHadALO1BIwwYO3gb1&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-shl-rksym-tjakqr/v/2026-12/AC9A6A891DE6D1664B05CD1F6410874E_0.mp4"
+    }
+   ],
+   "drive": null,
+   "phone": "972525302839"
+  },
+  {
+   "id": "A5E156F6F51E11F5DF9B2329ACA07276",
+   "sender": "zohar elbaz",
+   "text": "מס' של חגי טוויל",
+   "ts": 1796220815000,
+   "date": "2026-12-02",
+   "time": "16:13",
+   "files": [],
+   "drive": null,
+   "phone": "972585009904"
+  },
+  {
+   "id": "A56841C8718FB1BF1D8AC9497B25E221",
+   "sender": "zohar elbaz",
+   "text": "אשמח",
+   "ts": 1796220818000,
+   "date": "2026-12-02",
+   "time": "16:13",
+   "files": [],
+   "drive": null,
+   "phone": "972585009904"
+  },
+  {
+   "id": "ACFA7132E9C08F972E0D97F8E29091C8",
+   "sender": "אריאל מנצור מורה נהיגה",
+   "text": "📇 חגי טוויל\n+972 52-715-8965",
+   "ts": 1796220860000,
+   "date": "2026-12-02",
+   "time": "16:14",
+   "files": [],
+   "drive": null,
+   "phone": "972542415060"
+  },
+  {
+   "id": "AC2630D82984490D7B085516AE40F22C",
+   "sender": "מ.ד.",
+   "text": "דרושה דירה לזוג לשינה בלבד לשבת הזאת באזור בנה ביתך אפשר בתשלום",
+   "ts": 1796364197000,
+   "date": "2026-12-04",
+   "time": "08:03",
+   "files": [],
+   "drive": null,
+   "phone": "972527691942"
+  },
+  {
+   "id": "A593A88CA6AC328C0DE35B7B95AC7F5C",
+   "sender": "לא עסק",
+   "text": "בוקר טוב אני אשמח לקבל המלצה על מסגר על הכנת סורגים ממחיר שפוי",
+   "ts": 1796367017000,
+   "date": "2026-12-04",
+   "time": "08:50",
+   "files": [],
+   "drive": null,
+   "phone": "972556841195"
+  },
+  {
+   "id": "A570F70D5BA15BFDEE6B62ABE120309C",
+   "sender": "אברהם בויאר",
+   "text": "📇 משה ברק - רכסים\n+972555622815",
+   "ts": 1796368996000,
+   "date": "2026-12-04",
+   "time": "09:23",
+   "files": [],
+   "drive": null,
+   "phone": "972527192102"
+  },
+  {
+   "id": "AC4A9A68275FC71D720FC4E98796E31B",
+   "sender": "SJG",
+   "text": "בוקר טוב יש למשהוא תוספת  חוט של ברזל או חוט חשמלי",
+   "ts": 1796369407000,
+   "date": "2026-12-04",
+   "time": "09:30",
+   "files": [],
+   "drive": null,
+   "phone": "447555347536"
+  },
+  {
+   "id": "ACAE0D6BF7FEE07BB3394FE3A548E4B9",
+   "sender": "a.apr",
+   "text": "מחפש מישהו שמגיע לשבת או נוסע לרמות להעביר שקית קטנה \nתודה",
+   "ts": 1796370987000,
+   "date": "2026-12-04",
+   "time": "09:56",
+   "files": [],
+   "drive": null,
+   "phone": "972556764163"
+  },
+  {
+   "id": "ACF4D1EBB6E5C06869B2C57C06BD075F",
+   "sender": "ידידיה ינון רענן",
+   "text": "🕎 *מנחה בשעה 13.00 בדיוק, שיעור בשעה 13.15*\n\n👥  גם היום ערב שב‘‘ק נתכנס יחד לשידור שיעור דף היומי של ר' *אלי סטפנסקי* בבית הכנסת *יערפו טל* (בעז''נ) רח' השקמים 16.\n\n⌚  \"א גוטן ערב שבת רבויתיי\" - בשעה 13.15\n🍣 טועמיה חיים זכו\n\n🔗 *לקבוצת העדכונים של מרכז דף היומי MDY - רכסים הצטרפו בלינק*:",
+   "ts": 1796372219000,
+   "date": "2026-12-04",
+   "time": "10:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "227KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13FLS7YwF3rSn80HDq94Rhp5OWHLMigGp/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13FLS7YwF3rSn80HDq94Rhp5OWHLMigGp&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505704142"
+  },
+  {
+   "id": "ACF335BDFA70CDE8C5822A2D4887ECA0",
+   "sender": "Esti❤️💕",
+   "text": "איפה יש גמח שאפשר להניח בגדים?",
+   "ts": 1796373654000,
+   "date": "2026-12-04",
+   "time": "10:40",
+   "files": [],
+   "drive": null,
+   "phone": "972543513314"
+  },
+  {
+   "id": "ACA96A475EF33A62174E6ECEFABC0BDA",
+   "sender": "יוסי מוזס",
+   "text": "",
+   "ts": 1796374020000,
+   "date": "2026-12-04",
+   "time": "10:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "255KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1pMQjdgo1VTEan8kvpBafgqJTK3OMnSWm/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1pMQjdgo1VTEan8kvpBafgqJTK3OMnSWm&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527632787"
+  },
+  {
+   "id": "3EB05B506526EA79A36E04",
+   "sender": "ד.",
+   "text": "להעביר מפתחות",
+   "ts": 1796374463000,
+   "date": "2026-12-04",
+   "time": "10:54",
+   "files": [],
+   "drive": null,
+   "phone": "972502553781"
+  },
+  {
+   "id": "AC44140A0FE783C5915906E2112570B7",
+   "sender": "Itamar Havlin",
+   "text": "לאיפה בירושלים?",
+   "ts": 1796374556000,
+   "date": "2026-12-04",
+   "time": "10:55",
+   "files": [],
+   "drive": null,
+   "phone": "972583214322"
+  },
+  {
+   "id": "AC922E55729F04058094791C17ED8CFA",
+   "sender": "Esti❤️💕",
+   "text": "מקפיצה שוב יש פה גמח?",
+   "ts": 1796376579000,
+   "date": "2026-12-04",
+   "time": "11:29",
+   "files": [],
+   "drive": null,
+   "phone": "972543513314"
+  },
+  {
+   "id": "AC1C96A89B26DA5FA8AB4F08AC5CF7DF",
+   "sender": ".......",
+   "text": "שלח לי",
+   "ts": 1796377427000,
+   "date": "2026-12-04",
+   "time": "11:43",
+   "files": [],
+   "drive": null,
+   "phone": "972533769045"
+  },
+  {
+   "id": "ACB8F4937F4C592CDE189627197AE8AC",
+   "sender": ".......",
+   "text": "למי יש קבוצות של טרמפים",
+   "ts": 1796377427000,
+   "date": "2026-12-04",
+   "time": "11:43",
+   "files": [],
+   "drive": null,
+   "phone": "972533769045"
+  },
+  {
+   "id": "AC7287A03A279B29B2CF7AA1FB6711B9",
+   "sender": "ישראל",
+   "text": "מתי מנחה בזכרון יעקב?",
+   "ts": 1796379673000,
+   "date": "2026-12-04",
+   "time": "12:21",
+   "files": [],
+   "drive": null,
+   "phone": "972534212522"
+  },
+  {
+   "id": "AC94BEAC3E34780492CB03F9F15C68DB",
+   "sender": "מאיר שקלאר",
+   "text": "מישהו שמגיע מבני ברק ויכול להביא חליפה של שבת שנמצאת שם ?\nאפשר בתשלום סימלי",
+   "ts": 1796380647000,
+   "date": "2026-12-04",
+   "time": "12:37",
+   "files": [],
+   "drive": null,
+   "phone": "972559398100"
+  },
+  {
+   "id": "ACB9B2E66B98ADC9281A9F4342BBE329",
+   "sender": "מאיר שקלאר",
+   "text": "סודר",
+   "ts": 1796380929000,
+   "date": "2026-12-04",
+   "time": "12:42",
+   "files": [],
+   "drive": null,
+   "phone": "972559398100"
+  },
+  {
+   "id": "ACC0C39715D1BBCD2CA6ABCFFAEF733F",
+   "sender": "CYK",
+   "text": "מנחה גדולה אחרונה \nאצל נידם 13:00",
+   "ts": 1796381160000,
+   "date": "2026-12-04",
+   "time": "12:46",
+   "files": [],
+   "drive": null,
+   "phone": "972587683835"
+  },
+  {
+   "id": "ACE9A4D06F6CC290A54A8ABA74D53939",
+   "sender": "??",
+   "text": "מתי ברכת שמים נסגר היום?",
+   "ts": 1796383963000,
+   "date": "2026-12-04",
+   "time": "13:32",
+   "files": [],
+   "drive": null,
+   "phone": "972506317364"
+  },
+  {
+   "id": "AC59A5B9051D94B7BFAF4C34E4FCBB60",
+   "sender": ".",
+   "text": "אתה יכול לשלוח את זה בקבוצה של רכסים",
+   "ts": 1796385480000,
+   "date": "2026-12-04",
+   "time": "13:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "166KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PMSGoiJ0r1vKP3BYEeb-3a5ocFBBoIS3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PMSGoiJ0r1vKP3BYEeb-3a5ocFBBoIS3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972559593130"
+  },
+  {
+   "id": "ACF61DC4C92F91919FE16E2DA699768A",
+   "sender": ".",
+   "text": "",
+   "ts": 1796385500000,
+   "date": "2026-12-04",
+   "time": "13:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "166KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15FXDkZVu82PPbI5hOzhwjEzTRSNsnLUl/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15FXDkZVu82PPbI5hOzhwjEzTRSNsnLUl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972559593130"
+  },
+  {
+   "id": "A5C31F86E143348063864734ACAC69BE",
+   "sender": "הדרכת חתנים",
+   "text": "יש עכשיו רופא / תחנת אחיות של מכבי?",
+   "ts": 1796385762000,
+   "date": "2026-12-04",
+   "time": "14:02",
+   "files": [],
+   "drive": null,
+   "phone": "972556685046"
+  },
+  {
+   "id": "ACB6CAC8819243D916EBA03A85F92A6C",
+   "sender": "יצחק חדד",
+   "text": "@93802136084709",
+   "ts": 1796386720000,
+   "date": "2026-12-04",
+   "time": "14:18",
+   "files": [],
+   "drive": null,
+   "phone": "972546377391"
+  },
+  {
+   "id": "AC4FAD16B71F79B79FDF867A6A95DFF8",
+   "sender": "ברוך אדרי",
+   "text": "*לידיעת הציבור📢📢*\n *היום ערב שבת קודש*\n*במרפאות מכבי רכסים יש רופא שבת* \n\n📍במרפאת חזון איש בגבעה ג' ערב שבת  \nמ- 18:00- 22:00.\n\n📍במרפאת סביון רופא בשבת\n בבוקר מ 9:30 - 13:30.\n\n*שבת שלום ובשורות טובות*\n\n(מי שרוצה להיות רגוע בשבת בפרטי👇😉)",
+   "ts": 1796387025000,
+   "date": "2026-12-04",
+   "time": "14:23",
+   "files": [],
+   "drive": null,
+   "phone": "972553044700"
+  },
+  {
+   "id": "AC04567F15C4133E43C0AC0C9BC65C7C",
+   "sender": "ברוך אדרי",
+   "text": "👆",
+   "ts": 1796387031000,
+   "date": "2026-12-04",
+   "time": "14:23",
+   "files": [],
+   "drive": null,
+   "phone": "972553044700"
+  },
+  {
+   "id": "AC368C156507EB1FB6668DA9559BF219",
+   "sender": "מאיר שקלאר",
+   "text": "האם מישהו ראה האם מעיין אלפיים עדיין פתוח?",
+   "ts": 1796387578000,
+   "date": "2026-12-04",
+   "time": "14:32",
+   "files": [],
+   "drive": null,
+   "phone": "972559398100"
+  },
+  {
+   "id": "A59C311FA1F78216BBC178601F0378CC",
+   "sender": "הדרכת חתנים",
+   "text": "תודה",
+   "ts": 1796387776000,
+   "date": "2026-12-04",
+   "time": "14:36",
+   "files": [],
+   "drive": null,
+   "phone": "972556685046"
+  }
+ ]
+}
