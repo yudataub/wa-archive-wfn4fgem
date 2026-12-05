@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתאפון-מידע שימושי ק.אתא",
- "updated": "2026-12-05T20:11:21.687Z",
+ "updated": "2026-12-05T22:27:44.323Z",
  "messages": [
   {
    "id": "AC57A1B0CC15685574DB64B2477FA428",
@@ -299,7 +299,8 @@
      "path": "https://drive.google.com/file/d/1yybKa4whLRtFv1hhI3zdGRWMGumxea5P/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/2A1569DEE31053D7FDCA_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1yybKa4whLRtFv1hhI3zdGRWMGumxea5P&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1yybKa4whLRtFv1hhI3zdGRWMGumxea5P&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-atapvn-myda-shymvshy-k-a-q4k22i-2/v/2026-12/2A1569DEE31053D7FDCA_0.mp4"
     }
    ],
    "drive": null,
@@ -406,6 +407,37 @@
    ],
    "drive": null,
    "phone": "972559326761"
+  },
+  {
+   "id": "A57E2161E8EB2DAEEA3993749082B20F",
+   "sender": "tamar",
+   "text": "🔥 *מציאה! הונדה סיוויק ב־18,800 ₪ בלבד!* 🔥\n\n🚗 Comfort 1.8 אוטומט | 2014\n✅ טסט לשנה\n⛽ חסכונית – כ־1:15\n🔧 שמורה ומטופלת + חלקים חדשים\n🛡️ התחייבות על מנוע ושלדה\n📍 יד 5 | 240 ק\"מ\n\n📞 052-6699371",
+   "ts": 1796509302000,
+   "date": "2026-12-06",
+   "time": "00:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "382KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1xM4IUIC1RwsJDhMFkRbgvpi1TXRxZdwI/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1xM4IUIC1RwsJDhMFkRbgvpi1TXRxZdwI&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545408906"
+  },
+  {
+   "id": "2A25D9425AAF37CFAF33",
+   "sender": "ינון",
+   "text": "‏בבקשה דחוף מטרנה שלב 1 בקריה למי יש",
+   "ts": 1796509649000,
+   "date": "2026-12-06",
+   "time": "00:27",
+   "files": [],
+   "drive": null,
+   "phone": "972503563494"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-05T21:06:52.622Z",
+ "updated": "2026-12-05T22:26:14.282Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -295,6 +295,38 @@
    ],
    "drive": null,
    "phone": "972534624813"
+  },
+  {
+   "id": "AC7660A222369EE88524298007818B7B",
+   "sender": "ריקי",
+   "text": "בירושלים! פנוי לשבת חנוכה",
+   "ts": 1796509038000,
+   "date": "2026-12-06",
+   "time": "00:17",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "11.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1LsYv0um8p32JAP5yErEHyc2KDvEp7-Fq/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC7660A222369EE88524298007818B7B_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1LsYv0um8p32JAP5yErEHyc2KDvEp7-Fq&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972532842047"
+  },
+  {
+   "id": "AC35346D069692FFE3241060744C48F1",
+   "sender": "😘😘",
+   "text": "כמה עולה לשבת",
+   "ts": 1796509561000,
+   "date": "2026-12-06",
+   "time": "00:26",
+   "files": [],
+   "drive": null,
+   "phone": "972535858677"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יד 2 ופרסומות רכסים והסביבה",
- "updated": "2026-12-05T20:38:52.193Z",
+ "updated": "2026-12-05T23:00:44.845Z",
  "messages": [
   {
    "id": "4AD5D0ABCC6130108E22",
@@ -497,7 +497,8 @@
      "path": "https://drive.google.com/file/d/1fbXgvj6e7Utxcd8W4V2I6tHHEwScFjBx/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/2A53DB8C1E8AAFDA3BCF_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1fbXgvj6e7Utxcd8W4V2I6tHHEwScFjBx&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1fbXgvj6e7Utxcd8W4V2I6tHHEwScFjBx&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/2A53DB8C1E8AAFDA3BCF_0.mp4"
     }
    ],
    "drive": null,
@@ -518,7 +519,8 @@
      "path": "https://drive.google.com/file/d/1YB3JQZf6LX4tPNLgY75fO9GvEx7ZvDuq/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC6110BEF07272A770FFA92244D50DB4_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1YB3JQZf6LX4tPNLgY75fO9GvEx7ZvDuq&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1YB3JQZf6LX4tPNLgY75fO9GvEx7ZvDuq&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/AC6110BEF07272A770FFA92244D50DB4_0.mp4"
     }
    ],
    "drive": null,
@@ -824,6 +826,97 @@
    ],
    "drive": null,
    "phone": "972539672679"
+  },
+  {
+   "id": "3AB07AF9F156A1B93C45",
+   "sender": "יערה ידיד",
+   "text": "יש בית דפוס ברכסים?",
+   "ts": 1796506360000,
+   "date": "2026-12-05",
+   "time": "23:32",
+   "files": [],
+   "drive": null,
+   "phone": "972584655419"
+  },
+  {
+   "id": "AC11887A5A0FE282046E3659F4019D6C",
+   "sender": "פיצה חברים",
+   "text": "",
+   "ts": 1796507251000,
+   "date": "2026-12-05",
+   "time": "23:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "236KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/122IwSbRzzoOxYkE9p2iOmLHySKjuIjuR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=122IwSbRzzoOxYkE9p2iOmLHySKjuIjuR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972584003129"
+  },
+  {
+   "id": "ACF06387FE53F29D0F36B7280CE45CB8",
+   "sender": "טליה מיינר",
+   "text": "ניקנתה ביום חמישי האחרון \nלשבוע טוב וחג אורים שמח 💫",
+   "ts": 1796509125000,
+   "date": "2026-12-06",
+   "time": "00:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "365KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1OYPGxSAepPs4_FO6zHEWyW6lbULcGiq3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1OYPGxSAepPs4_FO6zHEWyW6lbULcGiq3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505315633"
+  },
+  {
+   "id": "AC7261D9EADDDE401FA88041B24EF290",
+   "sender": "טליה מיינר",
+   "text": "היום ראיתי פרסום של חברה שזה בעצם נראה ככה כשהיא דלוקה שלי לא בשימוש חדשה לגמרי",
+   "ts": 1796509648000,
+   "date": "2026-12-06",
+   "time": "00:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "176KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1EKA82htbXQY1wRIq7LAr-Hrf5cf88mde/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1EKA82htbXQY1wRIq7LAr-Hrf5cf88mde&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505315633"
+  },
+  {
+   "id": "AC4FB069DAF62D6A68D69E29A1134BF1",
+   "sender": "שמואל",
+   "text": "",
+   "ts": 1796511634000,
+   "date": "2026-12-06",
+   "time": "01:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "177KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yo6Ct29b1QTJ5AX4E0EN7YbefHrEdr1T/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yo6Ct29b1QTJ5AX4E0EN7YbefHrEdr1T&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533168397"
   }
  ]
 }
