@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם ai 3️⃣",
- "updated": "2026-12-04T11:05:01.603Z",
+ "updated": "2026-12-05T19:17:19.611Z",
  "messages": [
   {
    "id": "A589596DC1F52F3ACF8F281943F03910",
@@ -35,6 +35,46 @@
    "files": [],
    "drive": null,
    "phone": "972506107440"
+  },
+  {
+   "id": "3EB0FCB116526937343700",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*מטבע זהב שמסתובב על הקצה ונופל*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 05/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1796498093000,
+   "date": "2026-12-05",
+   "time": "21:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "468KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1QlGkESgk4JsCugnGYRzCjgr6_4vh6ADj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1QlGkESgk4JsCugnGYRzCjgr6_4vh6ADj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB018ADE1969751985CD4",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*מטבע זהב שמסתובב על הקצה ונופל*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 05/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1796498212000,
+   "date": "2026-12-05",
+   "time": "21:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "468KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1AaFA-TS1-lLyZUzKXZeifphjGHn5-1yF/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1AaFA-TS1-lLyZUzKXZeifphjGHn5-1yF&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
   }
  ]
 }

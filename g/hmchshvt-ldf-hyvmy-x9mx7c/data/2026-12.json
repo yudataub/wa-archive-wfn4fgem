@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-04T05:03:01.642Z",
+ "updated": "2026-12-05T15:48:22.216Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -150,6 +150,46 @@
    "date": "2026-12-04",
    "time": "07:02",
    "files": [],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AEE9A8F15EB1763C032",
+   "sender": ".",
+   "text": "״וברגל בין אצבע לאצבע״ (רש״י ערכין יח, ב).",
+   "ts": 1796485681000,
+   "date": "2026-12-05",
+   "time": "17:48",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "103KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1s67YFLjIpr1Isd9-aT79Mmcq-K8tUG8e/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1s67YFLjIpr1Isd9-aT79Mmcq-K8tUG8e&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A32F70C4DB2EC6145A6",
+   "sender": ".",
+   "text": "״ראה סיאה של בני אדם״ (ערכין יז, א).",
+   "ts": 1796485682000,
+   "date": "2026-12-05",
+   "time": "17:48",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "107KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1s9GUziO7wCFtsW_aCHu5wk2n81YwR_a-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1s9GUziO7wCFtsW_aCHu5wk2n81YwR_a-&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972587445550"
   }

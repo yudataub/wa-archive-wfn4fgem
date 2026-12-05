@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חידות תמונה - עמי חניא",
- "updated": "2026-12-04T08:10:53.749Z",
+ "updated": "2026-12-05T16:40:52.993Z",
  "messages": [
   {
    "id": "3EB06786E6A69D53FE69E0",
@@ -140,6 +140,47 @@
      "path": "https://drive.google.com/file/d/1nul9ihGisjLfBv5CYIgehgig6s1CuV-S/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1nul9ihGisjLfBv5CYIgehgig6s1CuV-S&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "ACA4357D9970A214CFE9C7AB64FB3DE8",
+   "sender": "עמי חניא",
+   "text": "פעילות משפחתית לחנוכה https://orquiz.co.il/chanuka/",
+   "ts": 1796485008000,
+   "date": "2026-12-05",
+   "time": "17:36",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "40.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1q7fbQzxsF4C6dmS-vlDgS8yt3SY9SOSW/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACA4357D9970A214CFE9C7AB64FB3DE8_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1q7fbQzxsF4C6dmS-vlDgS8yt3SY9SOSW&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB0F0F0B8B4AE61F27CE5",
+   "sender": "עמי חניא",
+   "text": "רמת קושי: בינונית\nנושא: תנ\"ך\n\nבשיתוף עם המדור החדש שלנו בעלון שבתון\nחוברות חנוכה: https://clap.co.il/aGJ\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1796488843000,
+   "date": "2026-12-05",
+   "time": "18:40",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "294KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1vF-mLvY6o-3EJvXV8oyLjRQfJpwn8ugC/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1vF-mLvY6o-3EJvXV8oyLjRQfJpwn8ugC&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות",
- "updated": "2026-12-04T13:18:03.953Z",
+ "updated": "2026-12-05T21:06:52.630Z",
  "messages": [
   {
    "id": "AC594F8AEF66E49F1C146EC2C4747F83",
@@ -755,6 +755,179 @@
    "drive": null,
    "thread": "הודיה",
    "phone": "972546785890"
+  },
+  {
+   "id": "AC080B98E5718230D9F63DF4D3ACD307",
+   "sender": "הודיה",
+   "text": "",
+   "ts": 1796485887000,
+   "date": "2026-12-05",
+   "time": "17:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "169KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ZSpBWdFYmYHGf6UrFzyAWid8HxYkJCZn/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ZSpBWdFYmYHGf6UrFzyAWid8HxYkJCZn&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC859860259E681FA3D41A2A9EDF8A4C",
+   "sender": "Alex TRP",
+   "text": "שלום",
+   "ts": 1796490804000,
+   "date": "2026-12-05",
+   "time": "19:13",
+   "files": [],
+   "drive": null,
+   "thread": "Alex TRP",
+   "phone": "972527033226"
+  },
+  {
+   "id": "ACFC9168BC34C0B2CF6B7A2DFB19EAE2",
+   "sender": "Alex TRP",
+   "text": "ערב טוב",
+   "ts": 1796490809000,
+   "date": "2026-12-05",
+   "time": "19:13",
+   "files": [],
+   "drive": null,
+   "thread": "Alex TRP",
+   "phone": "972527033226"
+  },
+  {
+   "id": "AC9FA5DA30FCA6125E4EF93646E8693C",
+   "sender": "Alex TRP",
+   "text": "ההודי שלי הגיע",
+   "ts": 1796490818000,
+   "date": "2026-12-05",
+   "time": "19:13",
+   "files": [],
+   "drive": null,
+   "thread": "Alex TRP",
+   "phone": "972527033226"
+  },
+  {
+   "id": "A59A0FB588D00EBF49924A473A19B1D9",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796491376000,
+   "date": "2026-12-05",
+   "time": "19:22",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "13KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1pSuN18alzzzBB3ksRzGbSgB4fMP9_8OP/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972527033226"
+  },
+  {
+   "id": "A548E8B0CBB325D5F25E94E6949A8BD7",
+   "sender": "אני",
+   "text": "[מיקום]",
+   "ts": 1796491385000,
+   "date": "2026-12-05",
+   "time": "19:23",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972527033226"
+  },
+  {
+   "id": "AC2D84981F4D4D020541E0393D373C42",
+   "sender": "Alex TRP",
+   "text": "תודה רבה",
+   "ts": 1796491408000,
+   "date": "2026-12-05",
+   "time": "19:23",
+   "files": [],
+   "drive": null,
+   "thread": "Alex TRP",
+   "phone": "972527033226"
+  },
+  {
+   "id": "A52F064C07CD47BB39232BDEDA21CA52",
+   "sender": "Ajay pal",
+   "text": "।। ।salom",
+   "ts": 1796494382000,
+   "date": "2026-12-05",
+   "time": "20:13",
+   "files": [],
+   "drive": null,
+   "thread": "Ajay pal",
+   "phone": "972506427937"
+  },
+  {
+   "id": "A59B9535DE993831C7F7545B674B5E2F",
+   "sender": "אני",
+   "text": "יהודה טאוב",
+   "ts": 1796494420000,
+   "date": "2026-12-05",
+   "time": "20:13",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972506427937"
+  },
+  {
+   "id": "A577CB9CCFE541A21B82D1EC7818617E",
+   "sender": "אני",
+   "text": "חנוכה שמח\nכתבת לי שיעור צפיה בשעה 10 - אני חושב שבשעה זו יש עדין הפסקה עד 10:15",
+   "ts": 1796498434000,
+   "date": "2026-12-05",
+   "time": "21:20",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972505981580"
+  },
+  {
+   "id": "A517BB90AF06F82CD57D85D8AA76D69B",
+   "sender": "אני",
+   "text": "https://www.kol-toda.co.il/chanuka-gmar/miun-game.html",
+   "ts": 1796498508000,
+   "date": "2026-12-05",
+   "time": "21:21",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972544201183"
+  },
+  {
+   "id": "AC3840CAB8FD5085CF942A848B9FFB0C",
+   "sender": "אורלי אוחנה",
+   "text": "שבוע טוב,  תוכל להגיע מחר לקראת 8:45 לטכנאי של נקודות האינטרנט?\nתוכל לרשום לי בבקשה באיזה כיתות אין אינטרנט מספיק חזק ובאיזה כיתות יש.\nתודה רבה 🙏🏻",
+   "ts": 1796504320000,
+   "date": "2026-12-05",
+   "time": "22:58",
+   "files": [],
+   "drive": null,
+   "thread": "אורלי אוחנה",
+   "phone": "972507864721"
+  },
+  {
+   "id": "3EB0C46CD0F4B961561FB9",
+   "sender": "אני",
+   "text": "יש לך אולי מי שיקח אותי לבית ספר. \nתראי כמה שעות התנדבות אני יכול? את ה4 שעות גמרתי כבר מזמן לעוד חודש לפחות.\nאבל אני גם מאוד רוצה לעזור - גם אם אין כרגע תקציב. \n \nהכיתות שאין בהם בוודאי קליטה - זה כל כיתות המקלט. כיתה ד'א\nאני חושב שהכנה המשותף לכולם- כיתות שלא נועדו בכלל להיות כיתות כנראה. \nספריה, אולם, חדר מורים. \n\nהם חשבו - שיש לנו קליטה טובה רק ב 5 כיתות - בנתיים לפי הנתונים יש קליטה טובה ברוב הכיתות\nאיך זה קרה? לא יודע בעצמי.",
+   "ts": 1796504796000,
+   "date": "2026-12-05",
+   "time": "23:06",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972507864721"
   }
  ]
 }
