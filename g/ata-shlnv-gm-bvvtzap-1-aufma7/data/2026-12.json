@@ -1,0 +1,46 @@
+{
+ "month": "2026-12",
+ "group": "אתא שלנו גם בווצאפ 1",
+ "updated": "2026-12-06T06:59:23.679Z",
+ "messages": [
+  {
+   "id": "A5263D1B53F49DCBA38BFB538130BF0E",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1796539013000,
+   "date": "2026-12-06",
+   "time": "08:36",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "85KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A5263D1B53F49DCBA38BFB538130BF0E_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A5ECE70C5F275102D60E3CCDC20CD40C",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1796540333000,
+   "date": "2026-12-06",
+   "time": "08:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "336KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1HbQK_nGUxUMBkw0xEsGJg1SCEFN3gc3G/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1HbQK_nGUxUMBkw0xEsGJg1SCEFN3gc3G&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "10 דקות של למידה 3",
- "updated": "2026-12-04T13:21:01.935Z",
+ "updated": "2026-12-06T18:38:45.591Z",
  "messages": [
   {
    "id": "3EB0E96BBFD1CC15B69F56",
@@ -29,6 +29,28 @@
    "ts": 1796390434000,
    "date": "2026-12-04",
    "time": "15:20",
+   "files": [],
+   "drive": null,
+   "phone": "972545691051"
+  },
+  {
+   "id": "3EB0FB3FC98833A30A615E",
+   "sender": "Or Pelach",
+   "text": "ערב טוב @all ,\n*נפגשים היום ב-20:00*\nלהלן קישור לזום:\nhttps://us06web.zoom.us/j/88066336669?pwd=Lb9ULA81ox9OSWgGkG4xK5FGHJgWCx.1\n\nMeeting ID: 880 6633 6669\nPasscode: 770489",
+   "ts": 1796577787000,
+   "date": "2026-12-06",
+   "time": "19:23",
+   "files": [],
+   "drive": null,
+   "phone": "972545691051"
+  },
+  {
+   "id": "3EB08A27F2A3402F8144F7",
+   "sender": "Or Pelach",
+   "text": "קישור להקלטת הפרק:\nhttps://youtu.be/hyKnyovnss8",
+   "ts": 1796582303000,
+   "date": "2026-12-06",
+   "time": "20:38",
    "files": [],
    "drive": null,
    "phone": "972545691051"

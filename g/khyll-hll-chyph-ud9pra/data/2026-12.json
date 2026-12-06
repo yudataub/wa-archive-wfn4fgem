@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילל - הלל חיפה 🤩",
- "updated": "2026-12-05T17:08:21.596Z",
+ "updated": "2026-12-06T07:58:54.642Z",
  "messages": [
   {
    "id": "3BCB6369401A09E11637",
@@ -40,6 +40,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1KNmf-oh3hjk0aUMyKbTGsex4hKzDeePA&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972526953311"
+  },
+  {
+   "id": "3ABA567C07ACAC614B2B",
+   "sender": "Aria",
+   "text": "שמעתם פעם סיטאר בחנוכה? 🎶\n\n🕎*ערב חנוכה עם הלל חיפה ומשפ׳ פיטוסי*🍩\n\n סיטאר חי וניגונים לתוך הלילה\n פעילות ושיח לאור הנרות\nסופגניות ופיצות\n\n*🪊מנגנים? תביאו כלי נגינה!*\n\n📅 יום שני, 7.12 | 19:30\n📍 האג 43, חיפה (בבית משפ׳ פיטוסי)\n\n*⚠️ 25 מקומות בלבד!*\n👈 להרשמה: https://forms.cloud.microsoft/r/rYTEh8sKCC",
+   "ts": 1796543905000,
+   "date": "2026-12-06",
+   "time": "09:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "135KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14Uj3poyHAhsYqR_MTl19wDUmDW4kPAi9/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14Uj3poyHAhsYqR_MTl19wDUmDW4kPAi9&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526953311"
+  },
+  {
+   "id": "3AE52AB97170AF2BB1DE",
+   "sender": "Aria",
+   "text": "כבר מחר!!!",
+   "ts": 1796543912000,
+   "date": "2026-12-06",
+   "time": "09:58",
+   "files": [],
    "drive": null,
    "phone": "972526953311"
   }

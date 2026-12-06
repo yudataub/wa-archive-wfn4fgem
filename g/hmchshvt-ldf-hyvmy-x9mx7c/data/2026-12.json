@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-05T15:48:22.216Z",
+ "updated": "2026-12-06T05:15:57.725Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -188,6 +188,45 @@
      "path": "https://drive.google.com/file/d/1s9GUziO7wCFtsW_aCHu5wk2n81YwR_a-/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1s9GUziO7wCFtsW_aCHu5wk2n81YwR_a-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AEC07918086AA75009B",
+   "sender": ".",
+   "text": "״סימא בביתא״ (ערכין יט, א).",
+   "ts": 1796534125000,
+   "date": "2026-12-06",
+   "time": "07:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "167KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1HRWuk20dlWgtlpw6HqkIgRoBpHSB7-Fu/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1HRWuk20dlWgtlpw6HqkIgRoBpHSB7-Fu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A69AC6D7937EA33AC47",
+   "sender": ".",
+   "text": "״ונתנה משקלה זהב״ (ערכין יט, א).",
+   "ts": 1796534127000,
+   "date": "2026-12-06",
+   "time": "07:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "97KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3A69AC6D7937EA33AC47_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,

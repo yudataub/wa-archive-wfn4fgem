@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קופת החסד קרית אתא - גברים",
- "updated": "2026-12-05T20:09:21.663Z",
+ "updated": "2026-12-06T15:38:31.851Z",
  "messages": [
   {
    "id": "AC0A656C9D7021E0CEA3E27AFCB55519",
@@ -296,6 +296,90 @@
    "files": [],
    "drive": null,
    "phone": "972587132636"
+  },
+  {
+   "id": "ACC9A4D4C0C3C6E68FCDFACA3399451B",
+   "sender": "ישעיהו קרשינסקי",
+   "text": "צהרים טובים \nהמלצה על סוכן רכב שמבין וטוב בחול",
+   "ts": 1796558629000,
+   "date": "2026-12-06",
+   "time": "14:03",
+   "files": [],
+   "drive": null,
+   "phone": "972533589058"
+  },
+  {
+   "id": "AC50346EB6C72E77F4B10B2C761C5783",
+   "sender": "נפתלי רוטנברג",
+   "text": "📇 איזי השכרת רכב Rent A Car\n+972544712093",
+   "ts": 1796559379000,
+   "date": "2026-12-06",
+   "time": "14:16",
+   "files": [],
+   "drive": null,
+   "phone": "972505600077"
+  },
+  {
+   "id": "AC4DA5115C901B1625D69B7B456BF5F2",
+   "sender": "אריאל",
+   "text": "היום בקרית אתא סגור \nמחר יהיה פתוח בעה  מ10:00-12:00\nברחוב נוף הכרמל 13 \n\nארגון רועי לא יחסר \nחנוכה שמח לכולם",
+   "ts": 1796564465000,
+   "date": "2026-12-06",
+   "time": "15:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "244KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19NhacWPFjLgVaSph-7KsbnfKQqDtlhe7/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19NhacWPFjLgVaSph-7KsbnfKQqDtlhe7&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525302839"
+  },
+  {
+   "id": "A56E4E6F750469E43BF7021719172EC1",
+   "sender": "קופת החסד קרית אתא",
+   "text": "🕎✨ מבצע הפרסים הגדול - ''חשוף''! 🎁\n\n *כל כרטיס זוכה* 🏆 \nגם תורמים וגם מקבלים מייד כרטיס גירוד עם פרס מיידי + הגרלה שווה על פרסים מיוחדים! \n *כל הפרסים הגיעו* !\n❤️ 💰 ניתן לכתחילה מכספי מעשרות\n\nאל תפספסו – השתתפו עכשיו! 🎉 👉 https://nedar.im/F4930 \n\nכל הפרטים באתר קופת החסד kupata.co.il",
+   "ts": 1796570824000,
+   "date": "2026-12-06",
+   "time": "17:27",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "7.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/12ICgSFt3SEygMBZRAgXlYcCeg2B5nXK-/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A56E4E6F750469E43BF7021719172EC1_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=12ICgSFt3SEygMBZRAgXlYcCeg2B5nXK-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553087073"
+  },
+  {
+   "id": "A53274334E47649101BD22FF973A18D7",
+   "sender": "קופת החסד קרית אתא",
+   "text": "🕎✨ מבצע הפרסים הגדול - ''חשוף''! 🎁\n\n *כל כרטיס זוכה* 🏆 \nגם תורמים וגם מקבלים מייד כרטיס גירוד עם פרס מיידי + הגרלה שווה על פרסים מיוחדים! \n *כל הפרסים הגיעו* !\n❤️ 💰 ניתן לכתחילה מכספי מעשרות\n\nאל תפספסו – השתתפו עכשיו! 🎉 👉 https://nedar.im/F4930 \n\nכל הפרטים באתר קופת החסד kupata.co.il",
+   "ts": 1796571484000,
+   "date": "2026-12-06",
+   "time": "17:38",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "7.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1tHyCvAGj2oKjKvuqGs62fPpkm5v544YA/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A53274334E47649101BD22FF973A18D7_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1tHyCvAGj2oKjKvuqGs62fPpkm5v544YA&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553087073"
   }
  ]
 }

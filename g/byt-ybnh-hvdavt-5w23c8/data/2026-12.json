@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית יבנה הודעות",
- "updated": "2026-12-05T20:12:43.851Z",
+ "updated": "2026-12-06T20:14:00.714Z",
  "messages": [
   {
    "id": "AC406EA2A62F7488E5AB4AFD94334E70",
@@ -1134,6 +1134,37 @@
      "path": "https://drive.google.com/file/d/14jKgBJbd9-dDYPNX8dFnPr74JOINI-i9/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=14jKgBJbd9-dDYPNX8dFnPr74JOINI-i9&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB04333ED377D71F7CA37",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "🌙 *סיכום יומי – צוות בית יבנה* 🌙\n📆 יום ראשון, 6.12.2026\n━━━━━━━━━━━━\n\n*✅ מה צריך לעשות*\n▫️ אין משימות פתוחות מהיום\n\n━━━━━━━━━━━━\nערב טוב ולילה רגוע 💙",
+   "ts": 1796588022000,
+   "date": "2026-12-06",
+   "time": "22:13",
+   "files": [],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB0A275F3B5FBCBB40215",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "",
+   "ts": 1796588027000,
+   "date": "2026-12-06",
+   "time": "22:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "303KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15zIeGL8EtBj_7V-hTqCkASoI6I8W3BOq/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15zIeGL8EtBj_7V-hTqCkASoI6I8W3BOq&sz=w1200"
     }
    ],
    "drive": null,

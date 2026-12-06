@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משרות במערכת החינוך (ביסודי וק. יסודי)#️⃣🔍",
- "updated": "2026-12-05T21:11:22.693Z",
+ "updated": "2026-12-06T07:01:23.719Z",
  "messages": [
   {
    "id": "ACFB470DC33DCD3125211FC6919C9993",
@@ -24,6 +24,46 @@
    "files": [],
    "drive": null,
    "phone": "972584050200"
+  },
+  {
+   "id": "A5BE0CE8C21823EE45057FA5F8868979",
+   "sender": "תלמוד תורה פלא יועץ",
+   "text": "",
+   "ts": 1796534532000,
+   "date": "2026-12-06",
+   "time": "07:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "101KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/16-v05uvVrBZCGCKcC6HRRUPnskqQeIL0/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=16-v05uvVrBZCGCKcC6HRRUPnskqQeIL0&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "97286781607"
+  },
+  {
+   "id": "AC2EFBCFD2A8859F1C96ED8E4726B042",
+   "sender": "אסתר עמיר",
+   "text": "",
+   "ts": 1796540470000,
+   "date": "2026-12-06",
+   "time": "09:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "290KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sJC_2GZA002bWM19ayP1U_Emsu7-eTNr/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sJC_2GZA002bWM19ayP1U_Emsu7-eTNr&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504066679"
   }
  ]
 }

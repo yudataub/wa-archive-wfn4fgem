@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חרדים מטיילים על🔥 גבוהה 1",
- "updated": "2026-12-05T22:35:14.430Z",
+ "updated": "2026-12-06T07:28:24.129Z",
  "messages": [
   {
    "id": "AC7F3A433B47EF2BF78124631025408B",
@@ -44,6 +44,37 @@
    "files": [],
    "drive": null,
    "phone": "972555712499"
+  },
+  {
+   "id": "A5EF30CD264A7727836B3FFF23CDE027",
+   "sender": "ניהול ובקרה",
+   "text": "*קררררררררררר*\nמכירים קשיש / ניצול שואה שצריך תנור חימום לחורף???\nשלחו את פרטיו כעת באתר *יד אליהו לזולת* , כאן: www.yel.org.il\n\nרוצים לתרום תנור חימום או שמיכה לקשיש / ניצול שואה? לחצו כעת: https://bit.ly/3kzLL30",
+   "ts": 1796540034000,
+   "date": "2026-12-06",
+   "time": "08:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "120KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CLi2xMU3eLq3yHCwZZ0Nb_R1B6ZdSLI2/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CLi2xMU3eLq3yHCwZZ0Nb_R1B6ZdSLI2&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526419996"
+  },
+  {
+   "id": "ACA8E75C9364FCC44612F070F0A01310",
+   "sender": "++",
+   "text": "לא",
+   "ts": 1796542096000,
+   "date": "2026-12-06",
+   "time": "09:28",
+   "files": [],
+   "drive": null,
+   "phone": "972527617538"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון AI פרקטי #1",
- "updated": "2026-12-03T13:59:54.869Z",
+ "updated": "2026-12-06T13:15:23.196Z",
  "messages": [
   {
    "id": "3EB0650EF2DB91A0B22B54",
@@ -69,6 +69,26 @@
      "path": "https://drive.google.com/file/d/1YIr-nW5ttTryEWL9hbzJQBoRG2BUTQIu/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1YIr-nW5ttTryEWL9hbzJQBoRG2BUTQIu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504649722"
+  },
+  {
+   "id": "3EB098EB0D2A7D4E8E4E54",
+   "sender": "בר שאלתיאל",
+   "text": "גוגל פותחת *בחינם לכולם* סוכן AI *שעובד בשבילכם גם כשהמחשב כבוי* 🤯\n\nקוראים לו *מצב משימה* בג׳מיני (לשעבר Spark).\n\nבמקום לשאול שאלות ולקבל תשובות, נותנים לו יעד והוא יוצא לעבוד לבד: נכנס לג׳ימייל, מסדר את הדרייב, גולש באתרים, בונה מסמכים וחוזר אליכם עם תוצאה מוכנה.\n\nהשבוע *בלייב השבועי של המועדון* (שלישי, 20:30) נלמד איך לעבוד איתו כמו מקצוענים: \n\nסקילים / אוטומציות / חיבורים וכל הדברים החשובים \n \nמכאן אתם יכולים כבר להכניס את הלייב ליומן שלכם 👇\nhttps://practice-ai.co.il/events/gemini-task-live-2026-12-08\n\n——\n\nשימו לב לעדכון חשוב נוסף:\n\nחברת Pipedream השביתה את השירותים שלה עד להודעה חדשה וללא התראה מוקדמת (חלקכם קיבלתם עדכון באימייל מהם על כך). חלקכם השתמשתם לחבר דרכה את העוזר האישי בוואטסאפ לכלים של גוגל / מיקרוסופט וכו׳ ולכן זה לא יעבוד יותר.\n\n*הפתרון* פשוט מאד:\n\nהיום יש כבר חיבור ישיר לגוגל ולמיקרוסופט ועוד הרבה כלים דרך המועדון 👇\nhttps://practice-ai.co.il/my-assistant?tab=connections\n\nאם יש חיבור חשוב שאין לכם במועדון, אתם יכולים להגיש בקשה של ״בקשת חיבור חדש״ בכפתור מתחת לרשימת הכלים\n\n—\n\nמחכה לכם בשלישי בלייב השבועי, \n\nבר",
+   "ts": 1796562912000,
+   "date": "2026-12-06",
+   "time": "15:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "140KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1f3AYg6mI2Qm-kdv4JxW5fcxebL9iSSaW/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1f3AYg6mI2Qm-kdv4JxW5fcxebL9iSSaW&sz=w1200"
     }
    ],
    "drive": null,

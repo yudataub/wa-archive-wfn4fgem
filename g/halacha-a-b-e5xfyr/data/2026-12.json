@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-04T07:00:28.669Z",
+ "updated": "2026-12-06T09:08:55.782Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -54,6 +54,25 @@
    "files": [],
    "drive": null,
    "phone": "972505950080"
+  },
+  {
+   "id": "AC57540AC0A5D1A76C3FC1B992CB1C32",
+   "sender": "רונה",
+   "text": "",
+   "ts": 1796548128000,
+   "date": "2026-12-06",
+   "time": "11:08",
+   "files": [
+    {
+     "name": "pdfמתכונים אוריינים חנוכה בתאל ל.pdf",
+     "size": "2.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1fwapKL4CqBrc9B-PjoAdTzAGwVNuxGZg/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546081268"
   }
  ]
 }

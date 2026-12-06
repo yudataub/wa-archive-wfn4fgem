@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הקהילה שהכל כאן !!!",
- "updated": "2026-12-05T17:10:51.718Z",
+ "updated": "2026-12-06T08:36:25.307Z",
  "messages": [
   {
    "id": "A59F4B355D0D103E0D10D24A2BD3E2FB",
@@ -105,6 +105,47 @@
    ],
    "drive": null,
    "phone": "972545499100"
+  },
+  {
+   "id": "A540468C742063B14E7E550D221F5120",
+   "sender": "אין עוד מלבדו",
+   "text": "🛑🛟🛑🛟🛑🛟\nהכל כאן ...!!!.\n5 קהילות שיש בהם הכל.👇🏻👇🏻👇🏻\n🛑 פרסום !!!......\n  🛑 שיווק\n    🛑 העצמה\n      🛑 חדשות\n        🛑 כיף\n          🛑 פנאי\n📌📌  ומה לא..!!\n\nכנסו ותראו בעצמכם.\n👇🏻🫵🏻👇🏻🫵🏻👇🏻\n\n🛑🛑🛑🛑🛑🛑",
+   "ts": 1796527730000,
+   "date": "2026-12-06",
+   "time": "05:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "175KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1GtZlhTt3IkCG1AC2zvu0-AJM2yDr-sEJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1GtZlhTt3IkCG1AC2zvu0-AJM2yDr-sEJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534001558"
+  },
+  {
+   "id": "A5C80E192A4734D180F6BA3B3013FBA8",
+   "sender": "אריאל דדון",
+   "text": "",
+   "ts": 1796546161000,
+   "date": "2026-12-06",
+   "time": "10:36",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "32.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1iR9toS4o4maRbkhhzc7qIt1xbmNOSfB5/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5C80E192A4734D180F6BA3B3013FBA8_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1iR9toS4o4maRbkhhzc7qIt1xbmNOSfB5&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587875261"
   }
  ]
 }

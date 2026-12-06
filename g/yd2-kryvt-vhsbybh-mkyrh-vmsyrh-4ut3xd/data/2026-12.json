@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🛍️ יד2 קריות והסביבה – מכירה ומסירה 🛍️",
- "updated": "2026-12-05T17:22:52.074Z",
+ "updated": "2026-12-06T15:32:31.766Z",
  "messages": [
   {
    "id": "A5239BCC69DF5EB7D9B96F05D0A9E70B",
@@ -352,6 +352,57 @@
    ],
    "drive": null,
    "phone": "972504477756"
+  },
+  {
+   "id": "3A9C34276AF608A7DAE1",
+   "sender": "דנה מוזס",
+   "text": "מזגן נייד חימום וקירור עובד מצויין רק-450שח❣️איסוף מקרית אתא.\n0509535820,דנה.",
+   "ts": 1796553768000,
+   "date": "2026-12-06",
+   "time": "12:42",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "124KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ubB6pIjz4KYdw0VOS4jrINv_XHntHo3r/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ubB6pIjz4KYdw0VOS4jrINv_XHntHo3r&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509535820"
+  },
+  {
+   "id": "3EB098145586E46CD11C29",
+   "sender": "Noam",
+   "text": "*למכירה: תנור בנוי איכותי של חברת Electra במצב מעולה!  שמור מאוד , נקי מבפנים ומבחוץ. 450 ש\"ח*",
+   "ts": 1796570526000,
+   "date": "2026-12-06",
+   "time": "17:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "147KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1cMLdG6bxfDDMsdlT20pcf5Tq83Nd7xWx/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1cMLdG6bxfDDMsdlT20pcf5Tq83Nd7xWx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545746789"
+  },
+  {
+   "id": "AC165F8DCBDAB3D1EC3B4BACA386C9C7",
+   "sender": "יצחק לוי",
+   "text": "8",
+   "ts": 1796571150000,
+   "date": "2026-12-06",
+   "time": "17:32",
+   "files": [],
+   "drive": null,
+   "phone": "972559909920"
   }
  ]
 }
