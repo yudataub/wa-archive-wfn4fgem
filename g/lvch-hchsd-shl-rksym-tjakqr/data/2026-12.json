@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-07T20:18:03.997Z",
+ "updated": "2026-12-07T22:07:47.492Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -1463,6 +1463,136 @@
    ],
    "drive": null,
    "phone": "972532304838"
+  },
+  {
+   "id": "AC9A4B1B28E4975A0C443F2FFA0B2127",
+   "sender": "יוסף פריד",
+   "text": "מישהו עם טנדר גדול שיש לו כוח לחלץ אותי בכפר חסידים אני עם gmc חשמלית",
+   "ts": 1796679341000,
+   "date": "2026-12-07",
+   "time": "23:35",
+   "files": [],
+   "drive": null,
+   "phone": "972548188032"
+  },
+  {
+   "id": "ACB7B52EFE290810D10151B0BAD57E17",
+   "sender": "יוסף פריד",
+   "text": "מספיק רק ציוד יש יש לי עוד טנדר שנמצא בחוץ",
+   "ts": 1796679357000,
+   "date": "2026-12-07",
+   "time": "23:35",
+   "files": [],
+   "drive": null,
+   "phone": "972548188032"
+  },
+  {
+   "id": "2AAA26C4A43D39F41668",
+   "sender": "אם זה לא כלכלי זה לא מעניין אותי",
+   "text": "שלח בפרטי מיקום",
+   "ts": 1796679370000,
+   "date": "2026-12-07",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972586544449"
+  },
+  {
+   "id": "AC8E9B7590F4E248E2C2FD87FA4DFB20",
+   "sender": "יוסף פריד",
+   "text": "[מיקום]",
+   "ts": 1796679376000,
+   "date": "2026-12-07",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972548188032"
+  },
+  {
+   "id": "2ABC9F05F80673C3EBD2",
+   "sender": "אם זה לא כלכלי זה לא מעניין אותי",
+   "text": "יש לך רצועה או להביא?",
+   "ts": 1796679385000,
+   "date": "2026-12-07",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972586544449"
+  },
+  {
+   "id": "ACCE6B9E907A7933DFD235735BD4FA1C",
+   "sender": "יוסף פריד",
+   "text": "צריך רצועות ארוכות",
+   "ts": 1796679402000,
+   "date": "2026-12-07",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972548188032"
+  },
+  {
+   "id": "2A0C1B95C8FF13DFD5D6",
+   "sender": "אם זה לא כלכלי זה לא מעניין אותי",
+   "text": "בפרטי",
+   "ts": 1796679410000,
+   "date": "2026-12-07",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972586544449"
+  },
+  {
+   "id": "ACA1FE1C48E347A77ACD5831DC7739F1",
+   "sender": "יהודי פשוט",
+   "text": "סרטונים לפה בבקשה🤪🤪",
+   "ts": 1796680009000,
+   "date": "2026-12-07",
+   "time": "23:46",
+   "files": [],
+   "drive": null,
+   "phone": "972548424993"
+  },
+  {
+   "id": "ACA29EC2DBDF1D0DA817DFCAE5C532B7",
+   "sender": "יוסף פריד",
+   "text": "",
+   "ts": 1796681235000,
+   "date": "2026-12-08",
+   "time": "00:07",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.0MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/19YhbuTm4DdRkz4NwA3J5-PmqQmMA049U/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACA29EC2DBDF1D0DA817DFCAE5C532B7_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=19YhbuTm4DdRkz4NwA3J5-PmqQmMA049U&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548188032"
+  },
+  {
+   "id": "ACFC2399ECB4C563857CC4DB2CEB3913",
+   "sender": "יוסף פריד",
+   "text": "",
+   "ts": 1796681241000,
+   "date": "2026-12-08",
+   "time": "00:07",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "6.0MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1VLvCy3xv_5ysi9IWHBu7Rgqe26_g3CAO/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACFC2399ECB4C563857CC4DB2CEB3913_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1VLvCy3xv_5ysi9IWHBu7Rgqe26_g3CAO&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548188032"
   }
  ]
 }

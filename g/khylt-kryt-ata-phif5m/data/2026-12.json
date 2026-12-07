@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת קרית אתא",
- "updated": "2026-12-07T21:03:16.547Z",
+ "updated": "2026-12-07T21:16:16.729Z",
  "messages": [
   {
    "id": "ACCDB15F8B3BDF03B1D00F83D8E21DF4",
@@ -1523,7 +1523,8 @@
      "path": "https://drive.google.com/file/d/1yU7D1Cag7hRo3PDbgJdnC0f1sHm4BwSJ/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC8B92C8CD66BCF42B018D53C0F3CCA2_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1yU7D1Cag7hRo3PDbgJdnC0f1sHm4BwSJ&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1yU7D1Cag7hRo3PDbgJdnC0f1sHm4BwSJ&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-kryt-ata-phif5m-2/v/2026-12/AC8B92C8CD66BCF42B018D53C0F3CCA2_0.mp4"
     }
    ],
    "drive": null,
@@ -1544,7 +1545,8 @@
      "path": "https://drive.google.com/file/d/19IcqXW_gzzlckseAN_chTxbCXmSpzJxd/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACBFD561396B4EB73DF8B1DDCBB3E6B9_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=19IcqXW_gzzlckseAN_chTxbCXmSpzJxd&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=19IcqXW_gzzlckseAN_chTxbCXmSpzJxd&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-kryt-ata-phif5m-2/v/2026-12/ACBFD561396B4EB73DF8B1DDCBB3E6B9_0.mp4"
     }
    ],
    "drive": null,
@@ -1560,6 +1562,26 @@
    "files": [],
    "drive": null,
    "phone": "972538307001"
+  },
+  {
+   "id": "AC80ECB19BB10CAF1680C34795D55079",
+   "sender": "אילן בכר",
+   "text": "",
+   "ts": 1796678155000,
+   "date": "2026-12-07",
+   "time": "23:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "292KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yPEBQ5xvBZM_W9Gs9WB_u5K-xjJ-cHGq/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yPEBQ5xvBZM_W9Gs9WB_u5K-xjJ-cHGq&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505989747"
   }
  ]
 }

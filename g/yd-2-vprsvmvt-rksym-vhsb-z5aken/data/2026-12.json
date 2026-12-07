@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יד 2 ופרסומות רכסים והסביבה",
- "updated": "2026-12-07T19:51:03.596Z",
+ "updated": "2026-12-07T22:22:17.744Z",
  "messages": [
   {
    "id": "4AD5D0ABCC6130108E22",
@@ -1542,7 +1542,8 @@
      "path": "https://drive.google.com/file/d/14hf1XAoM68WmTHqxwS7CeM8pk50a4ITZ/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A5EA76BB3928F698218EF5129981A3B1_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=14hf1XAoM68WmTHqxwS7CeM8pk50a4ITZ&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=14hf1XAoM68WmTHqxwS7CeM8pk50a4ITZ&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/A5EA76BB3928F698218EF5129981A3B1_0.mp4"
     }
    ],
    "drive": null,
@@ -1942,7 +1943,8 @@
      "path": "https://drive.google.com/file/d/12_kuODX-tmq6R_WMf8Dyu_xFPxD0pO5c/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A5595C6FA1FE389F1B82C4D32A158FAA_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=12_kuODX-tmq6R_WMf8Dyu_xFPxD0pO5c&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=12_kuODX-tmq6R_WMf8Dyu_xFPxD0pO5c&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/A5595C6FA1FE389F1B82C4D32A158FAA_0.mp4"
     }
    ],
    "drive": null,
@@ -2216,6 +2218,65 @@
    "files": [],
    "drive": null,
    "phone": "972546084870"
+  },
+  {
+   "id": "ACC006A71F99FD1DEB6D645EE2FD8AEB",
+   "sender": "מיכאל אזרד",
+   "text": "",
+   "ts": 1796679250000,
+   "date": "2026-12-07",
+   "time": "23:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "152KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/11YZ2UMSivmdTgK5652C47lpM0NMXSIvQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=11YZ2UMSivmdTgK5652C47lpM0NMXSIvQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504231888"
+  },
+  {
+   "id": "AC2840A6902DDB52085FF6E6EC1AA13A",
+   "sender": "מיכאל אזרד",
+   "text": "",
+   "ts": 1796679517000,
+   "date": "2026-12-07",
+   "time": "23:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "177KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Z1I-VgS8ew4rUOo1LkR-IhwQTTea8KnN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Z1I-VgS8ew4rUOo1LkR-IhwQTTea8KnN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504231888"
+  },
+  {
+   "id": "AC3CEED11979D255C0D821CE3D213BBA",
+   "sender": "יוסי מוזס",
+   "text": "שלום וברכה. אכפת לך להעביר בקבוצות? תודה רבה.המלאי הכי גדול!\nהכי מפורט!\nללא תיווך!\nחיפוש חכם!\nנצלו את הקופונים A / B / C\n\nהכנסו עכשיו\nhttps://nadlanistzafon.co.il",
+   "ts": 1796682112000,
+   "date": "2026-12-08",
+   "time": "00:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "42KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC3CEED11979D255C0D821CE3D213BBA_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972527632787"
   }
  ]
 }
