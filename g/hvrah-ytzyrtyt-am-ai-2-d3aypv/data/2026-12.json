@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם Ai 2",
- "updated": "2026-12-06T13:28:23.436Z",
+ "updated": "2026-12-07T18:30:11.450Z",
  "messages": [
   {
    "id": "A5BED3FC9446B74ABF9A2D7E15021B05",
@@ -265,6 +265,86 @@
    "date": "2026-12-06",
    "time": "15:27",
    "files": [],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB0E0C4ED635C5227B900",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "החתול הגאון שלי....\nהפרומפט: צור סרטון קצר: חתול קטן מנגן בפסנתר בסלון ושר מיאו יחד עם המנגינה. ללא דיבורים, רק את ההנפשה והמוזיקה של הפסנתר\nאפשר ליצור בגימיני למי שיש מנוי או Flow או וידס",
+   "ts": 1796626972000,
+   "date": "2026-12-07",
+   "time": "09:02",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1EQIjdW7pBKJNuavxUvK_MEto0TjOAcyh/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB0E0C4ED635C5227B900_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1EQIjdW7pBKJNuavxUvK_MEto0TjOAcyh&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "A58558418DE17E46379D5C6DA0A35CA9",
+   "sender": "Henry Ai",
+   "text": "חג שמח 🪄\nמעקב הוצאות שאתם מעדכנים ביד? ג'מיני יכול לבנות ולעדכן אותו לבד.\nבג'מיני של גוגל נפתחה עכשיו אפשרות בשם ״משימות״ (Gemini Tasks), בחינם גם בישראל: נותנים לו משימה, והוא מבצע אותה ברקע ב-Gmail וב-Sheets, גם כשהמחשב סגור, ויכול לחזור עליה לפי לוח זמנים.\n\nבאתר ובאפליקציה של ג'מיני, עוברים משיחה למשימה\nוכותבים למשל:\n״פעם בשבוע תמצא במייל שלי קבלות וחשבוניות חדשות, ותוסיף אותן לגיליון בשם מעקב הוצאות (אם אין כזה, תיצור אותו), עם תאריך, ספק וסכום. אל תשלח כלום ואל תמחק כלום״\n\nסרטון הדגמה קצר👇🏼\nhttps://youtube.com/shorts/PbZSlnrg1Jw\nהמדריך שלי באתר 👇🏼\nhttps://bintechai.com/gemini-tasks\n\nחג שמח\nהנרי",
+   "ts": 1796654586000,
+   "date": "2026-12-07",
+   "time": "16:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "106KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/11XAxhDZ8wRSEFEBs_RVIBorlM9QXZ__Q/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=11XAxhDZ8wRSEFEBs_RVIBorlM9QXZ__Q&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972585005171"
+  },
+  {
+   "id": "AC4BB1990571BC6B66A5FE49B247774F",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "",
+   "ts": 1796668019000,
+   "date": "2026-12-07",
+   "time": "20:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "95KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC4BB1990571BC6B66A5FE49B247774F_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "ACE0420C04C1AA0D546F796EAB4D4D1F",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "",
+   "ts": 1796668211000,
+   "date": "2026-12-07",
+   "time": "20:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "108KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-pz2HUxSJks9VSHSthk14-Cnxm0sdgv8/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-pz2HUxSJks9VSHSthk14-Cnxm0sdgv8&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972523930628"
   }

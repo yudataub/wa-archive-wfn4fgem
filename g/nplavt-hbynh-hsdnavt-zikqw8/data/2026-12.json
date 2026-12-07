@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-12-06T13:32:29.951Z",
+ "updated": "2026-12-07T08:53:17.397Z",
  "messages": [
   {
    "id": "3EB0A8719BB4AAC396A5F6",
@@ -31,6 +31,27 @@
    "date": "2026-12-06",
    "time": "15:32",
    "files": [],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB0C0EC6D5FABA36D700C",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "החתול הגאון שלי....\nהפרומפט: צור סרטון קצר: חתול קטן מנגן בפסנתר בסלון ושר מיאו יחד עם המנגינה. ללא דיבורים, רק את ההנפשה והמוזיקה של הפסנתר\nאפשר ליצור בגימיני למי שיש מנוי או Flow או וידס",
+   "ts": 1796626973000,
+   "date": "2026-12-07",
+   "time": "09:02",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1aACmcQ415185xKS84J4RwYmpz4XLp0n4/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB0C0EC6D5FABA36D700C_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1aACmcQ415185xKS84J4RwYmpz4XLp0n4&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972523930628"
   }

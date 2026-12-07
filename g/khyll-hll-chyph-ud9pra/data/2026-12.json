@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילל - הלל חיפה 🤩",
- "updated": "2026-12-06T07:58:54.642Z",
+ "updated": "2026-12-07T12:45:07.188Z",
  "messages": [
   {
    "id": "3BCB6369401A09E11637",
@@ -71,6 +71,27 @@
    "date": "2026-12-06",
    "time": "09:58",
    "files": [],
+   "drive": null,
+   "phone": "972526953311"
+  },
+  {
+   "id": "3A67E802D9DF882AE8F0",
+   "sender": "Aria",
+   "text": "*שישי, 25.12*\n\nלא משמרת, לא דדליין, לא נטפליקס לבד.\n\n*שבת גדולה של סטודנטים עם הלל חיפה: חלה, סלטים, נרות ושולחן מלא אנשים 🕯️*\n\nתשריינו את הערב, פרטים בקרוב.",
+   "ts": 1796647501000,
+   "date": "2026-12-07",
+   "time": "14:45",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1M9qRUOKFBMPqLsmT-kQNhyFwRkbtS1uh/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3A67E802D9DF882AE8F0_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1M9qRUOKFBMPqLsmT-kQNhyFwRkbtS1uh&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972526953311"
   }

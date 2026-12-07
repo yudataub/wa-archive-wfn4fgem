@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתא שלנו גם בווצאפ 1",
- "updated": "2026-12-06T06:59:23.679Z",
+ "updated": "2026-12-07T09:55:33.943Z",
  "messages": [
   {
    "id": "A5263D1B53F49DCBA38BFB538130BF0E",
@@ -37,6 +37,65 @@
      "path": "https://drive.google.com/file/d/1HbQK_nGUxUMBkw0xEsGJg1SCEFN3gc3G/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1HbQK_nGUxUMBkw0xEsGJg1SCEFN3gc3G&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A5B4A18E274486F4B944634E3C9ED5BE",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1796637253000,
+   "date": "2026-12-07",
+   "time": "11:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "85KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A5B4A18E274486F4B944634E3C9ED5BE_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A5267BE6DCF97081F17FA25D4551651F",
+   "sender": "אתא שלנו",
+   "text": "כן, זה פורסם השבוע",
+   "ts": 1796637285000,
+   "date": "2026-12-07",
+   "time": "11:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "234KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/18rPTY7r4ur1synJyjaYK6s01CsqovSZm/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=18rPTY7r4ur1synJyjaYK6s01CsqovSZm&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A508D7FDB8455D03A4A6FE48376133A8",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1796637313000,
+   "date": "2026-12-07",
+   "time": "11:55",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "192KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gHKH7JO_YVqga_3_7197dsEJ7LyFavSs/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gHKH7JO_YVqga_3_7197dsEJ7LyFavSs&sz=w1200"
     }
    ],
    "drive": null,

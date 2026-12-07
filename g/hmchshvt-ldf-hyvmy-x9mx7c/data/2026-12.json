@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-06T05:15:57.725Z",
+ "updated": "2026-12-07T05:21:49.602Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -227,6 +227,46 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3A69AC6D7937EA33AC47_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A45710F7D5DAFE8492A",
+   "sender": ".",
+   "text": "״דמיו של פלוני עלי ומת״ (ערכין כ, א).",
+   "ts": 1796620892000,
+   "date": "2026-12-07",
+   "time": "07:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "118KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1GabkCoEyfvCMhCET0YqgHq1Vj8YWVA1G/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1GabkCoEyfvCMhCET0YqgHq1Vj8YWVA1G&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AAA8A68744306F0F5C5",
+   "sender": ".",
+   "text": "״ונפל הבית״ (ערכין כ, ב).",
+   "ts": 1796620894000,
+   "date": "2026-12-07",
+   "time": "07:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "172KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1p-tBx34O8_0UQbz4dQFVZ06h3i4SUZK1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1p-tBx34O8_0UQbz4dQFVZ06h3i4SUZK1&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "סדירים תרבות פ\"ו (Alma De Shikra)",
- "updated": "2026-12-06T14:39:00.952Z",
+ "updated": "2026-12-07T16:01:41.010Z",
  "messages": [
   {
    "id": "3EB000A29A41042C6DF30A",
@@ -119,6 +119,48 @@
    "files": [],
    "drive": null,
    "phone": "972533626264"
+  },
+  {
+   "id": "ACB152EE3FFF6E30E3176C07D0F11639",
+   "sender": "נתן אושר",
+   "text": "חג שמח\nמישהו בבקשה יודע אם שבוע הבא פרונטלי?",
+   "ts": 1796654542000,
+   "date": "2026-12-07",
+   "time": "16:42",
+   "files": [],
+   "drive": null,
+   "phone": "972585455447"
+  },
+  {
+   "id": "3EB0F5B66C65D422D34AEB",
+   "sender": "חיים אלמלם",
+   "text": "22/12/26",
+   "ts": 1796654595000,
+   "date": "2026-12-07",
+   "time": "16:43",
+   "files": [],
+   "drive": null,
+   "phone": "972506234977"
+  },
+  {
+   "id": "ACA54CF154C1787CD0BBB17FAC13D723",
+   "sender": "אביחי✨️",
+   "text": "שימו לב עד 16/12 שלב א",
+   "ts": 1796659293000,
+   "date": "2026-12-07",
+   "time": "18:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "179KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1BAs0qo0g0Mt6q5P_1GiLg-tjPcjI6siX/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1BAs0qo0g0Mt6q5P_1GiLg-tjPcjI6siX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972586386699"
   }
  ]
 }

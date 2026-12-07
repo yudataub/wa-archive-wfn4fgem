@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-06T12:04:58.524Z",
+ "updated": "2026-12-07T11:19:35.259Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -188,6 +188,68 @@
    "files": [],
    "drive": null,
    "phone": "972504261741"
+  },
+  {
+   "id": "AC88B22D666572F09F878139D2EB68C9",
+   "sender": "שי הלל",
+   "text": "",
+   "ts": 1796577015000,
+   "date": "2026-12-06",
+   "time": "19:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "275KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1M5auY30pCC7MZCnVlvQnoX3AtLjxBTaN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1M5auY30pCC7MZCnVlvQnoX3AtLjxBTaN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972549148109"
+  },
+  {
+   "id": "ACFCB4A3BB9B3E579BD8682249142208",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1796629522000,
+   "date": "2026-12-07",
+   "time": "09:45",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "211KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1w-7mpQSItxzPqJ4XxxI95_z4W9pDV3vj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1w-7mpQSItxzPqJ4XxxI95_z4W9pDV3vj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC65F40B514643BBDE482E67B5E42CF0",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*",
+   "ts": 1796629566000,
+   "date": "2026-12-07",
+   "time": "09:46",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "ACB02BDCD239C04FC7AC0CCF1E8ED65B",
+   "sender": "אליהו סיבוני",
+   "text": "מתי מנחה הקרובה",
+   "ts": 1796642360000,
+   "date": "2026-12-07",
+   "time": "13:19",
+   "files": [],
+   "drive": null,
+   "phone": "972507727728"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-02T14:03:43.197Z",
+ "updated": "2026-12-07T16:33:41.589Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -64,6 +64,46 @@
    "files": [],
    "drive": null,
    "phone": "972524599871"
+  },
+  {
+   "id": "ACDEC162F5EB739CC381283BCC5A0CEA",
+   "sender": "נתי רגב",
+   "text": "שילוב קטעי חידה ומישחוק, בחידון החנוכה של ברויאר-יד בנימין",
+   "ts": 1796661204000,
+   "date": "2026-12-07",
+   "time": "18:33",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "385KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1uW6-YVYwRVSHzp6F22T9oWuNF12V_EYZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1uW6-YVYwRVSHzp6F22T9oWuNF12V_EYZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972503711378"
+  },
+  {
+   "id": "ACA785163590ADDD533A7E17CF23D155",
+   "sender": "נתי רגב",
+   "text": "",
+   "ts": 1796661205000,
+   "date": "2026-12-07",
+   "time": "18:33",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "366KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Mhshj9Qx5LEGDfsZWum_vdTZw3_xrpFm/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Mhshj9Qx5LEGDfsZWum_vdTZw3_xrpFm&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972503711378"
   }
  ]
 }

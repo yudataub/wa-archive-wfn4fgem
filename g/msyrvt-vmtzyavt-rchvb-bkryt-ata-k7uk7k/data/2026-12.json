@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מסירות ומציאות רחוב בקרית אתא",
- "updated": "2026-12-05T16:25:50.896Z",
+ "updated": "2026-12-07T10:44:34.597Z",
  "messages": [
   {
    "id": "3AF9B0EAC17B99D08E67",
@@ -13,6 +13,88 @@
    "files": [],
    "drive": null,
    "phone": "972507847082"
+  },
+  {
+   "id": "AC6A48F064E32A62FD9F1DB9B16A9820",
+   "sender": "אהובה",
+   "text": "",
+   "ts": 1796635842000,
+   "date": "2026-12-07",
+   "time": "11:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "167KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PApxg3Z-ONE1yrzVsNpDdE3sGNLL0GeW/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PApxg3Z-ONE1yrzVsNpDdE3sGNLL0GeW&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528640925"
+  },
+  {
+   "id": "AC0F4DE1515238DB080709410C67D13B",
+   "sender": "אהובה",
+   "text": "למסירה!\nמגפיים חמות. מידה 40",
+   "ts": 1796635866000,
+   "date": "2026-12-07",
+   "time": "11:31",
+   "files": [],
+   "drive": null,
+   "phone": "972528640925"
+  },
+  {
+   "id": "AC82AB6E3C8F8883A9F1AB155D490D6B",
+   "sender": "אהובה",
+   "text": "למסירה בוסטר לרכב",
+   "ts": 1796640252000,
+   "date": "2026-12-07",
+   "time": "12:44",
+   "files": [],
+   "drive": null,
+   "phone": "972528640925"
+  },
+  {
+   "id": "ACF767580A77141A49833305DE90F727",
+   "sender": "אהובה",
+   "text": "",
+   "ts": 1796640252000,
+   "date": "2026-12-07",
+   "time": "12:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "232KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1vMutDVl2G2zNBBBMyH14ncq4d5zECm0F/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1vMutDVl2G2zNBBBMyH14ncq4d5zECm0F&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528640925"
+  },
+  {
+   "id": "ACDBACFB9F81C0E631FECEA218FF2FC9",
+   "sender": "אהובה",
+   "text": "",
+   "ts": 1796640253000,
+   "date": "2026-12-07",
+   "time": "12:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "192KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1wTWVlQ9O67JMmmUqVAcy2440ov6CAHI4/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1wTWVlQ9O67JMmmUqVAcy2440ov6CAHI4&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528640925"
   }
  ]
 }

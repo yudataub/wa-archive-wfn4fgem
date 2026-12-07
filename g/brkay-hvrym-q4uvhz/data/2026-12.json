@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ברקאי הורים",
- "updated": "2026-12-06T11:56:10.287Z",
+ "updated": "2026-12-07T09:04:33.510Z",
  "messages": [
   {
    "id": "A5844BAA83CE7F56FEB882CC196E9DC7",
@@ -1215,6 +1215,67 @@
    ],
    "drive": null,
    "phone": "972508874338"
+  },
+  {
+   "id": "A594025B9CA108C9F52D7BD88DBC637F",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "רק אתמול נפרדנו משלמה לייב וסרמן בן אברהם שמשון ז״ל, ועדיין קשה להאמין.\n\nבימים הקרובים — ימי השבעה — יש כוח מיוחד לנשמה. כל פרק משנה שנלמד, כל תהילה שנאמרת, עולים ישר למעלה ומחזקים את הנשמה בדרכה.\n\nהמשפחה הקימה דף לימוד לזכרו:\nhttps://lzecher.com/he/memorial/memorial-c5gbk9\n\nניתן לבחור פרק, להקליד שם ולשמור — כל קבלה היא חסד של אמת.\n\nמן השמיים ננוחם.",
+   "ts": 1796631012000,
+   "date": "2026-12-07",
+   "time": "10:10",
+   "files": [],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A5EA4E8FD1EEEF8E5A5644660D96ECB4",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "נשמח להפצה ושותפות",
+   "ts": 1796631021000,
+   "date": "2026-12-07",
+   "time": "10:10",
+   "files": [],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A53AA027B49E5821E6F1770F0DE8D4CB",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1796634240000,
+   "date": "2026-12-07",
+   "time": "11:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "170KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1iy5CITynshOEAHJB3Ob7VjQyMfynwbJ7/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1iy5CITynshOEAHJB3Ob7VjQyMfynwbJ7&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A56299468102A26EF3CC20599465B745",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1796634256000,
+   "date": "2026-12-07",
+   "time": "11:04",
+   "files": [
+    {
+     "name": "הודעה קולית.bin",
+     "size": "4.3MB",
+     "type": "audio/mp4",
+     "path": "https://drive.google.com/file/d/1VHpi1ziENABubEV3Rk2HD8eDHiDxK8Zz/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
   }
  ]
 }

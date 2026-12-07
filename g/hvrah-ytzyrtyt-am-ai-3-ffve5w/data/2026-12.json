@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם ai 3️⃣",
- "updated": "2026-12-06T13:29:59.898Z",
+ "updated": "2026-12-07T18:59:44.339Z",
  "messages": [
   {
    "id": "A589596DC1F52F3ACF8F281943F03910",
@@ -86,6 +86,77 @@
    "files": [],
    "drive": null,
    "phone": "972523930628"
+  },
+  {
+   "id": "3EB0C00024FC98656296A2",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "החתול הגאון שלי....\nהפרומפט: צור סרטון קצר: חתול קטן מנגן בפסנתר בסלון ושר מיאו יחד עם המנגינה. ללא דיבורים, רק את ההנפשה והמוזיקה של הפסנתר\nאפשר ליצור בגימיני למי שיש מנוי או Flow או וידס",
+   "ts": 1796626923000,
+   "date": "2026-12-07",
+   "time": "09:02",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1zW0LzK9kx_C-V0DqoJ75MpVFgy6veTm6/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB0C00024FC98656296A2_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1zW0LzK9kx_C-V0DqoJ75MpVFgy6veTm6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "AC3E491EEFC8AE5232D8EA09058DFA25",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "",
+   "ts": 1796668018000,
+   "date": "2026-12-07",
+   "time": "20:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "95KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC3E491EEFC8AE5232D8EA09058DFA25_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "AC21C6FA34FB48A0A872E376C28C54F5",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "",
+   "ts": 1796668209000,
+   "date": "2026-12-07",
+   "time": "20:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "108KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yJdijXjxs34XgDzwIw0t2v4ZHYNsGegT/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yJdijXjxs34XgDzwIw0t2v4ZHYNsGegT&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "AC8DA9F6E034B66E79970C8FACFFFA67",
+   "sender": "שלומית",
+   "text": "שלום...יש לי שאלה...הכיתה שלי ביקשה שאצור סרטוני אנימציה שבה אלמד אותם אוצר מילים חדש...סרטונים באורך של כ 3 דקות...\nהאם אתם מכירים אפליקציה שבה אני יכולה לרשום פרומפט והוא יוצר לי את הסרטון? \nעדיף סרטון עם אינטראקציה בין דמויות ולא רק סרטון שלי מסבירה את המילים...\nמקווה שמובן למה התכוונתי 🤦‍♀️🤗🙏",
+   "ts": 1796669973000,
+   "date": "2026-12-07",
+   "time": "20:59",
+   "files": [],
+   "drive": null,
+   "phone": "972522845163"
   }
  ]
 }
