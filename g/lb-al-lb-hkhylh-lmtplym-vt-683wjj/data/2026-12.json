@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "💚 לב על לב 💚 הקהילה למטפלים/ות✨",
- "updated": "2026-12-08T17:51:16.214Z",
+ "updated": "2026-12-08T22:41:05.155Z",
  "messages": [
   {
    "id": "2AB44A424A8338EF7AA3",
@@ -22,6 +22,26 @@
    "date": "2026-12-08",
    "time": "19:51",
    "files": [],
+   "drive": null,
+   "phone": "972525151212"
+  },
+  {
+   "id": "2AE33701D6C6389FCF7C",
+   "sender": "קהילת לב על לב",
+   "text": "",
+   "ts": 1796769638000,
+   "date": "2026-12-09",
+   "time": "00:40",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "202KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/18Gb-Bq0qRGeKQZ7mHuJEUSFTJdq8qFqp/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=18Gb-Bq0qRGeKQZ7mHuJEUSFTJdq8qFqp&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972525151212"
   }

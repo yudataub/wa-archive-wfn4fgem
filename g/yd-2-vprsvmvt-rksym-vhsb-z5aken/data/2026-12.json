@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יד 2 ופרסומות רכסים והסביבה",
- "updated": "2026-12-08T21:05:33.840Z",
+ "updated": "2026-12-08T22:54:46.182Z",
  "messages": [
   {
    "id": "4AD5D0ABCC6130108E22",
@@ -2876,7 +2876,8 @@
      "path": "https://drive.google.com/file/d/1QQDu1JkYl5p9qdJ-dmkyrN12jGEmAEOa/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A5A7FCB17BF8D1093ABFD75A10DFF0C8_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1QQDu1JkYl5p9qdJ-dmkyrN12jGEmAEOa&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1QQDu1JkYl5p9qdJ-dmkyrN12jGEmAEOa&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/A5A7FCB17BF8D1093ABFD75A10DFF0C8_0.mp4"
     }
    ],
    "drive": null,
@@ -3088,7 +3089,8 @@
      "path": "https://drive.google.com/file/d/1Do6zMnrQplx2VRwJ1VQLwMcsgHRaE46f/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A51CB1560E637EB5DB615C0A5C363D74_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1Do6zMnrQplx2VRwJ1VQLwMcsgHRaE46f&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1Do6zMnrQplx2VRwJ1VQLwMcsgHRaE46f&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/A51CB1560E637EB5DB615C0A5C363D74_0.mp4"
     }
    ],
    "drive": null,
@@ -3146,6 +3148,103 @@
    "files": [],
    "drive": null,
    "phone": "972542415060"
+  },
+  {
+   "id": "AC0511C0A0353B9A8038CCF642B21853",
+   "sender": "גמח עדן",
+   "text": "",
+   "ts": 1796765301000,
+   "date": "2026-12-08",
+   "time": "23:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "259KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1B1Fa6GYiWt6AMxdRLxqzNErhcrpBhHpl/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1B1Fa6GYiWt6AMxdRLxqzNErhcrpBhHpl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525368606"
+  },
+  {
+   "id": "A59BE0F74115AD2D4D5ACCB83A00A9CE",
+   "sender": "הנחיית הורים טיפול משפחתי וזוגי",
+   "text": "גם אצלכם רעידת אדמה אומרים ברמקול ?",
+   "ts": 1796770033000,
+   "date": "2026-12-09",
+   "time": "00:47",
+   "files": [],
+   "drive": null,
+   "phone": "972559563407"
+  },
+  {
+   "id": "3A7BD8838EABD82D2A3D",
+   "sender": "LIRON RIVKA🎀",
+   "text": "בגבעה א",
+   "ts": 1796770082000,
+   "date": "2026-12-09",
+   "time": "00:48",
+   "files": [],
+   "drive": null,
+   "phone": "972523127393"
+  },
+  {
+   "id": "ACC02EA336CCF39603AFB4290D8935BB",
+   "sender": "CYK",
+   "text": "בגבעה א שמענו \nאתם מאיפה?",
+   "ts": 1796770341000,
+   "date": "2026-12-09",
+   "time": "00:52",
+   "files": [],
+   "drive": null,
+   "phone": "972587683835"
+  },
+  {
+   "id": "A55F7CE774C1C693FFEB3BD8E01AA816",
+   "sender": "הנחיית הורים טיפול משפחתי וזוגי",
+   "text": "א",
+   "ts": 1796770368000,
+   "date": "2026-12-09",
+   "time": "00:52",
+   "files": [],
+   "drive": null,
+   "phone": "972559563407"
+  },
+  {
+   "id": "A59550CE4AF009311996F8DB1D636602",
+   "sender": "הנחיית הורים טיפול משפחתי וזוגי",
+   "text": "סתם נדלק להם וכשיצטרכו חלילה באמת כבר לא נאמין..",
+   "ts": 1796770390000,
+   "date": "2026-12-09",
+   "time": "00:53",
+   "files": [],
+   "drive": null,
+   "phone": "972559563407"
+  },
+  {
+   "id": "A51EA074D9AC82163456C5B634F04740",
+   "sender": "מאיר מוגרבי",
+   "text": "תכלס, הרגשתם רעידת אדמה?",
+   "ts": 1796770409000,
+   "date": "2026-12-09",
+   "time": "00:53",
+   "files": [],
+   "drive": null,
+   "phone": "972546084870"
+  },
+  {
+   "id": "AC32E4608DACA3A9957CAD8FC9200632",
+   "sender": "CYK",
+   "text": "תודה \nלילה טוב",
+   "ts": 1796770445000,
+   "date": "2026-12-09",
+   "time": "00:54",
+   "files": [],
+   "drive": null,
+   "phone": "972587683835"
   }
  ]
 }
