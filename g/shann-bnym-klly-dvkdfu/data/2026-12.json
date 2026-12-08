@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שאנן בנים כללי📚",
- "updated": "2026-12-06T13:11:29.619Z",
+ "updated": "2026-12-08T12:25:11.122Z",
  "messages": [
   {
    "id": "ACB21F8FE61F977062FC1B13B584DD3C",
@@ -109,6 +109,39 @@
    "ts": 1796562690000,
    "date": "2026-12-06",
    "time": "15:11",
+   "files": [],
+   "drive": null,
+   "phone": "972548020919"
+  },
+  {
+   "id": "AC45A528F674EEB5607F5E25947EC6D2",
+   "sender": "sagi shlomo",
+   "text": "היי\nלמישהו יש את המספר של צורית?",
+   "ts": 1796732023000,
+   "date": "2026-12-08",
+   "time": "14:13",
+   "files": [],
+   "drive": null,
+   "phone": "972548020919"
+  },
+  {
+   "id": "AC3F32406CF90DEDEC2AB5B8FC8CFDCF",
+   "sender": "יובל",
+   "text": "048780026",
+   "ts": 1796732231000,
+   "date": "2026-12-08",
+   "time": "14:17",
+   "files": [],
+   "drive": null,
+   "phone": "972546702322"
+  },
+  {
+   "id": "ACC570F1DEE578DC2EE5FF424EEDDDB3",
+   "sender": "sagi shlomo",
+   "text": "🙏🏾",
+   "ts": 1796732683000,
+   "date": "2026-12-08",
+   "time": "14:24",
    "files": [],
    "drive": null,
    "phone": "972548020919"

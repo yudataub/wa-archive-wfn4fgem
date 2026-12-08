@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "פרומפט טוב, הכל טוב (כמעט)",
- "updated": "2026-12-07T14:58:41.761Z",
+ "updated": "2026-12-08T16:36:05.315Z",
  "messages": [
   {
    "id": "A5EC4CEB5070F6FAFE56A83F55C2DECF",
@@ -2936,6 +2936,36 @@
    "files": [],
    "drive": null,
    "phone": "972506369525"
+  },
+  {
+   "id": "A50FD772EDFF821D110EFDCE8B4A4A35",
+   "sender": "mary garby",
+   "text": "@all \nאני מקבלת הרבה בקשות בפרטי אז שולחת לפה את הסקיל של ממני אליך\n💝\nhttps://garbym-create.github.io/mimeni-elecha/",
+   "ts": 1796747739000,
+   "date": "2026-12-08",
+   "time": "18:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "45KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A50FD772EDFF821D110EFDCE8B4A4A35_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546887626"
+  },
+  {
+   "id": "A5C9B47FF814B850303613FA904319E3",
+   "sender": "mary garby",
+   "text": "שלחתי לקהילה שלי, משתפת גם פה💝",
+   "ts": 1796747741000,
+   "date": "2026-12-08",
+   "time": "18:35",
+   "files": [],
+   "drive": null,
+   "phone": "972546887626"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-06T09:08:55.782Z",
+ "updated": "2026-12-08T11:03:39.913Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -73,6 +73,54 @@
    ],
    "drive": null,
    "phone": "972546081268"
+  },
+  {
+   "id": "A504DB836CB2E2F77F641708F62F919F",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "🎞️ *5,086 מצגות לימוד לכיתה – חינם, במקום אחד*\n\nכל המצגות של מאגר הקול החמישי מסודרות עכשיו לפי נושאים – מחפשים, פותחים בלחיצה ומקרינים בכיתה. בלי הרשמה.\n\n🕎 חגים ומועדים – 1,767\n📖 חומש ופרשת השבוע – 1,154\n📜 גדולי ישראל וסיפורים – 472\n📚 משנה וגמרא – 339\n👑 נביאים – 262\n⚖️ הלכה – 253\n💡 מאמרים ונושאים נוספים – 236\n👨‍👩‍👦 מעגל החיים, משפחה וחינוך – 221\n🕍 תפילה וברכות – 139\n🙏 אמונה, מידות והודיה – 128\n🌳 ארץ ישראל וגאולה – 115\n\n👈 https://www.kol-toda.co.il/presentations/\n\nשתפו עם צוות המורים 🙏",
+   "ts": 1796726981000,
+   "date": "2026-12-08",
+   "time": "12:49",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "A563ECFD9519ADC91B1CC9AE4B6D1070",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1796726983000,
+   "date": "2026-12-08",
+   "time": "12:49",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "144KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1q5DDx4dpdWvPGPk4GEzjWJGl20yGGvFr/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1q5DDx4dpdWvPGPk4GEzjWJGl20yGGvFr&sz=w1200"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "ACD57B4D98838817B28AB4ADB4C1F040",
+   "sender": "אריאלה",
+   "text": "",
+   "ts": 1796727803000,
+   "date": "2026-12-08",
+   "time": "13:03",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "1.6MB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/16AmyRPzvu6V4DzQ5-D9w_xCYAffzHDJY/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526290903"
   }
  ]
 }

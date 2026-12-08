@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית יבנה הודעות",
- "updated": "2026-12-07T20:12:01.889Z",
+ "updated": "2026-12-08T20:11:56.174Z",
  "messages": [
   {
    "id": "AC406EA2A62F7488E5AB4AFD94334E70",
@@ -1196,6 +1196,37 @@
      "path": "https://drive.google.com/file/d/1gtY5z7IswsYEztmkbdU0o-InJ2T3k5IX/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1gtY5z7IswsYEztmkbdU0o-InJ2T3k5IX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB0D7E4695F0DAF1E0A1A",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "🌙 *סיכום יומי – צוות בית יבנה* 🌙\n📆 יום שלישי, 8.12.2026\n━━━━━━━━━━━━\n\n*📚 לימודים וחומרים לכיתה*\n▫️ אתמול בלילה פורסמה תמונה של \"חוברות אהבה ושמחה\" – כדאי לעיין בה\nולהשתמש בחוברות בכיתה לפי הצורך.\n\n*🌟 נקודת אור מהיום*\nדילגתי על הסעיף – לא היה אירוע משמח מפורש בהודעות.\n\n━━━━━━━━━━━━\nערב טוב ולילה רגוע 💙",
+   "ts": 1796760688000,
+   "date": "2026-12-08",
+   "time": "22:11",
+   "files": [],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB07B4F9A855A8DF5DDB9",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "",
+   "ts": 1796760692000,
+   "date": "2026-12-08",
+   "time": "22:11",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "265KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Ll55sN5NY-d89nhSDaGu3bQ9i5ZOhR_D/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ll55sN5NY-d89nhSDaGu3bQ9i5ZOhR_D&sz=w1200"
     }
    ],
    "drive": null,

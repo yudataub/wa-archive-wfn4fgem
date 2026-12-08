@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-07T05:21:49.602Z",
+ "updated": "2026-12-08T05:03:54.301Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -267,6 +267,26 @@
      "path": "https://drive.google.com/file/d/1p-tBx34O8_0UQbz4dQFVZ06h3i4SUZK1/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1p-tBx34O8_0UQbz4dQFVZ06h3i4SUZK1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3ACD3C0E5673827D1951",
+   "sender": ".",
+   "text": "״כופין אותו עד שיאמר רוצה אני״ (ערכין כא, א).",
+   "ts": 1796706211000,
+   "date": "2026-12-08",
+   "time": "07:03",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "117KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1XUIqYkHZx4mTxLaBkWDtlBw0m5Ebu6Cc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1XUIqYkHZx4mTxLaBkWDtlBw0m5Ebu6Cc&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מעלים בקודש - נעם תשפז",
- "updated": "2026-12-07T20:02:33.742Z",
+ "updated": "2026-12-08T20:03:22.244Z",
  "messages": [
   {
    "id": "3EB092A197E73EAC1B0210",
@@ -70,6 +70,37 @@
      "path": "https://drive.google.com/file/d/16gXy7_g6odrAId778IkB_JsJjvOwQxDk/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=16gXy7_g6odrAId778IkB_JsJjvOwQxDk&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB0F391384CC47EAD7003",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "🌙 *סיכום יומי – צוות נעם* 🌙\n📆 יום שלישי, 8.12.2026\n━━━━━━━━━━━━\n\n*✅ מה צריך לעשות*\n▫️ אין משימות פתוחות מהיום\n\n━━━━━━━━━━━━\nערב טוב ולילה רגוע 💙",
+   "ts": 1796760178000,
+   "date": "2026-12-08",
+   "time": "22:02",
+   "files": [],
+   "drive": null,
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB0AA3CF38186B74CB251",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "",
+   "ts": 1796760182000,
+   "date": "2026-12-08",
+   "time": "22:03",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "162KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/10iWRLqfyeR2xnNw9tW-hVhlOxdXUgr9j/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=10iWRLqfyeR2xnNw9tW-hVhlOxdXUgr9j&sz=w1200"
     }
    ],
    "drive": null,

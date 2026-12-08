@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שמות 2 ויהושע",
- "updated": "2026-12-07T21:35:17.020Z",
+ "updated": "2026-12-08T15:05:43.588Z",
  "messages": [
   {
    "id": "AC260BAB33C0B0692CEF083CADCF80AD",
@@ -13,6 +13,36 @@
    "files": [],
    "drive": null,
    "phone": "972559738202"
+  },
+  {
+   "id": "AC40EA300B1E5EA3C09E73D275815688",
+   "sender": ".",
+   "text": "",
+   "ts": 1796742110000,
+   "date": "2026-12-08",
+   "time": "17:01",
+   "files": [
+    {
+     "name": "י מכת ארבה.pdf",
+     "size": "3.5MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1YIxTxp_ddg4BMrfbfQP4uMzRiBAT2_LO/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972505527282"
+  },
+  {
+   "id": "ACE8AB2A2EBB41BDAB2D12E74C5B74A6",
+   "sender": "🎀Oshrit Lasri🎀",
+   "text": "תודה רבה!! 🩷",
+   "ts": 1796742331000,
+   "date": "2026-12-08",
+   "time": "17:05",
+   "files": [],
+   "drive": null,
+   "phone": "972547855675"
   }
  ]
 }

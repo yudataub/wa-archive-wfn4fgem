@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מחוברים לחיים - קרית אתא ",
- "updated": "2026-12-07T09:08:33.236Z",
+ "updated": "2026-12-08T11:30:10.345Z",
  "messages": [
   {
    "id": "ACEBF9A1318D2DA4F384F7D2D4FB6161",
@@ -162,6 +162,56 @@
    "date": "2026-12-07",
    "time": "11:08",
    "files": [],
+   "drive": null,
+   "phone": "972524598081"
+  },
+  {
+   "id": "3EB09863CB51DE0DF9120E",
+   "sender": "מחוברים לחיים מחוז צפון",
+   "text": "",
+   "ts": 1796725776000,
+   "date": "2026-12-08",
+   "time": "12:29",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "81KB",
+     "type": "image/webp",
+     "path": "media/2026-12/3EB09863CB51DE0DF9120E_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524598081"
+  },
+  {
+   "id": "2AACE88ED7EE17580CA9",
+   "sender": "אלישבע לוז – יעוץ ושיווק נדלן",
+   "text": "אני",
+   "ts": 1796729369000,
+   "date": "2026-12-08",
+   "time": "13:29",
+   "files": [],
+   "drive": null,
+   "phone": "972552813938"
+  },
+  {
+   "id": "3EB08494725F2DE32E408B",
+   "sender": "מחוברים לחיים מחוז צפון",
+   "text": "",
+   "ts": 1796729392000,
+   "date": "2026-12-08",
+   "time": "13:29",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "108KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1Yih1RCxYRx04n0-QBTfDcijxuA5PikKN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Yih1RCxYRx04n0-QBTfDcijxuA5PikKN&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972524598081"
   }

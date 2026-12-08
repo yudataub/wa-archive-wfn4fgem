@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מסירות ומציאות רחוב בקרית אתא",
- "updated": "2026-12-07T10:44:34.597Z",
+ "updated": "2026-12-08T09:10:18.212Z",
  "messages": [
   {
    "id": "3AF9B0EAC17B99D08E67",
@@ -95,6 +95,17 @@
    ],
    "drive": null,
    "phone": "972528640925"
+  },
+  {
+   "id": "A5813348E7A70A6CC88ECFF45402A5FD",
+   "sender": "שרי",
+   "text": "למסירה, כל המוצרים למסירה 👇\n\nhttps://whatsapp.com/channel/0029VbDp5HyFXUuT36cHFN3k",
+   "ts": 1796721013000,
+   "date": "2026-12-08",
+   "time": "11:10",
+   "files": [],
+   "drive": null,
+   "phone": "972503860060"
   }
  ]
 }

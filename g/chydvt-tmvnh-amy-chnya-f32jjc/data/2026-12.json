@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חידות תמונה - עמי חניא",
- "updated": "2026-12-07T10:11:29.350Z",
+ "updated": "2026-12-08T08:10:55.105Z",
  "messages": [
   {
    "id": "3EB06786E6A69D53FE69E0",
@@ -222,6 +222,26 @@
      "path": "https://drive.google.com/file/d/1dmGJTdkCdX81P7djCS24uNj_QiWVhh_6/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1dmGJTdkCdX81P7djCS24uNj_QiWVhh_6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB073975FDA0DDEBFF937",
+   "sender": "עמי חניא",
+   "text": "רמת קושי: קשה\nנושא: מקומות בארץ + חנוכה\n\nבשיתוף עם גילוי דעת\nחוברות חנוכה: https://clap.co.il/aGJ\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1796717436000,
+   "date": "2026-12-08",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "412KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1n6_DjO2pccCTJXD2xME0qdNWReuKsnm8/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1n6_DjO2pccCTJXD2xME0qdNWReuKsnm8&sz=w1200"
     }
    ],
    "drive": null,

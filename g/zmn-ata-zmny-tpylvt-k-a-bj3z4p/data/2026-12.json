@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-07T11:19:35.259Z",
+ "updated": "2026-12-08T20:43:03.437Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -250,6 +250,89 @@
    "files": [],
    "drive": null,
    "phone": "972507727728"
+  },
+  {
+   "id": "AC52D71D40D2E345980E5E8E35E8ED26",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1796712580000,
+   "date": "2026-12-08",
+   "time": "08:49",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "221KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zIALakyOhbJsrC2-pS5fc9gmsTP1kQvZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zIALakyOhbJsrC2-pS5fc9gmsTP1kQvZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC0AD3E6586FAE96F8AABE84BF16DBCE",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*",
+   "ts": 1796712586000,
+   "date": "2026-12-08",
+   "time": "08:49",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC49898CF844A424BFDAD399D30D9906",
+   "sender": "מרדכי",
+   "text": "📢 *חדשות אביחצירא:*\nקריאת קודש מכ\"ק האדמו\"ר רבי דוד חי אביחצירא שליט\"א לבני התורה ואברכי הכוללים להרבות בלימוד ותפילה בימי החנוכה המסוגלים ובמיוחד בתענית דיבור לרפואת האדמו\"ר רבי ברוך אביחצירא שליט\"א בן הרבנית מרים ורבי ישראל זיע\"א",
+   "ts": 1796755662000,
+   "date": "2026-12-08",
+   "time": "20:47",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "ACB2354955C1D9CC7B599A533CA10C7A",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1796755662000,
+   "date": "2026-12-08",
+   "time": "20:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "279KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ubM69HJ4ban7-NYG1mOIK4Q5EGXPc9e0/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ubM69HJ4ban7-NYG1mOIK4Q5EGXPc9e0&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "ACE457F82EEF439F944B94DBEC8AAEEF",
+   "sender": "נתן.קל יועץ ומנטור זוגי",
+   "text": "",
+   "ts": 1796762549000,
+   "date": "2026-12-08",
+   "time": "22:42",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "41.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1pcqSL08Lsuv4dgcgwJxQTOdE1lRZFSFU/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACE457F82EEF439F944B94DBEC8AAEEF_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1pcqSL08Lsuv4dgcgwJxQTOdE1lRZFSFU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546598043"
   }
  ]
 }

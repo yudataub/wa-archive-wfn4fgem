@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משרות במערכת החינוך (ביסודי וק. יסודי)#️⃣🔍",
- "updated": "2026-12-06T07:01:23.719Z",
+ "updated": "2026-12-08T19:03:51.246Z",
  "messages": [
   {
    "id": "ACFB470DC33DCD3125211FC6919C9993",
@@ -64,6 +64,46 @@
    ],
    "drive": null,
    "phone": "972504066679"
+  },
+  {
+   "id": "ACA7B5C2E581B8332287B246BA744F8E",
+   "sender": "רות ברוכים",
+   "text": "ממליצה בחום!",
+   "ts": 1796715343000,
+   "date": "2026-12-08",
+   "time": "09:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "144KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15vZc47nCZ3T6-TUYib_3mnizDMuENaBM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15vZc47nCZ3T6-TUYib_3mnizDMuENaBM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547751215"
+  },
+  {
+   "id": "AC8E44293A0964619BA6DECF5E9AB6CB",
+   "sender": "לאה",
+   "text": "",
+   "ts": 1796756603000,
+   "date": "2026-12-08",
+   "time": "21:03",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "120KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ma65xBa1BrH76LVPcQnWpxMRspZeQax3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ma65xBa1BrH76LVPcQnWpxMRspZeQax3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972559923188"
   }
  ]
 }

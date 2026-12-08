@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות",
- "updated": "2026-12-07T19:18:44.656Z",
+ "updated": "2026-12-08T20:34:33.358Z",
  "messages": [
   {
    "id": "AC594F8AEF66E49F1C146EC2C4747F83",
@@ -2106,6 +2106,1030 @@
    "ts": 1796671106000,
    "date": "2026-12-07",
    "time": "21:18",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3EB030518AAFFA4A22B03D",
+   "sender": "אני",
+   "text": "https://www.kol-toda.co.il/rimon-miun/",
+   "ts": 1796708134000,
+   "date": "2026-12-08",
+   "time": "07:35",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "ACC4059AD46E41C1B5CA6CEFC61E94F1",
+   "sender": "הודיה",
+   "text": "",
+   "ts": 1796708676000,
+   "date": "2026-12-08",
+   "time": "07:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "40KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACC4059AD46E41C1B5CA6CEFC61E94F1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "ACE3B241EF65448BF711C072743924F6",
+   "sender": "הודיה",
+   "text": "בוקר טוב העברתי את הכסף תודה",
+   "ts": 1796708709000,
+   "date": "2026-12-08",
+   "time": "07:45",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "3EB039000A21E25714BCE8",
+   "sender": "אני",
+   "text": "https://www.kol-toda.co.il/chanuka-miun/",
+   "ts": 1796708735000,
+   "date": "2026-12-08",
+   "time": "07:45",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A7C08976D05A4D741C4",
+   "sender": "יוסף צבי רימון",
+   "text": "וואוו.אסתכל. תודה רבה.\nחנוכה שמח.\n\nלא מפסיק להפתיע",
+   "ts": 1796709236000,
+   "date": "2026-12-08",
+   "time": "07:53",
+   "files": [],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AEDDF98984A79CF2925",
+   "sender": "יוסף צבי רימון",
+   "text": "משהו השתבש בבוט בפלאפון כשהגעתי לארץ. מה לעשות?",
+   "ts": 1796709311000,
+   "date": "2026-12-08",
+   "time": "07:55",
+   "files": [],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A87B7BD37EC45A1D57B",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796709317000,
+   "date": "2026-12-08",
+   "time": "07:55",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "137KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1NIN_4KV_86F8uRNoRmmlC2PXGINkoioc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1NIN_4KV_86F8uRNoRmmlC2PXGINkoioc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "A5DFA8AF09BAD62DCA07933D32EE0B4D",
+   "sender": "אני",
+   "text": "אני חושב שזה היה קריסה אצלי במחשב והיא סודרה כבר",
+   "ts": 1796709361000,
+   "date": "2026-12-08",
+   "time": "07:56",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AEC0906E2711E1DF37E",
+   "sender": "יוסף צבי רימון",
+   "text": "תודה. אבדוק מאוחר יותר",
+   "ts": 1796709389000,
+   "date": "2026-12-08",
+   "time": "07:56",
+   "files": [],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "A5F494C18A62CF8E2F252D05080A5659",
+   "sender": "אני",
+   "text": "לא עדיין מקולקל גם אצלי\nמקוחה בהמשך לתקן",
+   "ts": 1796709442000,
+   "date": "2026-12-08",
+   "time": "07:57",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "A5ECFB108D4BEC8F7AEC64736B73DCFF",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796710136000,
+   "date": "2026-12-08",
+   "time": "08:08",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "18KB",
+     "type": "image/webp",
+     "path": "media/2026-12/A5ECFB108D4BEC8F7AEC64736B73DCFF_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "A5D6714435A1733BC8852C1AC5B26B5E",
+   "sender": "אני",
+   "text": "היום ב 11?",
+   "ts": 1796710166000,
+   "date": "2026-12-08",
+   "time": "08:09",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972542390375"
+  },
+  {
+   "id": "AC63926691E5921A909F9A848F014E9E",
+   "sender": "הודיה",
+   "text": "מכל הלב",
+   "ts": 1796711001000,
+   "date": "2026-12-08",
+   "time": "08:23",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC9D51AC526F51E4C2200B8D16A8D0CA",
+   "sender": "הודיה",
+   "text": "",
+   "ts": 1796711001000,
+   "date": "2026-12-08",
+   "time": "08:23",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "56KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC9D51AC526F51E4C2200B8D16A8D0CA_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "3EB0DBDB0D601EF298EF16",
+   "sender": "אני",
+   "text": "ברוך ה' חזר לעבודה",
+   "ts": 1796718341000,
+   "date": "2026-12-08",
+   "time": "10:25",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3EB06311DE65FC78E8011E",
+   "sender": "אני",
+   "text": "מבחן *בהלכה לרבני בתי הספר*\nהאם יש לנו עדיין מה ללמוד בהלכה \nבאו לשחק משחק למבוגרים ותראו שגם לכם יש עדיין מה ללמוד\nנמשח לקבל ההערות וההארות\nhttps://www.kol-toda.co.il/rimon-miun/",
+   "ts": 1796718601000,
+   "date": "2026-12-08",
+   "time": "10:30",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972528662455"
+  },
+  {
+   "id": "AC1B2430CA338506F077CC741D473F21",
+   "sender": "אסף אלדר",
+   "text": "להתפלל בציבור?מה לכתחילה? להתפלל יחיד? למה אין אפשרות בדיעבד? לא מובנת השאלה",
+   "ts": 1796718790000,
+   "date": "2026-12-08",
+   "time": "10:33",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "125KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1u0ngrJEeXXx0vyssOkQNvjYZx97Cb3aH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1u0ngrJEeXXx0vyssOkQNvjYZx97Cb3aH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "ACAE06F2E63FA0DF7B5EF45AEC2EB8A9",
+   "sender": "אסף אלדר",
+   "text": "מה לכתחילה? להתפלל במהירות???",
+   "ts": 1796718847000,
+   "date": "2026-12-08",
+   "time": "10:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "120KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19L1p9-vtO6rzRjqgRE5QosjFt9DCdVXD/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19L1p9-vtO6rzRjqgRE5QosjFt9DCdVXD&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "ACEF99638B8AAA0F707E5085BDF2D040",
+   "sender": "אסף אלדר",
+   "text": "ישר כח על המשחק. אני פשוט מנסה להבין לאיזה כיוון הולכת התשובה",
+   "ts": 1796718880000,
+   "date": "2026-12-08",
+   "time": "10:34",
+   "files": [],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "3EB0C068A47558706EF9B8",
+   "sender": "אני",
+   "text": "יש לך אפשרות - שצריך לחזור - זה לא יצא.\nיש אפשרות שזה חובה גמורה - אבל לא חוזר. \nויש אפשרות שזה בכלל הידור.",
+   "ts": 1796718918000,
+   "date": "2026-12-08",
+   "time": "10:35",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972522405556"
+  },
+  {
+   "id": "3EB0B1C4E0C309280FB105",
+   "sender": "אני",
+   "text": "אדם שהתפלל ביחידות לא חוזר על התפילה - לכן זה שייך למדור לכתחילה.",
+   "ts": 1796718959000,
+   "date": "2026-12-08",
+   "time": "10:35",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972522405556"
+  },
+  {
+   "id": "AC1F5ED7BC9F78B080FAF42AAB9FF49D",
+   "sender": "אסף אלדר",
+   "text": "זה לא לכתחילה להתפלל ביחידות אם חכמים אומרים שעדיף להתפלל במניין.",
+   "ts": 1796719075000,
+   "date": "2026-12-08",
+   "time": "10:37",
+   "files": [],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "AC8B5FAB2EEDFC94ACEEC749044B7459",
+   "sender": "אסף אלדר",
+   "text": "אולי צריך להוסיף יצא ידי חובה. לא יצא ידי חובה. מותר לכתחילה",
+   "ts": 1796719121000,
+   "date": "2026-12-08",
+   "time": "10:38",
+   "files": [],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "AC06BC5014ACA593D94A486568776CC1",
+   "sender": "אסף אלדר",
+   "text": "עוד דוגמא שסותרת את התשובה. \nהוא יצא ידי חובה אבל ממש לא לכתחיחה למרות שהתשובה הנכונה היתה לכתחילה",
+   "ts": 1796719223000,
+   "date": "2026-12-08",
+   "time": "10:40",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "120KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1qLfa8_NtEQ3ImS_L5JfkmkwglgJubM2Z/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1qLfa8_NtEQ3ImS_L5JfkmkwglgJubM2Z&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "A537E77D532AE32BB223F83FA9C0FD22",
+   "sender": "אני",
+   "text": "איפה אתם",
+   "ts": 1796722989000,
+   "date": "2026-12-08",
+   "time": "11:43",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972528640925"
+  },
+  {
+   "id": "3EB0A3A3E2191033C1E95F",
+   "sender": "אני",
+   "text": "https://www.kol-toda.co.il/decks/tefila-seder.html#1",
+   "ts": 1796725510000,
+   "date": "2026-12-08",
+   "time": "12:25",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972527139520"
+  },
+  {
+   "id": "AC18F75658F9F9E9E53E372CBA56D8E9",
+   "sender": "הודיה",
+   "text": "הדלת נתקעה ואי אפשר לצאת",
+   "ts": 1796725661000,
+   "date": "2026-12-08",
+   "time": "12:27",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "3EB0DC956FD97EFFC57510",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796725722000,
+   "date": "2026-12-08",
+   "time": "12:28",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "17KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/19aABN41fxKrWvTCeyoSf4WqHP4ETLge-/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC0C153AE3074496C914CD17145ADC5B",
+   "sender": "הודיה",
+   "text": "בסדר ב\"ה",
+   "ts": 1796725740000,
+   "date": "2026-12-08",
+   "time": "12:29",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC87F2A087F9AE13FA426E1A410D39B3",
+   "sender": "הודיה",
+   "text": "התקשרתי לשמואל אין תשובה אצלו",
+   "ts": 1796725801000,
+   "date": "2026-12-08",
+   "time": "12:30",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "3EB0E3E5FB69EB719B7C87",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796725841000,
+   "date": "2026-12-08",
+   "time": "12:30",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "10KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1QVSDB7_jMobb-6C9gF9UIjfMqi9NFusV/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "ACC40A4E54D67C7E14698CEB2073ACB0",
+   "sender": "הודיה",
+   "text": "הדלת לא נפתחת",
+   "ts": 1796725875000,
+   "date": "2026-12-08",
+   "time": "12:31",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "3EB0F80E050643B41AD22A",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796725892000,
+   "date": "2026-12-08",
+   "time": "12:31",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "41KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1b2_lU11GCkH6fKH4EW-8DE9r2f0Lcw8Q/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC7DC9F91A88CB3C7B9FC0779E6250EF",
+   "sender": "הודיה",
+   "text": "אשתו של שמואל פתחה לנו את הדלת הכל בסדר",
+   "ts": 1796726514000,
+   "date": "2026-12-08",
+   "time": "12:41",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC6AAB84EDC24033D9C4453849C7FC47",
+   "sender": "הודיה",
+   "text": "ברוך השם תודה לאל",
+   "ts": 1796726534000,
+   "date": "2026-12-08",
+   "time": "12:42",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "3EB09D613E236E9588B36A",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "🎞️ *5,086 מצגות לימוד לכיתה – חינם, במקום אחד*\n\nכל המצגות של מאגר הקול החמישי מסודרות עכשיו לפי נושאים – מחפשים, פותחים בלחיצה ומקרינים בכיתה. בלי הרשמה.\n\n🕎 חגים ומועדים – 1,767\n📖 חומש ופרשת השבוע – 1,154\n📜 גדולי ישראל וסיפורים – 472\n📚 משנה וגמרא – 339\n👑 נביאים – 262\n⚖️ הלכה – 253\n💡 מאמרים ונושאים נוספים – 236\n👨‍👩‍👦 מעגל החיים, משפחה וחינוך – 221\n🕍 תפילה וברכות – 139\n🙏 אמונה, מידות והודיה – 128\n🌳 ארץ ישראל וגאולה – 115\n\n👈 https://www.kol-toda.co.il/presentations/\n\nשתפו עם צוות המורים 🙏",
+   "ts": 1796726619000,
+   "date": "2026-12-08",
+   "time": "12:43",
+   "files": [],
+   "drive": null,
+   "thread": "חוברות אהבה ושמחה",
+   "phone": "972525802694"
+  },
+  {
+   "id": "3EB0421E2360F1D2E1FF10",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "",
+   "ts": 1796726623000,
+   "date": "2026-12-08",
+   "time": "12:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "144KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1mM9auq8OOH-AZCN8rUzqtTphM0IPoopi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1mM9auq8OOH-AZCN8rUzqtTphM0IPoopi&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "חוברות אהבה ושמחה",
+   "phone": "972525802694"
+  },
+  {
+   "id": "A5196457E3E1BD45BABD8855AA3768B7",
+   "sender": "אני",
+   "text": "מבחן *בהלכה לרבני בתי הספר*\nהאם יש לנו עדיין מה ללמוד בהלכה \nבאו לשחק משחק למבוגרים ותראו שגם לכם יש עדיין מה ללמוד\nנמשח לקבל ההערות וההארות\nhttps://www.kol-toda.co.il/rimon-miun/",
+   "ts": 1796727042000,
+   "date": "2026-12-08",
+   "time": "12:50",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972507660861"
+  },
+  {
+   "id": "A55E5C7CD38DFB2DF2E057180197BE23",
+   "sender": "אני",
+   "text": "מבחן *בהלכה לרבני בתי הספר*\nהאם יש לנו עדיין מה ללמוד בהלכה \nבאו לשחק משחק למבוגרים ותראו שגם לכם יש עדיין מה ללמוד\nנמשח לקבל ההערות וההארות\nhttps://www.kol-toda.co.il/rimon-miun/",
+   "ts": 1796727042000,
+   "date": "2026-12-08",
+   "time": "12:50",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972585657365"
+  },
+  {
+   "id": "A57C43B0E71775E2D2B68F1861000115",
+   "sender": "אני",
+   "text": "מבחן *בהלכה לרבני בתי הספר*\nהאם יש לנו עדיין מה ללמוד בהלכה \nבאו לשחק משחק למבוגרים ותראו שגם לכם יש עדיין מה ללמוד\nנמשח לקבל ההערות וההארות\nhttps://www.kol-toda.co.il/rimon-miun/",
+   "ts": 1796727042000,
+   "date": "2026-12-08",
+   "time": "12:50",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972507741418"
+  },
+  {
+   "id": "A5BA358E619E717AE8BAE6CF83D23C8F",
+   "sender": "אני",
+   "text": "מבחן *בהלכה לרבני בתי הספר*\nהאם יש לנו עדיין מה ללמוד בהלכה \nבאו לשחק משחק למבוגרים ותראו שגם לכם יש עדיין מה ללמוד\nנמשח לקבל ההערות וההארות\nhttps://www.kol-toda.co.il/rimon-miun/",
+   "ts": 1796727042000,
+   "date": "2026-12-08",
+   "time": "12:50",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972542390375"
+  },
+  {
+   "id": "3B78E37BB2D88180B2C8",
+   "sender": "מכון יגדיל תורה",
+   "text": "לא מספיק לצערי בחופש",
+   "ts": 1796727659000,
+   "date": "2026-12-08",
+   "time": "13:00",
+   "files": [],
+   "drive": null,
+   "thread": "מכון יגדיל תורה",
+   "phone": "972542390375"
+  },
+  {
+   "id": "3B4537B4B168E003D1D7",
+   "sender": "מכון יגדיל תורה",
+   "text": "נצטרך במהלך השנה",
+   "ts": 1796727663000,
+   "date": "2026-12-08",
+   "time": "13:01",
+   "files": [],
+   "drive": null,
+   "thread": "מכון יגדיל תורה",
+   "phone": "972542390375"
+  },
+  {
+   "id": "3EB0AEA1114BA634A3407D",
+   "sender": "אני",
+   "text": "https://www.kol-toda.co.il/decks/tefila-seder-noam.html",
+   "ts": 1796728201000,
+   "date": "2026-12-08",
+   "time": "13:10",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972527139520"
+  },
+  {
+   "id": "3EB0E635DEAEA75564EE04",
+   "sender": "אני",
+   "text": "איך יתכן וחופש ואין לך זמן?",
+   "ts": 1796728213000,
+   "date": "2026-12-08",
+   "time": "13:10",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972542390375"
+  },
+  {
+   "id": "3EB0B248A92B21C2AAAFC3",
+   "sender": "אני",
+   "text": "הרי אין ישיבה בכלל",
+   "ts": 1796728220000,
+   "date": "2026-12-08",
+   "time": "13:10",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972542390375"
+  },
+  {
+   "id": "2A379DF8802167D12BD8",
+   "sender": "מכון יגדיל תורה",
+   "text": "בחופש עוד יותר עמוסים",
+   "ts": 1796729872000,
+   "date": "2026-12-08",
+   "time": "13:37",
+   "files": [],
+   "drive": null,
+   "thread": "מכון יגדיל תורה",
+   "phone": "972542390375"
+  },
+  {
+   "id": "3EB0CD2A9755A86CA2F998",
+   "sender": "אני",
+   "text": "https://www.kol-toda.co.il/tehillim-mueir/",
+   "ts": 1796732071000,
+   "date": "2026-12-08",
+   "time": "14:14",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972527139520"
+  },
+  {
+   "id": "3EB0859BB14B9ABD90A80F",
+   "sender": "אני",
+   "text": "בעקבות השיעור עשיתי לכל סיפורי התנאים\nhttps://sfarim.kol-toda.co.il/%D7%A1%D7%A4%D7%A8%D7%99%20%D7%99%D7%94%D7%95%D7%93%D7%94%20%D7%98%D7%90%D7%95%D7%91/%D7%93%D7%A4%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%94%20%D7%92%D7%93%D7%95%D7%9C%D7%99%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C/%D7%AA%D7%A0%D7%90%D7%99%D7%9D%20%D7%90.html#story-13",
+   "ts": 1796737283000,
+   "date": "2026-12-08",
+   "time": "15:41",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972505981580"
+  },
+  {
+   "id": "3EB0224AEFD4A32AA84F52",
+   "sender": "אני",
+   "text": "אני רואה שבשיעור שעבר העליתי את המטלה אבל לא לחצתי כנראה על הגשת מטלה - אולי \nכי כך עכשיו הוא כתב לי .",
+   "ts": 1796737812000,
+   "date": "2026-12-08",
+   "time": "15:50",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972505981580"
+  },
+  {
+   "id": "ACDBA0447106B1CB17148DC0D62C5FC8",
+   "sender": "אהובה",
+   "text": "קרית אתא",
+   "ts": 1796740729000,
+   "date": "2026-12-08",
+   "time": "16:38",
+   "files": [],
+   "drive": null,
+   "thread": "אהובה",
+   "phone": "972528640925"
+  },
+  {
+   "id": "AC69B170D1844C8107EC268C0A652A6A",
+   "sender": "הודיה",
+   "text": "יצאנו עכשיו מהדירה היו בעיות עם המפתח השכנה עזרה לנו היא אמרה שתבוא לסגור השארנו אצלכם את הכריות והשמיכות הבאנו לכם נירות חנוכה משמן וסביבונים לילדים שיהנו בכיף נבקש מאוד מתי שתוכל לנו בבקשה את הרב קו של אמא נהיה בקשר לגבי פעם הבאה ב\"ה השתדלנו מאוד להשאיר את הדירה נקיה ומסודרת",
+   "ts": 1796741122000,
+   "date": "2026-12-08",
+   "time": "16:45",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC0D26AA66865AC8F8BC976B12E22D73",
+   "sender": "הודיה",
+   "text": "תודה רבה על האירוח החם והלבבי נהנו מאוד אצלכם נבוא שוב ב\"ה בברכה מאיתנו",
+   "ts": 1796741158000,
+   "date": "2026-12-08",
+   "time": "16:45",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC6CD07D0F8E8C0B1685F402BEA0C83B",
+   "sender": "אהובה",
+   "text": "אתה מעוניין לקחת את המגפיים?",
+   "ts": 1796743192000,
+   "date": "2026-12-08",
+   "time": "17:19",
+   "files": [],
+   "drive": null,
+   "thread": "אהובה",
+   "phone": "972528640925"
+  },
+  {
+   "id": "A5C356C515F193022DAD27FFCBAA4397",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796744034000,
+   "date": "2026-12-08",
+   "time": "17:33",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "128KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1qF-kPs9-6GG2BtUdjevYQW_ESs4G_w9z/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1qF-kPs9-6GG2BtUdjevYQW_ESs4G_w9z&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972523441187"
+  },
+  {
+   "id": "A53E0C0932C33CD901F62B559358DD92",
+   "sender": "אני",
+   "text": "נועה במקום הראשון יפה מאוד",
+   "ts": 1796744046000,
+   "date": "2026-12-08",
+   "time": "17:34",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972523441187"
+  },
+  {
+   "id": "3A627751D3BD30D0B469",
+   "sender": "Shirel Makeup 💄",
+   "text": "יאאא איזה יופי ב״ה",
+   "ts": 1796745995000,
+   "date": "2026-12-08",
+   "time": "18:06",
+   "files": [],
+   "drive": null,
+   "thread": "Shirel Makeup 💄",
+   "phone": "972523441187"
+  },
+  {
+   "id": "AC97621E059D30D111CEFDCAB58A9360",
+   "sender": "דוד יוליס",
+   "text": "נשמח לראותכם \nבשמחות בלב שמח \n\nלא נשלחו הזמנות מודפסות כלל",
+   "ts": 1796746745000,
+   "date": "2026-12-08",
+   "time": "18:19",
+   "files": [],
+   "drive": null,
+   "thread": "דוד יוליס",
+   "phone": "972506568711"
+  },
+  {
+   "id": "ACC6743D0A8AC98E3C2937A93F423287",
+   "sender": "דוד יוליס",
+   "text": "",
+   "ts": 1796746745000,
+   "date": "2026-12-08",
+   "time": "18:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "197KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1kk8_Xg-u1vrbWU2sV5oOgabs7wOZ_JXh/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1kk8_Xg-u1vrbWU2sV5oOgabs7wOZ_JXh&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "דוד יוליס",
+   "phone": "972506568711"
+  },
+  {
+   "id": "3EB09E35117AFDCA43767B",
+   "sender": "אני",
+   "text": "כן אשתי מעונית היא התקשרה אליך 0527139522",
+   "ts": 1796748665000,
+   "date": "2026-12-08",
+   "time": "18:51",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972528640925"
+  },
+  {
+   "id": "3EB05866A9FFA31EC0BA28",
+   "sender": "אני",
+   "text": "מבחן *בהלכה לרבני בתי הספר*\nהאם יש לנו עדיין מה ללמוד בהלכה \nבאו לשחק משחק למבוגרים ותראו שגם לכם יש עדיין מה ללמוד\nנמשח לקבל ההערות וההארות\nhttps://www.kol-toda.co.il/rimon-miun/",
+   "ts": 1796748685000,
+   "date": "2026-12-08",
+   "time": "18:51",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972523441187"
+  },
+  {
+   "id": "3EB0B77037582F1990AF88",
+   "sender": "אני",
+   "text": "זה ברמה הרבה יותר גבוהה אם תרצו",
+   "ts": 1796748696000,
+   "date": "2026-12-08",
+   "time": "18:51",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972523441187"
+  },
+  {
+   "id": "3AD00ED4CA413B08C47D",
+   "sender": "Shirel Makeup 💄",
+   "text": "אתן לנועמיקו \nזה חשוב שיהיה נחמד",
+   "ts": 1796749149000,
+   "date": "2026-12-08",
+   "time": "18:59",
+   "files": [],
+   "drive": null,
+   "thread": "Shirel Makeup 💄",
+   "phone": "972523441187"
+  },
+  {
+   "id": "3AB493F3BD58A8B55A5C",
+   "sender": "Shirel Makeup 💄",
+   "text": "ומלמד",
+   "ts": 1796749160000,
+   "date": "2026-12-08",
+   "time": "18:59",
+   "files": [],
+   "drive": null,
+   "thread": "Shirel Makeup 💄",
+   "phone": "972523441187"
+  },
+  {
+   "id": "3EB0988477A2B8864F5218",
+   "sender": "אני",
+   "text": "תגידי לי מה לשפר במה שהוא שלח\nאני לא ראיתי כלום - הוא עשה הכול לבד - אפילו לא ראיתי שהוא נכנס למשוב.",
+   "ts": 1796749650000,
+   "date": "2026-12-08",
+   "time": "19:07",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACC039A79C5A35237129774512A3AD0F",
+   "sender": "הודיה",
+   "text": "הגענו הביתה ברוך השם תודה לאל",
+   "ts": 1796751970000,
+   "date": "2026-12-08",
+   "time": "19:46",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "3AB54C1418790FAB45C5",
+   "sender": "יוסף צבי רימון",
+   "text": "יישר כוח",
+   "ts": 1796752749000,
+   "date": "2026-12-08",
+   "time": "19:59",
+   "files": [],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AE17E02DB561CB82BFB",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796752797000,
+   "date": "2026-12-08",
+   "time": "19:59",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "94KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1Zr_aMrP4il5tJpiahtnmoY16V2LodQtA/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3EB017370E5148854C9EC2",
+   "sender": "אני",
+   "text": "כמה טוב לשמוע",
+   "ts": 1796752799000,
+   "date": "2026-12-08",
+   "time": "19:59",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "A54D164E8A5B26C30DDF3FDA7053780A",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796752917000,
+   "date": "2026-12-08",
+   "time": "20:01",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "91KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1V4WRzrVR0DKnw1vuU2Vv2rwDaBVJk1gm/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "ACDDF5FAB717772437F187BFC7BB80E2",
+   "sender": "רוית נאומה",
+   "text": "",
+   "ts": 1796753918000,
+   "date": "2026-12-08",
+   "time": "20:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "134KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1q66BD54DwU_1i7vxSr8RNrMyy1NCMfoD/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1q66BD54DwU_1i7vxSr8RNrMyy1NCMfoD&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "רוית נאומה",
+   "phone": "972508353555"
+  },
+  {
+   "id": "ACE9FF087488BD7AF1D10D5F55C44901",
+   "sender": "רוית נאומה",
+   "text": "מחר בערב בע\"ה, מומלץ לא לפספס",
+   "ts": 1796753919000,
+   "date": "2026-12-08",
+   "time": "20:18",
+   "files": [],
+   "drive": null,
+   "thread": "רוית נאומה",
+   "phone": "972508353555"
+  },
+  {
+   "id": "A5AECC1578B0E6F60B05C053532819DA",
+   "sender": "אני",
+   "text": "אם תוכלו לחבר בחזרה את החשמל -היכן שחיברתם קומקום.\nיש שם חוט חשמל שאני משתמש בו עכשיו.",
+   "ts": 1796757134000,
+   "date": "2026-12-08",
+   "time": "21:12",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972505622190"
+  },
+  {
+   "id": "ACCE281BA53F8BE38A5F57749D76C02B",
+   "sender": "הילה שמר",
+   "text": "מה שלומך הרב? אם אפשר רק שיתן לי נתונים של הציונים השוטפים- אלו מורים הזינו ציונים.",
+   "ts": 1796762058000,
+   "date": "2026-12-08",
+   "time": "22:34",
    "files": [],
    "drive": null,
    "thread": "הילה שמר",
