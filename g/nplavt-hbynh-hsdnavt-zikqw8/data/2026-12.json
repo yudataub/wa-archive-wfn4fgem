@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-12-08T13:23:12.109Z",
+ "updated": "2026-12-09T11:56:15.000Z",
  "messages": [
   {
    "id": "3EB0A8719BB4AAC396A5F6",
@@ -64,6 +64,47 @@
    "date": "2026-12-08",
    "time": "15:23",
    "files": [],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB0F63142A8A305041A43",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "גימיני השיקה את ננו בננה 3 - קבלו סקירה קצרה.\n\nלתכנים נוספים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI",
+   "ts": 1796815543000,
+   "date": "2026-12-09",
+   "time": "13:25",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "14.4MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/13ybwNZ22fZwxtrcz3kNwp0yb2JJVvmJ5/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB0F63142A8A305041A43_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=13ybwNZ22fZwxtrcz3kNwp0yb2JJVvmJ5&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB031145E5860458056FD",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "*ננו בננה 3 יכולות גבוהות של טקסט*\n_תתנהג כטיפוגרף ותיצור כרזה עם עיצוב טיפוגרפי המשלב דיאלוג בין ויזואל מרכזי לטקסט. בנושא העישון הורג._ \n(טיפוגרפיה היא עיצוב מבוסס טקסט ופונטים)",
+   "ts": 1796817371000,
+   "date": "2026-12-09",
+   "time": "13:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "264KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15THaHA3mjZE7Aja7WbI_J419QAafwb_T/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15THaHA3mjZE7Aja7WbI_J419QAafwb_T&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972523930628"
   }

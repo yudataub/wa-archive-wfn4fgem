@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-08T05:03:54.301Z",
+ "updated": "2026-12-09T05:16:14.676Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -287,6 +287,46 @@
      "path": "https://drive.google.com/file/d/1XUIqYkHZx4mTxLaBkWDtlBw0m5Ebu6Cc/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1XUIqYkHZx4mTxLaBkWDtlBw0m5Ebu6Cc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA1A9CCE50EFE558757",
+   "sender": ".",
+   "text": "״רבית אוכלת בהן״ (ערכין כב, א).",
+   "ts": 1796793366000,
+   "date": "2026-12-09",
+   "time": "07:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "104KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Zzp2ejNfRtcAP4vo7xzNOanZGKlzORdI/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Zzp2ejNfRtcAP4vo7xzNOanZGKlzORdI&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AF56CD9871734FB934B",
+   "sender": ".",
+   "text": "״נוטל מעותיו של חבירו והולך ויושב לו במדינת הים״ (ערכין כב, ב).",
+   "ts": 1796793367000,
+   "date": "2026-12-09",
+   "time": "07:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "110KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1alLP59NJwWSitdV3uru53UzLeJLomMkU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1alLP59NJwWSitdV3uru53UzLeJLomMkU&sz=w1200"
     }
    ],
    "drive": null,

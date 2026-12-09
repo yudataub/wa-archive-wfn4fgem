@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפז❤️",
- "updated": "2026-12-07T17:10:42.209Z",
+ "updated": "2026-12-09T10:29:27.389Z",
  "messages": [
   {
    "id": "AC8FDB12E42FABDEF0CED6B157A039BF",
@@ -644,6 +644,25 @@
    "files": [],
    "drive": null,
    "phone": "972534596413"
+  },
+  {
+   "id": "AC60C8D80D2C5D7886AA24BBBB983261",
+   "sender": "מיכל",
+   "text": "",
+   "ts": 1796812149000,
+   "date": "2026-12-09",
+   "time": "12:29",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "41KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC60C8D80D2C5D7886AA24BBBB983261_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545949809"
   }
  ]
 }

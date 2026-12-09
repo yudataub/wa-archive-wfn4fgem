@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון תרבות קרית אתא מעודכן",
- "updated": "2026-12-08T06:47:16.101Z",
+ "updated": "2026-12-09T10:10:57.093Z",
  "messages": [
   {
    "id": "3A510724EF60AC6AF166",
@@ -48,6 +48,26 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3A752564F28D0C4A4523_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522346593"
+  },
+  {
+   "id": "3A5C251FEE84523FD457",
+   "sender": "חגית סייג",
+   "text": "חנוכה שמח לכולם!\nמחר, חמישי, בשעה 20:30 מועדון הזמר יארח את ורדינה ויזהר כהן.\nהתפנו כרטיסים \nמעוניינים? שלחו הודעה לנייד\n0522346593🙏💫",
+   "ts": 1796811052000,
+   "date": "2026-12-09",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "123KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1dAJCnClfyrbMPZxRiLRnl2DM-dqFmTVi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1dAJCnClfyrbMPZxRiLRnl2DM-dqFmTVi&sz=w1200"
     }
    ],
    "drive": null,

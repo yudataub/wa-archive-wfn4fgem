@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "עזי לוי - AI - קבוצת התייעצות ושיתוף",
- "updated": "2026-12-07T11:32:41.902Z",
+ "updated": "2026-12-09T09:57:59.264Z",
  "messages": [
   {
    "id": "AC730F3BA27BBB97AE026D03EFE2B5E3",
@@ -76,6 +76,80 @@
    "files": [],
    "drive": null,
    "phone": "972525802441"
+  },
+  {
+   "id": "ACE35DAA10D0FFFD81668AA863802E72",
+   "sender": "ערן",
+   "text": "האם ננו בננה כלי מובנה בתוך Gemini Google",
+   "ts": 1796802643000,
+   "date": "2026-12-09",
+   "time": "09:50",
+   "files": [],
+   "drive": null,
+   "phone": "972502356464"
+  },
+  {
+   "id": "ACCB73B17AF1E3D5A0B2604677963BF4",
+   "sender": "Nadav",
+   "text": "כן",
+   "ts": 1796802689000,
+   "date": "2026-12-09",
+   "time": "09:51",
+   "files": [],
+   "drive": null,
+   "phone": "972525802441"
+  },
+  {
+   "id": "ACBFA27CF44A72B4F38E6C4C25394BB9",
+   "sender": "Nadav",
+   "text": "",
+   "ts": 1796802744000,
+   "date": "2026-12-09",
+   "time": "09:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "72KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACBFA27CF44A72B4F38E6C4C25394BB9_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525802441"
+  },
+  {
+   "id": "AC399C91AB87C6077142D7B287FCB949",
+   "sender": "Nadav",
+   "text": "בעלי. הוא הגיע עם אפליקציה מובנית ושלט אבל כמובן שללא פונטים בעברית אז היה צריך \"לצייר\" פיקסל פיקסל את האותיות - או לחבר לקלוד 🙃",
+   "ts": 1796802977000,
+   "date": "2026-12-09",
+   "time": "09:56",
+   "files": [],
+   "drive": null,
+   "phone": "972525802441"
+  },
+  {
+   "id": "3EB054BBCBF493CC597306",
+   "sender": "Ezy Levy",
+   "text": "מגניב",
+   "ts": 1796803008000,
+   "date": "2026-12-09",
+   "time": "09:56",
+   "files": [],
+   "drive": null,
+   "phone": "972544266802"
+  },
+  {
+   "id": "3EB0506D66FDE26076AC7F",
+   "sender": "אבנר",
+   "text": "מישהו יודע דוע deep Research נעלם מהתפריט של GPT?",
+   "ts": 1796810259000,
+   "date": "2026-12-09",
+   "time": "11:57",
+   "files": [],
+   "drive": null,
+   "phone": "972529240056"
   }
  ]
 }

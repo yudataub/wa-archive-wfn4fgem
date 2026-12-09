@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "השטיבל של קריית אתא ",
- "updated": "2026-12-05T19:27:49.873Z",
+ "updated": "2026-12-09T14:27:41.958Z",
  "messages": [
   {
    "id": "A525D1EB91F908133450FC8D42EEBDBA",
@@ -82,6 +82,37 @@
    ],
    "drive": null,
    "phone": "972548047828"
+  },
+  {
+   "id": "ACC7CFF54A27499EA95D683348456C45",
+   "sender": "נטרלי",
+   "text": "",
+   "ts": 1796826444000,
+   "date": "2026-12-09",
+   "time": "16:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "148KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1msJKaFZbdKVcJGQoZiRWC1dNMlCWfuKR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1msJKaFZbdKVcJGQoZiRWC1dNMlCWfuKR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548492812"
+  },
+  {
+   "id": "ACF4D05F2CE0E745D70C13A8FC601340",
+   "sender": "נטרלי",
+   "text": "*היום* 🎉🎉🎉",
+   "ts": 1796826444000,
+   "date": "2026-12-09",
+   "time": "16:27",
+   "files": [],
+   "drive": null,
+   "phone": "972548492812"
   }
  ]
 }

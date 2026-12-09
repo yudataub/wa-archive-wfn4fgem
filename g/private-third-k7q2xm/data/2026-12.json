@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות 0525802694 (שולח)",
- "updated": "2026-12-01T09:20:36.341Z",
+ "updated": "2026-12-09T10:30:33.603Z",
  "messages": [
   {
    "id": "3EB0EFD32FAF9321A52E5B",
@@ -38,6 +38,51 @@
    "drive": null,
    "thread": "אימפריאל סטון - שיש למטבחים",
    "phone": "972536662959"
+  },
+  {
+   "id": "ACC29AEE93B4BC7F00DAD77B21A96583",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812050000,
+   "date": "2026-12-09",
+   "time": "12:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "145KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1hyn3aY5Bssda0D_k3iiLvNoP9UYzfjI1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1hyn3aY5Bssda0D_k3iiLvNoP9UYzfjI1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC53C62320D088B51F862F7E0B0A27F2",
+   "sender": "הילה שמר",
+   "text": "לא קיבלתי את ההודעות",
+   "ts": 1796812060000,
+   "date": "2026-12-09",
+   "time": "12:27",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACEDAF173869449441835CEE116F64EC",
+   "sender": "הילה שמר",
+   "text": "מדוע אני לא מקבלת?",
+   "ts": 1796812222000,
+   "date": "2026-12-09",
+   "time": "12:30",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות",
- "updated": "2026-12-08T20:34:33.358Z",
+ "updated": "2026-12-09T13:46:11.362Z",
  "messages": [
   {
    "id": "AC594F8AEF66E49F1C146EC2C4747F83",
@@ -3133,6 +3133,1306 @@
    "files": [],
    "drive": null,
    "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3EB03BB1B5A80F41C3E2E9",
+   "sender": "אני",
+   "text": "המשחק של חנוכה 0 תוקן כמו שהרב אמר",
+   "ts": 1796788618000,
+   "date": "2026-12-09",
+   "time": "05:56",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3EB0509B2027BE82799A12",
+   "sender": "אני",
+   "text": "לא הבנתי מה הוא נותן עכשיו ומה אתה רוצה שיתן.\nאני פשוט בכלל לא רואה כלום",
+   "ts": 1796793235000,
+   "date": "2026-12-09",
+   "time": "07:13",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3A62B7D4F0C6EB3FD886",
+   "sender": "יוסף צבי רימון",
+   "text": "תודה רבה. ננסה",
+   "ts": 1796795996000,
+   "date": "2026-12-09",
+   "time": "07:59",
+   "files": [],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A3A0970F2FA2294C867",
+   "sender": "יוסף צבי רימון",
+   "text": "חנוכה שמח.\nאני הבנתי את לכתחילה שזהו דין לכתחילה. עכשיו הסברת שהכוונה שדיעבד יצא. אולי פשוט לכתוב: בדיעבד. אבל גם זה טוב כעת",
+   "ts": 1796796101000,
+   "date": "2026-12-09",
+   "time": "08:01",
+   "files": [],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "ACCEBF936EA1DE086A175E0CC1FB826D",
+   "sender": "הילה שמר",
+   "text": "עכשיו הוא אומר לי מי דווח משוב שזה מעולה! הוא שולח לי נתונים עד 4 ואני רואה איזה מורים דווחו למשוב.",
+   "ts": 1796796812000,
+   "date": "2026-12-09",
+   "time": "08:13",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACB5E6E74270970FA41520C5DB696417",
+   "sender": "הילה שמר",
+   "text": "אם אפשר שידווח לי גם מי הקליד ציונים",
+   "ts": 1796796858000,
+   "date": "2026-12-09",
+   "time": "08:14",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A5F0A7A7A79F40851F01229F7F4E0474",
+   "sender": "טוביה ברוך",
+   "text": "בושה וחרפה שומרי תורה של הכסף כסף וכסף",
+   "ts": 1796800587000,
+   "date": "2026-12-09",
+   "time": "09:16",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1JVxAWr0e_dVJfI9XCSav4OVaiOumVn9f/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5F0A7A7A79F40851F01229F7F4E0474_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1JVxAWr0e_dVJfI9XCSav4OVaiOumVn9f&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "טוביה ברוך",
+   "phone": "972546270052"
+  },
+  {
+   "id": "A5B091F45DC1E64B6B8882751D3D0C7D",
+   "sender": "אני",
+   "text": "והוא לא שלח לך אתזה אתמול?",
+   "ts": 1796802026000,
+   "date": "2026-12-09",
+   "time": "09:40",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A582224FDBD906E6235A8199677114D8",
+   "sender": "אני",
+   "text": "בשעה 7 בערב",
+   "ts": 1796802061000,
+   "date": "2026-12-09",
+   "time": "09:41",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC001966E66B5EE8AA62A0BE8833448C",
+   "sender": "הילה שמר",
+   "text": "לא",
+   "ts": 1796802219000,
+   "date": "2026-12-09",
+   "time": "09:43",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A53C19BDAEC7715558160EE85CC3E949",
+   "sender": "אני",
+   "text": "בוקר טוב\nרק עכשיו אני שם לב להודעה.\nהיום אפשר הכול\nרק אני לוקח על זה תשלום\nכי זה עולה לי לא מעט כסף הבינה המלאכותית.",
+   "ts": 1796802337000,
+   "date": "2026-12-09",
+   "time": "09:45",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972528686062"
+  },
+  {
+   "id": "A58FD3CC9773DB930ED25F62B6E49D10",
+   "sender": "אני",
+   "text": "היום אין צורך לקחת אותי\nאני מגיע לבד.",
+   "ts": 1796802481000,
+   "date": "2026-12-09",
+   "time": "09:48",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972524723034"
+  },
+  {
+   "id": "3EB02278F9226F97E7345E",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "📊 *הזנת ציונים במשו\"ב – 01.11.2026 עד 08.12.2026*\n\n*17 מתוך 36* מורים הזינו ציונים (52 מבחנים/בחנים/מטלות, 1126 ציונים לתלמידים)\n\n✅ *הזינו ציונים (17):*\n• אוליאל נועה – 4 עבודת כיתה, 3 מבחן, 1 הכתבה, 1 מבדק הצלחה (212 ציונים) – תורה ג1, הלכה ג1, משנה ג1, שפה ג1, נביא ג1-ג3, משנה ו2\n• גמליאל נעמי – 5 עבודת כיתה, 1 הערכה חלופית, 1 הכתבה (96 ציונים) – הנדסה א2, תורה ג3, הלכה ג3, מדעים ג3, שפה ג3\n• לב יונה אשר חיים – 6 מבחן, 1 בוחן (96 ציונים) – גמרא ד1, הנדסה ד1, גמרא ד3, תורה ה1, נביא ה1, גמרא ו1, הלכה ה1\n• יעקובסון רבקה – 3 עבודת כיתה, 1 בוחן, 1 הערכה חלופית, 1 מבחן (167 ציונים) – משנה ג2, הנדסה ג2, מדעים ד1, משנה ד2, מדעים ה2, מדעים ו2\n• סטחי רחל תהילה – 4 מבחן (110 ציונים) – תורה ג2, הלכה ג2, שפה ג2, שפה ה1\n• דיין חדוה – 2 מבדק הצלחה, 1 עבודת כיתה (65 ציונים) – מדעים ב1, מתמטיקה ג1, מתמטיקה ג3\n• זוהר אורטל – 1 בוחן, 1 הכתבה (33 ציונים) – אנגלית ד1, אנגלית ה1\n• מאמו רחל – 1 הערכה חלופית, 1 מבחן (34 ציונים) – תורה ד3, מתמטיקה ד3\n• מקמל שמואל – 2 מבחן (47 ציונים) – משנה ו1, משנה ד3\n• ריבר חגית – 2 מבדק הצלחה (64 ציונים) – תורה ב1, הלכה ב1\n• שמר הילה – 1 מבדק הצלחה, 1 מבחן (67 ציונים) – תורה ב2, הלכה ב2\n• אסרף אביטל – 1 מבחן (26 ציונים) – הלכה ד2\n• דוד הדסה – 1 עבודת כיתה (14 ציונים) – מתמטיקה ב2\n• טאוב יהודה אריה – 1 מבחן (25 ציונים) – תורה ו2\n• לוי יסכה – 1 מבחן (34 ציונים) – הנדסה ד2\n• עמור פרח שרה – 1 מבחן (20 ציונים) – שפה ד1\n• שוורצבנד חנה – 1 עבודת כיתה (16 ציונים) – מתמטיקה ב2\n\n❌ *לא הזינו אף ציון (19):*\n• אוחנה אורלי (8 קבוצות)\n• אלול שירן שרה (6 קבוצות)\n• אלמקייס תמר (7 קבוצות)\n• אסולין קרן (6 קבוצות)\n• אפטרגוט מלכה (8 קבוצות)\n• בובליל דיקלה (5 קבוצות)\n• דוקטורי נועם יהודית\n• וסרמן חנה (11 קבוצות)\n• טרבלסי מלכה (16 קבוצות)\n• כהן שפרה (9 קבוצות)\n• לוי משה (2 קבוצות)\n• למפ מיכל (13 קבוצות)\n• סבג ג'ולי (6 קבוצות)\n• סויסה מיכל (9 קבוצות)\n• סיבוני מירית (15 קבוצות)\n• סלהוב רננה (10 קבוצות)\n• סלמן לירון (6 קבוצות)\n• פרץ רבקה (9 קבוצות)\n• קלר תמר בר (7 קבוצות)\n\n(ציונים שוטפים לפי תאריך המבחן/המטלה; נשלח אוטומטית ממשו\"ב)",
+   "ts": 1796803300000,
+   "date": "2026-12-09",
+   "time": "10:01",
+   "files": [],
+   "drive": null,
+   "thread": "חוברות אהבה ושמחה",
+   "phone": "972525802694"
+  },
+  {
+   "id": "A575C0F5578FB0B7B769E4BACCACA11F",
+   "sender": "אני",
+   "text": "📊 *הזנת ציונים במשו\"ב – 01.11.2026 עד 08.12.2026*\n\n*17 מתוך 36* מורים הזינו ציונים (52 מבחנים/בחנים/מטלות, 1126 ציונים לתלמידים)\n\n✅ *הזינו ציונים (17):*\n• אוליאל נועה – 4 עבודת כיתה, 3 מבחן, 1 הכתבה, 1 מבדק הצלחה (212 ציונים) – תורה ג1, הלכה ג1, משנה ג1, שפה ג1, נביא ג1-ג3, משנה ו2\n• גמליאל נעמי – 5 עבודת כיתה, 1 הערכה חלופית, 1 הכתבה (96 ציונים) – הנדסה א2, תורה ג3, הלכה ג3, מדעים ג3, שפה ג3\n• לב יונה אשר חיים – 6 מבחן, 1 בוחן (96 ציונים) – גמרא ד1, הנדסה ד1, גמרא ד3, תורה ה1, נביא ה1, גמרא ו1, הלכה ה1\n• יעקובסון רבקה – 3 עבודת כיתה, 1 בוחן, 1 הערכה חלופית, 1 מבחן (167 ציונים) – משנה ג2, הנדסה ג2, מדעים ד1, משנה ד2, מדעים ה2, מדעים ו2\n• סטחי רחל תהילה – 4 מבחן (110 ציונים) – תורה ג2, הלכה ג2, שפה ג2, שפה ה1\n• דיין חדוה – 2 מבדק הצלחה, 1 עבודת כיתה (65 ציונים) – מדעים ב1, מתמטיקה ג1, מתמטיקה ג3\n• זוהר אורטל – 1 בוחן, 1 הכתבה (33 ציונים) – אנגלית ד1, אנגלית ה1\n• מאמו רחל – 1 הערכה חלופית, 1 מבחן (34 ציונים) – תורה ד3, מתמטיקה ד3\n• מקמל שמואל – 2 מבחן (47 ציונים) – משנה ו1, משנה ד3\n• ריבר חגית – 2 מבדק הצלחה (64 ציונים) – תורה ב1, הלכה ב1\n• שמר הילה – 1 מבדק הצלחה, 1 מבחן (67 ציונים) – תורה ב2, הלכה ב2\n• אסרף אביטל – 1 מבחן (26 ציונים) – הלכה ד2\n• דוד הדסה – 1 עבודת כיתה (14 ציונים) – מתמטיקה ב2\n• טאוב יהודה אריה – 1 מבחן (25 ציונים) – תורה ו2\n• לוי יסכה – 1 מבחן (34 ציונים) – הנדסה ד2\n• עמור פרח שרה – 1 מבחן (20 ציונים) – שפה ד1\n• שוורצבנד חנה – 1 עבודת כיתה (16 ציונים) – מתמטיקה ב2\n\n❌ *לא הזינו אף ציון (19):*\n• אוחנה אורלי (8 קבוצות)\n• אלול שירן שרה (6 קבוצות)\n• אלמקייס תמר (7 קבוצות)\n• אסולין קרן (6 קבוצות)\n• אפטרגוט מלכה (8 קבוצות)\n• בובליל דיקלה (5 קבוצות)\n• דוקטורי נועם יהודית\n• וסרמן חנה (11 קבוצות)\n• טרבלסי מלכה (16 קבוצות)\n• כהן שפרה (9 קבוצות)\n• לוי משה (2 קבוצות)\n• למפ מיכל (13 קבוצות)\n• סבג ג'ולי (6 קבוצות)\n• סויסה מיכל (9 קבוצות)\n• סיבוני מירית (15 קבוצות)\n• סלהוב רננה (10 קבוצות)\n• סלמן לירון (6 קבוצות)\n• פרץ רבקה (9 קבוצות)\n• קלר תמר בר (7 קבוצות)\n\n(ציונים שוטפים לפי תאריך המבחן/המטלה; נשלח אוטומטית ממשו\"ב)",
+   "ts": 1796803401000,
+   "date": "2026-12-09",
+   "time": "10:03",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACE12D58FD40CB18DEFCD3DD24BA8DC5",
+   "sender": "הילה שמר",
+   "text": "מעולה!",
+   "ts": 1796803446000,
+   "date": "2026-12-09",
+   "time": "10:04",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC6B3993A4320A952821C59A5E512F94",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796803462000,
+   "date": "2026-12-09",
+   "time": "10:04",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "19KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1M6_MuZUgjwykNGbo2kwC56hYq3SzUiV5/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3EB087E21D994A99BCCFB7",
+   "sender": "אני",
+   "text": "האם אין עוד תיקונים - זה מפורסם לציבור?",
+   "ts": 1796803671000,
+   "date": "2026-12-09",
+   "time": "10:07",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3EB093DFA7B8B3D59831EC",
+   "sender": "אני",
+   "text": "זה הגיע בווטסאפ?",
+   "ts": 1796803694000,
+   "date": "2026-12-09",
+   "time": "10:08",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3EB04F8CABA85180343540",
+   "sender": "אני",
+   "text": "ואת לא רוצה גם מעוצב באתר שהוא עשה לך?",
+   "ts": 1796803725000,
+   "date": "2026-12-09",
+   "time": "10:08",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3EB09BDEA59DCD8F102013",
+   "sender": "אני",
+   "text": "תבדוק האם הוא תיקן טוב?",
+   "ts": 1796805275000,
+   "date": "2026-12-09",
+   "time": "10:34",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972522405556"
+  },
+  {
+   "id": "ACA147BDEF7AC492ECE198D591D6CA5B",
+   "sender": "הילה שמר",
+   "text": "זה הגיע לכאן",
+   "ts": 1796806536000,
+   "date": "2026-12-09",
+   "time": "10:55",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACC43411FE9504E9DB0D6ADB54BEC782",
+   "sender": "הילה שמר",
+   "text": "מה זאת אומרת?",
+   "ts": 1796806555000,
+   "date": "2026-12-09",
+   "time": "10:55",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3A13C5B52BB93030EB86",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806900000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "317KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1KjwMUCnhhSsLJ1k1tFZgVFzJKkhcIujU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1KjwMUCnhhSsLJ1k1tFZgVFzJKkhcIujU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A33B59488FD65BAB060",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806900000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "208KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Ub_VtUXabtsVs7h__rN925FlBc8iZdXg/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ub_VtUXabtsVs7h__rN925FlBc8iZdXg&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AEB566692CF5EE21FFB",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806900000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "394KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1bAabVrWFwWsb7BK3pQ6NvL31E0_hF5hg/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1bAabVrWFwWsb7BK3pQ6NvL31E0_hF5hg&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A135B63FBEE560253EF",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806901000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "233KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/12Hfo9BtEbk6UhjRELXVMw8FNPJSx80tR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=12Hfo9BtEbk6UhjRELXVMw8FNPJSx80tR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A21B0B091693F5D88CC",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806901000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "187KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1j7Cp9unF75f5gktnsAv97K7vJIOr4nqV/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1j7Cp9unF75f5gktnsAv97K7vJIOr4nqV&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A71B19EB853B30E6381",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806901000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "220KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1TQ2JJsF99RiqOH4WYVJmeSW8IiQtvTq5/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1TQ2JJsF99RiqOH4WYVJmeSW8IiQtvTq5&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A78F79FC9F4E2B6F585",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806901000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "193KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1HazJXcI0SmeJDxY7_nYLOGaWY2khsXLf/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1HazJXcI0SmeJDxY7_nYLOGaWY2khsXLf&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AC0B2ED3D9D3504A939",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806901000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "209KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ddIRGXJ4jLaB8PesspE3iMlTajGMUQdv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ddIRGXJ4jLaB8PesspE3iMlTajGMUQdv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AC2FD62B0AE8A7639D9",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806901000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "240KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/11Sd1KDZf2ysPOrFv8qK8_zuD3LVjzipS/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=11Sd1KDZf2ysPOrFv8qK8_zuD3LVjzipS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AD060090BEBC087CBE1",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806901000,
+   "date": "2026-12-09",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "175KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sD0Xyts59oq0uJmYQVof81q4Dd--hvfu/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sD0Xyts59oq0uJmYQVof81q4Dd--hvfu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AAB6DA973B88970D7B6",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796806977000,
+   "date": "2026-12-09",
+   "time": "11:02",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "24KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1lT8XWdP4QnIa8Us-RyI11l_X6qiLz5AV/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "A5160B6D5EB924FD417D068B7D2F7F81",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796806987000,
+   "date": "2026-12-09",
+   "time": "11:03",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "71KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1a8kebl7Fe74dDIfvOXNYzlLAfmzKv85A/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "3AC3557322C1FC32504A",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796807007000,
+   "date": "2026-12-09",
+   "time": "11:03",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "15KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1p0RD7yaS6F5LEQ_xGN689AWOfGpMUvyP/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AB959807C145D08E9B2",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796807050000,
+   "date": "2026-12-09",
+   "time": "11:04",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "27KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1NR4MP_tv1ClESp57xWBA2mNm5m_GBQws/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3A6E8DA052E51E77FC6F",
+   "sender": "יוסף צבי רימון",
+   "text": "",
+   "ts": 1796807105000,
+   "date": "2026-12-09",
+   "time": "11:05",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "67KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1LexXIDH6CHwFgL6vr3kIOT6ciRFb1k9u/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "3AB7C0FA744808BD18E3",
+   "sender": "יוסף צבי רימון",
+   "text": "יישר כוח",
+   "ts": 1796807116000,
+   "date": "2026-12-09",
+   "time": "11:05",
+   "files": [],
+   "drive": null,
+   "thread": "יוסף צבי רימון",
+   "phone": "972525456060"
+  },
+  {
+   "id": "ACAC63B17E3A8365F0F33EED2B31BE7C",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796807253000,
+   "date": "2026-12-09",
+   "time": "11:07",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "80KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1y3teNN4S-ewRzQIGXYZuyjYYsZHQ-W5t/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A5E1B537167C1B21152EB25A4474E313",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796807291000,
+   "date": "2026-12-09",
+   "time": "11:08",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "73KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1F4vE8bNQWtCT9r7KHiWeR-nRXpfiIS-q/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972525456060"
+  },
+  {
+   "id": "AC48BA03F4F371BEDF2AE4B9A770AC53",
+   "sender": "הודיה",
+   "text": "תודה רבה ברוך השם תודה לאל",
+   "ts": 1796807741000,
+   "date": "2026-12-09",
+   "time": "11:15",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "ACA5E217DABBF1F8CDFE415755312A21",
+   "sender": "הודיה",
+   "text": "נבוא ב\"ה בפרשת וארא",
+   "ts": 1796807751000,
+   "date": "2026-12-09",
+   "time": "11:15",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC7351006EB327D292A00B736BF3F79A",
+   "sender": "הודיה",
+   "text": "סליחה שעניתי רק עכשיו",
+   "ts": 1796807766000,
+   "date": "2026-12-09",
+   "time": "11:16",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "ACE9C84EFB6A31C7BE58A84C11721E8C",
+   "sender": "הודיה",
+   "text": "ראית את הנירות והסביבונים?",
+   "ts": 1796807791000,
+   "date": "2026-12-09",
+   "time": "11:16",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "ACC7B27CEFAD51774E7CB8AFCC1C4BD8",
+   "sender": "אסף אלדר",
+   "text": "",
+   "ts": 1796808038000,
+   "date": "2026-12-09",
+   "time": "11:20",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "118KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15DxEpJKQLOiwjhFtnNCH07hfEhLq9ctN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15DxEpJKQLOiwjhFtnNCH07hfEhLq9ctN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "AC9DF521F0C4BBE18B6CBA5A6666A153",
+   "sender": "אסף אלדר",
+   "text": "הבנתי שחובה להתפלל מוסף אבל לא מובן 100% מהשאלה.\n\nלא לא לכצוב יצא לא יצא בדיעבד?",
+   "ts": 1796808073000,
+   "date": "2026-12-09",
+   "time": "11:21",
+   "files": [],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "AC843F8D8B61A77A40CA8111A166A3BE",
+   "sender": "אסף אלדר",
+   "text": "אפליקציה מדהימה. בטח הרבה עבודה",
+   "ts": 1796808091000,
+   "date": "2026-12-09",
+   "time": "11:21",
+   "files": [],
+   "drive": null,
+   "thread": "אסף אלדר",
+   "phone": "972522405556"
+  },
+  {
+   "id": "3EB03B76B22ADF54025D8A",
+   "sender": "חוברות אהבה ושמחה",
+   "text": "📊 *הזנת ציונים במשו\"ב – 01.11.2026 עד 08.12.2026*\n\n*17 מתוך 36* מורים הזינו ציונים (52 מבחנים/בחנים/מטלות, 1126 ציונים לתלמידים)\n\n✅ *הזינו ציונים (17):*\n• אוליאל נועה – 4 עבודת כיתה, 3 מבחן, 1 הכתבה, 1 מבדק הצלחה (212 ציונים) – תורה ג1, הלכה ג1, משנה ג1, שפה ג1, נביא ג1-ג3, משנה ו2\n• גמליאל נעמי – 5 עבודת כיתה, 1 הערכה חלופית, 1 הכתבה (96 ציונים) – הנדסה א2, תורה ג3, הלכה ג3, מדעים ג3, שפה ג3\n• לב יונה אשר חיים – 6 מבחן, 1 בוחן (96 ציונים) – גמרא ד1, הנדסה ד1, גמרא ד3, תורה ה1, נביא ה1, גמרא ו1, הלכה ה1\n• יעקובסון רבקה – 3 עבודת כיתה, 1 בוחן, 1 הערכה חלופית, 1 מבחן (167 ציונים) – משנה ג2, הנדסה ג2, מדעים ד1, משנה ד2, מדעים ה2, מדעים ו2\n• סטחי רחל תהילה – 4 מבחן (110 ציונים) – תורה ג2, הלכה ג2, שפה ג2, שפה ה1\n• דיין חדוה – 2 מבדק הצלחה, 1 עבודת כיתה (65 ציונים) – מדעים ב1, מתמטיקה ג1, מתמטיקה ג3\n• זוהר אורטל – 1 בוחן, 1 הכתבה (33 ציונים) – אנגלית ד1, אנגלית ה1\n• מאמו רחל – 1 הערכה חלופית, 1 מבחן (34 ציונים) – תורה ד3, מתמטיקה ד3\n• מקמל שמואל – 2 מבחן (47 ציונים) – משנה ו1, משנה ד3\n• ריבר חגית – 2 מבדק הצלחה (64 ציונים) – תורה ב1, הלכה ב1\n• שמר הילה – 1 מבדק הצלחה, 1 מבחן (67 ציונים) – תורה ב2, הלכה ב2\n• אסרף אביטל – 1 מבחן (26 ציונים) – הלכה ד2\n• דוד הדסה – 1 עבודת כיתה (14 ציונים) – מתמטיקה ב2\n• טאוב יהודה אריה – 1 מבחן (25 ציונים) – תורה ו2\n• לוי יסכה – 1 מבחן (34 ציונים) – הנדסה ד2\n• עמור פרח שרה – 1 מבחן (20 ציונים) – שפה ד1\n• שוורצבנד חנה – 1 עבודת כיתה (16 ציונים) – מתמטיקה ב2\n\n❌ *לא הזינו אף ציון (19):*\n• אוחנה אורלי (8 קבוצות)\n• אלול שירן שרה (6 קבוצות)\n• אלמקייס תמר (7 קבוצות)\n• אסולין קרן (6 קבוצות)\n• אפטרגוט מלכה (8 קבוצות)\n• בובליל דיקלה (5 קבוצות)\n• דוקטורי נועם יהודית\n• וסרמן חנה (11 קבוצות)\n• טרבלסי מלכה (16 קבוצות)\n• כהן שפרה (9 קבוצות)\n• לוי משה (2 קבוצות)\n• למפ מיכל (13 קבוצות)\n• סבג ג'ולי (6 קבוצות)\n• סויסה מיכל (9 קבוצות)\n• סיבוני מירית (15 קבוצות)\n• סלהוב רננה (10 קבוצות)\n• סלמן לירון (6 קבוצות)\n• פרץ רבקה (9 קבוצות)\n• קלר תמר בר (7 קבוצות)\n\n(ציונים שוטפים לפי תאריך המבחן/המטלה; נשלח אוטומטית ממשו\"ב)",
+   "ts": 1796811549000,
+   "date": "2026-12-09",
+   "time": "12:19",
+   "files": [],
+   "drive": null,
+   "thread": "חוברות אהבה ושמחה",
+   "phone": "972525802694"
+  },
+  {
+   "id": "AC2AE975E19C66996E58FEB641E5722F",
+   "sender": "אוריה דהישראלי",
+   "text": "צרידות חורף שורף בגרון? \nהנה מה לעשות:\nhttps://youtu.be/ykGIzJj4g40?si=tMxFwaUzZBtQ30_x\n\nולכבוד חג החנוכה🕎\nהכנתי נס קטן🦄\nהקורס הדיגיטלי - לשיר בקול חזק ויציב\nבגבוהים\n15 תרגילים לחיזוק הקול\nולצליל יציב\nבנוחות מהבית\n\nעכשיו ב75₪ לזמן מוגבל! \nלרכישה וקבלת גישה מהירה\nhttps://powerhousesinging.ravpage.co.il/hanukkah-course",
+   "ts": 1796811684000,
+   "date": "2026-12-09",
+   "time": "12:21",
+   "files": [],
+   "drive": null,
+   "thread": "אוריה דהישראלי",
+   "phone": "972523350502"
+  },
+  {
+   "id": "A5F05E32CE3978F123E2A2AFECBA4368",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796811810000,
+   "date": "2026-12-09",
+   "time": "12:23",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "221KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/12eUN6iHDiAPmjUwQM6XvsOWLYMIaRo5Y/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACAB1C02047A4791F72A1C2C679B84C9",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796811857000,
+   "date": "2026-12-09",
+   "time": "12:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "145KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gq5DV5kNcNSTAuBt6HZfaf2Cdd-bJayZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gq5DV5kNcNSTAuBt6HZfaf2Cdd-bJayZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACF63225742959EC6D9E9CB24076D47C",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796811866000,
+   "date": "2026-12-09",
+   "time": "12:24",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "19KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1VwUEsOjfjzFOg2d_840XeDPU51K4bbgC/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A53D2608B60068DD359E83525E50F70E",
+   "sender": "אני",
+   "text": "שלחתי שוב להילה את הדוח המלא, למספר 053-459-6413. הגשר רשם שההודעה יצאה ב-12:21.\n\nכדאי שתבדוק איתה שני דברים:\n1. **אם עכשיו הגיע:** ההודעה צריכה להופיע בשיחה עם 052-580-2694, זו שבה היא מקבלת את הדוחות היומיים. כדאי שתבדוק גם בארכיון של וואטסאפ.\n2. **אם גם עכשיו לא הגיע:** אצלך אותה הודעה מגיעה, אז הבעיה לא בתוכן ההודעה. כנראה וואטסאפ עוצר את ההודעות אליה מהמספר השולח. אז אשלח לה הודעת בדיקה קצרה, כדי לדעת אם גם הדוחות היומיים לא יגיעו. כפתרון אפשר להחזיר את המייל אליה, או לבקש ממנה לשמור את 052-580-2694 באנשי הקשר ולשלוח אליו הודעה אחת. בדרך כלל זה משחרר את החסימה.\n\nבכל מקרה, הדוח זמין לה גם בלשונית \"📊 דוח ציונים\" בלוח.",
+   "ts": 1796811893000,
+   "date": "2026-12-09",
+   "time": "12:24",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC76C623E1487187032ED53625D5AE75",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796811954000,
+   "date": "2026-12-09",
+   "time": "12:25",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "52KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/15cMRQUqB4LbaANfq8tf0cm_BCzxtPfhA/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A5093DF403A86FB7386AA58684F31EFB",
+   "sender": "אני",
+   "text": "תשלחי לו הודעה למה היא לא מצליחה לקרוא את מה שאתה שולח אולי אפילו תשלחי את התמונה הזאת שאת שולחת תשלחי לו את המספר למספר הזה ששולח לך",
+   "ts": 1796812008000,
+   "date": "2026-12-09",
+   "time": "12:26",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A57A9BDCDF312E722A5787744A1DC989",
+   "sender": "אני",
+   "text": "בנוסף את נמצאת על המחשב נכון?\nתעשי רענן",
+   "ts": 1796812084000,
+   "date": "2026-12-09",
+   "time": "12:28",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACC5EBBA82F674441802378C790370B4",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812102000,
+   "date": "2026-12-09",
+   "time": "12:28",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "15KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1ZHy0vhgoRfSN9V5y0UAO9Ns94WUj7zLR/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC197163FD1EF5CBF8EFFB39AAB6B4FE",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812114000,
+   "date": "2026-12-09",
+   "time": "12:28",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "26KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1NEwtSJ7MiE1koblPsppaFYhJpzPcjJYW/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACC94399116360CFD47DAC774A4C05CC",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812382000,
+   "date": "2026-12-09",
+   "time": "12:33",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "141KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1VCsmwSvGLuJGvPFXam3QgfO-xE6Hiqew/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1VCsmwSvGLuJGvPFXam3QgfO-xE6Hiqew&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACF27183A61FF140E362B428794AC120",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812389000,
+   "date": "2026-12-09",
+   "time": "12:33",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "15KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1wmeuIJbFufg8IkVocD2_Dx2y6ZWCSHHB/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A5A3ED3A16434A42E8C58326FC3087F8",
+   "sender": "אני",
+   "text": "קיבלת עכשיו הודעה קצרה?",
+   "ts": 1796812439000,
+   "date": "2026-12-09",
+   "time": "12:33",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACEDB1BD3EDCF486F3992FD4485712F0",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812452000,
+   "date": "2026-12-09",
+   "time": "12:34",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "17KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1-nxrJwPehpHqk3X6dtnaw829l24QWtT1/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A59CC7B5BFFBF0C836F7434448908FF7",
+   "sender": "אני",
+   "text": "ברוך ה‘ נמצאה הבעיה \nבעוד כמה דקות הכול יעבוד.",
+   "ts": 1796812572000,
+   "date": "2026-12-09",
+   "time": "12:36",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC66B5F9EF653EDECD90750E4E15D660",
+   "sender": "הילה שמר",
+   "text": "יופי תודה רבה🙏",
+   "ts": 1796812594000,
+   "date": "2026-12-09",
+   "time": "12:36",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACAC9F1035F0AF94C5CCC2DEC2B4F2D6",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812715000,
+   "date": "2026-12-09",
+   "time": "12:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "50KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACAC9F1035F0AF94C5CCC2DEC2B4F2D6_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC1F6678E6797AB0A54354EB4D9E6685",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1796812990000,
+   "date": "2026-12-09",
+   "time": "12:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "164KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gc9yk4xUkkK9u6QN_8GeraXku1AQuYiM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gc9yk4xUkkK9u6QN_8GeraXku1AQuYiM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC3FA39C5D49CA2BF1989DCC052C0FD6",
+   "sender": "הילה שמר",
+   "text": "יופי עכשיו קיבלתי",
+   "ts": 1796813003000,
+   "date": "2026-12-09",
+   "time": "12:43",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A5B8EAAFB962DCB7937BD47F5EDF003A",
+   "sender": "אני",
+   "text": "ברוך ה‘ הזמנתי פרופסור לתקן את הבעיה.",
+   "ts": 1796813011000,
+   "date": "2026-12-09",
+   "time": "12:43",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC4CE5E724B878DC88D37117164EDD56",
+   "sender": "הילה שמר",
+   "text": "חח ברוך ה'🙏",
+   "ts": 1796813091000,
+   "date": "2026-12-09",
+   "time": "12:44",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC3B9C68642FA7E8C1541AF1D50EC6B1",
+   "sender": "הילה שמר",
+   "text": "תודה רבה🙏",
+   "ts": 1796813117000,
+   "date": "2026-12-09",
+   "time": "12:45",
+   "files": [],
+   "drive": null,
+   "thread": "הילה שמר",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A55783969D738A44A123BA260AA8A284",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796813256000,
+   "date": "2026-12-09",
+   "time": "12:47",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "38KB",
+     "type": "image/webp",
+     "path": "media/2026-12/A55783969D738A44A123BA260AA8A284_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972534596413"
+  },
+  {
+   "id": "A50C7427232CC9066DDF5707853FC520",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796818521000,
+   "date": "2026-12-09",
+   "time": "14:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "25KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A50C7427232CC9066DDF5707853FC520_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "A50FBC8828F063DA6EB4756E15F7E419",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796818593000,
+   "date": "2026-12-09",
+   "time": "14:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "37KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A50FBC8828F063DA6EB4756E15F7E419_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "A5BCC2FB36F5CEDCB124C3507CA5395F",
+   "sender": "אני",
+   "text": "הילדים נהנים מהסביבונים",
+   "ts": 1796818676000,
+   "date": "2026-12-09",
+   "time": "14:17",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546785890"
+  },
+  {
+   "id": "A59435D1C9FFE89D92F9E21FFB844DC3",
+   "sender": "אני",
+   "text": "",
+   "ts": 1796818793000,
+   "date": "2026-12-09",
+   "time": "14:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "29KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A59435D1C9FFE89D92F9E21FFB844DC3_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972546270052"
+  },
+  {
+   "id": "ACD760CE7FA397415533FB7FEC757659",
+   "sender": "הודיה",
+   "text": "באהבה רבה מכל הלב",
+   "ts": 1796818936000,
+   "date": "2026-12-09",
+   "time": "14:22",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "A55EA245A35106284D4D73331E7111CE",
+   "sender": "טוביה ברוך",
+   "text": "גדולי התורה בזמן האחים יהודה היה ראש הסנהדרין מכרו את יוסף.....\nהמשמשים בקודש....כבר היה בעבר 1 שמאוד אהב כסף כסף והרב שלו הצליח לעלות על זה .....אלישע הנביא",
+   "ts": 1796818966000,
+   "date": "2026-12-09",
+   "time": "14:22",
+   "files": [],
+   "drive": null,
+   "thread": "טוביה ברוך",
+   "phone": "972546270052"
+  },
+  {
+   "id": "ACBA9A2146199DE41DD8C058A2DD5F33",
+   "sender": "הודיה",
+   "text": "אנחנו שמחות שאתם נהנים מהסביבונים",
+   "ts": 1796819020000,
+   "date": "2026-12-09",
+   "time": "14:23",
+   "files": [],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "ACDEF67428E57625DD4D7E596BA7E7CD",
+   "sender": "הודיה",
+   "text": "",
+   "ts": 1796819138000,
+   "date": "2026-12-09",
+   "time": "14:25",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "37KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACDEF67428E57625DD4D7E596BA7E7CD_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "A5EAD38C28C9D74FFD96BA8E259F3E7A",
+   "sender": "Ajay pal",
+   "text": "שלום בוס, היום אנחנו עוזבים את החדר, שמרתי את המפתחות במקום שאמרת לי, להתראות.",
+   "ts": 1796821562000,
+   "date": "2026-12-09",
+   "time": "15:06",
+   "files": [],
+   "drive": null,
+   "thread": "Ajay pal",
+   "phone": "972506427937"
+  },
+  {
+   "id": "A52651B82C3020C5FF9BE2B8181EEEDF",
+   "sender": "אני",
+   "text": "מתי אתם נוסעים?",
+   "ts": 1796822689000,
+   "date": "2026-12-09",
+   "time": "15:24",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972506427937"
+  },
+  {
+   "id": "A5BBDA3F0AD1583040A08587CEF2A0BA",
+   "sender": "Ajay pal",
+   "text": "היום הסתיימה הכשרת הרישוי של כולם וכל אחד יצא לחדרים שלו.",
+   "ts": 1796823349000,
+   "date": "2026-12-09",
+   "time": "15:35",
+   "files": [],
+   "drive": null,
+   "thread": "Ajay pal",
+   "phone": "972506427937"
+  },
+  {
+   "id": "3EB004E3E2B3A2D347D579",
+   "sender": "אני",
+   "text": "https://www.kol-toda.co.il/teacher-tools/stickers/",
+   "ts": 1796823946000,
+   "date": "2026-12-09",
+   "time": "15:45",
+   "files": [],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
    "phone": "972534596413"
   }
  ]

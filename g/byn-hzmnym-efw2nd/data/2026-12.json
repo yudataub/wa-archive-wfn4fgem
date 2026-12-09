@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-08T10:30:39.428Z",
+ "updated": "2026-12-09T12:09:45.230Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -1086,6 +1086,78 @@
    "files": [],
    "drive": null,
    "phone": "972555531523"
+  },
+  {
+   "id": "A57E675B975C29976BCBF22B5C0AF1C6",
+   "sender": "תמר דרעי",
+   "text": "*בריכה 12×4 מחוממת ומקורה, ג'קוזי,  הוקי, סנוקר, טניס* ועוד...2 חדרי שינה( 9 מיטות + מזרונים) 0526616006\n*מינימום 2 לילות*\nניתן *להשכיר את מתחם הבריכה והמשחקים* לפי שעה ( עד 30 נפשות)",
+   "ts": 1796805573000,
+   "date": "2026-12-09",
+   "time": "10:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "268KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13VsayhTRR-qnVDooRYUdOHFWfZfatU9f/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13VsayhTRR-qnVDooRYUdOHFWfZfatU9f&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526616006"
+  },
+  {
+   "id": "AC49354A1CED9BC01B6F0673B6864FED",
+   "sender": "ריקי",
+   "text": "פנוי לסופ\"ש חנוכה",
+   "ts": 1796809899000,
+   "date": "2026-12-09",
+   "time": "11:51",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "11.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1LCo-RmBF-WeV0n0poVlYBalxQSWLqknR/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC49354A1CED9BC01B6F0673B6864FED_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1LCo-RmBF-WeV0n0poVlYBalxQSWLqknR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972532842047"
+  },
+  {
+   "id": "AC4A3EABFA5E60892F0A327E5793DEA5",
+   "sender": "Gilad kaplan",
+   "text": "פרטים הסעות ופטפטת:",
+   "ts": 1796815658000,
+   "date": "2026-12-09",
+   "time": "13:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "191KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1oFXydQB_7RNlchPhdPM9H_AlmMb4vs-l/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1oFXydQB_7RNlchPhdPM9H_AlmMb4vs-l&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522819708"
+  },
+  {
+   "id": "AC315AF8866CC74D53C311A19F190C35",
+   "sender": "שושי צור",
+   "text": "וילה ענקית באילת\nסיבלוט לסוף השבוע.\nמחיר ממש מיוחד \n0504477961",
+   "ts": 1796818179000,
+   "date": "2026-12-09",
+   "time": "14:09",
+   "files": [],
+   "drive": null,
+   "phone": "972544830620"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בואו שעריו בתודה🙏",
- "updated": "2026-12-06T05:38:52.407Z",
+ "updated": "2026-12-09T09:16:56.206Z",
  "messages": [
   {
    "id": "A5C919E015EECE16CB7A0C382277E425",
@@ -18,6 +18,46 @@
      "path": "https://drive.google.com/file/d/1vKiraCw2sljqf8ISP5YsfMLp5orE_unn/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1vKiraCw2sljqf8ISP5YsfMLp5orE_unn&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502241426"
+  },
+  {
+   "id": "A5DF9BCB82A2D83340C6FF400472720B",
+   "sender": "בית הבעל שם טוב",
+   "text": "",
+   "ts": 1796801366000,
+   "date": "2026-12-09",
+   "time": "09:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "128KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1p0JPG4f1o2uDN_lUY-H6iwh_EJrCJ59d/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1p0JPG4f1o2uDN_lUY-H6iwh_EJrCJ59d&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502241426"
+  },
+  {
+   "id": "A5E1F3190C72F165E8EF817FE8C6E080",
+   "sender": "בית הבעל שם טוב",
+   "text": "זה החידוש הגדול!!!!\nהמהפך מתחיל אצלך בתודעה!!!\nבלי תלות בשינוי המציאות...\nהצטרפות לקבוצה השקטה",
+   "ts": 1796807807000,
+   "date": "2026-12-09",
+   "time": "11:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "120KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1w9atwExCmmL4l6umO-Z9Uf7upk3yXAYK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1w9atwExCmmL4l6umO-Z9Uf7upk3yXAYK&sz=w1200"
     }
    ],
    "drive": null,
