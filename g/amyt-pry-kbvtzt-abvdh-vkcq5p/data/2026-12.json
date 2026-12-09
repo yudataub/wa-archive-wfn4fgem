@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "עמית פרי קבוצת עבודה",
- "updated": "2026-12-09T17:46:14.765Z",
+ "updated": "2026-12-09T21:37:25.752Z",
  "messages": [
   {
    "id": "3A79DCC11B3C66343634",
@@ -111,6 +111,47 @@
    "time": "19:46",
    "files": [],
    "drive": null
+  },
+  {
+   "id": "3A907D6828973F4144C3",
+   "sender": "נריה",
+   "text": "",
+   "ts": 1796852197000,
+   "date": "2026-12-09",
+   "time": "23:36",
+   "files": [
+    {
+     "name": "משימה א סינכרונית 3 נריה ואורי.docx",
+     "size": "18KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1g8f4VVQbYrarE6AR0KJxdSUDod69YBuI/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972556641500"
+  },
+  {
+   "id": "3A8B97BA02FDD707113C",
+   "sender": "נריה",
+   "text": "@24661769330877",
+   "ts": 1796852204000,
+   "date": "2026-12-09",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972556641500"
+  },
+  {
+   "id": "3A7640DF32ED186EFBAF",
+   "sender": "נריה",
+   "text": "אורי תעלה את זה אצלך עבדתי מאוד קשה על זה",
+   "ts": 1796852218000,
+   "date": "2026-12-09",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972556641500"
   }
  ]
 }

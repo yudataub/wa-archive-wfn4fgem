@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-09T21:01:25.278Z",
+ "updated": "2026-12-09T21:38:55.790Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -2458,6 +2458,17 @@
    "files": [],
    "drive": null,
    "phone": "972547177119"
+  },
+  {
+   "id": "A5CEE59825558F15FD838BA3F4DF95ED",
+   "sender": "Harelectronics",
+   "text": "מתי יש ערבית",
+   "ts": 1796852325000,
+   "date": "2026-12-09",
+   "time": "23:38",
+   "files": [],
+   "drive": null,
+   "phone": "972509252690"
   }
  ]
 }
