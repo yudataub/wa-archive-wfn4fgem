@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-08T19:49:21.982Z",
+ "updated": "2026-12-09T00:34:47.838Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -1032,6 +1032,17 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972586522072"
+  },
+  {
+   "id": "3EB086B6E4DF9BA8926481",
+   "sender": "הרב שמואל כ\"ץ",
+   "text": "הלילה מצאתי תמונות מיוחדות, הוספתי אותן למצגת.\nוכן מספר הוספות חשובות.\n\nhttps://docs.google.com/presentation/d/1IJRIKbGTUGcajzNkSrXgQP8t7ECeKBfx/edit?usp=sharing&ouid=104637392439041079330&rtpof=true&sd=true",
+   "ts": 1796776473000,
+   "date": "2026-12-09",
+   "time": "02:34",
+   "files": [],
    "drive": null,
    "phone": "972586522072"
   }
