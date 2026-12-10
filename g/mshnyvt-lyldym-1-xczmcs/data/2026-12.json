@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משניות לילדים 1⃣",
- "updated": "2026-12-09T08:39:25.593Z",
+ "updated": "2026-12-10T16:54:17.185Z",
  "messages": [
   {
    "id": "A5B08EFCDC25168228ABD99DF2D4CEF6",
@@ -162,6 +162,48 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972555533789"
+  },
+  {
+   "id": "A58A8874006802859728632108EE3D9C",
+   "sender": "משנת חיים",
+   "text": "*היום החידון הגדול בשעה 19:00*\nקישור יישלח כאן בקבוצה כ5 דקות לפני...\n\nונסיים עם משנה ד':\nhttps://youtu.be/EZiwio5oW3o?si=QRgpaFdhj2kc-0Ly\n*איזה כיף למי שהשיב לכל ההקלטות- כבר סיימנו את פרק א', אלופים👑👑*\n📼מצורפים הקלטה ושיר למי שאין יוטיוב\n...........\n🕯️לע\"נ שמחה בת בהיה ז\"ל\n...........\n*כאן מזמינים חברים נוספים:\n..........\nהלימוד לרפואת כל פצועי מערכת הביטחון הי\"ו \n\nחנוכה שמח🍩",
+   "ts": 1796891370000,
+   "date": "2026-12-10",
+   "time": "10:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "682KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1BhSKYfkMcqfJfN1dqGS0dH916XIZh7rK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1BhSKYfkMcqfJfN1dqGS0dH916XIZh7rK&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972555533789"
+  },
+  {
+   "id": "A569E778A79278BD9111FF3167B5E8DB",
+   "sender": "אביצור מרדכי",
+   "text": "[סקר]",
+   "ts": 1796892585000,
+   "date": "2026-12-10",
+   "time": "10:49",
+   "files": [],
+   "drive": null,
+   "phone": "972535272728"
+  },
+  {
+   "id": "A5FC09BAAD033A36E962695A28108A38",
+   "sender": "משנת חיים",
+   "text": "שלום לכל הצדיקים🥰\nזה הקישור לכניסה לחידון:\nhttps://edu-il.zoom.us/j/2061793798\nמתחילים ממש בעוד כמה דקות...",
+   "ts": 1796921641000,
+   "date": "2026-12-10",
+   "time": "18:54",
+   "files": [],
    "drive": null,
    "phone": "972555533789"
   }

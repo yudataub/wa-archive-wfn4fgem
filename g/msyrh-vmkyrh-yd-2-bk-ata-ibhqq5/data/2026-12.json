@@ -1,0 +1,36 @@
+{
+ "month": "2026-12",
+ "group": "מסירה ומכירה יד 2 בק.אתא",
+ "updated": "2026-12-10T10:12:11.127Z",
+ "messages": [
+  {
+   "id": "A510558B45D2D55EF0B064D0C3511F3A",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1796897494000,
+   "date": "2026-12-10",
+   "time": "12:11",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "249KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1n0pgB72uP0PVlfmcUvxmgC2S3yI8jQU9/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1n0pgB72uP0PVlfmcUvxmgC2S3yI8jQU9&sz=w1200"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "A5196A83A155BDEF0EBA8A2792894423",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "מיטה יהודית ברחוב מגינים 5 ליד הפח הכתום עומד שמה עכשיו",
+   "ts": 1796897506000,
+   "date": "2026-12-10",
+   "time": "12:11",
+   "files": [],
+   "drive": null
+  }
+ ]
+}

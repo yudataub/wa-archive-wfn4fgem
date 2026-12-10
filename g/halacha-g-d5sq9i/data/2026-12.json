@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ג'",
- "updated": "2026-12-08T10:50:09.720Z",
+ "updated": "2026-12-10T18:59:49.038Z",
  "messages": [
   {
    "id": "A5C191874EA033F880BFCCD80BBAA081",
@@ -31,6 +31,49 @@
     }
    ],
    "drive": null
+  },
+  {
+   "id": "AC045A6B6E19E3735C7DBEB66920B47D",
+   "sender": "חן לביא",
+   "text": "*איך מזמנים ניסים לחיינו?*\n\nגישה לפרשה | פרשת השבוע לאור שיחות הרבי מליובאוויטש\nפרשת מקץ - חנוכה\n\nשתפו גם אחרים ברעיון חסידי על הפרשה ✨\n\nלקבלת הסרטון השבועי, הצטרפו לקבוצת הוואטסאפ:",
+   "ts": 1796914066000,
+   "date": "2026-12-10",
+   "time": "16:47",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "14.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1WVcnr30qUoCIZPbGPTbYLIaMd6NL-KHB/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC045A6B6E19E3735C7DBEB66920B47D_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1WVcnr30qUoCIZPbGPTbYLIaMd6NL-KHB&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587708082"
+  },
+  {
+   "id": "ACC2B740C74D0A31A9C1D5CD31312C6C",
+   "sender": "מתנאל",
+   "text": "האם זה מפוקח?\nהאם התכנים שם נקיים?",
+   "ts": 1796929100000,
+   "date": "2026-12-10",
+   "time": "20:58",
+   "files": [],
+   "drive": null,
+   "phone": "972503242808"
+  },
+  {
+   "id": "AC213BAAF5678900363B14F1C0BF7E6B",
+   "sender": "ARAZI SHARONA",
+   "text": "לא מפוקח פרטי. תכנים נקיים. חודש מבורך",
+   "ts": 1796929189000,
+   "date": "2026-12-10",
+   "time": "20:59",
+   "files": [],
+   "drive": null,
+   "phone": "972502123444"
   }
  ]
 }

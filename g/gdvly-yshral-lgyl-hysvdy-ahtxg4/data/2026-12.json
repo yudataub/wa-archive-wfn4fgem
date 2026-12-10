@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גדולי ישראל לגיל היסודי",
- "updated": "2026-12-09T05:46:22.926Z",
+ "updated": "2026-12-10T09:38:10.654Z",
  "messages": [
   {
    "id": "AC659BA049B9BD6C15F26582415BED8C",
@@ -120,6 +120,28 @@
    ],
    "drive": null,
    "phone": "972526070439"
+  },
+  {
+   "id": "AC7A41828C8DBE358B00384B0FF8503F",
+   "sender": "עדינה וייס🌹",
+   "text": "https://youtu.be/8PVjBda5WUM?si=gJpv4NJAq7JW-gN4",
+   "ts": 1796895457000,
+   "date": "2026-12-10",
+   "time": "11:37",
+   "files": [],
+   "drive": null,
+   "phone": "972527203161"
+  },
+  {
+   "id": "AC8F5EE77CC9A963AEC81F1762ADC637",
+   "sender": "עדינה וייס🌹",
+   "text": "סרטון על הרב פנחס קהתי",
+   "ts": 1796895470000,
+   "date": "2026-12-10",
+   "time": "11:37",
+   "files": [],
+   "drive": null,
+   "phone": "972527203161"
   }
  ]
 }

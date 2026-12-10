@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מסירות ומציאות רחוב בקרית אתא",
- "updated": "2026-12-09T16:33:13.898Z",
+ "updated": "2026-12-10T19:24:54.117Z",
  "messages": [
   {
    "id": "3AF9B0EAC17B99D08E67",
@@ -136,6 +136,110 @@
    ],
    "drive": null,
    "phone": "972548084484"
+  },
+  {
+   "id": "3A207C43AC01CB105EC8",
+   "sender": "יפה",
+   "text": "רוחב 80 אורך 190",
+   "ts": 1796911125000,
+   "date": "2026-12-10",
+   "time": "15:58",
+   "files": [],
+   "drive": null,
+   "phone": "972548005466"
+  },
+  {
+   "id": "3A9D54B928E01C712AAE",
+   "sender": "יפה",
+   "text": "מזרן יחיד בגובה 26 ס״מ במצב חדש למסירה",
+   "ts": 1796911125000,
+   "date": "2026-12-10",
+   "time": "15:58",
+   "files": [],
+   "drive": null,
+   "phone": "972548005466"
+  },
+  {
+   "id": "3AC8C21F4F6E33660EAF",
+   "sender": "יפה",
+   "text": "",
+   "ts": 1796911126000,
+   "date": "2026-12-10",
+   "time": "15:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "197KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1LQQcToKde1mu1LEGa84oPkZ4m6yXekYf/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1LQQcToKde1mu1LEGa84oPkZ4m6yXekYf&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548005466"
+  },
+  {
+   "id": "3AFAEB12E63232755B93",
+   "sender": "יפה",
+   "text": "",
+   "ts": 1796911512000,
+   "date": "2026-12-10",
+   "time": "16:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "340KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1jPXW8z57NW3U3x6sVcw_vKFqeoocosUm/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1jPXW8z57NW3U3x6sVcw_vKFqeoocosUm&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548005466"
+  },
+  {
+   "id": "3EB0D297C66809E1E4BFB1",
+   "sender": "שרי",
+   "text": "למסירה, כל המוצרים למסירה👇\n\nhttps://whatsapp.com/channel/0029VbDp5HyFXUuT36cHFN3k",
+   "ts": 1796921843000,
+   "date": "2026-12-10",
+   "time": "18:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "201KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1BkL4LSujFjuxXoK85JkjFSY5Tx_1WI6x/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1BkL4LSujFjuxXoK85JkjFSY5Tx_1WI6x&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972503860060"
+  },
+  {
+   "id": "ACF8ECC227CB10F53914FD2F30489A43",
+   "sender": "לירז",
+   "text": "מי יכול לעזור",
+   "ts": 1796927551000,
+   "date": "2026-12-10",
+   "time": "20:32",
+   "files": [],
+   "drive": null,
+   "phone": "972548084484"
+  },
+  {
+   "id": "ACC535B5749E647D842A56CEC373B621",
+   "sender": "חדוה בן דוד",
+   "text": "שולחת לך בפרטי",
+   "ts": 1796930688000,
+   "date": "2026-12-10",
+   "time": "21:24",
+   "files": [],
+   "drive": null,
+   "phone": "972544441625"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מתמחי תשפ״ז-הודעות ועדכונים מכללת שאנן",
- "updated": "2026-12-08T09:24:48.441Z",
+ "updated": "2026-12-10T07:05:16.381Z",
  "messages": [
   {
    "id": "3A3ED39B6E7861A83066",
@@ -38,6 +38,44 @@
      "path": "https://drive.google.com/file/d/1tydWZcjKpsBPIdH1MGIfFuKhtuQ4XToX/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1tydWZcjKpsBPIdH1MGIfFuKhtuQ4XToX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506924904"
+  },
+  {
+   "id": "4AEBFBAED176D6008BE8",
+   "sender": "Adi Zvieli",
+   "text": "https://meyda.education.gov.il/files/edu-hub/sherut/A_metmachim4.pdf",
+   "ts": 1796886292000,
+   "date": "2026-12-10",
+   "time": "09:04",
+   "files": [
+    {
+     "name": "A_metmachim4.pdf",
+     "size": "1.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/14_-kgw1buRt3mmmI_VEbokg7K5Yhrlp8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506924904"
+  },
+  {
+   "id": "4A19A9E37E3A7F6E6918",
+   "sender": "Adi Zvieli",
+   "text": "https://meyda.education.gov.il/files/edu-hub/sherut/A_metmachim2.pdf",
+   "ts": 1796886296000,
+   "date": "2026-12-10",
+   "time": "09:04",
+   "files": [
+    {
+     "name": "A_metmachim2.pdf",
+     "size": "1.5MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/18lo8KaJmC551afrMMxBJ2d_SviB_r5_V/view?usp=drivesdk",
+     "skipped": ""
     }
    ],
    "drive": null,

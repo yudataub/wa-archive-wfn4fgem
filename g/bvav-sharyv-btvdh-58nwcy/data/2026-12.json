@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בואו שעריו בתודה🙏",
- "updated": "2026-12-09T09:16:56.206Z",
+ "updated": "2026-12-10T05:29:45.060Z",
  "messages": [
   {
    "id": "A5C919E015EECE16CB7A0C382277E425",
@@ -60,6 +60,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1w9atwExCmmL4l6umO-Z9Uf7upk3yXAYK&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972502241426"
+  },
+  {
+   "id": "A5278184C1EA76DC45E02F35A4F30500",
+   "sender": "בית הבעל שם טוב",
+   "text": "",
+   "ts": 1796880449000,
+   "date": "2026-12-10",
+   "time": "07:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "128KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/12a3un3v7Gj0te88vQl5TX6lxVJixbDd-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=12a3un3v7Gj0te88vQl5TX6lxVJixbDd-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502241426"
+  },
+  {
+   "id": "A59D7D3917FEAC9844EBD8497EB6E14C",
+   "sender": "בית הבעל שם טוב",
+   "text": "דבריו הנפלאים של הרב אליהו זצוק\"ל *על מעלת ההודיה* \n\nhttps://youtube.com/shorts/tt4yuXmu0Xk?si=mUv3ZVe5CeaGnaEW\n\n*תזכורת*\nלעצור לכמה רגעים ופשוט להודות לה' יתברך.",
+   "ts": 1796880578000,
+   "date": "2026-12-10",
+   "time": "07:29",
+   "files": [],
    "drive": null,
    "phone": "972502241426"
   }
