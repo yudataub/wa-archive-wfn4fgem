@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-10T20:09:46.866Z",
+ "updated": "2026-12-10T23:01:08.288Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -2606,7 +2606,8 @@
      "path": "https://drive.google.com/file/d/1sIaAeBzFMtiJR9VC4pDyA4NB8HKbW5W2/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACAFD1949C1A48ED8C22A8276E26BEDF_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1sIaAeBzFMtiJR9VC4pDyA4NB8HKbW5W2&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1sIaAeBzFMtiJR9VC4pDyA4NB8HKbW5W2&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-shl-rksym-tjakqr/v/2026-12/ACAFD1949C1A48ED8C22A8276E26BEDF_0.mp4"
     }
    ],
    "drive": null,
@@ -2803,6 +2804,26 @@
    "files": [],
    "drive": null,
    "phone": "972559334207"
+  },
+  {
+   "id": "AC8522B767893D301E540287575E4C3F",
+   "sender": "שלמה",
+   "text": "נמצא באוטובוס מבני ברק לרכסים בשעה 00.45 בלילה",
+   "ts": 1796943645000,
+   "date": "2026-12-11",
+   "time": "01:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "158KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ty7BD7p4y7BM3g8T27bE1JnNXm7C9aDH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ty7BD7p4y7BM3g8T27bE1JnNXm7C9aDH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545625630"
   }
  ]
 }

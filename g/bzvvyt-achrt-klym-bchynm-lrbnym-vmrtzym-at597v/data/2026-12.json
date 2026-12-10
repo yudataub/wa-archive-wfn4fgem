@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בזווית אחרת | כלים בחינם לרבנים ומרצים",
- "updated": "2026-12-10T20:59:34.535Z",
+ "updated": "2026-12-10T21:23:34.936Z",
  "messages": [
   {
    "id": "3EB04867034BD9F17B8A6E",
@@ -5351,7 +5351,8 @@
      "path": "https://drive.google.com/file/d/18Qh-rdZ5SDeYsFjvsPGepFaLOA0iXvBY/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC798AACE741D1861F58E137090559A0_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=18Qh-rdZ5SDeYsFjvsPGepFaLOA0iXvBY&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=18Qh-rdZ5SDeYsFjvsPGepFaLOA0iXvBY&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-bzvvyt-achrt-klym-bchynm-lrbnym-vmrtzym-at597v-3/v/2026-12/AC798AACE741D1861F58E137090559A0_0.mp4"
     }
    ],
    "drive": null,
@@ -5694,7 +5695,8 @@
      "path": "https://drive.google.com/file/d/1nn2_Q4yj5k-HN6iv-DZR-tLbEsvy_esL/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A580F9A89EB1BA20C08BB286DF47B484_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1nn2_Q4yj5k-HN6iv-DZR-tLbEsvy_esL&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1nn2_Q4yj5k-HN6iv-DZR-tLbEsvy_esL&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-bzvvyt-achrt-klym-bchynm-lrbnym-vmrtzym-at597v-3/v/2026-12/A580F9A89EB1BA20C08BB286DF47B484_0.mp4"
     }
    ],
    "drive": null,
@@ -5998,6 +6000,28 @@
    "ts": 1796936374000,
    "date": "2026-12-10",
    "time": "22:59",
+   "files": [],
+   "drive": null,
+   "phone": "972527190180"
+  },
+  {
+   "id": "AC41803307B6132E45E6416A20B6D1D5",
+   "sender": "הרב עידו שקלבר",
+   "text": "איך אני עושה מקריינות סרטון",
+   "ts": 1796937772000,
+   "date": "2026-12-10",
+   "time": "23:22",
+   "files": [],
+   "drive": null,
+   "phone": "972543403336"
+  },
+  {
+   "id": "3EB03C098DD02549910D66",
+   "sender": "אורן · מזכיר בזווית אחרת",
+   "text": "*הרב עידו שקלבר*, כדי להפוך קריינות לסרטון יש כמה דרכים לפי מה שתרצו:\n\n1. *\"סרטון מצויר\"*: נכנסים ל anim.adifferentangle.ai, כותבים נושא או מדביקים את הטקסט בשדה \"על מה הסרטון?\", מקריאים ומקליטים את התסריט, והכלי בונה סרטון מונפש עם כתוביות ומוזיקה.\n2. *\"שיעור לשורטים\"*: אם יש לכם כבר הקלטת שמע מוכנה, מעלים את קובץ הקול, מוסיפים *\"📷 תמונת הרב לפתיחה\"* ולוחצים *\"✨ מצא קטעים\"* כדי לקבל שורט עם כתוביות וקטעי בינה מלאכותית.\n3. *עורך הווידאו*: אפשר להעלות את קובץ הקול לעורך הווידאו בכתובת studio.adifferentangle.ai, להוסיף אותו לציר הזמן, וליצור כתוביות אוטומטיות.\n\n📖 במדריך: https://apps.adifferentangle.ai\n\n💡 אפשר לשאול אותי גם בתוך כל כלי, וזה מהיר יותר: לוחצים על הלשונית הצהובה *אורן* בצד ימין של המסך, ואפשר לצרף שם צילום מסך.",
+   "ts": 1796937791000,
+   "date": "2026-12-10",
+   "time": "23:23",
    "files": [],
    "drive": null,
    "phone": "972527190180"
