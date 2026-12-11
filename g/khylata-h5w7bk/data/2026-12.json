@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילאתא",
- "updated": "2026-12-10T21:56:37.259Z",
+ "updated": "2026-12-10T23:52:01.290Z",
  "messages": [
   {
    "id": "AC48A80EAD4142E4A68CF5FC613284BB",
@@ -1683,6 +1683,63 @@
    "files": [],
    "drive": null,
    "phone": "972546225644"
+  },
+  {
+   "id": "ACC0EAF8CA7E8B70BE9C3ED45F8093F9",
+   "sender": "חגית אוחנה",
+   "text": "",
+   "ts": 1796946569000,
+   "date": "2026-12-11",
+   "time": "01:49",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "996KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1WJHcztFbwuiDvD6eA58eqMlO_V7Ufl1S/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506902097"
+  },
+  {
+   "id": "AC601E061061310F4337195E62892716",
+   "sender": "חגית אוחנה",
+   "text": "",
+   "ts": 1796946594000,
+   "date": "2026-12-11",
+   "time": "01:49",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "13KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1UjdGBy-jpHHbUARx9MEhRDO0VdwlTbxT/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506902097"
+  },
+  {
+   "id": "AC649AF0282B33D412F6C0A408887D66",
+   "sender": "חגית אוחנה",
+   "text": "",
+   "ts": 1796946705000,
+   "date": "2026-12-11",
+   "time": "01:51",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "26KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1UB9tqP0G0Q5L_U8o1qyoFceWVPg3n3Zk/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506902097"
   }
  ]
 }
