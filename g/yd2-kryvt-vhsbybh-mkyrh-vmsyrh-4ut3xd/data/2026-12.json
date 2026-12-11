@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🛍️ יד2 קריות והסביבה – מכירה ומסירה 🛍️",
- "updated": "2026-12-10T18:28:18.502Z",
+ "updated": "2026-12-11T09:04:53.716Z",
  "messages": [
   {
    "id": "A5239BCC69DF5EB7D9B96F05D0A9E70B",
@@ -904,6 +904,46 @@
    ],
    "drive": null,
    "phone": "972523442668"
+  },
+  {
+   "id": "3A21782BAEAEF475383E",
+   "sender": "דנה מוזס",
+   "text": "למכירה תנור בילד אין של חברת סאוטר כחדש❣️❣️❣️\nעובד מעולה,כל הפונקציות תקינות לחלוטין❣️\nרק-450שח!\nאיסוף מקרית אתא.\n0509535820,דנה.",
+   "ts": 1796979863000,
+   "date": "2026-12-11",
+   "time": "11:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "217KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1wOK7LlKKpNdNc8y3ntQgC5czLcnpFOP6/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1wOK7LlKKpNdNc8y3ntQgC5czLcnpFOP6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509535820"
+  },
+  {
+   "id": "3A0983D35A63960D8995",
+   "sender": "דנה מוזס",
+   "text": "",
+   "ts": 1796979864000,
+   "date": "2026-12-11",
+   "time": "11:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "317KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Rh5cfF91zhIOmSYk97z6eVNXdcz4xxcm/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Rh5cfF91zhIOmSYk97z6eVNXdcz4xxcm&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509535820"
   }
  ]
 }

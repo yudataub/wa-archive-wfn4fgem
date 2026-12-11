@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מסירות ומציאות רחוב בקרית אתא",
- "updated": "2026-12-10T19:24:54.117Z",
+ "updated": "2026-12-11T09:30:54.198Z",
  "messages": [
   {
    "id": "3AF9B0EAC17B99D08E67",
@@ -240,6 +240,130 @@
    "files": [],
    "drive": null,
    "phone": "972544441625"
+  },
+  {
+   "id": "3AE1D96CDA238457E3DA",
+   "sender": "יפה",
+   "text": "",
+   "ts": 1796973765000,
+   "date": "2026-12-11",
+   "time": "09:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "333KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Il1XX_sjIssZdgihNqJKp1p70SG9FPjJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Il1XX_sjIssZdgihNqJKp1p70SG9FPjJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548005466"
+  },
+  {
+   "id": "3A66E3B35B6EA7FE8234",
+   "sender": "יפה",
+   "text": "מזרן יחיד גובה 26 אורך 190 על 80 רוחב במצב חדש",
+   "ts": 1796973794000,
+   "date": "2026-12-11",
+   "time": "09:23",
+   "files": [],
+   "drive": null,
+   "phone": "972548005466"
+  },
+  {
+   "id": "AC200034A812250907AE7B697756C22F",
+   "sender": "ויקטוריה",
+   "text": "למסירה \n2 שמיכות מעבר יחיד \n1 מהם בקוגן",
+   "ts": 1796981434000,
+   "date": "2026-12-11",
+   "time": "11:30",
+   "files": [],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "AC1DE24C1DCB023D32D28497B9E2FAC7",
+   "sender": "ויקטוריה",
+   "text": "",
+   "ts": 1796981435000,
+   "date": "2026-12-11",
+   "time": "11:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "122KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13LcswF20lkSiRId34mjthDL9XslaHOZk/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13LcswF20lkSiRId34mjthDL9XslaHOZk&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "AC2BCD0FAB56BF9B3D32D76370F73CC9",
+   "sender": "ויקטוריה",
+   "text": "",
+   "ts": 1796981435000,
+   "date": "2026-12-11",
+   "time": "11:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "372KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1x4HmJ5BTOlhzjjHfVtMhzF_LAN-jlYco/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1x4HmJ5BTOlhzjjHfVtMhzF_LAN-jlYco&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "AC4E19D4E978465AF0C239F486B778D6",
+   "sender": "ויקטוריה",
+   "text": "וונזי שלד מידה 12",
+   "ts": 1796981435000,
+   "date": "2026-12-11",
+   "time": "11:30",
+   "files": [],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "ACE22A764B356B64FB080C9401F9E584",
+   "sender": "ויקטוריה",
+   "text": "",
+   "ts": 1796981435000,
+   "date": "2026-12-11",
+   "time": "11:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "154KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sJe8dTMxFMOVH8KGTJuLRjdPE83-cd9B/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sJe8dTMxFMOVH8KGTJuLRjdPE83-cd9B&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "ACF8B49581DAB69AA3A6709AB4EA92D0",
+   "sender": "ויקטוריה",
+   "text": "מעיל עם פרווה מידה 12",
+   "ts": 1796981435000,
+   "date": "2026-12-11",
+   "time": "11:30",
+   "files": [],
+   "drive": null,
+   "phone": "972528969584"
   }
  ]
 }

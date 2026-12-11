@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מובילי קבוצות \"חומר פתוח\"",
- "updated": "2026-12-10T21:47:37.137Z",
+ "updated": "2026-12-11T10:07:54.806Z",
  "messages": [
   {
    "id": "3EB026457AB94D3ABE7101",
@@ -83,6 +83,123 @@
    "date": "2026-12-10",
    "time": "23:47",
    "files": [],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "3EB0E950D25CCCC8698C27",
+   "sender": "חפציה",
+   "text": "נראה לי ההרשאה אמורה לעבוד לכם.\nהתמונות נחתכות הוא מטפל עכשיו, אבל זה כבר מתחיל להיראות נחמד...",
+   "ts": 1796976398000,
+   "date": "2026-12-11",
+   "time": "10:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "218KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15fJkpWp5vRmoZLoZSdxFM0tYgz8ehCGS/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15fJkpWp5vRmoZLoZSdxFM0tYgz8ehCGS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "ACDCA11EA1A6692005979DB0C61AC854",
+   "sender": "Naama Danino",
+   "text": "נראה מדהים!!!",
+   "ts": 1796976946000,
+   "date": "2026-12-11",
+   "time": "10:15",
+   "files": [],
+   "drive": null,
+   "phone": "972556677629"
+  },
+  {
+   "id": "AC1FE6422933135FBEE47A2F8B0B9B5D",
+   "sender": "Naama Danino",
+   "text": "בעצם, הפריסה זו חלוקה לשיעורים ואיזושהי הצעה למה ללמד בשיעור?\nחשבתי שתהיה אפשרות לחומרי למידה מחומר פתוח.",
+   "ts": 1796981825000,
+   "date": "2026-12-11",
+   "time": "11:37",
+   "files": [],
+   "drive": null,
+   "phone": "972556677629"
+  },
+  {
+   "id": "3EB064533690FDD0972B6D",
+   "sender": "חפציה",
+   "text": "כן, בדיוק.\nאחרי שאת בוחרת פריסה ומיישמת אותה על קבוצה תראי הצעות לכל שיעור",
+   "ts": 1796982163000,
+   "date": "2026-12-11",
+   "time": "11:42",
+   "files": [],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "3EB0B1AF824ADCEDDEE2A1",
+   "sender": "Naama Danino",
+   "text": "זה מקסים. צריך לשים לב שהחומרים המוצעים לא בהכרח מתאימים לנושא. פתחתי כיתה ז' בתנ\"ך. והציעו לי חומרים של כיתה ב ושל תיכון.",
+   "ts": 1796982522000,
+   "date": "2026-12-11",
+   "time": "11:48",
+   "files": [],
+   "drive": null,
+   "phone": "972556677629"
+  },
+  {
+   "id": "3EB035064C33E9FEF58DF8",
+   "sender": "חפציה",
+   "text": "יש שתי רמות. בהתחלה פרפרים מתאימים, אחריהם מוצעים דברים שקשורים פחות.\nאם אין דברים בנושא - זה מיד יקפוץ לשני, ואז באמת פחות מוצלח.\nתנסי בהתחלה עם נושא שיש עליו הרבה חומרים",
+   "ts": 1796983547000,
+   "date": "2026-12-11",
+   "time": "12:05",
+   "files": [],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "3EB0D56F41DE03B40AEAB7",
+   "sender": "חפציה",
+   "text": "וגם - אפשר להדביק תמונות מלוות לשיעור, קישורים, והכי מגניב - HTML וזה מתחבר לשיעור",
+   "ts": 1796983584000,
+   "date": "2026-12-11",
+   "time": "12:06",
+   "files": [],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "3EB04FD32D361695E3EE08",
+   "sender": "חפציה",
+   "text": "כלומר כשאין די חומר במאגר",
+   "ts": 1796983593000,
+   "date": "2026-12-11",
+   "time": "12:06",
+   "files": [],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "3EB01270B45D1A616B6CAA",
+   "sender": "חפציה",
+   "text": "",
+   "ts": 1796983648000,
+   "date": "2026-12-11",
+   "time": "12:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "162KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rcVkRs8VeFNoyxLezn3LYqR3hAttFDIy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rcVkRs8VeFNoyxLezn3LYqR3hAttFDIy&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972544477081"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ברקאי הורים",
- "updated": "2026-12-07T09:04:33.510Z",
+ "updated": "2026-12-11T06:29:13.252Z",
  "messages": [
   {
    "id": "A5844BAA83CE7F56FEB882CC196E9DC7",
@@ -1272,6 +1272,26 @@
      "type": "audio/mp4",
      "path": "https://drive.google.com/file/d/1VHpi1ziENABubEV3Rk2HD8eDHiDxK8Zz/view?usp=drivesdk",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A55DBF598CB69099E67E9F3D306745B5",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "נשלח לתלמידים",
+   "ts": 1796970532000,
+   "date": "2026-12-11",
+   "time": "08:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "157KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PvxsOh4YcqH6VXl6V1USAxlr12U2aEXH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PvxsOh4YcqH6VXl6V1USAxlr12U2aEXH&sz=w1200"
     }
    ],
    "drive": null,

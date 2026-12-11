@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-12-10T09:32:10.608Z",
+ "updated": "2026-12-11T11:11:25.944Z",
  "messages": [
   {
    "id": "3EB0A8719BB4AAC396A5F6",
@@ -124,6 +124,27 @@
      "path": "https://drive.google.com/file/d/1v-PJ0pjkP-RRdaC4U-cGNXQnsKpkPbWl/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1v-PJ0pjkP-RRdaC4U-cGNXQnsKpkPbWl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB0FADFCE09BE001E0E1A",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*שיחה קולנועית בנושא הספר בחנות ספרים בזמן גשם*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 11/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1796987477000,
+   "date": "2026-12-11",
+   "time": "13:11",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "1018KB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1gijysOiRoDmNdpTBZQTtyGAhwS2fJoDE/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB0FADFCE09BE001E0E1A_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1gijysOiRoDmNdpTBZQTtyGAhwS2fJoDE&sz=w1200"
     }
    ],
    "drive": null,

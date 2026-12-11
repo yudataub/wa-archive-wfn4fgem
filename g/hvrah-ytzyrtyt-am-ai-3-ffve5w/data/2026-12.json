@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם ai 3️⃣",
- "updated": "2026-12-10T09:31:10.595Z",
+ "updated": "2026-12-11T14:00:39.616Z",
  "messages": [
   {
    "id": "A589596DC1F52F3ACF8F281943F03910",
@@ -253,6 +253,38 @@
    ],
    "drive": null,
    "phone": "972523930628"
+  },
+  {
+   "id": "3EB088CA93183700FE6199",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*שיחה קולנועית בנושא הספר בחנות ספרים בזמן גשם*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 11/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1796987386000,
+   "date": "2026-12-11",
+   "time": "13:09",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "1018KB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1DbCt9lgz4JRPQvxK10y1-4IVmrAHGsIu/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB088CA93183700FE6199_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1DbCt9lgz4JRPQvxK10y1-4IVmrAHGsIu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "AC8955A76BCD027EF05D6103437CD190",
+   "sender": "zoe shain",
+   "text": "מה דעתכם על muse?",
+   "ts": 1796997621000,
+   "date": "2026-12-11",
+   "time": "16:00",
+   "files": [],
+   "drive": null,
+   "phone": "40753352734"
   }
  ]
 }

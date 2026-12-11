@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "💚 לב על לב 💚 הקהילה למטפלים/ות✨",
- "updated": "2026-12-10T21:09:34.716Z",
+ "updated": "2026-12-11T07:10:51.831Z",
  "messages": [
   {
    "id": "2AB44A424A8338EF7AA3",
@@ -72,6 +72,37 @@
    "ts": 1796936956000,
    "date": "2026-12-10",
    "time": "23:09",
+   "files": [],
+   "drive": null,
+   "phone": "972525151212"
+  },
+  {
+   "id": "2A0B5E11EE29C440CC65",
+   "sender": "קהילת לב על לב",
+   "text": "",
+   "ts": 1796973045000,
+   "date": "2026-12-11",
+   "time": "09:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "182KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1InLwFTfICyad7i0_CkJZK8080AWEAviy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1InLwFTfICyad7i0_CkJZK8080AWEAviy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525151212"
+  },
+  {
+   "id": "2AB05BE089E12632520C",
+   "sender": "קהילת לב על לב",
+   "text": "בוקר שיש מבורך✨💫\n\nהזדמנות אחרונה להצטרף\n*נותרו מקומות בודדים בקורס ערב בלבד😊*.",
+   "ts": 1796973046000,
+   "date": "2026-12-11",
+   "time": "09:10",
    "files": [],
    "drive": null,
    "phone": "972525151212"

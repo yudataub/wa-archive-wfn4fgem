@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-09T05:16:14.676Z",
+ "updated": "2026-12-11T04:05:11.054Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -327,6 +327,45 @@
      "path": "https://drive.google.com/file/d/1alLP59NJwWSitdV3uru53UzLeJLomMkU/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1alLP59NJwWSitdV3uru53UzLeJLomMkU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA144E213A53ED13BBA",
+   "sender": ".",
+   "text": "״שלקחן לשמן״ (ערכין כד, א).",
+   "ts": 1796961902000,
+   "date": "2026-12-11",
+   "time": "06:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "135KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1T2OvakcIN0R81EnAn3OYDGmRISkYvq3n/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1T2OvakcIN0R81EnAn3OYDGmRISkYvq3n&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AC5483996BA57BA0481",
+   "sender": ".",
+   "text": "״כסות בשלשים דינר״ (ערכין כד, א).",
+   "ts": 1796961903000,
+   "date": "2026-12-11",
+   "time": "06:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "83KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3AC5483996BA57BA0481_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,
