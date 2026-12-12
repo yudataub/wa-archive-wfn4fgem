@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🛍️ יד2 קריות והסביבה – מכירה ומסירה 🛍️",
- "updated": "2026-12-11T09:04:53.716Z",
+ "updated": "2026-12-12T20:39:16.146Z",
  "messages": [
   {
    "id": "A5239BCC69DF5EB7D9B96F05D0A9E70B",
@@ -944,6 +944,114 @@
    ],
    "drive": null,
    "phone": "972509535820"
+  },
+  {
+   "id": "2A867670A1E6308C782C",
+   "sender": "הכל זה לטובה",
+   "text": "ספר גשר אווירי לעצמאות להק תובלה אווירית 80₪",
+   "ts": 1797101368000,
+   "date": "2026-12-12",
+   "time": "20:49",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "231KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1mmVn6MxIqZmzpJfVDAq4iBzIFJg4fh52/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1mmVn6MxIqZmzpJfVDAq4iBzIFJg4fh52&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534465553"
+  },
+  {
+   "id": "AC793C27E964FA82EF50F3E4AA92DB1A",
+   "sender": "יעקב גוצ'ל",
+   "text": "אני מחפש מזנון לסלון לבן\nטלוויזיה\nשמיכות למיטה של הכלב\nשעון קיר\nאם אשמח אם מישהו יכול למסור",
+   "ts": 1797101603000,
+   "date": "2026-12-12",
+   "time": "20:53",
+   "files": [],
+   "drive": null,
+   "phone": "972535450414"
+  },
+  {
+   "id": "AC66C8E7357A542A30DB54614E79D79A",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1797107917000,
+   "date": "2026-12-12",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537540299"
+  },
+  {
+   "id": "AC1342B019F8AC0A5791734AA5EADF01",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1797107926000,
+   "date": "2026-12-12",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537540299"
+  },
+  {
+   "id": "AC198F1679126AE17001D43465E2E002",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1797107929000,
+   "date": "2026-12-12",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537540299"
+  },
+  {
+   "id": "AC481F378EE832297E78AB78AE4B820B",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1797107931000,
+   "date": "2026-12-12",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537540299"
+  },
+  {
+   "id": "AC8374B90406367CF8D6B325B71C003C",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1797107934000,
+   "date": "2026-12-12",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537540299"
+  },
+  {
+   "id": "AC74C66540A0DC1F711F87F9093DB262",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1797107937000,
+   "date": "2026-12-12",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537540299"
+  },
+  {
+   "id": "ACA509705B124533E58BBABBAADE681D",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1797107938000,
+   "date": "2026-12-12",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537540299"
   }
  ]
 }

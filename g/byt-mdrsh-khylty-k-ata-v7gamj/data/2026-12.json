@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🕎בית מדרש קהילתי ק.אתא✡️",
- "updated": "2026-12-11T13:32:58.110Z",
+ "updated": "2026-12-12T16:12:09.291Z",
  "messages": [
   {
    "id": "ACBE4EA5E221B893403BDD3FAC95A8B7",
@@ -1202,6 +1202,68 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972546660233"
+  },
+  {
+   "id": "AC0A117C95151F2753EE36625F80A96C",
+   "sender": "גדז' שמעון",
+   "text": "",
+   "ts": 1797090769000,
+   "date": "2026-12-12",
+   "time": "17:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "252KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/16BhD140nPJZkkjN7dW5D1hfTVg4lR2Ct/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=16BhD140nPJZkkjN7dW5D1hfTVg4lR2Ct&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545614454"
+  },
+  {
+   "id": "ACB8052D11224209A6A0794CCEBE24D6",
+   "sender": "גדז' שמעון",
+   "text": "",
+   "ts": 1797090843000,
+   "date": "2026-12-12",
+   "time": "17:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "252KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1QzTTbbeN4ps8eZycRCmhZpQNK4NHMDzd/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1QzTTbbeN4ps8eZycRCmhZpQNK4NHMDzd&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545614454"
+  },
+  {
+   "id": "AC024A069A96E49E587A36B1305BAA13",
+   "sender": "אוריאל",
+   "text": "זום חירום של מחנה הימין\n\nעם ברל'ה קרומבי ויותם זמרי - תדרוך והכנה למאבק הגדול של מחנה הימין\n\nכולם מצטרפים במוצאי שבת הזה! ב' טבת | 12.12 | בשעה 19:00, לפני הפגנת הימין הגדולה עולים לזום החירום.\n\nמוצאי שבת > 19:00 > בזום\n\nקישור לזום יישלח בקבוצה, הצטרפו עכשיו לקבוצה והעבירו הלאה:",
+   "ts": 1797091812000,
+   "date": "2026-12-12",
+   "time": "18:10",
+   "files": [],
+   "drive": null,
+   "phone": "972546660233"
+  },
+  {
+   "id": "ACE80EDCB306B52A5186397E773A17B7",
+   "sender": "אוריאל",
+   "text": "חברים\nלהפיץ בכל הכח ולהצטרף!",
+   "ts": 1797091905000,
+   "date": "2026-12-12",
+   "time": "18:11",
+   "files": [],
    "drive": null,
    "phone": "972546660233"
   }

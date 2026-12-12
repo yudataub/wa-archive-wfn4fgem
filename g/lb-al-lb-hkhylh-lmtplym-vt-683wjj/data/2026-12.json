@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "💚 לב על לב 💚 הקהילה למטפלים/ות✨",
- "updated": "2026-12-11T07:10:51.831Z",
+ "updated": "2026-12-12T17:48:40.827Z",
  "messages": [
   {
    "id": "2AB44A424A8338EF7AA3",
@@ -103,6 +103,37 @@
    "ts": 1796973046000,
    "date": "2026-12-11",
    "time": "09:10",
+   "files": [],
+   "drive": null,
+   "phone": "972525151212"
+  },
+  {
+   "id": "2A53903DDF74AC6C758C",
+   "sender": "קהילת לב על לב",
+   "text": "",
+   "ts": 1797097712000,
+   "date": "2026-12-12",
+   "time": "19:48",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "176KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1fEWvT-uxaR1G_pvSf21j72CeIzzJYk_k/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1fEWvT-uxaR1G_pvSf21j72CeIzzJYk_k&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525151212"
+  },
+  {
+   "id": "2A1B7EC8A284D5931233",
+   "sender": "קהילת לב על לב",
+   "text": "*שבוע טוב ומבורך 💫*\n\n*רשמו ביומנים! 🗓️*\n\nנותרו לנו *שני מפגשי קהילה אחרונים* לפני המעבר לקהילת הליבה.\n\nנשמח לראות אתכם, לקחת חלק ולהיפרד מהפרק הזה יחד 💚",
+   "ts": 1797097713000,
+   "date": "2026-12-12",
+   "time": "19:48",
    "files": [],
    "drive": null,
    "phone": "972525151212"

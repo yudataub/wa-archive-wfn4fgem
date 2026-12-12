@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-11T04:05:11.054Z",
+ "updated": "2026-12-12T16:16:09.355Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -366,6 +366,26 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3AC5483996BA57BA0481_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AC5E1F4916658E6E712",
+   "sender": ".",
+   "text": "״קם תחת אביו ליעידה״ (ערכין כה, ב).",
+   "ts": 1797092136000,
+   "date": "2026-12-12",
+   "time": "18:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "151KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1IxwiGuWYJASvFI384ESSrcfFCbCeNj6L/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1IxwiGuWYJASvFI384ESSrcfFCbCeNj6L&sz=w1200"
     }
    ],
    "drive": null,

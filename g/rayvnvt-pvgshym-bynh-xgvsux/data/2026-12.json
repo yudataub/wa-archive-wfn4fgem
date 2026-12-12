@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רעיונות פוגשים בינה",
- "updated": "2026-12-11T14:08:39.585Z",
+ "updated": "2026-12-12T19:32:42.371Z",
  "messages": [
   {
    "id": "AC57E644FE9FCC0314F43E4C823EC187",
@@ -2353,6 +2353,49 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A5BE2A933BF0DAC8BF569AB8A6760B2C",
+   "sender": "תמר חמאדה",
+   "text": "",
+   "ts": 1797102314000,
+   "date": "2026-12-12",
+   "time": "21:05",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "69KB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1o7tkSnqhXseahyJ2NuSZnVUiFuz4zC67/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5BE2A933BF0DAC8BF569AB8A6760B2C_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1o7tkSnqhXseahyJ2NuSZnVUiFuz4zC67&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A5E713A0D2FB3E61B6BB53376B85ED71",
+   "sender": "תמר חמאדה",
+   "text": "🍌🍌🍌 ננו בננה 3 פה והוא מדהים ממש! 🍌🍌🍌\nהצצה קטנה ליכולות העריכה האדירות שיש בתוך המודל!!!!\nhttps://youtu.be/dtx_gfGQ6zc",
+   "ts": 1797103921000,
+   "date": "2026-12-12",
+   "time": "21:32",
+   "files": [],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A559E82BB5AC8C19739AE32A1D42F7E4",
+   "sender": "תמר חמאדה",
+   "text": "יכולות העריכה החדשות של ננו בננה 3 סרטון של מושיקו מגוגל 🙏",
+   "ts": 1797103950000,
+   "date": "2026-12-12",
+   "time": "21:32",
+   "files": [],
    "drive": null,
    "phone": "972505848342"
   }

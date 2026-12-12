@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ד'",
- "updated": "2026-12-02T13:07:31.125Z",
+ "updated": "2026-12-12T21:01:16.452Z",
  "messages": [
   {
    "id": "3EB0A564B713158D70B77F",
@@ -24,6 +24,50 @@
    "files": [],
    "drive": null,
    "phone": "972522264441"
+  },
+  {
+   "id": "3A6A807B789615A920CF",
+   "sender": "שושנה",
+   "text": "מה הנושא שמלמדים בהלכה ?",
+   "ts": 1797108052000,
+   "date": "2026-12-12",
+   "time": "22:40",
+   "files": [],
+   "drive": null,
+   "phone": "972502022280"
+  },
+  {
+   "id": "3EB0074AEDA53FF070E6FC",
+   "sender": "אלקנה שטראוס",
+   "text": "https://pop.education.gov.il/tchumey_daat/toshba/elementary/pedagogy/curriculum/",
+   "ts": 1797108376000,
+   "date": "2026-12-12",
+   "time": "22:46",
+   "files": [],
+   "drive": null,
+   "phone": "972527710613"
+  },
+  {
+   "id": "A5C1D48483721CA365ACE7B9090E30CF",
+   "sender": "רחלי עיצובי בלונים",
+   "text": "יש קבוצה לכיתה ה?",
+   "ts": 1797108951000,
+   "date": "2026-12-12",
+   "time": "22:55",
+   "files": [],
+   "drive": null,
+   "phone": "972586300911"
+  },
+  {
+   "id": "3EB086F127297D0BF2CC0D",
+   "sender": "אלקנה שטראוס",
+   "text": "בתיאור הקבוצה",
+   "ts": 1797109270000,
+   "date": "2026-12-12",
+   "time": "23:01",
+   "files": [],
+   "drive": null,
+   "phone": "972527710613"
   }
  ]
 }

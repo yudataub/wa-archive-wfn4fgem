@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מובילי קבוצות \"חומר פתוח\"",
- "updated": "2026-12-11T10:07:54.806Z",
+ "updated": "2026-12-12T20:47:46.291Z",
  "messages": [
   {
    "id": "3EB026457AB94D3ABE7101",
@@ -198,6 +198,25 @@
      "path": "https://drive.google.com/file/d/1rcVkRs8VeFNoyxLezn3LYqR3hAttFDIy/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1rcVkRs8VeFNoyxLezn3LYqR3hAttFDIy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "3EB094B278068631C1A2CC",
+   "sender": "חפציה",
+   "text": "מייל מוצש הגיע!\nלכל מורה שיש לה קבוצה והשתמשה בפריסה, זה אמור לזהות איפה היא אמורה להיות בחומר ולהציע לה חומרים מהמאגר אם יש משהו בערך קשור. \nאם יש כמה קבוצות - מקבלים לכולן",
+   "ts": 1797108448000,
+   "date": "2026-12-12",
+   "time": "22:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "62KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3EB094B278068631C1A2CC_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,

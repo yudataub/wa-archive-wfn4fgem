@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות",
- "updated": "2026-12-11T11:51:26.519Z",
+ "updated": "2026-12-12T20:05:42.837Z",
  "messages": [
   {
    "id": "AC594F8AEF66E49F1C146EC2C4747F83",
@@ -5746,6 +5746,51 @@
    "drive": null,
    "thread": "הודיה",
    "phone": "972546785890"
+  },
+  {
+   "id": "ACA32862277F993914D67B5DC91CC467",
+   "sender": "yimarom",
+   "text": "?",
+   "ts": 1797070446000,
+   "date": "2026-12-12",
+   "time": "12:14",
+   "files": [],
+   "drive": null,
+   "thread": "yimarom",
+   "phone": "972545265774"
+  },
+  {
+   "id": "ACF75E9DD947622AC629BD169C160938",
+   "sender": "הודיה",
+   "text": "",
+   "ts": 1797094226000,
+   "date": "2026-12-12",
+   "time": "18:50",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "222KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1H71j5OQMLmIMqdPfHHFQ_8jNx7NjAykx/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1H71j5OQMLmIMqdPfHHFQ_8jNx7NjAykx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "הודיה",
+   "phone": "972546785890"
+  },
+  {
+   "id": "AC3D1496382F2C72139C70AF36B22CE2",
+   "sender": "טאוב יחזקאל דר",
+   "text": "שבוע טוב,התוכל לתת שיחה בשבת הבאה ויגש בשעה 3.35 במקום הרב דיסקין",
+   "ts": 1797105924000,
+   "date": "2026-12-12",
+   "time": "22:05",
+   "files": [],
+   "drive": null,
+   "thread": "טאוב יחזקאל דר",
+   "phone": "972508805120"
   }
  ]
 }

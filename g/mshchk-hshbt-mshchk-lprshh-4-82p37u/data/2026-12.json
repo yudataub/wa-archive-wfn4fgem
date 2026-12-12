@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משחק השבת - משחק לפרשה 4",
- "updated": "2026-12-11T12:49:27.405Z",
+ "updated": "2026-12-12T15:51:39.047Z",
  "messages": [
   {
    "id": "3EB01550856878474582A8",
@@ -53,6 +53,26 @@
    "date": "2026-12-11",
    "time": "14:49",
    "files": [],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB0021A7E499DEF3BBC4D",
+   "sender": "עמי חניא",
+   "text": "היום היום היום היום היום \n\n🎯 חידון OrQuiz על ספר בראשית !!💙\n\n📆 מוצאי שבת פרשת מקץ, 12.12.26, ב' טבת\n🕗 מתחילים ב-18:45 בדיוק!\n\nלקבוצת העדכונים:\n\nהתחברות לחידון:\n🔗 https://orquiz-game.clap.co.il/player.html?code=0000",
+   "ts": 1797090678000,
+   "date": "2026-12-12",
+   "time": "17:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "520KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1wUNabJYIJqXFbC2LH7nEu0UaalVUuNro/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1wUNabJYIJqXFbC2LH7nEu0UaalVUuNro&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972546702328"
   }

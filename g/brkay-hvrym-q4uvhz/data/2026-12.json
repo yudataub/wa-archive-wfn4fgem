@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ברקאי הורים",
- "updated": "2026-12-11T06:29:13.252Z",
+ "updated": "2026-12-12T16:12:39.314Z",
  "messages": [
   {
    "id": "A5844BAA83CE7F56FEB882CC196E9DC7",
@@ -1292,6 +1292,26 @@
      "path": "https://drive.google.com/file/d/1PvxsOh4YcqH6VXl6V1USAxlr12U2aEXH/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1PvxsOh4YcqH6VXl6V1USAxlr12U2aEXH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A57936395D80C520B896ADE7116F5462",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "אם יש הורים באזור שרוצים להשתתף ולכבד, זה מטעם המשפחה",
+   "ts": 1797091945000,
+   "date": "2026-12-12",
+   "time": "18:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "147KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1TUQOA7gBO2swwTw8uFoIvL4QSR-RQHdQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1TUQOA7gBO2swwTw8uFoIvL4QSR-RQHdQ&sz=w1200"
     }
    ],
    "drive": null,
