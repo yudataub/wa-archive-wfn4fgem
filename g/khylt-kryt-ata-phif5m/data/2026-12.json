@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת קרית אתא",
- "updated": "2026-12-12T20:09:42.875Z",
+ "updated": "2026-12-12T22:34:17.872Z",
  "messages": [
   {
    "id": "ACCDB15F8B3BDF03B1D00F83D8E21DF4",
@@ -2688,7 +2688,8 @@
      "path": "https://drive.google.com/file/d/152WvtxGgiTppiy4F7mRUizy9GMh1qRcw/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACAE7E0BF233344559B3A0F250539E39_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=152WvtxGgiTppiy4F7mRUizy9GMh1qRcw&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=152WvtxGgiTppiy4F7mRUizy9GMh1qRcw&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-kryt-ata-phif5m-2/v/2026-12/ACAE7E0BF233344559B3A0F250539E39_0.mp4"
     }
    ],
    "drive": null,
@@ -2709,7 +2710,8 @@
      "path": "https://drive.google.com/file/d/12e8DeI5rITZXhm3gAXCcO8n-xJYrFbT1/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/2A5C4C7AE06E693A2829_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=12e8DeI5rITZXhm3gAXCcO8n-xJYrFbT1&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=12e8DeI5rITZXhm3gAXCcO8n-xJYrFbT1&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-kryt-ata-phif5m-2/v/2026-12/2A5C4C7AE06E693A2829_0.mp4"
     }
    ],
    "drive": null,
@@ -2750,7 +2752,8 @@
      "path": "https://drive.google.com/file/d/1_GALutvSIBZQQhet1K2VpISOOnGpzx_y/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A56AE7D1C4D1C2E332739DA24FD10B7F_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1_GALutvSIBZQQhet1K2VpISOOnGpzx_y&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1_GALutvSIBZQQhet1K2VpISOOnGpzx_y&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-kryt-ata-phif5m-2/v/2026-12/A56AE7D1C4D1C2E332739DA24FD10B7F_0.mp4"
     }
    ],
    "drive": null,
@@ -2874,6 +2877,46 @@
    ],
    "drive": null,
    "phone": "972538282761"
+  },
+  {
+   "id": "AC1C72D597F344EB44B047CCB9A69577",
+   "sender": "אביחי דיין",
+   "text": "",
+   "ts": 1797114850000,
+   "date": "2026-12-13",
+   "time": "00:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "169KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1nrU0_yDuDx0NLDGnR4Z3vMxmTuD3AFlM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1nrU0_yDuDx0NLDGnR4Z3vMxmTuD3AFlM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533443043"
+  },
+  {
+   "id": "AC8CFFAED3AB030D7DFE4BB5C3B4AABD",
+   "sender": "אביחי דיין",
+   "text": "למכירה\n2 כובעים של בורסלינו \nשמורים כחדשים!!!\nכולל קוספאות פלסטיק\n500 לכובע לפנות למספר הזה \n50-356-3494",
+   "ts": 1797114850000,
+   "date": "2026-12-13",
+   "time": "00:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "183KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/181NqMlGOugVq3VpPAXWP4uEUIs4j_XYY/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=181NqMlGOugVq3VpPAXWP4uEUIs4j_XYY&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533443043"
   }
  ]
 }

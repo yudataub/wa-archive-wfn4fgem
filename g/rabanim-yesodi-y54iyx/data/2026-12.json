@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-12T18:21:41.299Z",
+ "updated": "2026-12-12T23:07:48.408Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -1634,6 +1634,48 @@
    "files": [],
    "drive": null,
    "phone": "972507800165"
+  },
+  {
+   "id": "ACF8536E29D58DE63B9244DBF61EDF8E",
+   "sender": "ידידיה",
+   "text": "שבוע טוב.\nיש למישהו דף לימוד לילדים על הרב דרוקמן?",
+   "ts": 1797110365000,
+   "date": "2026-12-12",
+   "time": "23:19",
+   "files": [],
+   "drive": null,
+   "phone": "972523114680"
+  },
+  {
+   "id": "3A1347F925FDB077FDCD",
+   "sender": "בינ״ו - רמי רחמים כהן  ",
+   "text": "🕯️לקראת יום פטירתו של *הרב חיים דרוקמן זצ״ל* \n\n📌מצורף קישור לחומרי למידה: https://hinenu-druckman-azkara.netlify.app/\n\n✨מוזמנים ללמוד ולהעביר הלאה!\n\n*לקבלת תכנים שבועיים מתורת הרב דרוקמן:*",
+   "ts": 1797114004000,
+   "date": "2026-12-13",
+   "time": "00:20",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "128KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1nTwZzC6S4lt42FcFNNnEoEuYnx2UAlOX/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1nTwZzC6S4lt42FcFNNnEoEuYnx2UAlOX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502157196"
+  },
+  {
+   "id": "ACC19020B81A66CA32022BA11C1FAD26",
+   "sender": "אלחנן שטראוס",
+   "text": "מ0 סבב",
+   "ts": 1797116861000,
+   "date": "2026-12-13",
+   "time": "01:07",
+   "files": [],
+   "drive": null,
+   "phone": "972507788680"
   }
  ]
 }

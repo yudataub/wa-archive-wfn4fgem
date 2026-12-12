@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-12T19:34:42.345Z",
+ "updated": "2026-12-12T22:52:18.173Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -216,6 +216,148 @@
    "files": [],
    "drive": null,
    "phone": "972523003352"
+  },
+  {
+   "id": "3A9C6A2520F4E30C5521",
+   "sender": "🙂",
+   "text": "יש כזה בבקשה לחומש במדבר 🙏🏻🙏🏻",
+   "ts": 1797110416000,
+   "date": "2026-12-12",
+   "time": "23:20",
+   "files": [],
+   "drive": null,
+   "phone": "972537504433"
+  },
+  {
+   "id": "A554ACAAA2F39FD9324F03D91E77DF02",
+   "sender": "Michal Biton",
+   "text": "",
+   "ts": 1797110952000,
+   "date": "2026-12-12",
+   "time": "23:29",
+   "files": [
+    {
+     "name": "מבחן פרשת בהעלותך מיכל ביטון.pdf",
+     "size": "250KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ZzQWU29Yaee00Cywx8AwU5Hwx9jxODA1/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "4917640585779"
+  },
+  {
+   "id": "A5A10E66CC8B636D1AE086EA3343FA7F",
+   "sender": "Michal Biton",
+   "text": "",
+   "ts": 1797110954000,
+   "date": "2026-12-12",
+   "time": "23:29",
+   "files": [
+    {
+     "name": "פרשת שלח דפי עבודה מיכל ביטון.pdf",
+     "size": "2.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1TUYLwvk9S1NtkNaQN-PPZKZLTPHbajRo/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "4917640585779"
+  },
+  {
+   "id": "A5C09A88B96130A1A6BFC8E6EE85196E",
+   "sender": "Michal Biton",
+   "text": "",
+   "ts": 1797110962000,
+   "date": "2026-12-12",
+   "time": "23:29",
+   "files": [
+    {
+     "name": "קרח דפי עבודה מיכל ביטון.pdf",
+     "size": "2.5MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1AOtdHYnTsABk9c-Em5dpTSMt82ZMIFNd/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "4917640585779"
+  },
+  {
+   "id": "A5502027C243C13D17FA1ABFA5117076",
+   "sender": "Michal Biton",
+   "text": "",
+   "ts": 1797110968000,
+   "date": "2026-12-12",
+   "time": "23:29",
+   "files": [
+    {
+     "name": "בהעלותך מיכל ביטון 2024.pdf",
+     "size": "3.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1H1v4R_YkKFYoB31960vf6DnykHCXPi-m/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "4917640585779"
+  },
+  {
+   "id": "A5FD13FADD498CFE49D2E997784EE74B",
+   "sender": "Michal Biton",
+   "text": "רק מעט",
+   "ts": 1797110973000,
+   "date": "2026-12-12",
+   "time": "23:29",
+   "files": [],
+   "drive": null,
+   "phone": "4917640585779"
+  },
+  {
+   "id": "3AA90AEAECD2DD71FD5B",
+   "sender": "🙂",
+   "text": "וואו מקסים",
+   "ts": 1797111053000,
+   "date": "2026-12-12",
+   "time": "23:30",
+   "files": [],
+   "drive": null,
+   "phone": "972537504433"
+  },
+  {
+   "id": "3A41601D16B94A30EE24",
+   "sender": "רבקלה",
+   "text": "מיכל, יש לפרשת נשא?",
+   "ts": 1797111070000,
+   "date": "2026-12-12",
+   "time": "23:31",
+   "files": [],
+   "drive": null,
+   "phone": "972532749146"
+  },
+  {
+   "id": "3A43C988B09F8CD62487",
+   "sender": "🙂",
+   "text": "יש לך אולי מצגת הקדמה לחומש במדבר?",
+   "ts": 1797111077000,
+   "date": "2026-12-12",
+   "time": "23:31",
+   "files": [],
+   "drive": null,
+   "phone": "972537504433"
+  },
+  {
+   "id": "3EB0E9FBB4900E67848EAE",
+   "sender": "אוסנת בן שלוש",
+   "text": "לילה טוב אפשר לשלוח את זה שוב בבקשה",
+   "ts": 1797115912000,
+   "date": "2026-12-13",
+   "time": "00:51",
+   "files": [],
+   "drive": null,
+   "phone": "972525990110"
   }
  ]
 }

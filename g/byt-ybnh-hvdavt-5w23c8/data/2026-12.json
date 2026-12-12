@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית יבנה הודעות",
- "updated": "2026-12-12T20:10:42.962Z",
+ "updated": "2026-12-12T21:14:16.771Z",
  "messages": [
   {
    "id": "AC406EA2A62F7488E5AB4AFD94334E70",
@@ -1388,6 +1388,25 @@
    "files": [],
    "drive": null,
    "phone": "972525802694"
+  },
+  {
+   "id": "3EB01416E9EFD54F5C7756",
+   "sender": "דורית חניה",
+   "text": "לוז מעודכן למחר.",
+   "ts": 1797110042000,
+   "date": "2026-12-12",
+   "time": "23:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "72KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3EB01416E9EFD54F5C7756_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972505924155"
   }
  ]
 }
