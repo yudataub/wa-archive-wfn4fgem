@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות",
- "updated": "2026-12-12T22:51:18.161Z",
+ "updated": "2026-12-12T23:23:48.661Z",
  "messages": [
   {
    "id": "AC594F8AEF66E49F1C146EC2C4747F83",
@@ -5814,6 +5814,70 @@
    "files": [],
    "drive": null,
    "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972547320622"
+  },
+  {
+   "id": "AC2A3AE1B4E4CBFCFFD49AD4DA9B231D",
+   "sender": "Ravit Cohen",
+   "text": "",
+   "ts": 1797117336000,
+   "date": "2026-12-13",
+   "time": "01:15",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "9KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/18A9AUbw3PdhCvfFRJhlOsYbaOQQPuD5j/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "Ravit Cohen",
+   "phone": "972547320622"
+  },
+  {
+   "id": "AC22C73DF19080E763DF7F7E7F833FA4",
+   "sender": "Ravit Cohen",
+   "text": "",
+   "ts": 1797117767000,
+   "date": "2026-12-13",
+   "time": "01:22",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "21KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC22C73DF19080E763DF7F7E7F833FA4_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "Ravit Cohen",
+   "phone": "972547320622"
+  },
+  {
+   "id": "ACF6974A795BB3E3B253CF14F187E3F6",
+   "sender": "Ravit Cohen",
+   "text": "אני אשה שמסיעה נשים",
+   "ts": 1797117796000,
+   "date": "2026-12-13",
+   "time": "01:23",
+   "files": [],
+   "drive": null,
+   "thread": "Ravit Cohen",
+   "phone": "972547320622"
+  },
+  {
+   "id": "ACF06728FDA82A502CFA07C42A18B0B5",
+   "sender": "Ravit Cohen",
+   "text": "במונית",
+   "ts": 1797117800000,
+   "date": "2026-12-13",
+   "time": "01:23",
+   "files": [],
+   "drive": null,
+   "thread": "Ravit Cohen",
    "phone": "972547320622"
   }
  ]

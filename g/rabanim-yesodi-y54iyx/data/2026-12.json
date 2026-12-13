@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-12T23:07:48.408Z",
+ "updated": "2026-12-12T23:30:18.739Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -1676,6 +1676,17 @@
    "files": [],
    "drive": null,
    "phone": "972507788680"
+  },
+  {
+   "id": "3EB0D110252CB8633152AA",
+   "sender": "Nativ",
+   "text": "https://hrv-drukman.nativmor.workers.dev/",
+   "ts": 1797118218000,
+   "date": "2026-12-13",
+   "time": "01:30",
+   "files": [],
+   "drive": null,
+   "phone": "972507800165"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-12T22:52:18.173Z",
+ "updated": "2026-12-12T23:37:48.843Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -358,6 +358,25 @@
    "files": [],
    "drive": null,
    "phone": "972525990110"
+  },
+  {
+   "id": "4A59DEE1C14507FE22C7",
+   "sender": "🙂",
+   "text": "",
+   "ts": 1797118665000,
+   "date": "2026-12-13",
+   "time": "01:37",
+   "files": [
+    {
+     "name": "מבחן הקיסם נשא (1).pdf",
+     "size": "74KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1xC9MjlpVjPhj9eKYZGVf2kuPzOuq8np7/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972537504433"
   }
  ]
 }
