@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-12T16:16:09.355Z",
+ "updated": "2026-12-13T04:31:23.599Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -386,6 +386,26 @@
      "path": "https://drive.google.com/file/d/1IxwiGuWYJASvFI384ESSrcfFCbCeNj6L/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1IxwiGuWYJASvFI384ESSrcfFCbCeNj6L&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A515622E876A8D18296",
+   "sender": ".",
+   "text": "״בעלים ביובל שני״ (ערכין כו, ב).",
+   "ts": 1797136276000,
+   "date": "2026-12-13",
+   "time": "06:31",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "135KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PgmMisnxlynO2GfwkJ9zmbOayX9unOfn/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PgmMisnxlynO2GfwkJ9zmbOayX9unOfn&sz=w1200"
     }
    ],
    "drive": null,

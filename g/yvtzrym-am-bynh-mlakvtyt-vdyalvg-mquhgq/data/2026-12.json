@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יוצרים עם בינה מלאכותית ודיאלוג",
- "updated": "2026-12-12T16:15:39.357Z",
+ "updated": "2026-12-13T18:30:05.554Z",
  "messages": [
   {
    "id": "AC2C9EDC6D669ABCC99A48694C4708B9",
@@ -1752,6 +1752,48 @@
    ],
    "drive": null,
    "phone": "972549912023"
+  },
+  {
+   "id": "ACA1A22524499E4E3F736C0C659BBE20",
+   "sender": "נועם",
+   "text": "שהחיינו\n\nhttps://www.calcalist.co.il/calcalistech/article/rj7kpajgqe?utm_source=m.calcalist.co.il&utm_medium=Share&utm_campaign=Generic&utm_term=rj7kpajgqe&utm_content=Push",
+   "ts": 1797154262000,
+   "date": "2026-12-13",
+   "time": "11:31",
+   "files": [],
+   "drive": null,
+   "phone": "972534663621"
+  },
+  {
+   "id": "AC598CEF3F4F66997C539C2731FE2295",
+   "sender": "⛵",
+   "text": "https://www.instagram.com/reel/Dg4_kJeolsO/?hvrq=aGY0bGRpMW1tcWE0",
+   "ts": 1797184673000,
+   "date": "2026-12-13",
+   "time": "19:57",
+   "files": [],
+   "drive": null,
+   "phone": "972502142996"
+  },
+  {
+   "id": "3EB06E727F2AEF41D5D2CF",
+   "sender": "Henry Ai",
+   "text": "שבוע טוב, ובהצלחה לכולנו עם הממשלה החדשה: שנזכה לריפוי, לתיקון ולאחדות, ולימים של ביטחון ושגשוג.\n\nסוכן הולך, סוכן בא 😃\n\nעוזר הבינה הפופולרי בוואטסאפ, אינסטינקט Instinct, אולי יפסיק לעבוד בוואטסאפ בישראל ממחר (14.12) יום שני. חברת Meta עומדת לחסום בוואטסאפ עוזרים של חברות אחרות, והיום רשות התחרות הגישה בקשה דחופה לצו מניעה זמני כדי לעצור את זה. זה שרשות התחרות יכולה להגן על המשתמשים מעיד על כך שיש חשיבות רבה לרגולטור בעולמות הבינה המלאכותית. אין עדיין החלטה.\n\nבכל מקרה, אם הוא ייחסם, אפשר להמשיך להשתמש בו באפליקציה לאנדרואיד או דרך טלגרם.\n\nסוכן בא: העוזר האישי של Anthropic, קלוד דואט Claude Duet, יצא השבוע לכולם, בלי רשימת המתנה. מחברים אותו למייל וליומן, נותנים לו משימות, והוא עובד ברקע ושולח עדכונים. רק במנוי בתשלום של Claude (Pro ב-20 דולר בחודש ומעלה), בלי תוספת מחיר.\n\nבהמשך אכתוב לכם סקירה מקיפה על דואט, השוואה שלו לסוכנים אחרים, וגם על איך להעביר את הידע שלכם מסוכן לסוכן.",
+   "ts": 1797186601000,
+   "date": "2026-12-13",
+   "time": "20:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yIAPLibH2v0VxGHTEbtMT-Mx3DQU_Eze/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yIAPLibH2v0VxGHTEbtMT-Mx3DQU_Eze&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972585005171"
   }
  ]
 }

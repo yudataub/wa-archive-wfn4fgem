@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שמות 2 ויהושע",
- "updated": "2026-12-08T15:05:43.588Z",
+ "updated": "2026-12-13T16:46:40.333Z",
  "messages": [
   {
    "id": "AC260BAB33C0B0692CEF083CADCF80AD",
@@ -43,6 +43,47 @@
    "files": [],
    "drive": null,
    "phone": "972547855675"
+  },
+  {
+   "id": "AC0DA7FB160E8B82757F9912E1A0444C",
+   "sender": "Sterni Schtroks",
+   "text": "הי,\nאשמח לחומרים לפרק ט יהושע.\n(ואם יש סיכומים על הפרקים הקודמים.)\nתודה",
+   "ts": 1797166132000,
+   "date": "2026-12-13",
+   "time": "14:48",
+   "files": [],
+   "drive": null,
+   "phone": "972559611722"
+  },
+  {
+   "id": "ACE37F904D4D32308173519A66289403",
+   "sender": "לאה",
+   "text": "מי יכולה לשלוח שוב?",
+   "ts": 1797180213000,
+   "date": "2026-12-13",
+   "time": "18:43",
+   "files": [],
+   "drive": null,
+   "phone": "972559419785"
+  },
+  {
+   "id": "ACE4E5AC9DB3D756C9EC45CB9F607EE0",
+   "sender": "סלעית ויסמן",
+   "text": "",
+   "ts": 1797180387000,
+   "date": "2026-12-13",
+   "time": "18:46",
+   "files": [
+    {
+     "name": "משחק 10 המכות.pdf",
+     "size": "11.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1HWXsmdB-MIIfaWEZvobwV58PbWo4d74X/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524560600"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משרות במערכת החינוך (ביסודי וק. יסודי)#️⃣🔍",
- "updated": "2026-12-13T00:57:20.058Z",
+ "updated": "2026-12-13T17:05:10.626Z",
  "messages": [
   {
    "id": "ACFB470DC33DCD3125211FC6919C9993",
@@ -206,6 +206,85 @@
    ],
    "drive": null,
    "phone": "972507513345"
+  },
+  {
+   "id": "A583F699DA03F5BD7C6C9A1FA3372AC0",
+   "sender": "ליהי גיוס צהרונים תאגיד לביא",
+   "text": "https://wa.me/972547875096?text=אשמח+לפרטים+",
+   "ts": 1797147080000,
+   "date": "2026-12-13",
+   "time": "09:31",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "160KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1kiRcVy25l5i3gPFrPxWgb9nDg6S1ku6c/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1kiRcVy25l5i3gPFrPxWgb9nDg6S1ku6c&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547875096"
+  },
+  {
+   "id": "4AA8FC2F2525161198AA",
+   "sender": "Batya",
+   "text": "",
+   "ts": 1797148829000,
+   "date": "2026-12-13",
+   "time": "10:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "90KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/4AA8FC2F2525161198AA_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586908234"
+  },
+  {
+   "id": "AC6D8741CA0E4B6724A5C976566EA283",
+   "sender": "🙏",
+   "text": "",
+   "ts": 1797180179000,
+   "date": "2026-12-13",
+   "time": "18:42",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "139KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1amNdbcpn9ISlyD7gxs1Sfwe-feBFc0LK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1amNdbcpn9ISlyD7gxs1Sfwe-feBFc0LK&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534713173"
+  },
+  {
+   "id": "AC264089E29FC89B750631633EB5D5FE",
+   "sender": "😎😎😎",
+   "text": "",
+   "ts": 1797181496000,
+   "date": "2026-12-13",
+   "time": "19:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14cHENkzF9beTsWKC20JilD8mxuv4jBc_/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14cHENkzF9beTsWKC20JilD8mxuv4jBc_&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972585177756"
   }
  ]
 }

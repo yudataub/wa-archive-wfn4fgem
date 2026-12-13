@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-07T16:33:41.589Z",
+ "updated": "2026-12-13T10:24:59.188Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -104,6 +104,48 @@
    ],
    "drive": null,
    "phone": "972503711378"
+  },
+  {
+   "id": "ACD791CB6C56CC5214A788D29121EF6B",
+   "sender": "נעם דמתי",
+   "text": "לומד עצמאי משחק רביעיות לחנוכה.",
+   "ts": 1797155200000,
+   "date": "2026-12-13",
+   "time": "11:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "252KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1GY8r-XjjMtZelue48yEjZxdabBG_2TLv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1GY8r-XjjMtZelue48yEjZxdabBG_2TLv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546289235"
+  },
+  {
+   "id": "ACDA66E19865273E31514AB6CB99B644",
+   "sender": "אביעד מאיר קרבלו",
+   "text": "שלום\nהאם יש סיכןי שתעלה מטלה לפני עשרה בטבת בנוגע להלכות צומות?",
+   "ts": 1797156482000,
+   "date": "2026-12-13",
+   "time": "12:08",
+   "files": [],
+   "drive": null,
+   "phone": "972549701213"
+  },
+  {
+   "id": "AC18791451BFA714F5E95E00EC715DE4",
+   "sender": "אלקנה שטראוס",
+   "text": "לפי תכ\"ל אין התייחסות לכך. רק לקראת סוף השנה לגבי יז בתמוז ותשעה באב.\nכמובן שיש להתייחס לעשרה בטבת גם בצדדים ההלכתיים אך זה לא יהיה במסגרת שיעור הלכה.\nכמו שאנחנו מלמדים על צום גדליה, ז באדר ועוד",
+   "ts": 1797157487000,
+   "date": "2026-12-13",
+   "time": "12:24",
+   "files": [],
+   "drive": null,
+   "phone": "972527710613"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חידות תמונה - עמי חניא",
- "updated": "2026-12-12T18:06:11.087Z",
+ "updated": "2026-12-13T16:31:03.841Z",
  "messages": [
   {
    "id": "3EB06786E6A69D53FE69E0",
@@ -476,6 +476,46 @@
      "path": "https://drive.google.com/file/d/1oWJNMZunoDa7Myc07eBaGg9IHUrOjzCA/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1oWJNMZunoDa7Myc07eBaGg9IHUrOjzCA&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB04EB63E6962BA6FAADA",
+   "sender": "עמי חניא",
+   "text": "רמת קושי: קלה\nנושא:  שמות\n\nמכירים מישהו עם השם שהוא הפתרון? תקראו לו להצטרף\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1797150136000,
+   "date": "2026-12-13",
+   "time": "10:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "162KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1TMf8eZ6XNOXy29E0TLIEJZW8vJ9YBEov/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1TMf8eZ6XNOXy29E0TLIEJZW8vJ9YBEov&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB02A1FE6112C85D4FC0D",
+   "sender": "עמי חניא",
+   "text": "רמת קושי: בינונית\nנושא:  שמות\n\nמכירים מישהו עם השם שהוא הפתרון? תקראו לו להצטרף\nמוזמנות ומוזמנים להסביר את התשובה\n\nלהזמנת חוברות חידות בנושא מקומות בארץ ובמגוון נושאים\nלהדפסה עצמית או במשלוח:\nhttps://amihanya.games/shop/",
+   "ts": 1797179403000,
+   "date": "2026-12-13",
+   "time": "18:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "243KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1M8tFz9n7C58P_5KMb37G9WgqZ8pfKNIZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1M8tFz9n7C58P_5KMb37G9WgqZ8pfKNIZ&sz=w1200"
     }
    ],
    "drive": null,

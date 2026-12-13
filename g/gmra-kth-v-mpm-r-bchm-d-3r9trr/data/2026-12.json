@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ו' מפמ\"ר בחמ\"ד",
- "updated": "2026-12-08T10:49:43.340Z",
+ "updated": "2026-12-13T17:44:04.871Z",
  "messages": [
   {
    "id": "AC0B37F0ADB0F69E4228DE416C11F062",
@@ -112,6 +112,44 @@
    ],
    "drive": null,
    "phone": "972527139520"
+  },
+  {
+   "id": "AC5A2D55A0A86956B7E25C974A0E02DC",
+   "sender": "יעקב ביתן",
+   "text": "מה טובו אוהליך יעקב סוגיית מחרוזות של דגים לכיתה ו‘ שיעור מרתק עם עבודות ואתגרים בהצלחה וחיים טובים יעקב ביתן",
+   "ts": 1797182728000,
+   "date": "2026-12-13",
+   "time": "19:25",
+   "files": [
+    {
+     "name": "סֻגְיַת מַחֲרוֹזוֹת שֶׁל דָּגִים _ כִּתָּה ו'1 נִצְּנֵי קָטִיף (4).html",
+     "size": "627KB",
+     "type": "text/html",
+     "path": "https://drive.google.com/file/d/1Nmxe2w81swF6Ft3Jiinmt7m6_xlgKPST/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "ACB6ADC599F65A226E4F08B4E96DC321",
+   "sender": "יעקב ביתן",
+   "text": "מה טובו אוהליך יעקב שיעור גמרא מחרוזות של דגים",
+   "ts": 1797183835000,
+   "date": "2026-12-13",
+   "time": "19:43",
+   "files": [
+    {
+     "name": "סֻגְיַת מַחֲרוֹזוֹת שֶׁל דָּגִים _ כִּתָּה ו'1 נִצְּנֵי קָטִיף (5).html",
+     "size": "6.0MB",
+     "type": "text/html",
+     "path": "https://drive.google.com/file/d/1Dr61IOO5advwloV8Uo6pEdEQGYzzUjX1/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539474314"
   }
  ]
 }

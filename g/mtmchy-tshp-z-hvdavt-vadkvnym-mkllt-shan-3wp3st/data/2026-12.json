@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מתמחי תשפ״ז-הודעות ועדכונים מכללת שאנן",
- "updated": "2026-12-10T07:05:16.381Z",
+ "updated": "2026-12-13T10:02:58.819Z",
  "messages": [
   {
    "id": "3A3ED39B6E7861A83066",
@@ -76,6 +76,26 @@
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/18lo8KaJmC551afrMMxBJ2d_SviB_r5_V/view?usp=drivesdk",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506924904"
+  },
+  {
+   "id": "3EB06A2957F5A300E3C95A",
+   "sender": "Adi Zvieli",
+   "text": "https://shaanan-ac-il.zoom.us/j/84302506954?pwd=H0ibfaIYNZ3QQ2PBVRIla5J1U3ediy.1  *ביום שלישי הקרוב!* מוזמנים/ות לדעת את זכויותיכם/ן. יינתן זמן לשאלות🌸",
+   "ts": 1797156170000,
+   "date": "2026-12-13",
+   "time": "12:02",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "156KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1c_p7fAPd9lc6rSm-0Dz5ReOQ0Hd2z33C/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1c_p7fAPd9lc6rSm-0Dz5ReOQ0Hd2z33C&sz=w1200"
     }
    ],
    "drive": null,

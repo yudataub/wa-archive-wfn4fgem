@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ו' מפמ\"ר בחמ\"ד",
- "updated": "2026-12-08T10:49:39.711Z",
+ "updated": "2026-12-13T17:44:11.278Z",
  "messages": [
   {
    "id": "A58571AC52C5F4F7DEE4EE54AB8EA240",
@@ -31,6 +31,82 @@
     }
    ],
    "drive": null
+  },
+  {
+   "id": "AC5F4C8B96F8D603E1A17458A1C3A2A5",
+   "sender": "יעקב ביתן",
+   "text": "",
+   "ts": 1797182251000,
+   "date": "2026-12-13",
+   "time": "19:17",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "99KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC5F4C8B96F8D603E1A17458A1C3A2A5_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "AC3B7458D30B85F20429E6870FFA036C",
+   "sender": "יעקב ביתן",
+   "text": "פתחו וראו מה טובות אוהליך יעקב אפליקציית לימוד סוגיית מחרוזות של דגים בהנאה ובהצלחה יעקב ביתן",
+   "ts": 1797182306000,
+   "date": "2026-12-13",
+   "time": "19:18",
+   "files": [
+    {
+     "name": "סֻגְיַת מַחֲרוֹזוֹת שֶׁל דָּגִים _ כִּתָּה ו'1 נִצְּנֵי קָטִיף (2).html",
+     "size": "505KB",
+     "type": "text/html",
+     "path": "https://drive.google.com/file/d/1UO5RR_7pex7mjIfHp_xyVthk051cYM3K/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "AC5A2D55A0A86956B7E25C974A0E02DC",
+   "sender": "יעקב ביתן",
+   "text": "מה טובו אוהליך יעקב סוגיית מחרוזות של דגים לכיתה ו‘ שיעור מרתק עם עבודות ואתגרים בהצלחה וחיים טובים יעקב ביתן",
+   "ts": 1797182728000,
+   "date": "2026-12-13",
+   "time": "19:25",
+   "files": [
+    {
+     "name": "סֻגְיַת מַחֲרוֹזוֹת שֶׁל דָּגִים _ כִּתָּה ו'1 נִצְּנֵי קָטִיף (4).html",
+     "size": "627KB",
+     "type": "text/html",
+     "path": "https://drive.google.com/file/d/1d5_V7t-r6P-taVAOn8TkewFU8JQzrpCK/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "ACB6ADC599F65A226E4F08B4E96DC321",
+   "sender": "יעקב ביתן",
+   "text": "מה טובו אוהליך יעקב שיעור גמרא מחרוזות של דגים",
+   "ts": 1797183835000,
+   "date": "2026-12-13",
+   "time": "19:43",
+   "files": [
+    {
+     "name": "סֻגְיַת מַחֲרוֹזוֹת שֶׁל דָּגִים _ כִּתָּה ו'1 נִצְּנֵי קָטִיף (5).html",
+     "size": "6.0MB",
+     "type": "text/html",
+     "path": "https://drive.google.com/file/d/1P-8Tp57buGXez6QBRAiVB2R1lthYJiXR/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539474314"
   }
  ]
 }

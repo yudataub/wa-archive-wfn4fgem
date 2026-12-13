@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "וותיקין של שבת ",
- "updated": "2026-12-11T05:46:50.546Z",
+ "updated": "2026-12-13T11:07:59.911Z",
  "messages": [
   {
    "id": "ACC6D9C38F275F329B2B46D2449FFFBF",
@@ -35,6 +35,94 @@
    "files": [],
    "drive": null,
    "phone": "972534712840"
+  },
+  {
+   "id": "AC2BD19473A1EEA11A631689D481DB63",
+   "sender": "oriyaagolnik",
+   "text": "",
+   "ts": 1797155216000,
+   "date": "2026-12-13",
+   "time": "11:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "89KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC2BD19473A1EEA11A631689D481DB63_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972534712840"
+  },
+  {
+   "id": "AC53EB147510C93898775613425BD80E",
+   "sender": "oriyaagolnik",
+   "text": "ברוך דיין האמת. אמא של הרב קוגל. 😔😔😔",
+   "ts": 1797155244000,
+   "date": "2026-12-13",
+   "time": "11:47",
+   "files": [],
+   "drive": null,
+   "phone": "972534712840"
+  },
+  {
+   "id": "ACCBE8AF5434E27A072CCD907DA935F8",
+   "sender": "שרגא שינובר",
+   "text": "",
+   "ts": 1797156177000,
+   "date": "2026-12-13",
+   "time": "12:02",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "36KB",
+     "type": "image/webp",
+     "path": "media/2026-12/ACCBE8AF5434E27A072CCD907DA935F8_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544207687"
+  },
+  {
+   "id": "ACFA6F137F50C0119DAAC9DBB3230D8F",
+   "sender": "חיים קורלנסקי",
+   "text": "",
+   "ts": 1797156202000,
+   "date": "2026-12-13",
+   "time": "12:03",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "474KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/11yhFQbuoNSUWNRWdASNu9TzQfDsBn0Y1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=11yhFQbuoNSUWNRWdASNu9TzQfDsBn0Y1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544668466"
+  },
+  {
+   "id": "ACC062CCEAA03E296F62815A385F541F",
+   "sender": "י.  כהן",
+   "text": "",
+   "ts": 1797160072000,
+   "date": "2026-12-13",
+   "time": "13:07",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "56KB",
+     "type": "image/webp",
+     "path": "media/2026-12/ACC062CCEAA03E296F62815A385F541F_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972555649000"
   }
  ]
 }
