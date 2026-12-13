@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם ai 3️⃣",
- "updated": "2026-12-13T19:43:13.153Z",
+ "updated": "2026-12-13T21:50:45.109Z",
  "messages": [
   {
    "id": "A589596DC1F52F3ACF8F281943F03910",
@@ -339,6 +339,25 @@
    ],
    "drive": null,
    "phone": "972523930628"
+  },
+  {
+   "id": "AC2289A8722BE31DADF016FF8CAD6349",
+   "sender": "חביבה שפטר",
+   "text": "",
+   "ts": 1797198616000,
+   "date": "2026-12-13",
+   "time": "23:50",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "6KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/16PNovmw76AoJrfRf4XWOY5h0yYjaUzKY/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972508694341"
   }
  ]
 }

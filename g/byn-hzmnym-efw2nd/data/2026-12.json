@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-13T18:22:41.806Z",
+ "updated": "2026-12-13T22:20:15.568Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -1360,6 +1360,26 @@
    "files": [],
    "drive": null,
    "phone": "972524421721"
+  },
+  {
+   "id": "A5D0B0734608F044609450CCDAA3A30E",
+   "sender": "תמר דרעי",
+   "text": "*מחירים אש לחורף!!!*\n*אפשרות ל2 או ל6 חד' שינה, עד 30 נפשות!!!*\n*בריכה 12×4 מחוממת ומקורה, ג'קוזי,  הוקי, סנוקר, טניס* ועוד...\n* *0526616006*\n*מינימום 2 לילות*\n*ניתן להשכיר את מתחם הבריכה והמשחקים בנפרד* לפי שעה ( עד 30 נפשות)",
+   "ts": 1797200394000,
+   "date": "2026-12-14",
+   "time": "00:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "268KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1e13TyPy8zVgDzQOcYnPBMfE7dpWtedCi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1e13TyPy8zVgDzQOcYnPBMfE7dpWtedCi&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526616006"
   }
  ]
 }

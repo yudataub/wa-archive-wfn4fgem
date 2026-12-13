@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🕎בית מדרש קהילתי ק.אתא✡️",
- "updated": "2026-12-13T19:30:12.927Z",
+ "updated": "2026-12-13T22:54:16.093Z",
  "messages": [
   {
    "id": "ACBE4EA5E221B893403BDD3FAC95A8B7",
@@ -1428,6 +1428,36 @@
      "thumb": "https://drive.google.com/thumbnail?id=1rKep6haSuqySuIcIJZST5JNeYfavMqEi&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972546660233"
+  },
+  {
+   "id": "ACD637713D2026F84FA6F0499FCC67D1",
+   "sender": "אוריאל",
+   "text": "",
+   "ts": 1797202442000,
+   "date": "2026-12-14",
+   "time": "00:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "63KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACD637713D2026F84FA6F0499FCC67D1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546660233"
+  },
+  {
+   "id": "AC56D06C7B2442A53E396567A9E248A5",
+   "sender": "אוריאל",
+   "text": "החברים החדשים של יעקב אשר",
+   "ts": 1797202449000,
+   "date": "2026-12-14",
+   "time": "00:54",
+   "files": [],
    "drive": null,
    "phone": "972546660233"
   }

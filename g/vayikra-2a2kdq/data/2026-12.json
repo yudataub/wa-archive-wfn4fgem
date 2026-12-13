@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ויקרא 2 ושופטים",
- "updated": "2026-12-13T20:02:43.411Z",
+ "updated": "2026-12-13T21:30:44.811Z",
  "messages": [
   {
    "id": "3EB0CA4BC776C34C668CB7",
@@ -612,6 +612,25 @@
    "files": [],
    "drive": null,
    "phone": "972587113151"
+  },
+  {
+   "id": "3EB002C202C0A6829F5F81",
+   "sender": "esterzomrati",
+   "text": "מצגת פרשת צו",
+   "ts": 1797197433000,
+   "date": "2026-12-13",
+   "time": "23:30",
+   "files": [
+    {
+     "name": "Tzav-Ktav-Rashi.pdf",
+     "size": "3.9MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1OlKr9jEf5YihACHImNpL83wAuzeydMZM/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972502182888"
   }
  ]
 }
