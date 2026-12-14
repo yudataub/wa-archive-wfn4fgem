@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת בני הישיבות-הודעות",
- "updated": "2026-12-14T19:36:19.316Z",
+ "updated": "2026-12-14T21:43:49.019Z",
  "messages": [
   {
    "id": "ACE2065A6591534228848589AFF83762",
@@ -2443,6 +2443,27 @@
    "files": [],
    "drive": null,
    "phone": "972544919190"
+  },
+  {
+   "id": "A598B7C8C1A5320DC38F021AE2FDE77E",
+   "sender": "אבי פייבלזון אלקטרומיקס",
+   "text": "❄️ בחוץ סערה, בבית חם ושקט ❄️\n\nהילדים גדלים, המסכים בכל מקום, והסינונים הרגילים כבר לא עומדים בזה.\n*מגיע לכם שקט נפשי אמיתי.*\n\n🛡️ *ייעוץ אישי והתאמת הסינון הנכון בשבילכם*: מסגור ומוגן ועד פתוח וגמיש, הכול בהשגחה.\n\n✔️ מתאים לכל מכשיר אנדרואיד\n✔️ התקנה מרחוק, בלי לצאת מהבית\n✔️ הדרכה אישית\n\n📲 לפרטים ולייעוץ:\n*אבי - אלקטרומיקס* | 053-7173783\n👈 https://wa.me/message/GSOVOOJ5KBAYD1",
+   "ts": 1797284600000,
+   "date": "2026-12-14",
+   "time": "23:43",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1rzBk-Pa8GZlQhkdzJxkpLfNxPfT-hVmR/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A598B7C8C1A5320DC38F021AE2FDE77E_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1rzBk-Pa8GZlQhkdzJxkpLfNxPfT-hVmR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972537173783"
   }
  ]
 }

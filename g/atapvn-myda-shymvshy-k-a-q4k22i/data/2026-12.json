@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתאפון-מידע שימושי ק.אתא",
- "updated": "2026-12-14T19:47:19.529Z",
+ "updated": "2026-12-14T22:05:19.361Z",
  "messages": [
   {
    "id": "AC57A1B0CC15685574DB64B2477FA428",
@@ -1782,11 +1782,44 @@
      "path": "https://drive.google.com/file/d/1QPQqEwNnmG2fYPUDmgbkHy79Ozb8JSKE/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A588115DF02730BD73AD198ACAFEC91A_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1QPQqEwNnmG2fYPUDmgbkHy79Ozb8JSKE&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1QPQqEwNnmG2fYPUDmgbkHy79Ozb8JSKE&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-atapvn-myda-shymvshy-k-a-q4k22i-2/v/2026-12/A588115DF02730BD73AD198ACAFEC91A_0.mp4"
     }
    ],
    "drive": null,
    "phone": "972559326761"
+  },
+  {
+   "id": "A5C1E4BC0E73920C370E26F7DECF61A2",
+   "sender": "אבי פייבלזון אלקטרומיקס",
+   "text": "❄️ בחוץ סערה, בבית חם ושקט ❄️\n\nהילדים גדלים, המסכים בכל מקום, והסינונים הרגילים כבר לא עומדים בזה.\n*מגיע לכם שקט נפשי אמיתי.*\n\n🛡️ *ייעוץ אישי והתאמת הסינון הנכון בשבילכם*: מסגור ומוגן ועד פתוח וגמיש, הכול בהשגחה.\n\n✔️ מתאים לכל מכשיר אנדרואיד\n✔️ התקנה מרחוק, בלי לצאת מהבית\n✔️ הדרכה אישית\n\n📲 לפרטים ולייעוץ:\n*אבי - אלקטרומיקס* | 053-7173783\n👈 https://wa.me/message/GSOVOOJ5KBAYD1",
+   "ts": 1797284601000,
+   "date": "2026-12-14",
+   "time": "23:43",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1r_e6TInxbymQYTrGqkDWyz9zFpwbFGcj/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5C1E4BC0E73920C370E26F7DECF61A2_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1r_e6TInxbymQYTrGqkDWyz9zFpwbFGcj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972537173783"
+  },
+  {
+   "id": "AC3C356FD6F3087A0143595D157EBF50",
+   "sender": "אריאל",
+   "text": "משפחה מקרית אתא נתקעו בלי מטרנה \n(אקסטה קר מהדרין שלב 2) \nצריכים רק כמה מנות ללילה \nבפרטי",
+   "ts": 1797285913000,
+   "date": "2026-12-15",
+   "time": "00:05",
+   "files": [],
+   "drive": null,
+   "phone": "972525302839"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "השטיבל של קריית אתא ",
- "updated": "2026-12-14T10:09:11.041Z",
+ "updated": "2026-12-14T21:44:19.024Z",
  "messages": [
   {
    "id": "A525D1EB91F908133450FC8D42EEBDBA",
@@ -246,6 +246,27 @@
    ],
    "drive": null,
    "phone": "972549839770"
+  },
+  {
+   "id": "A55D5D3C97FB96C0C5E665FBDB5AF806",
+   "sender": "אבי פייבלזון אלקטרומיקס",
+   "text": "❄️ בחוץ סערה, בבית חם ושקט ❄️\n\nהילדים גדלים, המסכים בכל מקום, והסינונים הרגילים כבר לא עומדים בזה.\n*מגיע לכם שקט נפשי אמיתי.*\n\n🛡️ *ייעוץ אישי והתאמת הסינון הנכון בשבילכם*: מסגור ומוגן ועד פתוח וגמיש, הכול בהשגחה.\n\n✔️ מתאים לכל מכשיר אנדרואיד\n✔️ התקנה מרחוק, בלי לצאת מהבית\n✔️ הדרכה אישית\n\n📲 לפרטים ולייעוץ:\n*אבי - אלקטרומיקס* | 053-7173783\n👈 https://wa.me/message/GSOVOOJ5KBAYD1",
+   "ts": 1797284628000,
+   "date": "2026-12-14",
+   "time": "23:43",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1ZCbUiZEvbFDBUbXnGYSGSMUVGRkWhpFb/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A55D5D3C97FB96C0C5E665FBDB5AF806_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1ZCbUiZEvbFDBUbXnGYSGSMUVGRkWhpFb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972537173783"
   }
  ]
 }

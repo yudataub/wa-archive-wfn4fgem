@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חולמים תקשוב AI",
- "updated": "2026-12-14T20:21:50.069Z",
+ "updated": "2026-12-14T22:03:51.633Z",
  "messages": [
   {
    "id": "ACF23BDEFDC4ED49E55D668E197EAEFD",
@@ -12792,7 +12792,8 @@
      "path": "https://drive.google.com/file/d/1xktaZ7j32J5mD8eIeDKn0tqB2RNN9Zfc/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACC22DDB0DC9F8298ED86FE2BFB4E576_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1xktaZ7j32J5mD8eIeDKn0tqB2RNN9Zfc&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1xktaZ7j32J5mD8eIeDKn0tqB2RNN9Zfc&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-chvlmym-tkshvb-ai-u72mrh/v/2026-12/ACC22DDB0DC9F8298ED86FE2BFB4E576_0.mp4"
     }
    ],
    "drive": null,
@@ -12995,6 +12996,17 @@
    "files": [],
    "drive": null,
    "phone": "972544477081"
+  },
+  {
+   "id": "ACF333321CA93DBE4509C5050FCCEE60",
+   "sender": "שרית חיים",
+   "text": "https://files.instinct.com/8awgqeric16z",
+   "ts": 1797285806000,
+   "date": "2026-12-15",
+   "time": "00:03",
+   "files": [],
+   "drive": null,
+   "phone": "972507102836"
   }
  ]
 }
