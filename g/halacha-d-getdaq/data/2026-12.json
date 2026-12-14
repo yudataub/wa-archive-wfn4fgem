@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ד'",
- "updated": "2026-12-13T10:29:59.257Z",
+ "updated": "2026-12-14T07:41:24.247Z",
  "messages": [
   {
    "id": "3EB0A564B713158D70B77F",
@@ -79,6 +79,16 @@
    "files": [],
    "drive": null,
    "phone": "972505708421"
+  },
+  {
+   "id": "3EB042FB247071FE578ACB",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "https://www.kol-toda.co.il/halacha/tevet-tashpaz.html",
+   "ts": 1797234065000,
+   "date": "2026-12-14",
+   "time": "09:41",
+   "files": [],
+   "drive": null
   }
  ]
 }

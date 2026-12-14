@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חלון לאהבה-טלי זיו הרצאות",
- "updated": "2026-12-07T18:37:13.959Z",
+ "updated": "2026-12-14T11:46:12.475Z",
  "messages": [
   {
    "id": "ACCD42D9E81A3A2AF4F2FA374D2554FD",
@@ -18,6 +18,26 @@
      "path": "https://drive.google.com/file/d/1l0mPLB9J6gxGIsYlmhy4di3cTrp89e92/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1l0mPLB9J6gxGIsYlmhy4di3cTrp89e92&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544918799"
+  },
+  {
+   "id": "AC7FD785B1F62DF49628BF240A8C3EA3",
+   "sender": "טלי זיו",
+   "text": "https://mc.ht/s/FoGD6FZ",
+   "ts": 1797248741000,
+   "date": "2026-12-14",
+   "time": "13:45",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "135KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15l21L7QV2j714naEIeDGBhqmtGIMMR-3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15l21L7QV2j714naEIeDGBhqmtGIMMR-3&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ג'",
- "updated": "2026-12-13T12:53:31.532Z",
+ "updated": "2026-12-14T18:16:18.483Z",
  "messages": [
   {
    "id": "A5C191874EA033F880BFCCD80BBAA081",
@@ -127,6 +127,49 @@
    "files": [],
    "drive": null,
    "phone": "972548405900"
+  },
+  {
+   "id": "3EB06876FBD07523461F9A",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "https://www.kol-toda.co.il/halacha/tevet-tashpaz.html",
+   "ts": 1797234064000,
+   "date": "2026-12-14",
+   "time": "09:41",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "AC2ED1EF6C34E576280B945F660A09BD",
+   "sender": "רפאל ג'יל טייב",
+   "text": "מקסים מקסים\nאשריך!!",
+   "ts": 1797234323000,
+   "date": "2026-12-14",
+   "time": "09:45",
+   "files": [],
+   "drive": null,
+   "phone": "972528063022"
+  },
+  {
+   "id": "3EB0BB55135F66CE600302",
+   "sender": "טחובר",
+   "text": "מקוה שיהיה לתועלת👆",
+   "ts": 1797268758000,
+   "date": "2026-12-14",
+   "time": "19:19",
+   "files": [],
+   "drive": null,
+   "phone": "972524578936"
+  },
+  {
+   "id": "ACEBB129FC6C102BAA5681295F5DDBB8",
+   "sender": "יפית כהן",
+   "text": "תודה רבה",
+   "ts": 1797272165000,
+   "date": "2026-12-14",
+   "time": "20:16",
+   "files": [],
+   "drive": null,
+   "phone": "972533577773"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גורדון החשאית",
- "updated": "2026-12-13T07:36:56.526Z",
+ "updated": "2026-12-14T18:29:48.739Z",
  "messages": [
   {
    "id": "A53E84340B606C2508584A27CDF81496",
@@ -133,6 +133,110 @@
    "files": [],
    "drive": null,
    "phone": "972507641139"
+  },
+  {
+   "id": "4AB184C0B1D49C52D309",
+   "sender": "מאיר פרידמן",
+   "text": "",
+   "ts": 1797257293000,
+   "date": "2026-12-14",
+   "time": "16:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "112KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1wnbjPDSWWDcbmm2wT-5BY7cL6pz4P3Wh/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1wnbjPDSWWDcbmm2wT-5BY7cL6pz4P3Wh&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504343545"
+  },
+  {
+   "id": "AC48AEA151EE26B4D7452620D81206A7",
+   "sender": "יהודה",
+   "text": "",
+   "ts": 1797271244000,
+   "date": "2026-12-14",
+   "time": "20:00",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1L5qZaNhqaUSOmXHRaBSjUjbitLbcAx1J/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC48AEA151EE26B4D7452620D81206A7_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1L5qZaNhqaUSOmXHRaBSjUjbitLbcAx1J&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509190015"
+  },
+  {
+   "id": "AC19F6E0C12DA172DEF7A68D03AC85A7",
+   "sender": "יהודה",
+   "text": "מישהו רוצה לנסות?",
+   "ts": 1797271245000,
+   "date": "2026-12-14",
+   "time": "20:00",
+   "files": [],
+   "drive": null,
+   "phone": "972509190015"
+  },
+  {
+   "id": "AC7A0B5FEB7C1A757E917EC81F3773EE",
+   "sender": "אביחי",
+   "text": "והוווו חזק",
+   "ts": 1797271305000,
+   "date": "2026-12-14",
+   "time": "20:01",
+   "files": [],
+   "drive": null,
+   "phone": "972556811898"
+  },
+  {
+   "id": "A5CD707DCF6B4869082D1C27063E45EE",
+   "sender": "נחמן משרד",
+   "text": "גאוני",
+   "ts": 1797271718000,
+   "date": "2026-12-14",
+   "time": "20:08",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "AC801394447E470C4AFCEE476B3663F7",
+   "sender": "י.ש.ר",
+   "text": "השאלה אם זה באמת כך??",
+   "ts": 1797272920000,
+   "date": "2026-12-14",
+   "time": "20:28",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "ACADBC3F3397014FE8CF82206F7AB21A",
+   "sender": "חיים",
+   "text": "תגובה שלו עצמו...",
+   "ts": 1797272987000,
+   "date": "2026-12-14",
+   "time": "20:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "24KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACADBC3F3397014FE8CF82206F7AB21A_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972529091080"
   }
  ]
 }

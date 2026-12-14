@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-13T22:20:15.568Z",
+ "updated": "2026-12-14T20:48:18.089Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -1380,6 +1380,46 @@
    ],
    "drive": null,
    "phone": "972526616006"
+  },
+  {
+   "id": "ACB86FEA6E08A27DF056337F0458624F",
+   "sender": "משפחת צוויג",
+   "text": "",
+   "ts": 1797277567000,
+   "date": "2026-12-14",
+   "time": "21:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "116KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1BeVMuc4G-mCHronTlRk5b1os2RkKxVHQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1BeVMuc4G-mCHronTlRk5b1os2RkKxVHQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534624813"
+  },
+  {
+   "id": "AC5786637C876C7F244AAD0F98F525C3",
+   "sender": "איריס בר טל",
+   "text": "🍷💥 מתחם אירוח חדש בצפת העתיקה!!! 💥🍷\nפנוי לרגל הפתיחה במחירים שלא נראו בשוק!\nנופש אבני חן 0534460673\nhttps://avnei-hen-zefat.co.il 🍷💥",
+   "ts": 1797281270000,
+   "date": "2026-12-14",
+   "time": "22:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "287KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1EcBTK7UiezTtQT-XhxsCdA6Zo9YPK8qf/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1EcBTK7UiezTtQT-XhxsCdA6Zo9YPK8qf&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524031418"
   }
  ]
 }

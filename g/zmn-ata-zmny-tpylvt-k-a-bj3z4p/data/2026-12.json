@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-13T15:44:39.372Z",
+ "updated": "2026-12-14T07:23:53.971Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -747,6 +747,37 @@
    "ts": 1797176656000,
    "date": "2026-12-13",
    "time": "17:44",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC90F8E165DA20322672354707D476F0",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1797233018000,
+   "date": "2026-12-14",
+   "time": "09:23",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "199KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Lia7P6d_9gkhrBu5eASyMYaJJx8PWA0B/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Lia7P6d_9gkhrBu5eASyMYaJJx8PWA0B&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC747F940B54CEA364DC05F301ED4D70",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*\nלהבדיל - *לעילוי נשמת ליאור חיים בן לואיזה*",
+   "ts": 1797233025000,
+   "date": "2026-12-14",
+   "time": "09:23",
    "files": [],
    "drive": null,
    "phone": "972522822589"

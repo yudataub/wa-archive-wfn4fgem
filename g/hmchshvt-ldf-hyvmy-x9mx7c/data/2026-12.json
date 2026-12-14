@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-13T04:31:23.599Z",
+ "updated": "2026-12-14T04:03:23.090Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -406,6 +406,26 @@
      "path": "https://drive.google.com/file/d/1PgmMisnxlynO2GfwkJ9zmbOayX9unOfn/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1PgmMisnxlynO2GfwkJ9zmbOayX9unOfn&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA6D8512EA9BC1642BE",
+   "sender": ".",
+   "text": "״אלא בביצה״ (ערכין כז, א).",
+   "ts": 1797220972000,
+   "date": "2026-12-14",
+   "time": "06:02",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "118KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1eaKbNpx_psaNfJdm8EdU61TQqimJV7Q3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1eaKbNpx_psaNfJdm8EdU61TQqimJV7Q3&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מנווטים בהצלחה בכיתה- מיטל קליין",
- "updated": "2026-12-10T12:17:43.058Z",
+ "updated": "2026-12-14T17:37:47.839Z",
  "messages": [
   {
    "id": "AC25E7B910588D916172F4A8FDF6C249",
@@ -17,6 +17,26 @@
      "type": "image/jpeg",
      "path": "media/2026-12/AC25E7B910588D916172F4A8FDF6C249_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547430011"
+  },
+  {
+   "id": "ACD95E58942384D3471ED9EBD7152108",
+   "sender": "מיטל קליין",
+   "text": "*יום הורים מתקרב*..\nואתם חושבים איך להפוך אותו לשיחה יעילה? \n\nהכירו את *המצפן המשותף*🧭\nכלי שיעזור לכם לייצר שיחה ממוקדת ומקדמת, \nעם מטרה משותפת.\n\nלהורדה 👇\nhttps://class.meitalklein.com/matzpen/\n\nבהצלחה\nמיטל",
+   "ts": 1797269852000,
+   "date": "2026-12-14",
+   "time": "19:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "119KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/10113S84OXr-dhXPQeBQmq6cBwcfotGXv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=10113S84OXr-dhXPQeBQmq6cBwcfotGXv&sz=w1200"
     }
    ],
    "drive": null,

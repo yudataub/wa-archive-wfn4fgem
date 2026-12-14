@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שיר צילצול🎼",
- "updated": "2026-12-13T10:28:59.233Z",
+ "updated": "2026-12-14T12:48:13.475Z",
  "messages": [
   {
    "id": "AC8A1CF6E95782EF0FCF84D2A2BCF8CA",
@@ -182,6 +182,110 @@
    ],
    "drive": null,
    "phone": "972539218034"
+  },
+  {
+   "id": "ACCBB59D2A29B7983608F5A34F02FDE9",
+   "sender": "kipnis adi",
+   "text": "למישהו יש את השיר \"יותר\" של אבישי רוזן?",
+   "ts": 1797239917000,
+   "date": "2026-12-14",
+   "time": "11:18",
+   "files": [],
+   "drive": null,
+   "phone": "972526024650"
+  },
+  {
+   "id": "AC819ED916134C7D47CC440AF782AE99",
+   "sender": "אביעד ביר",
+   "text": "",
+   "ts": 1797242551000,
+   "date": "2026-12-14",
+   "time": "12:02",
+   "files": [
+    {
+     "name": "יותר אהבה - צילצול.mp3",
+     "size": "575KB",
+     "type": "audio/mpeg",
+     "path": "https://drive.google.com/file/d/1fgbEm6pDD-tiykXwO73EcrAlqTVfKyMv/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539218034"
+  },
+  {
+   "id": "AC1BA4727666B22E9B9673C61D79AC38",
+   "sender": "kipnis adi",
+   "text": "תודה",
+   "ts": 1797242873000,
+   "date": "2026-12-14",
+   "time": "12:07",
+   "files": [],
+   "drive": null,
+   "phone": "972526024650"
+  },
+  {
+   "id": "AC2ED1D93EBC3933DA598C13E1BDBEDE",
+   "sender": "מיכל אליה",
+   "text": "יש צלצול בנושא דמות החמ\"ד?",
+   "ts": 1797252384000,
+   "date": "2026-12-14",
+   "time": "14:46",
+   "files": [],
+   "drive": null,
+   "phone": "972546920983"
+  },
+  {
+   "id": "AC5F7B69CFC3C8977AFCE4C78DCE443D",
+   "sender": "תהילה חורי",
+   "text": "",
+   "ts": 1797252446000,
+   "date": "2026-12-14",
+   "time": "14:47",
+   "files": [
+    {
+     "name": "הודעה קולית.mp3",
+     "size": "2.1MB",
+     "type": "audio/mpeg",
+     "path": "https://drive.google.com/file/d/1eqh3hAwh1xG5U-AsUU0DZIdVNtoytngY/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC78F6A446ECD9A63E04A6D7A1D423B4",
+   "sender": "תהילה חורי",
+   "text": "יש את השיר המהמם שחיברו בחמד",
+   "ts": 1797252448000,
+   "date": "2026-12-14",
+   "time": "14:47",
+   "files": [],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC97CDA36C6FD4784973B557FA9B5063",
+   "sender": "תהילה חורי",
+   "text": "זו הגרסא הארוכה",
+   "ts": 1797252452000,
+   "date": "2026-12-14",
+   "time": "14:47",
+   "files": [],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC1650BDBC345548F56389BE06003DDD",
+   "sender": "מיכל אליה",
+   "text": "תודה🙏🏻🙏🏻🙏🏻🙏🏻",
+   "ts": 1797252472000,
+   "date": "2026-12-14",
+   "time": "14:47",
+   "files": [],
+   "drive": null,
+   "phone": "972546920983"
   }
  ]
 }

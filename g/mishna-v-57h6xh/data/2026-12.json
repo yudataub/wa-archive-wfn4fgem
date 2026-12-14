@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ו'",
- "updated": "2026-12-10T09:25:40.524Z",
+ "updated": "2026-12-14T06:38:53.270Z",
  "messages": [
   {
    "id": "AC1D6ECF54188E50D0837921198FFE44",
@@ -35,6 +35,28 @@
    "files": [],
    "drive": null,
    "phone": "972548193598"
+  },
+  {
+   "id": "3A50E1E6664A2B053D6D",
+   "sender": "אפרת כהן",
+   "text": "בוקר טוב, \nאפשר לקבל את תוכנית הלימודים במשנה?",
+   "ts": 1797230239000,
+   "date": "2026-12-14",
+   "time": "08:37",
+   "files": [],
+   "drive": null,
+   "phone": "972504565559"
+  },
+  {
+   "id": "ACA0F19091FA65A5B48F64C33F8B43C7",
+   "sender": "שרית בטשוילי",
+   "text": "https://pop.education.gov.il/tchumey_daat/toshba/elementary/pedagogy/curriculum/",
+   "ts": 1797230330000,
+   "date": "2026-12-14",
+   "time": "08:38",
+   "files": [],
+   "drive": null,
+   "phone": "972506588647"
   }
  ]
 }

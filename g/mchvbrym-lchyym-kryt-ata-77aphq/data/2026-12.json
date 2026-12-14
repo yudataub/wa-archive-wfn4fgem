@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מחוברים לחיים - קרית אתא ",
- "updated": "2026-12-13T09:31:58.362Z",
+ "updated": "2026-12-14T10:55:11.715Z",
  "messages": [
   {
    "id": "ACEBF9A1318D2DA4F384F7D2D4FB6161",
@@ -442,6 +442,78 @@
    "files": [],
    "drive": null,
    "phone": "972524598081"
+  },
+  {
+   "id": "3EB02FD70C9DEA3DD948B4",
+   "sender": "מחוברים לחיים מחוז צפון",
+   "text": "",
+   "ts": 1797232870000,
+   "date": "2026-12-14",
+   "time": "09:21",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "72KB",
+     "type": "image/webp",
+     "path": "media/2026-12/3EB02FD70C9DEA3DD948B4_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524598081"
+  },
+  {
+   "id": "3EB049F75871E1D27AB69E",
+   "sender": "מחוברים לחיים מחוז צפון",
+   "text": "*מי עוזרת למשפחות שכל כך זקוקות לזה? 🙏*",
+   "ts": 1797239902000,
+   "date": "2026-12-14",
+   "time": "11:18",
+   "files": [],
+   "drive": null,
+   "phone": "972524598081"
+  },
+  {
+   "id": "3A8721A60A3F31AAE44C",
+   "sender": "אושרת אלמקיס",
+   "text": "אני לרביעי",
+   "ts": 1797239950000,
+   "date": "2026-12-14",
+   "time": "11:19",
+   "files": [],
+   "drive": null,
+   "phone": "972523669842"
+  },
+  {
+   "id": "3EB0DE381E093F6EC4DAD0",
+   "sender": "מחוברים לחיים מחוז צפון",
+   "text": "תודה רבה יקרה ❤️",
+   "ts": 1797239967000,
+   "date": "2026-12-14",
+   "time": "11:19",
+   "files": [],
+   "drive": null,
+   "phone": "972524598081"
+  },
+  {
+   "id": "AC0D6934475B23DB17D29BC36CE3525F",
+   "sender": "זהבה 💚",
+   "text": "",
+   "ts": 1797245696000,
+   "date": "2026-12-14",
+   "time": "12:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "123KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1f1ed47gTNCSVrBrco6NDcbzFnc-EQbKF/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1f1ed47gTNCSVrBrco6NDcbzFnc-EQbKF&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524720109"
   }
  ]
 }

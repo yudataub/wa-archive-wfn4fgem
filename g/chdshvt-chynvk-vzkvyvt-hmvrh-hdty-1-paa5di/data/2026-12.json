@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חדשות חינוך וזכויות המורה הדתי #1",
- "updated": "2026-12-11T10:00:54.709Z",
+ "updated": "2026-12-14T13:16:13.866Z",
  "messages": [
   {
    "id": "A53ACC63092E99B8AB1F766709CD05B4",
@@ -177,6 +177,66 @@
      "path": "https://drive.google.com/file/d/13YCBbDW1hACyGtNod797SbBqxek5aeU5/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=13YCBbDW1hACyGtNod797SbBqxek5aeU5&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202812"
+  },
+  {
+   "id": "A5344B513000797D96D59F86A4F827D1",
+   "sender": "אוריאל פדידה",
+   "text": "*הצטרפו לחדשות חינוך וזכויות המורה הדתי*",
+   "ts": 1797254007000,
+   "date": "2026-12-14",
+   "time": "15:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "221KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1tEfxUo-dYRSGkckfXm_Gz3B7rs5P82dy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1tEfxUo-dYRSGkckfXm_Gz3B7rs5P82dy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202812"
+  },
+  {
+   "id": "A5F0156462CD744DC4BA25D0F0264CF0",
+   "sender": "אוריאל פדידה",
+   "text": "*הצטרפו לחדשות חינוך וזכויות המורה הדתי*",
+   "ts": 1797254009000,
+   "date": "2026-12-14",
+   "time": "15:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "132KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1dlvgbll8gaB5jTGuV4-goFHG7u05PKG-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1dlvgbll8gaB5jTGuV4-goFHG7u05PKG-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202812"
+  },
+  {
+   "id": "A54227CF910C1FAA3F03D64D92BD31FC",
+   "sender": "אוריאל פדידה",
+   "text": "*הצטרפו לחדשות חינוך וזכויות המורה הדתי*",
+   "ts": 1797254151000,
+   "date": "2026-12-14",
+   "time": "15:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "218KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sMeBzqoyX0-Hadb2Dw0I1w6DdGgjIzA1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sMeBzqoyX0-Hadb2Dw0I1w6DdGgjIzA1&sz=w1200"
     }
    ],
    "drive": null,

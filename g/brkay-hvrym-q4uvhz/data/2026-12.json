@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ברקאי הורים",
- "updated": "2026-12-12T16:12:39.314Z",
+ "updated": "2026-12-14T18:44:10.188Z",
  "messages": [
   {
    "id": "A5844BAA83CE7F56FEB882CC196E9DC7",
@@ -1314,6 +1314,57 @@
      "thumb": "https://drive.google.com/thumbnail?id=1TUQOA7gBO2swwTw8uFoIvL4QSR-RQHdQ&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A539C6D068A4DDFC27830A9D64A0C19F",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797257641000,
+   "date": "2026-12-14",
+   "time": "16:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "191KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/12ngixKOUrggH32LlrrnRy6c0y68vbE_u/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=12ngixKOUrggH32LlrrnRy6c0y68vbE_u&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "3AF8739AF37AA7217754",
+   "sender": "דניאל יצחק כהן",
+   "text": "",
+   "ts": 1797269941000,
+   "date": "2026-12-14",
+   "time": "19:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "558KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1c6jo8P2Fzep6Q8Cnm-VGUqzsajYiTRuy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1c6jo8P2Fzep6Q8Cnm-VGUqzsajYiTRuy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972559434726"
+  },
+  {
+   "id": "A5D2AAC9813D1DF712877A7BDB8A40DB",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "הורים יקרים, ערב טוב.\n\nאבקש מכל ההורים שטרם חתמו על האישור הרפואי למסע בשבוע הבא, להשלים את החתימה עוד הערב.\n\nהמסע הוא חלק משמעותי מהתוכנית החינוכית שלנו. דווקא לאחר השבוע הקשה שעברנו, אנחנו רואים בו הזדמנות חשובה לחיזוק התלמידים ולהתמודדות משותפת עם הקשיים. הצוות משקיע בהכנתו כוחות ומשאבים רבים.\n\nההשתתפות במסע חובה. היעדרות תתאפשר רק באישור מראש ובשל סיבה רפואית מובהקת.\n\nאנחנו מקפידים על כל הנחיות הבטיחות והאישורים, לצד כללים פנימיים מחמירים נוספים. המסע מלווה במאבטחים, באנשי רפואה ובצוות הישיבה. אין בתוכנית השנה הקפצות באמצע הלילה.\n\nהישיבה נושאת בכל העלויות, ללא תשלום מצדכם. אנא הקלו על הצוות בתקופה העמוסה הזאת והשלימו את האישורים בזמן, כדי לחסוך פניות ותזכורות חוזרות.\n\nתודה על האמון ושיתוף הפעולה.",
+   "ts": 1797273846000,
+   "date": "2026-12-14",
+   "time": "20:44",
+   "files": [],
    "drive": null,
    "phone": "972507333664"
   }
