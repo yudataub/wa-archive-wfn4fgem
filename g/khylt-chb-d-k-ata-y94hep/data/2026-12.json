@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת חב\"ד ק.אתא",
- "updated": "2026-12-15T17:05:22.892Z",
+ "updated": "2026-12-15T21:56:01.481Z",
  "messages": [
   {
    "id": "AC2DE8A4B255264D467FCED4BB72938B",
@@ -2018,6 +2018,48 @@
    ],
    "drive": null,
    "phone": "972546328697"
+  },
+  {
+   "id": "ACFFFE9ECD17445FB1C5D5ADE5D3E890",
+   "sender": "נתן.קל יועץ ומנטור זוגי",
+   "text": "",
+   "ts": 1797370995000,
+   "date": "2026-12-15",
+   "time": "23:43",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "34.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1HPBr1ZkE-Ko0osToNnQ1UjzGqXxWWsfG/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACFFFE9ECD17445FB1C5D5ADE5D3E890_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1HPBr1ZkE-Ko0osToNnQ1UjzGqXxWWsfG&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546598043"
+  },
+  {
+   "id": "AC3DCEF1B938F129AABC3275CE27131A",
+   "sender": "נתן.קל יועץ ומנטור זוגי",
+   "text": "",
+   "ts": 1797371197000,
+   "date": "2026-12-15",
+   "time": "23:46",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "16.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1lv7eEnLymZoz5A9k-WZCqmyJ_LDN_f_l/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC3DCEF1B938F129AABC3275CE27131A_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1lv7eEnLymZoz5A9k-WZCqmyJ_LDN_f_l&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546598043"
   }
  ]
 }

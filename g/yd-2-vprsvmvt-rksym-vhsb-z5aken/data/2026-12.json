@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יד 2 ופרסומות רכסים והסביבה",
- "updated": "2026-12-15T20:33:40.121Z",
+ "updated": "2026-12-15T21:44:41.381Z",
  "messages": [
   {
    "id": "4AD5D0ABCC6130108E22",
@@ -7626,7 +7626,8 @@
      "path": "https://drive.google.com/file/d/10V2DnP9-6TIlhTt5ZYWWaDf_p80P0H8y/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A5013D4AD9F937DED6CB4576FE9BD594_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=10V2DnP9-6TIlhTt5ZYWWaDf_p80P0H8y&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=10V2DnP9-6TIlhTt5ZYWWaDf_p80P0H8y&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/A5013D4AD9F937DED6CB4576FE9BD594_0.mp4"
     }
    ],
    "drive": null,
@@ -7678,7 +7679,8 @@
      "path": "https://drive.google.com/file/d/1T77hROyExgxyPeeuyD0zfxqR59l3OBeN/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/2A098793511E15EAEFC5_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1T77hROyExgxyPeeuyD0zfxqR59l3OBeN&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1T77hROyExgxyPeeuyD0zfxqR59l3OBeN&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/2A098793511E15EAEFC5_0.mp4"
     }
    ],
    "drive": null,
@@ -7861,7 +7863,8 @@
      "path": "https://drive.google.com/file/d/1m052SHOVUT-CpYR0PsWseuwGXUWmVrDv/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/3EB033A93C71CB92D68210_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1m052SHOVUT-CpYR0PsWseuwGXUWmVrDv&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1m052SHOVUT-CpYR0PsWseuwGXUWmVrDv&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-2/v/2026-12/3EB033A93C71CB92D68210_0.mp4"
     }
    ],
    "drive": null,
@@ -8114,7 +8117,8 @@
      "path": "https://drive.google.com/file/d/1n6wJxUafpNsd3MtqDcwS_m5MBhcWJWet/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A594B01CC293002DCF04A65BE8DDF3DF_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1n6wJxUafpNsd3MtqDcwS_m5MBhcWJWet&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1n6wJxUafpNsd3MtqDcwS_m5MBhcWJWet&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-3/v/2026-12/A594B01CC293002DCF04A65BE8DDF3DF_0.mp4"
     }
    ],
    "drive": null,
@@ -8199,6 +8203,25 @@
    ],
    "drive": null,
    "phone": "972533168397"
+  },
+  {
+   "id": "4A4F026A019A1D04BE28",
+   "sender": "מירי מעון חלומותי",
+   "text": "",
+   "ts": 1797371060000,
+   "date": "2026-12-15",
+   "time": "23:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "91KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/4A4F026A019A1D04BE28_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972535346233"
   }
  ]
 }

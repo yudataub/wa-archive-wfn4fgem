@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-15T07:13:21.015Z",
+ "updated": "2026-12-15T21:47:11.435Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -812,6 +812,48 @@
    "files": [],
    "drive": null,
    "phone": "972522822589"
+  },
+  {
+   "id": "ACC95A5685A125C2E1AF33B681CADB0E",
+   "sender": "נתן.קל יועץ ומנטור זוגי",
+   "text": "",
+   "ts": 1797370998000,
+   "date": "2026-12-15",
+   "time": "23:43",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "34.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1RxjxUQKpEdCHEwArWiPXUuyHNhQjEOgY/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACC95A5685A125C2E1AF33B681CADB0E_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1RxjxUQKpEdCHEwArWiPXUuyHNhQjEOgY&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546598043"
+  },
+  {
+   "id": "ACD27A05649DE99930515F01656A0EAC",
+   "sender": "נתן.קל יועץ ומנטור זוגי",
+   "text": "",
+   "ts": 1797371197000,
+   "date": "2026-12-15",
+   "time": "23:46",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "16.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1wrMHKEbw0NskrxRxJnx2hoZ3Hu8czQfu/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACD27A05649DE99930515F01656A0EAC_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1wrMHKEbw0NskrxRxJnx2hoZ3Hu8czQfu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546598043"
   }
  ]
 }

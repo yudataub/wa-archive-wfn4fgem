@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-15T20:21:39.952Z",
+ "updated": "2026-12-15T22:40:02.188Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -4760,7 +4760,8 @@
      "path": "https://drive.google.com/file/d/1d-HdAPKtliWL7dPmYbfqO7Cj7Rnyl0SH/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC0C14FE09E0FE5CEC4C39856F8AB0A3_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1d-HdAPKtliWL7dPmYbfqO7Cj7Rnyl0SH&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1d-HdAPKtliWL7dPmYbfqO7Cj7Rnyl0SH&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-shl-rksym-tjakqr/v/2026-12/AC0C14FE09E0FE5CEC4C39856F8AB0A3_0.mp4"
     }
    ],
    "drive": null,
@@ -4908,6 +4909,26 @@
    "files": [],
    "drive": null,
    "phone": "972546084870"
+  },
+  {
+   "id": "AC1141ED8653496CCFE0984CA552FF04",
+   "sender": "ישראל וייל",
+   "text": "תמורה מלאה לזמן שלך!\nהצטרף אלינו מדי ערב לשיעור דף היומי של ר' *אלי סטפנסקי* בבית הכנסת *יערפו טל* (בעז\"נ) רח' השקמים 16\n\n🔗 *לקבוצת העדכונים של מרכז דף היומי MDY - רכסים הצטרפו בלינק*:",
+   "ts": 1797374394000,
+   "date": "2026-12-16",
+   "time": "00:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "209KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-4KeC3wn7U_Vj40f4sAfK-vbT_wwHTwP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-4KeC3wn7U_Vj40f4sAfK-vbT_wwHTwP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548468706"
   }
  ]
 }
