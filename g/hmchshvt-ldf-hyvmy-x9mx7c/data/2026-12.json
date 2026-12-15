@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-14T04:03:23.090Z",
+ "updated": "2026-12-15T05:16:15.408Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -426,6 +426,25 @@
      "path": "https://drive.google.com/file/d/1eaKbNpx_psaNfJdm8EdU61TQqimJV7Q3/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1eaKbNpx_psaNfJdm8EdU61TQqimJV7Q3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AD1D4FD8CA6E733F323",
+   "sender": ".",
+   "text": "״נוטלו להקריב דורון לקונו״ (רש״י ערכין כח, ב).",
+   "ts": 1797311752000,
+   "date": "2026-12-15",
+   "time": "07:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "86KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3AD1D4FD8CA6E733F323_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,

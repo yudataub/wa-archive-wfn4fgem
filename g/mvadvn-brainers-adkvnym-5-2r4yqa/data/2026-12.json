@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון Brainers עדכונים 5",
- "updated": "2026-12-14T17:21:17.574Z",
+ "updated": "2026-12-15T16:54:52.732Z",
  "messages": [
   {
    "id": "2ADA7509583A8997DCA1",
@@ -109,6 +109,26 @@
    "date": "2026-12-14",
    "time": "19:21",
    "files": [],
+   "drive": null,
+   "phone": "972522879192"
+  },
+  {
+   "id": "3EB0EBF3943912BC3D7CE8",
+   "sender": "לי ברקוביץ׳",
+   "text": "🎥 *ההקלטה של לייב הבונוס עם עדן כאן*\n\nבריינרים, ההקלטה של הלייב אתמול, שבו עדן בנה עם Claude Code מערכת עיצוב שמחליפה את Canva, נמצאת כאן.\n\n*יכולים לצפות בהקלטה ישירות מכאן:*\nhttps://go.brainai.co.il/RCanvaLive\n\nממליצים לשריין שעה פנויה, לפתוח את Claude Code לצד ההקלטה ולבנות יחד עם עדן את המערכת שלכם 🤩\n\n*צוות המועדון & עדן ביבס* 💙\n#בינה_אנושית_בעולם_מלאכותי",
+   "ts": 1797348808000,
+   "date": "2026-12-15",
+   "time": "17:33",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "263KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-TqdItP_R1kApCN5VzbswY4aR8yFkOCi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-TqdItP_R1kApCN5VzbswY4aR8yFkOCi&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972522879192"
   }

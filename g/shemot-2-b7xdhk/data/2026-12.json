@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שמות 2 ויהושע",
- "updated": "2026-12-14T16:20:16.553Z",
+ "updated": "2026-12-15T20:46:10.337Z",
  "messages": [
   {
    "id": "AC260BAB33C0B0692CEF083CADCF80AD",
@@ -205,6 +205,58 @@
    "files": [],
    "drive": null,
    "phone": "972508808857"
+  },
+  {
+   "id": "AC0508BF1BFCD129EA6E3EE77B1A9832",
+   "sender": "hadasabendavid",
+   "text": "אשמח לדפי עבודה נביא יהושע",
+   "ts": 1797325018000,
+   "date": "2026-12-15",
+   "time": "10:56",
+   "files": [],
+   "drive": null,
+   "phone": "972559421786"
+  },
+  {
+   "id": "AC1DD72D235274683DD9A2C0242EB213",
+   "sender": "לאה",
+   "text": "שלום, אשמח למבחן מסעם על פרשת שמות",
+   "ts": 1797329190000,
+   "date": "2026-12-15",
+   "time": "12:06",
+   "files": [],
+   "drive": null,
+   "phone": "972559419785"
+  },
+  {
+   "id": "ACE9E8BC45DD00C8239A7EEE8DAEC75C",
+   "sender": "אורית ברגר",
+   "text": "",
+   "ts": 1797333653000,
+   "date": "2026-12-15",
+   "time": "13:20",
+   "files": [
+    {
+     "name": "DOC-20261213-WA0051.pdf",
+     "size": "101KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1KvZDV5OIZ_0xx2cUV-tdJNKP8RMmicyq/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587504258"
+  },
+  {
+   "id": "AC0B5DE9D78E29E6ECD7CBF6214DC81F",
+   "sender": "יסכה",
+   "text": "אפשר לשלוח שוב",
+   "ts": 1797367540000,
+   "date": "2026-12-15",
+   "time": "22:45",
+   "files": [],
+   "drive": null,
+   "phone": "972526146270"
   }
  ]
 }

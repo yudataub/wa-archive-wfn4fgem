@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רעיונות פוגשים בינה",
- "updated": "2026-12-14T17:55:09.417Z",
+ "updated": "2026-12-15T17:43:50.040Z",
  "messages": [
   {
    "id": "AC57E644FE9FCC0314F43E4C823EC187",
@@ -2468,6 +2468,66 @@
    "date": "2026-12-14",
    "time": "19:54",
    "files": [],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A570562D9A6D34229E4A2AFECAB43BF9",
+   "sender": "תמר חמאדה",
+   "text": "*היום  זה קורה!* מורים ומורות, כל מה שחייבים לדעת על Vibe Coding ולא ידעתם!\n\nמינהל חדשנות וטכנולוגיה מזמין אתכם לסדנה מרתקת ומעשית על אתרי קודינג, אבטחת מידע והתמודדות נכונה איתם בכיתה.\n\nבהנחיית אדיר ברטוב – מומחה לסביבות ענן, שילוב כלים דיגיטליים ובינה מלאכותית בתהליכי הוראה, למידה והערכה (הל\"ה).\n\nמתי? \nהיום  יום שלישי, 15.12.26 \n\n בשעות 20:00–21:00\n\nלהרשמה מהירה למפגש (לשליחת ההקלטה)  לחצו כאן: https://forms.gle/mBU5k8ZNFX7oe4rA7\n\nלקישור הצטרפות למפגש \n\nhttps://edu-il.zoom.us/j/88180519411?pwd=GX0cZKbGyuY0aamQoYLlXaGHPDbLWy.1\n\nנשמח לראותכם!\nבברכה,\nצוות פיתוח מקצועי",
+   "ts": 1797347232000,
+   "date": "2026-12-15",
+   "time": "17:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "141KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1xQTO8rsDhbXtM8VigzXiqjS2d1hnaYmo/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1xQTO8rsDhbXtM8VigzXiqjS2d1hnaYmo&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A5EFAB5CE9914713BE10B0AF6E4D1757",
+   "sender": "תמר חמאדה",
+   "text": "תזכורת למפגש של מחר 🙏\n\nהקליק שמחבר: מחברים דפים אינטראקטיביים ל-Google Sheets בקלות\n\nרוצים לקבל תשובות מהתלמידים ישירות לגיליון ולעקוב אחר הלמידה בלי להסתבך עם קוד? במפגש הקהילה הקרוב נלמד איך מחברים כל דף אינטראקטיבי ל-Google Sheets בקליק, בעזרת Google Apps Script ובלי שום ידע מוקדם בתכנות.\n\nמה נעשה במפגש?\n\nניצור פעילות אינטראקטיבית מוכנה לכיתה\n\nנחבר אותה בקלות ל-Google Sheets\n\nנקבל תשובות ומעקב מסודר \nמתי? ב-16 בחודש, בשעה 19:00\nשימו לב: לא תהיה הקלטה למפגש.\n\nלהרשמה למפגש: https://forms.gle/sBkGNJnZoYasg88MA\nכי לפעמים כל מה שצריך כדי לשדרג את הלמידה בכיתה הוא קליק אחד מדויק. מחכה לכם!",
+   "ts": 1797348206000,
+   "date": "2026-12-15",
+   "time": "17:23",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "419KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1UcANjmreem9CJA0rWnO8WEzmrFlnMIVi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1UcANjmreem9CJA0rWnO8WEzmrFlnMIVi&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A5B44BECF41A7E768DF985E91B014239",
+   "sender": "תמר חמאדה",
+   "text": "קישור למפגש\n\nhttps://edu-il.zoom.us/j/88180519411?pwd=GX0cZKbGyuY0aamQoYLlXaGHPDbLWy.1",
+   "ts": 1797356611000,
+   "date": "2026-12-15",
+   "time": "19:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "141KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rkHPb0LnlRhFO4OzqfqQBi4GzdQh669l/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rkHPb0LnlRhFO4OzqfqQBi4GzdQh669l&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972505848342"
   }

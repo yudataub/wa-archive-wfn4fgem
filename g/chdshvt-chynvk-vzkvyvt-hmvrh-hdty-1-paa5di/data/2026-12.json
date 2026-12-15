@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חדשות חינוך וזכויות המורה הדתי #1",
- "updated": "2026-12-14T13:16:13.866Z",
+ "updated": "2026-12-15T11:04:54.808Z",
  "messages": [
   {
    "id": "A53ACC63092E99B8AB1F766709CD05B4",
@@ -237,6 +237,45 @@
      "path": "https://drive.google.com/file/d/1sMeBzqoyX0-Hadb2Dw0I1w6DdGgjIzA1/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1sMeBzqoyX0-Hadb2Dw0I1w6DdGgjIzA1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202812"
+  },
+  {
+   "id": "A58613FFA21CAC85D05D990555A0D559",
+   "sender": "אוריאל פדידה",
+   "text": "*הצטרפו לחדשות חינוך וזכויות המורה הדתי*",
+   "ts": 1797332671000,
+   "date": "2026-12-15",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "228KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1p5RyWvB7n4DREDEovLbfirCRdasjS_oN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1p5RyWvB7n4DREDEovLbfirCRdasjS_oN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202812"
+  },
+  {
+   "id": "A5BCBFBA462C09BCA140FD55B7E08DBF",
+   "sender": "אוריאל פדידה",
+   "text": "במערכות שונות של משרד החינוך מתקבלת מזה מספר ימים ההודעה הזאת . מדוע????\nעל פי רוב כשיש מתקפות סייבר על מערכות משרד החינוך המשרד נאלץ להשבית את המערכות באופן זמני. עד לפתרון הבעיה...\n*הצטרפו לחדשות חינוך וזכויות המורה הדתי*",
+   "ts": 1797332673000,
+   "date": "2026-12-15",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "31KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A5BCBFBA462C09BCA140FD55B7E08DBF_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,

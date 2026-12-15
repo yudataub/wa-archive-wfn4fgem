@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית מדרש 👨‍💻",
- "updated": "2026-12-14T09:37:26.053Z",
+ "updated": "2026-12-15T08:09:51.931Z",
  "messages": [
   {
    "id": "AC0495A8D0856AFBBAF82BFEFF3814A0",
@@ -74,6 +74,37 @@
    "date": "2026-12-14",
    "time": "11:37",
    "files": [],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "AC63B8F1FF6FDCE06121B50AFBB47422",
+   "sender": "יעקב בקר",
+   "text": "שלום ללמודים\nעדכון ליום שלישי\nבשעה 11 יעביר שיעור\nהרב דוד אבוטבול\nשאר השיעורים\nכרגיל\nתוודה",
+   "ts": 1797318765000,
+   "date": "2026-12-15",
+   "time": "09:12",
+   "files": [],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "AC4D10E5C7DC618628AE0A8C626ED15B",
+   "sender": "יעקב בקר",
+   "text": "",
+   "ts": 1797322174000,
+   "date": "2026-12-15",
+   "time": "10:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "129KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1uoC0TowpUQFPkgEC-0ijH5Iv5DDhlIG-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1uoC0TowpUQFPkgEC-0ijH5Iv5DDhlIG-&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972549991157"
   }

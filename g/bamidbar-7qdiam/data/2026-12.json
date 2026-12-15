@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-14T11:09:41.924Z",
+ "updated": "2026-12-15T19:27:25.571Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -652,6 +652,113 @@
    "files": [],
    "drive": null,
    "phone": "972523115880"
+  },
+  {
+   "id": "AC2556FD256127454ACC63FEBF5FACF7",
+   "sender": "רג'י אבני",
+   "text": "יש דפי עבודה לפרשת נשא?",
+   "ts": 1797336477000,
+   "date": "2026-12-15",
+   "time": "14:07",
+   "files": [],
+   "drive": null,
+   "phone": "972545458726"
+  },
+  {
+   "id": "AC338DB96FF6BD1ECF8E80C9BCA2BDFC",
+   "sender": "🎀 רעות גשמה 🎀",
+   "text": "יש קישור לקבוצה*",
+   "ts": 1797347104000,
+   "date": "2026-12-15",
+   "time": "17:05",
+   "files": [],
+   "drive": null,
+   "phone": "972525244713"
+  },
+  {
+   "id": "ACF5A77B9AD33A73989373656640C9BA",
+   "sender": "פייגי",
+   "text": "כן יש קובץ שלם",
+   "ts": 1797347168000,
+   "date": "2026-12-15",
+   "time": "17:06",
+   "files": [],
+   "drive": null,
+   "phone": "972553034348"
+  },
+  {
+   "id": "AC42E5D658270B1164CDBC885EA006A9",
+   "sender": "שושנה",
+   "text": "למה לא ניתן לפתוח שום קובץ??",
+   "ts": 1797357026000,
+   "date": "2026-12-15",
+   "time": "19:50",
+   "files": [],
+   "drive": null,
+   "phone": "972507438938"
+  },
+  {
+   "id": "ACB32DCD8DEAA4F58CFF86C9BA8FAD2A",
+   "sender": "הדס",
+   "text": "אפשר בבקשה את המצגת הזו",
+   "ts": 1797362113000,
+   "date": "2026-12-15",
+   "time": "21:15",
+   "files": [],
+   "drive": null,
+   "phone": "972507387430"
+  },
+  {
+   "id": "AC53E6306B697C4D06D4A459C41B7FAD",
+   "sender": "מוטי אלבז",
+   "text": "",
+   "ts": 1797362655000,
+   "date": "2026-12-15",
+   "time": "21:24",
+   "files": [
+    {
+     "name": "פרשת נשא פרק ז' קורבנות הנשיאים (3).pptx",
+     "size": "3.7MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1D1S6zszrUgDX4NeU3G6zfKb_k9AbYYYa/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523486547"
+  },
+  {
+   "id": "AC543AE8B1EE5BC5521168FEE9FB4B63",
+   "sender": "הדס",
+   "text": "איפה אפשר למצוא את כל המצגות המקסימות הללו?",
+   "ts": 1797362722000,
+   "date": "2026-12-15",
+   "time": "21:25",
+   "files": [],
+   "drive": null,
+   "phone": "972507387430"
+  },
+  {
+   "id": "A5B088E4530B442793A1B0C8CAFE5FB6",
+   "sender": "מתן - עולם של תוכן",
+   "text": "בדרייב בתיאור הקבוצה",
+   "ts": 1797362813000,
+   "date": "2026-12-15",
+   "time": "21:26",
+   "files": [],
+   "drive": null,
+   "phone": "972543979764"
+  },
+  {
+   "id": "AC32189748DE20EB9CED0BCB971A6B2E",
+   "sender": "הדס",
+   "text": "תודה רבה",
+   "ts": 1797362836000,
+   "date": "2026-12-15",
+   "time": "21:27",
+   "files": [],
+   "drive": null,
+   "phone": "972507387430"
   }
  ]
 }

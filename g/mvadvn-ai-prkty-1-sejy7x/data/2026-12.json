@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון AI פרקטי #1",
- "updated": "2026-12-13T10:01:38.858Z",
+ "updated": "2026-12-15T18:20:20.672Z",
  "messages": [
   {
    "id": "3EB0650EF2DB91A0B22B54",
@@ -162,6 +162,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1QMSQicmR1wQ66V_kssG51434ywOu_QGK&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972504649722"
+  },
+  {
+   "id": "3EB02A4D8419169B4D223A",
+   "sender": "בר שאלתיאל",
+   "text": "שלום לחברות וחברי המועדון 💜\n\n*בעוד שעה, בשעה 20:30, נפגשים ללייב על דוטס של ChatGPT!*\n\nדמיינו סוכן שממשיך לעבוד בשבילכם ברקע, גם כשאתם לא מול המסך.\nבלייב עם אשר מורגנשטרן נקים יחד דוט ונראה איך עובדים איתו ביום-יום.\n\n*מה אנחנו הולכים לעשות?*\n\n🔹 לחבר את הדוט ל-Gmail, ליומן ול-Google Drive\n\n🔹 לתת לו משימה חד-פעמית, משימה שחוזרת כל יום וכמה משימות במקביל\n\n🔹 לקבוע מה הוא עושה לבד ומה מחכה לאישור שלכם\n\n*לכניסה לאירוע במועדון 👇*\nhttps://practice-ai.co.il/events/chatgpt-dots-live-2026-12-15\n\nמחכים לראותכם 💜",
+   "ts": 1797355818000,
+   "date": "2026-12-15",
+   "time": "19:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "146KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/176qsB29XXtmQxGgwVAi8cfiLObadvQ2O/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=176qsB29XXtmQxGgwVAi8cfiLObadvQ2O&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504649722"
+  },
+  {
+   "id": "3EB09C24F253071FAA44A9",
+   "sender": "בר שאלתיאל",
+   "text": "שלום לחברות וחברי המועדון 💜\n\n*בעוד 10 דקות מתחילים!*\n\nנפגשים עם אשר מורגנשטרן ללייב על דוטס של ChatGPT.\n\n*לכניסה ללייב במועדון 👇*\nhttps://practice-ai.co.il/events/chatgpt-dots-live-2026-12-15\n\nמחכים לראותכם 💜",
+   "ts": 1797358806000,
+   "date": "2026-12-15",
+   "time": "20:20",
+   "files": [],
    "drive": null,
    "phone": "972504649722"
   }
