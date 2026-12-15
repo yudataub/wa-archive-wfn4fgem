@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-14T19:12:19.366Z",
+ "updated": "2026-12-14T23:43:33.413Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -2204,6 +2204,63 @@
     }
    ],
    "drive": null
+  },
+  {
+   "id": "3EB025C995B43720E6E2F2",
+   "sender": "הרב שמואל כ\"ץ",
+   "text": "מצורף כאן חומר על:\n1. הרבנות הראשית ויום הקדיש הכללי, מצגת עם מסמכים נדירים  (יש להדגיש שהרבנות הראשית קבעה את היום הזה כבר בתש\"ט, שנתיים וחצי לפני הכנסת, רק בתשי\"א\nהיא קיבלה החלטה לקבוע את כ\"ז בניסן כ'יום השואה ומרד הגטאות'.)2. מאמר על הנ\"ל.3. הרב חנן פורת ז\"ל על צום עשרה בטבת והשואה. \nhttps://docs.google.com/presentation/d/1DLv4GkNqPrr0lHadhIeuCzieBirWIJmz/edit?usp=sharing&ouid=104637392439041079330&rtpof=true&sd=true\n--\nשמואל כ''ץ",
+   "ts": 1797291798000,
+   "date": "2026-12-15",
+   "time": "01:43",
+   "files": [
+    {
+     "name": "חנן פורת - עשרה בטובת והשואה.pptx",
+     "size": "11.1MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1SNe4MHNwNbqcGaX9Ohixu6G09YFufiRi/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586522072"
+  },
+  {
+   "id": "3EB0147A90D844A301C4B7",
+   "sender": "הרב שמואל כ\"ץ",
+   "text": "",
+   "ts": 1797291799000,
+   "date": "2026-12-15",
+   "time": "01:43",
+   "files": [
+    {
+     "name": "עשרה בטבת - מקור ראשון1.pdf",
+     "size": "1.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1av577UcGc5NtQ34uMy_f4_PZcteFCo7t/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586522072"
+  },
+  {
+   "id": "3EB04D04D318B1051B4A86",
+   "sender": "הרב שמואל כ\"ץ",
+   "text": "",
+   "ts": 1797291799000,
+   "date": "2026-12-15",
+   "time": "01:43",
+   "files": [
+    {
+     "name": "עשרה בטבת - מקור ראשון 2.pdf",
+     "size": "972KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ZObN-e_FHWVSswbE6pcQZv6l8KZ_--yg/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586522072"
   }
  ]
 }
