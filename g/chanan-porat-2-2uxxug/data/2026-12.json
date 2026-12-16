@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הרב חנן פורת",
- "updated": "2026-12-15T20:21:40.008Z",
+ "updated": "2026-12-15T23:42:03.243Z",
  "messages": [
   {
    "id": "AC4B1F670137BD6822FB0051D6F0CD0E",
@@ -249,6 +249,25 @@
    "files": [],
    "drive": null,
    "phone": "972509974159"
+  },
+  {
+   "id": "3EB0F10E03B1D75C015D15",
+   "sender": "הרב שמואל כ\"ץ",
+   "text": "מצורף כאן תמלול של השיעור הנפלא של הרב חנן פורת ז\"ל על צום עשרה בטבת שהביא הרב אביה אלבה. בהצלחה",
+   "ts": 1797378102000,
+   "date": "2026-12-16",
+   "time": "01:41",
+   "files": [
+    {
+     "name": "חנן פורת - עשרה בטבת והשואה.pptx",
+     "size": "11.1MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/17Hq6yU-dI345vpWXCOjjQvs_fIEVeD22/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586522072"
   }
  ]
 }
