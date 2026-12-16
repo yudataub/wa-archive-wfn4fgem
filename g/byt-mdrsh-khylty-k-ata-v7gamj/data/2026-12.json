@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🕎בית מדרש קהילתי ק.אתא✡️",
- "updated": "2026-12-16T20:57:38.374Z",
+ "updated": "2026-12-16T21:24:08.828Z",
  "messages": [
   {
    "id": "ACBE4EA5E221B893403BDD3FAC95A8B7",
@@ -2292,7 +2292,8 @@
      "path": "https://drive.google.com/file/d/1i0ir7qDI48SGQboaRnMnorcMIxmAWKmr/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACB000485FE6C25A4070F2E71FEBC7E3_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1i0ir7qDI48SGQboaRnMnorcMIxmAWKmr&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1i0ir7qDI48SGQboaRnMnorcMIxmAWKmr&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byt-mdrsh-khylty-k-ata-v7gamj-2/v/2026-12/ACB000485FE6C25A4070F2E71FEBC7E3_0.mp4"
     }
    ],
    "drive": null,
@@ -2324,7 +2325,8 @@
      "path": "https://drive.google.com/file/d/1XnIUVA17qWFUktHBne8Hxb6sejwta5py/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC457904AA8E5B5878D946BCFC54E1DE_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1XnIUVA17qWFUktHBne8Hxb6sejwta5py&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1XnIUVA17qWFUktHBne8Hxb6sejwta5py&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byt-mdrsh-khylty-k-ata-v7gamj-2/v/2026-12/AC457904AA8E5B5878D946BCFC54E1DE_0.mp4"
     }
    ],
    "drive": null,
@@ -2428,7 +2430,8 @@
      "path": "https://drive.google.com/file/d/1jAoEjvfRWzQ0BxZCaQuf-d75fsHtdoBU/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACDD1180FBDE8AB227A90199957CE626_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1jAoEjvfRWzQ0BxZCaQuf-d75fsHtdoBU&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1jAoEjvfRWzQ0BxZCaQuf-d75fsHtdoBU&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byt-mdrsh-khylty-k-ata-v7gamj-2/v/2026-12/ACDD1180FBDE8AB227A90199957CE626_0.mp4"
     }
    ],
    "drive": null,
@@ -2449,7 +2452,8 @@
      "path": "https://drive.google.com/file/d/1xpP4jt_kQUzt_bmd8WCVHnYdd7NDINJY/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC1445F21EDCDBC8A35B8A2FC642147F_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1xpP4jt_kQUzt_bmd8WCVHnYdd7NDINJY&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1xpP4jt_kQUzt_bmd8WCVHnYdd7NDINJY&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byt-mdrsh-khylty-k-ata-v7gamj-2/v/2026-12/AC1445F21EDCDBC8A35B8A2FC642147F_0.mp4"
     }
    ],
    "drive": null,
@@ -2491,6 +2495,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1nL1wW-fljrxuXh8uUWcEL-d9RXm-LcBm&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972546660233"
+  },
+  {
+   "id": "AC182DC137E4A0DD2DD723272E14E7D5",
+   "sender": "אוריאל",
+   "text": "",
+   "ts": 1797456161000,
+   "date": "2026-12-16",
+   "time": "23:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "125KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1dgclYZyB-DP9VgOCBOafIgrylVl8YKQX/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1dgclYZyB-DP9VgOCBOafIgrylVl8YKQX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546660233"
+  },
+  {
+   "id": "AC9C0BACBF5C16A733ADFA0C94642F9B",
+   "sender": "אוריאל",
+   "text": "מפגין מהשמאל- נדרס\nמפגין  מהימין- טיפס על רכב נוסע",
+   "ts": 1797456224000,
+   "date": "2026-12-16",
+   "time": "23:23",
+   "files": [],
    "drive": null,
    "phone": "972546660233"
   }

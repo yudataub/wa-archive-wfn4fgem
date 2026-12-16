@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שות מומחים ואנשי טיפול והדרכה",
- "updated": "2026-12-16T20:50:38.281Z",
+ "updated": "2026-12-16T21:48:09.224Z",
  "messages": [
   {
    "id": "AC686F7ED59A51AB3F980AE2936D35AD",
@@ -2681,7 +2681,8 @@
      "path": "https://drive.google.com/file/d/1bPuUvTDKvLrHRDhI9wxPEU_-NBc3FDnb/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACAC34C39D4C2B32CBE5B69B232059D9_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1bPuUvTDKvLrHRDhI9wxPEU_-NBc3FDnb&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1bPuUvTDKvLrHRDhI9wxPEU_-NBc3FDnb&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-shvt-mvmchym-vanshy-typvl-vhdrkh-w7inic/v/2026-12/ACAC34C39D4C2B32CBE5B69B232059D9_0.mp4"
     }
    ],
    "drive": null,
@@ -3003,6 +3004,28 @@
    "files": [],
    "drive": null,
    "phone": "972522314040"
+  },
+  {
+   "id": "AC5B39933454E5DF12F6D6811C6A798A",
+   "sender": "כרמית שוורץ",
+   "text": "📇 אסתי זנו\n+972523534215",
+   "ts": 1797457641000,
+   "date": "2026-12-16",
+   "time": "23:47",
+   "files": [],
+   "drive": null,
+   "phone": "972506974142"
+  },
+  {
+   "id": "AC2D58D4042225E0D18ADB2BA954D9B5",
+   "sender": "כרמית שוורץ",
+   "text": "אסתי מדהימה עוסית קלינית, ממליצה בחום🙏",
+   "ts": 1797457665000,
+   "date": "2026-12-16",
+   "time": "23:47",
+   "files": [],
+   "drive": null,
+   "phone": "972506974142"
   }
  ]
 }

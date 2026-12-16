@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-16T20:16:04.003Z",
+ "updated": "2026-12-16T22:23:09.739Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -5320,6 +5320,48 @@
    "files": [],
    "drive": null,
    "phone": "972549474921"
+  },
+  {
+   "id": "ACDE2DF636852E1E12B8A9336102BD88",
+   "sender": "יוסי מוזס",
+   "text": "מחפש מתנדב לשנע בן משפחה של פצוע \nמרכסים לרמבם",
+   "ts": 1797456443000,
+   "date": "2026-12-16",
+   "time": "23:27",
+   "files": [],
+   "drive": null,
+   "phone": "972527632787"
+  },
+  {
+   "id": "ACE4175E1037A7040C1CFA00D3A9DF70",
+   "sender": "יוסי מוזס",
+   "text": "סודר\nתודה לחבר הקבוצה היקר",
+   "ts": 1797457256000,
+   "date": "2026-12-16",
+   "time": "23:40",
+   "files": [],
+   "drive": null,
+   "phone": "972527632787"
+  },
+  {
+   "id": "ACF509FE15F390C950A6B2C7F66AB752",
+   "sender": "אליהו גיגי",
+   "text": "מישהו מכיר ? לפנות אליי",
+   "ts": 1797459755000,
+   "date": "2026-12-17",
+   "time": "00:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "102KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19U2tLaKoVl7SIpZmkoU8KwzVA_2_5jij/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19U2tLaKoVl7SIpZmkoU8KwzVA_2_5jij&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972583204772"
   }
  ]
 }

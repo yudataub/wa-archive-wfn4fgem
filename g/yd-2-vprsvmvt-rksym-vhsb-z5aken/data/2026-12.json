@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יד 2 ופרסומות רכסים והסביבה",
- "updated": "2026-12-16T20:46:08.206Z",
+ "updated": "2026-12-16T22:25:09.764Z",
  "messages": [
   {
    "id": "4AD5D0ABCC6130108E22",
@@ -8894,7 +8894,8 @@
      "path": "https://drive.google.com/file/d/1PRPofcKLSNYjQVDNbdG7-AkZhN2cvc4E/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC03769EC85496BD14CACCFB5AE67530_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1PRPofcKLSNYjQVDNbdG7-AkZhN2cvc4E&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1PRPofcKLSNYjQVDNbdG7-AkZhN2cvc4E&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-3/v/2026-12/AC03769EC85496BD14CACCFB5AE67530_0.mp4"
     }
    ],
    "drive": null,
@@ -8948,7 +8949,8 @@
      "path": "https://drive.google.com/file/d/1IMU0PWLAA9Ep6FyK5YdQQ5BxrCslYPZ0/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC2E15C9D1E65E7A5F67483A4E3AC13C_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1IMU0PWLAA9Ep6FyK5YdQQ5BxrCslYPZ0&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1IMU0PWLAA9Ep6FyK5YdQQ5BxrCslYPZ0&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-3/v/2026-12/AC2E15C9D1E65E7A5F67483A4E3AC13C_0.mp4"
     }
    ],
    "drive": null,
@@ -9079,7 +9081,8 @@
      "path": "https://drive.google.com/file/d/1JfEpWnsYjPSb8cY8O-0URHuwMBCeevN3/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC61E54180AAA6EC5ACA66F07403A059_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1JfEpWnsYjPSb8cY8O-0URHuwMBCeevN3&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1JfEpWnsYjPSb8cY8O-0URHuwMBCeevN3&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-3/v/2026-12/AC61E54180AAA6EC5ACA66F07403A059_0.mp4"
     }
    ],
    "drive": null,
@@ -9461,6 +9464,69 @@
    "files": [],
    "drive": null,
    "phone": "972503925992"
+  },
+  {
+   "id": "AC9BBB39E22EB2911ED394D927EC0741",
+   "sender": "ג׳רמון",
+   "text": "",
+   "ts": 1797456242000,
+   "date": "2026-12-16",
+   "time": "23:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "206KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1mOK-Cc-v_9d87xhqYce2Dsshxt0oH5uJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1mOK-Cc-v_9d87xhqYce2Dsshxt0oH5uJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533168397"
+  },
+  {
+   "id": "ACF2F3F0AC5B66755E6D12DD7081A8C9",
+   "sender": "יוסי מוזס",
+   "text": "מחפש מתנדב לשנע בן משפחה של פצוע \nמרכסים לרמבם",
+   "ts": 1797456520000,
+   "date": "2026-12-16",
+   "time": "23:28",
+   "files": [],
+   "drive": null,
+   "phone": "972527632787"
+  },
+  {
+   "id": "AC8AD2FF5204178FC48909D24D4FD8FF",
+   "sender": "יוסי מוזס",
+   "text": "סודר",
+   "ts": 1797457263000,
+   "date": "2026-12-16",
+   "time": "23:41",
+   "files": [],
+   "drive": null,
+   "phone": "972527632787"
+  },
+  {
+   "id": "AC5111935EC53B558B51569EE3A0D821",
+   "sender": "ג׳רמון",
+   "text": "",
+   "ts": 1797459903000,
+   "date": "2026-12-17",
+   "time": "00:25",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1h4HiJUFfnvwJZ3wNodlcoGb4PFzbBsju/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC5111935EC53B558B51569EE3A0D821_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1h4HiJUFfnvwJZ3wNodlcoGb4PFzbBsju&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533168397"
   }
  ]
 }

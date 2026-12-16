@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-16T18:07:57.648Z",
+ "updated": "2026-12-16T21:47:39.218Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -1515,6 +1515,63 @@
    "files": [],
    "drive": null,
    "phone": "972544943995"
+  },
+  {
+   "id": "AC7421DD956947DCBD466EDCB25EE44C",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797456074000,
+   "date": "2026-12-16",
+   "time": "23:21",
+   "files": [
+    {
+     "name": "כבוד הורים לכיתה ב - חוברת מעוצבת להדפסה-b80d702e.pdf",
+     "size": "1022KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1577lyGwZWVfTKhc7BQ1bHmNKgiLi3rfw/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC3D846D14ECF36E483E89503D59CCD9",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797457613000,
+   "date": "2026-12-16",
+   "time": "23:46",
+   "files": [
+    {
+     "name": ".חוברת כיבוד הורים כיתה ב.pdf",
+     "size": "1022KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1MoB8wEG1ZsNecAhVHxLk9bOSbfPtlvZx/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC953D2DD49E601DE220DAE54B65863B",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797457639000,
+   "date": "2026-12-16",
+   "time": "23:47",
+   "files": [
+    {
+     "name": ".סיפורי כיבוד הורים יפים כיתה א-ב.pdf",
+     "size": "19.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Kf1BKBAy-mDL-vYTuaSu8X_fzTI-wSt8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
   }
  ]
 }

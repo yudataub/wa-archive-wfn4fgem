@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-15T19:27:25.571Z",
+ "updated": "2026-12-16T21:22:38.798Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -759,6 +759,25 @@
    "files": [],
    "drive": null,
    "phone": "972507387430"
+  },
+  {
+   "id": "3EB05FC6889743B360893B",
+   "sender": "Ayelet Finish",
+   "text": "",
+   "ts": 1797456145000,
+   "date": "2026-12-16",
+   "time": "23:22",
+   "files": [
+    {
+     "name": "שאלות חזרה למבחן במדבר נשא כיתה קטנה.docx",
+     "size": "21KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1RLlW_nqE06XG3nHTVHGobRLRQ0PAJWM6/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526059589"
   }
  ]
 }
