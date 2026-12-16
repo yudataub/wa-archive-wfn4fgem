@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-15T23:36:33.126Z",
+ "updated": "2026-12-16T08:09:25.698Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -1895,6 +1895,47 @@
    "files": [],
    "drive": null,
    "phone": "972584255156"
+  },
+  {
+   "id": "AC6F1477F2783EEE247AED1ABCB992F5",
+   "sender": "יוני",
+   "text": "",
+   "ts": 1797405926000,
+   "date": "2026-12-16",
+   "time": "09:25",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.0MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1IZFpr4hMgZMT3-3_65ffrPCbBsCrD0vO/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC6F1477F2783EEE247AED1ABCB992F5_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1IZFpr4hMgZMT3-3_65ffrPCbBsCrD0vO&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504465495"
+  },
+  {
+   "id": "AC2471DA0C18B91F5A6770A1D8F559AA",
+   "sender": "שמואל שער",
+   "text": "מחיר מיוחד לדקה ה-90!",
+   "ts": 1797408559000,
+   "date": "2026-12-16",
+   "time": "10:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "197KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1csOZ9CmdKWvCE13wMj78DYra4UkQXbeR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1csOZ9CmdKWvCE13wMj78DYra4UkQXbeR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548519071"
   }
  ]
 }

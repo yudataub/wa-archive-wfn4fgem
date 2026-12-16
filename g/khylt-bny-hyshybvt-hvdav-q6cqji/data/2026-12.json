@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת בני הישיבות-הודעות",
- "updated": "2026-12-15T20:21:40.014Z",
+ "updated": "2026-12-16T15:05:54.652Z",
  "messages": [
   {
    "id": "ACE2065A6591534228848589AFF83762",
@@ -2794,6 +2794,26 @@
    "files": [],
    "drive": null,
    "phone": "972527617538"
+  },
+  {
+   "id": "ACD3C1585FEE1EF6FF21D713C6AA183B",
+   "sender": "שף יוסי וגשל🔪🔪🔪",
+   "text": "",
+   "ts": 1797433543000,
+   "date": "2026-12-16",
+   "time": "17:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "201KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14T7c1-bZvqzIAw8tWUdocdv9X64CCmXa/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14T7c1-bZvqzIAw8tWUdocdv9X64CCmXa&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534571559"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-15T16:55:22.751Z",
+ "updated": "2026-12-16T16:58:26.568Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -308,6 +308,44 @@
    "files": [],
    "drive": null,
    "phone": "972526637266"
+  },
+  {
+   "id": "3A22DDC63CA361C07B1D",
+   "sender": "חיה לוי",
+   "text": "חידון בינגו כתיבת שאלה אמריקאית ומצגת עיונית",
+   "ts": 1797440298000,
+   "date": "2026-12-16",
+   "time": "18:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "97KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3A22DDC63CA361C07B1D_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587055508"
+  },
+  {
+   "id": "3ADC0F5FC5AB62EAEC44",
+   "sender": "חיה לוי",
+   "text": "",
+   "ts": 1797440298000,
+   "date": "2026-12-16",
+   "time": "18:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "50KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3ADC0F5FC5AB62EAEC44_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587055508"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ד'",
- "updated": "2026-12-15T07:51:51.649Z",
+ "updated": "2026-12-16T14:29:24.072Z",
  "messages": [
   {
    "id": "ACA8C7C7C3EA61BB4E0A763BD9B9B70A",
@@ -46,6 +46,69 @@
    "files": [],
    "drive": null,
    "phone": "972505772322"
+  },
+  {
+   "id": "AC3A6ABB862C8FDB7DE8869AD1ADB260",
+   "sender": "ישראל ויסקוט",
+   "text": "https://sites.google.com/view/ner-itai/%D7%97%D7%95%D7%9E%D7%A8%D7%99-%D7%9C%D7%9E%D7%99%D7%93%D7%94/%D7%9E%D7%A9%D7%A0%D7%94-%D7%93-%D7%A1%D7%95%D7%9B%D7%94",
+   "ts": 1797428561000,
+   "date": "2026-12-16",
+   "time": "15:42",
+   "files": [],
+   "drive": null,
+   "phone": "972508738650"
+  },
+  {
+   "id": "ACB784343895F5B9A7E15C55E9DF142E",
+   "sender": "שרון שריר",
+   "text": "יש את המבחן באתר של משרד החינוך",
+   "ts": 1797429224000,
+   "date": "2026-12-16",
+   "time": "15:53",
+   "files": [],
+   "drive": null,
+   "phone": "972528613004"
+  },
+  {
+   "id": "AC4D8D2E0C7F31ABEC7A5EE6E1478936",
+   "sender": "יצחק ינון סלאב",
+   "text": "https://drive.google.com/drive/folders/1Wr02Vw_ot97Nb5IbNJ22QWpoh8ugaMTa",
+   "ts": 1797429723000,
+   "date": "2026-12-16",
+   "time": "16:02",
+   "files": [],
+   "drive": null,
+   "phone": "972585803058"
+  },
+  {
+   "id": "3EB09E08434A676A17AC4E",
+   "sender": "עמיחי",
+   "text": "מוזמנים להשתמש בשמחה👆 בס\"ד דף חזרה למבחן על פרק א' (מסכת סוכה).",
+   "ts": 1797431107000,
+   "date": "2026-12-16",
+   "time": "16:25",
+   "files": [
+    {
+     "name": "דף חזרה למבחן- משנה מסכת סוכה פרק א' (5).pdf",
+     "size": "81KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1dkpdAunC0oakTiwxVDRpbCtrFXJPvZ4W/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528200298"
+  },
+  {
+   "id": "ACC32CE43CD4C02088563377167854EB",
+   "sender": "תמי",
+   "text": "👍🏻👍🏻👍🏻",
+   "ts": 1797431339000,
+   "date": "2026-12-16",
+   "time": "16:28",
+   "files": [],
+   "drive": null,
+   "phone": "972525986370"
   }
  ]
 }

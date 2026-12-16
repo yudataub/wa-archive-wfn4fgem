@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-14T06:42:23.335Z",
+ "updated": "2026-12-16T13:01:22.657Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -75,6 +75,57 @@
    "files": [],
    "drive": null,
    "phone": "972585153942"
+  },
+  {
+   "id": "ACB49BFA1027CDDF096580647EE9B229",
+   "sender": "מוריה טל",
+   "text": "",
+   "ts": 1797409236000,
+   "date": "2026-12-16",
+   "time": "10:20",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "841KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1G9vq5ggwJUzCVUmP3-OUjH9rjq2dBg8i/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1G9vq5ggwJUzCVUmP3-OUjH9rjq2dBg8i&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548835520"
+  },
+  {
+   "id": "3EB040DB882E20B588B006",
+   "sender": "ראובן זאיאנץ",
+   "text": "",
+   "ts": 1797411848000,
+   "date": "2026-12-16",
+   "time": "11:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "252KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1FWAJnA6DhOk-E2utExLldayjeExh4D23/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1FWAJnA6DhOk-E2utExLldayjeExh4D23&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972584135850"
+  },
+  {
+   "id": "3AFCF2F2F204F6A4F410",
+   "sender": "צפי רינגל",
+   "text": "לבית ספר בקריות דרושות ממלאות מקום מסורות ואחראיות. נא להשאיר הודעה, \n0505740112 תודה",
+   "ts": 1797426080000,
+   "date": "2026-12-16",
+   "time": "15:01",
+   "files": [],
+   "drive": null,
+   "phone": "972505740112"
   }
  ]
 }

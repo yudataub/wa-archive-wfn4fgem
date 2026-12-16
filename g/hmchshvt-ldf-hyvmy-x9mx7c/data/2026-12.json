@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-15T05:16:15.408Z",
+ "updated": "2026-12-16T04:06:21.260Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -445,6 +445,26 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3AD1D4FD8CA6E733F323_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AC1C8A80A675E0DE616",
+   "sender": ".",
+   "text": "״פרסומי מלתא״ (ערכין כט, א).",
+   "ts": 1797393948000,
+   "date": "2026-12-16",
+   "time": "06:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "165KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1TAFl3Tgi55tQ_UfnbFR3KlhrL70J7gqL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1TAFl3Tgi55tQ_UfnbFR3KlhrL70J7gqL&sz=w1200"
     }
    ],
    "drive": null,

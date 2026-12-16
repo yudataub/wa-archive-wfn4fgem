@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קופת החסד קרית אתא - גברים",
- "updated": "2026-12-15T15:24:50.462Z",
+ "updated": "2026-12-16T20:22:37.669Z",
  "messages": [
   {
    "id": "AC0A656C9D7021E0CEA3E27AFCB55519",
@@ -1055,6 +1055,119 @@
    ],
    "drive": null,
    "phone": "972506064441"
+  },
+  {
+   "id": "ACC2B7D58FE1CE0D9D60DD790030F5F6",
+   "sender": "אמונה נותנת את הכוח",
+   "text": "",
+   "ts": 1797415344000,
+   "date": "2026-12-16",
+   "time": "12:02",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "217KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1wAn7D0V6Ato77zJb7P_QMQQMk6oTaUEY/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1wAn7D0V6Ato77zJb7P_QMQQMk6oTaUEY&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525962026"
+  },
+  {
+   "id": "ACA2069FA2B0BE04D38727381D842294",
+   "sender": "שף יוסי וגשל🔪🔪🔪",
+   "text": "",
+   "ts": 1797433543000,
+   "date": "2026-12-16",
+   "time": "17:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "201KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1eufELmQd9QNVKJIzi8rDx_6ZfAJk8qMo/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1eufELmQd9QNVKJIzi8rDx_6ZfAJk8qMo&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534571559"
+  },
+  {
+   "id": "ACCD1B3C385932D2FC775633F30722FE",
+   "sender": "דרור לנפש המפתח לשינוי",
+   "text": "למה לסלוח היא הנקמה המתוקה ביותר",
+   "ts": 1797435279000,
+   "date": "2026-12-16",
+   "time": "17:34",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1PYAV1i5VWQVZB5SRZhr8zfETCovL23dT/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACCD1B3C385932D2FC775633F30722FE_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1PYAV1i5VWQVZB5SRZhr8zfETCovL23dT&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508757537"
+  },
+  {
+   "id": "ACA5466147A2F1AE2825B3473F8C085B",
+   "sender": "דרור לנפש המפתח לשינוי",
+   "text": "למה לסלוח היא הנקמה המתוקה ביותר",
+   "ts": 1797435300000,
+   "date": "2026-12-16",
+   "time": "17:35",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1GJ7x1x-bG-8b-l7EmyQBSLEyNvaQjayP/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACA5466147A2F1AE2825B3473F8C085B_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1GJ7x1x-bG-8b-l7EmyQBSLEyNvaQjayP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508757537"
+  },
+  {
+   "id": "A5E83F29E9B7F110DAE2E4675516A654",
+   "sender": "לוקסמן / ברון כובעים רכסים",
+   "text": "",
+   "ts": 1797437522000,
+   "date": "2026-12-16",
+   "time": "18:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "180KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1t-cUD8BcQs3_dlXXg8dHPBzAJz3r5PfY/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1t-cUD8BcQs3_dlXXg8dHPBzAJz3r5PfY&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "97246225511"
+  },
+  {
+   "id": "ACE7FE4EF48A788788B18349060FC82E",
+   "sender": "נהוראי סלמה",
+   "text": "לילה טוב\nלמי יש תרופה ורמוקס תודה רבה",
+   "ts": 1797452543000,
+   "date": "2026-12-16",
+   "time": "22:22",
+   "files": [],
+   "drive": null,
+   "phone": "972543443484"
   }
  ]
 }

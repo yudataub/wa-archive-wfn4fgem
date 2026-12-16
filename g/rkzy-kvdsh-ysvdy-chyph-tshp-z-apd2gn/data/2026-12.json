@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רכזי קודש יסודי חיפה תשפ\"ז✨",
- "updated": "2026-12-15T10:14:23.956Z",
+ "updated": "2026-12-16T16:43:26.286Z",
  "messages": [
   {
    "id": "ACB81472DC3453B5CC46BE25111E460E",
@@ -476,6 +476,101 @@
    "files": [],
    "drive": null,
    "phone": "972533334930"
+  },
+  {
+   "id": "3A575B4191C4E55C7E35",
+   "sender": "אלעזר",
+   "text": "*למילוי הפרטים:*\nhttps://forms.gle/RiC5rcaBjsJXscTL8",
+   "ts": 1797402573000,
+   "date": "2026-12-16",
+   "time": "08:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "124KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zXtUxtxjL5wUJABo3FIAmJ5SZnoBqzIX/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zXtUxtxjL5wUJABo3FIAmJ5SZnoBqzIX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533334930"
+  },
+  {
+   "id": "3A04A23F0794A8171377",
+   "sender": "אלעזר",
+   "text": "בוקר טוב!\nשלחתי שוב עם התמונה.\nכמה שתוכלו לעזור ולהפיץ לצוות שלכם זה יהיה לכבוד התורה הקדושה!",
+   "ts": 1797402632000,
+   "date": "2026-12-16",
+   "time": "08:30",
+   "files": [],
+   "drive": null,
+   "phone": "972533334930"
+  },
+  {
+   "id": "ACBEE9380A3AA94D94F1C3C49B6C0FC9",
+   "sender": "אביטל שיחי",
+   "text": "שלום חברים.",
+   "ts": 1797438142000,
+   "date": "2026-12-16",
+   "time": "18:22",
+   "files": [],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "ACCFA356B9F697994CFB929F2E27F552",
+   "sender": "אביטל שיחי",
+   "text": "",
+   "ts": 1797438150000,
+   "date": "2026-12-16",
+   "time": "18:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "304KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CbyvLYP3oifPXzg3hqG0acFzqEpolpur/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CbyvLYP3oifPXzg3hqG0acFzqEpolpur&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "ACE6AF11B0C385345F32FBC2E9DC6806",
+   "sender": "אביטל שיחי",
+   "text": "מוזמנים באהבה \nאני מפיקה אצלינו \nכמו כל שנה.",
+   "ts": 1797438178000,
+   "date": "2026-12-16",
+   "time": "18:22",
+   "files": [],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "AC1844428C913F33B81635E522141BC8",
+   "sender": "אביטל שיחי",
+   "text": "רחוב מנחם ציוני \"אור עקיבא\"",
+   "ts": 1797439377000,
+   "date": "2026-12-16",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "AC0B73C3DAC6AF81648BF82381A223F7",
+   "sender": "נטע אליה",
+   "text": "בהצלחה אביטל יקרה💖",
+   "ts": 1797439400000,
+   "date": "2026-12-16",
+   "time": "18:43",
+   "files": [],
+   "drive": null,
+   "phone": "972556803507"
   }
  ]
 }

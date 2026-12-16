@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חשבון תשפ\"ז🍭🥰",
- "updated": "2026-12-13T20:04:13.436Z",
+ "updated": "2026-12-16T14:58:24.522Z",
  "messages": [
   {
    "id": "AC9C220D1C44CA78FC365F1DEFCE2D50",
@@ -76,6 +76,37 @@
    "ts": 1797192231000,
    "date": "2026-12-13",
    "time": "22:03",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "AC0D49E284A72C5DF2FC5F9D1F30EDAF",
+   "sender": "מלכה טרבלסי",
+   "text": "שנה חדשה, אתגר חדש! 💪🏼\n\n🏆 השנה באתגר הכוכבים תלמידי א׳-ו׳ יתחרו באליפות מתמטיקה בסביבת מטיפיק.\n\nבתי הספר עם מירב הכוכבים יעפילו לאירוע הגמר הגדול של השנה! ⭐️\n\n👩‍🏫 מוכנים להוביל את בית הספר שלכם?\n\nלהרשמה לאליפות:\nhttps://my.edu.gov.il/skillz/15000\n\nלהרשמה לוובינר חשיפה:\nhttps://lp6.me/Me4J6\n\nלקהילת התחרות:",
+   "ts": 1797433093000,
+   "date": "2026-12-16",
+   "time": "16:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "326KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15iTqqZtF6yBv9TAF4cttW0QXk5iNZwNZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15iTqqZtF6yBv9TAF4cttW0QXk5iNZwNZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "AC20254EFEB9D45F88E4C6CDC66588FF",
+   "sender": "מלכה טרבלסי",
+   "text": "נרשמנו😍😍😍",
+   "ts": 1797433106000,
+   "date": "2026-12-16",
+   "time": "16:58",
    "files": [],
    "drive": null,
    "phone": "972528686062"

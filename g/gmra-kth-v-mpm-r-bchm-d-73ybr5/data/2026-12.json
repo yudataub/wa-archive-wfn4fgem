@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ו' מפמ\"ר בחמ\"ד",
- "updated": "2026-12-14T12:34:43.274Z",
+ "updated": "2026-12-16T11:59:21.653Z",
  "messages": [
   {
    "id": "A58571AC52C5F4F7DEE4EE54AB8EA240",
@@ -295,6 +295,48 @@
    "ts": 1797251678000,
    "date": "2026-12-14",
    "time": "14:34",
+   "files": [],
+   "drive": null,
+   "phone": "972543488577"
+  },
+  {
+   "id": "AC9BA5B72871D58909603615F052E064",
+   "sender": "אלקנה שטראוס",
+   "text": "*למילוי הפרטים:*\nhttps://forms.gle/RiC5rcaBjsJXscTL8",
+   "ts": 1797402462000,
+   "date": "2026-12-16",
+   "time": "08:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "124KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Z3kXhJqDD5m3kO-5X2vpLE2wKQZ3vwPC/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Z3kXhJqDD5m3kO-5X2vpLE2wKQZ3vwPC&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527710613"
+  },
+  {
+   "id": "3EB092E9703FE964409EB7",
+   "sender": "יאיר דרור🍃",
+   "text": "יש למישהו איזה משהו שמסביר לילדים שיטות לתרגם מארמית לעברית? למשל להוסיף א' בסוף, להחליף ת' בש' או ד' בז' וכן הלאה? משהו מאיר עיניים שאפשר לתלות בכיתה",
+   "ts": 1797422333000,
+   "date": "2026-12-16",
+   "time": "13:58",
+   "files": [],
+   "drive": null,
+   "phone": "972543488577"
+  },
+  {
+   "id": "3EB0AAE5AED0669D534EB7",
+   "sender": "יאיר דרור🍃",
+   "text": "תודה מראש..",
+   "ts": 1797422348000,
+   "date": "2026-12-16",
+   "time": "13:59",
    "files": [],
    "drive": null,
    "phone": "972543488577"

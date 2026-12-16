@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שמות 2 ויהושע",
- "updated": "2026-12-15T20:46:10.337Z",
+ "updated": "2026-12-16T20:29:07.927Z",
  "messages": [
   {
    "id": "AC260BAB33C0B0692CEF083CADCF80AD",
@@ -257,6 +257,111 @@
    "files": [],
    "drive": null,
    "phone": "972526146270"
+  },
+  {
+   "id": "ACF7FB6AD742D203D3C9576B605E0821",
+   "sender": "תהילה מסורי",
+   "text": "אשמח למצגת פרק ג ביהושע 🙏",
+   "ts": 1797406978000,
+   "date": "2026-12-16",
+   "time": "09:42",
+   "files": [],
+   "drive": null,
+   "phone": "972506853494"
+  },
+  {
+   "id": "3A59A26AB6DB42C1114F",
+   "sender": "Tehilla",
+   "text": "באתר של אביטה",
+   "ts": 1797408478000,
+   "date": "2026-12-16",
+   "time": "10:07",
+   "files": [],
+   "drive": null,
+   "phone": "972528323562"
+  },
+  {
+   "id": "ACD28C3301CE2D0E2DE7731CDB65AD4D",
+   "sender": "יזהר פינטוס",
+   "text": "יש מצגות בתיאור הקבוצה, עם סרטונים שנעשו עם המצגות האלה בתקופת הקורונה",
+   "ts": 1797408612000,
+   "date": "2026-12-16",
+   "time": "10:10",
+   "files": [],
+   "drive": null,
+   "phone": "972508808857"
+  },
+  {
+   "id": "ACCEDF5E63956A430BB03E280AC4EF88",
+   "sender": "יזהר פינטוס",
+   "text": "שתי לשוניות - אחת שמות ואחת יהושע",
+   "ts": 1797408615000,
+   "date": "2026-12-16",
+   "time": "10:10",
+   "files": [],
+   "drive": null,
+   "phone": "972508808857"
+  },
+  {
+   "id": "3A830E846FD5F26E4923",
+   "sender": "Talya Kadosh",
+   "text": "היי רוצה לעשות מטלה על עשרת המכות \nבניית מוצג על אחת מהמכות\nיש למשהי דף הסבר מוכן?",
+   "ts": 1797430037000,
+   "date": "2026-12-16",
+   "time": "16:07",
+   "files": [],
+   "drive": null,
+   "phone": "972584215358"
+  },
+  {
+   "id": "AC5C60764755FE98C94010F8F9080A5E",
+   "sender": "..",
+   "text": "",
+   "ts": 1797431064000,
+   "date": "2026-12-16",
+   "time": "16:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "119KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Xmm2K3idvF2A-ojRyprTcB32M3jAzTEL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Xmm2K3idvF2A-ojRyprTcB32M3jAzTEL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526707358"
+  },
+  {
+   "id": "ACA934E1C1D5C53E8B626A5EDF600EE8",
+   "sender": "אורית פייבלזון",
+   "text": "ערב טוב, אפשר לשלוח שוב את הקובץ של המשחק? נראה יפה מאד! תודה רבה!!",
+   "ts": 1797452673000,
+   "date": "2026-12-16",
+   "time": "22:24",
+   "files": [],
+   "drive": null,
+   "phone": "972544399425"
+  },
+  {
+   "id": "AC555DFDCB24DBA103AC24937D923F90",
+   "sender": "רבקה קיי",
+   "text": "",
+   "ts": 1797452931000,
+   "date": "2026-12-16",
+   "time": "22:28",
+   "files": [
+    {
+     "name": "משחק 10 המכות.pdf",
+     "size": "11.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/13jDFFqlVhrjVDPWwmCCDgMbR8VnlmuLx/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549107081"
   }
  ]
 }

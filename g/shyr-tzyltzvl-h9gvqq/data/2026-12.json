@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שיר צילצול🎼",
- "updated": "2026-12-14T12:48:13.475Z",
+ "updated": "2026-12-16T09:27:19.278Z",
  "messages": [
   {
    "id": "AC8A1CF6E95782EF0FCF84D2A2BCF8CA",
@@ -286,6 +286,91 @@
    "files": [],
    "drive": null,
    "phone": "972546920983"
+  },
+  {
+   "id": "ACF1707029CFC6987A44BA44C64CA74D",
+   "sender": "עידית ברכיה 😘",
+   "text": "שיר לחורף",
+   "ts": 1797410891000,
+   "date": "2026-12-16",
+   "time": "10:48",
+   "files": [],
+   "drive": null,
+   "phone": "972546368328"
+  },
+  {
+   "id": "3EB0056A3AFAA674B1DF59",
+   "sender": "נורית קאופמן🌷",
+   "text": "קיצרתי ל16 שניות.",
+   "ts": 1797411195000,
+   "date": "2026-12-16",
+   "time": "10:53",
+   "files": [],
+   "drive": null,
+   "phone": "972544979028"
+  },
+  {
+   "id": "3EB0D90627824784150F31",
+   "sender": "נורית קאופמן🌷",
+   "text": "",
+   "ts": 1797411195000,
+   "date": "2026-12-16",
+   "time": "10:53",
+   "files": [
+    {
+     "name": "הודעה קולית.mp3",
+     "size": "393KB",
+     "type": "audio/mpeg",
+     "path": "https://drive.google.com/file/d/1sMy-UMog0Z5nqZezkLdQjr9_J_1QYDaI/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544979028"
+  },
+  {
+   "id": "3EB0CBB06093F2A6C056A2",
+   "sender": "נורית קאופמן🌷",
+   "text": "שיר נוסף לא מה שנשלח.",
+   "ts": 1797411206000,
+   "date": "2026-12-16",
+   "time": "10:53",
+   "files": [],
+   "drive": null,
+   "phone": "972544979028"
+  },
+  {
+   "id": "ACF9E9F76830673952B6327CEB43E613",
+   "sender": "עידית ברכיה 😘",
+   "text": "יש שיר לחורף?",
+   "ts": 1797411301000,
+   "date": "2026-12-16",
+   "time": "10:55",
+   "files": [],
+   "drive": null,
+   "phone": "972546368328"
+  },
+  {
+   "id": "AC944DB40EDD4EEA79D3B86C553785A6",
+   "sender": "אוהד חזי",
+   "text": "https://www.youtube.com/watch?v=iR79nfwkd9s",
+   "ts": 1797413196000,
+   "date": "2026-12-16",
+   "time": "11:26",
+   "files": [],
+   "drive": null,
+   "phone": "972587075770"
+  },
+  {
+   "id": "AC27D7E8F7D2AA7BE8B0A572BC659F5D",
+   "sender": "אוהד חזי",
+   "text": "מישהו יכול לערוך מזה צלצול? אני לא מצליח לאחרונה בנייד..",
+   "ts": 1797413211000,
+   "date": "2026-12-16",
+   "time": "11:26",
+   "files": [],
+   "drive": null,
+   "phone": "972587075770"
   }
  ]
 }

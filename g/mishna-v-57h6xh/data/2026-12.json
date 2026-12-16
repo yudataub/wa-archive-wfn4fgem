@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ו'",
- "updated": "2026-12-14T06:38:53.270Z",
+ "updated": "2026-12-16T20:00:03.769Z",
  "messages": [
   {
    "id": "AC1D6ECF54188E50D0837921198FFE44",
@@ -57,6 +57,37 @@
    "files": [],
    "drive": null,
    "phone": "972506588647"
+  },
+  {
+   "id": "3EB0DC354AF5CCC491CEA8",
+   "sender": "נעמי 🍂",
+   "text": "איך התלמידים מתחברים מהבית למשחק?",
+   "ts": 1797451144000,
+   "date": "2026-12-16",
+   "time": "21:59",
+   "files": [],
+   "drive": null,
+   "phone": "972542276536"
+  },
+  {
+   "id": "3EB0990F2DFDCBCDEE9D2B",
+   "sender": "נעמי 🍂",
+   "text": "מתכוונת למשחק הזה",
+   "ts": 1797451192000,
+   "date": "2026-12-16",
+   "time": "21:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "214KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yAqzXEwOWi1rsMXSTz6E1It8tyzFTNQn/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yAqzXEwOWi1rsMXSTz6E1It8tyzFTNQn&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542276536"
   }
  ]
 }

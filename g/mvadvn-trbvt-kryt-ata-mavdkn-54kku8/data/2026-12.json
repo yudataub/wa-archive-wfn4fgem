@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון תרבות קרית אתא מעודכן",
- "updated": "2026-12-15T12:55:18.297Z",
+ "updated": "2026-12-16T17:34:27.140Z",
  "messages": [
   {
    "id": "3A510724EF60AC6AF166",
@@ -190,6 +190,26 @@
      "path": "https://drive.google.com/file/d/12qbtU5BoP6CGdUyZFKb3N20WDyOvByQN/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=12qbtU5BoP6CGdUyZFKb3N20WDyOvByQN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522346593"
+  },
+  {
+   "id": "3A60E9FD1CD1DB9B12BE",
+   "sender": "חגית סייג",
+   "text": "מנויי הסדרה \"להיטים מוסיקליים\" יקרים! מחכים לראותכם במוצאי שבת הקרובה, ה-19.12.26, בשעה 21:00 במרכז המוסיקה העירוני, רח' רמז 11 למופע תוסס, אנרגטי וייחודי \"ישראל לובשת פונצ'ו\". טל' לפרטים: 04-8450117",
+   "ts": 1797442440000,
+   "date": "2026-12-16",
+   "time": "19:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "107KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1HqhBuVyHkm6npMVo7SJMCkzz2PXcgFsM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1HqhBuVyHkm6npMVo7SJMCkzz2PXcgFsM&sz=w1200"
     }
    ],
    "drive": null,
