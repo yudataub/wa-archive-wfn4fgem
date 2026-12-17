@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת בני הישיבות-הודעות",
- "updated": "2026-12-16T21:31:38.955Z",
+ "updated": "2026-12-16T23:28:24.041Z",
  "messages": [
   {
    "id": "ACE2065A6591534228848589AFF83762",
@@ -2825,6 +2825,26 @@
    "files": [],
    "drive": null,
    "phone": "972537173783"
+  },
+  {
+   "id": "A520B7AF6482D32C20A664C5E8737817",
+   "sender": "NATI POWER",
+   "text": "יש לי כזה למסירה חדש",
+   "ts": 1797463675000,
+   "date": "2026-12-17",
+   "time": "01:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "102KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1X4ZlGhOQhIZCH1MWhzKsHr46Jx2CYcTi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1X4ZlGhOQhIZCH1MWhzKsHr46Jx2CYcTi&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972556630746"
   }
  ]
 }

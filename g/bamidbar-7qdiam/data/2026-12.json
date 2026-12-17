@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-16T21:22:38.798Z",
+ "updated": "2026-12-16T23:43:12.299Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -778,6 +778,58 @@
    ],
    "drive": null,
    "phone": "972526059589"
+  },
+  {
+   "id": "3ADD38FEE7445691863F",
+   "sender": "Aviya",
+   "text": "היי מיכל, תודה רבה על החומרי לימוד\nאפשר שוב לשלוח את החוברת של שמואל א׳🙏🏼",
+   "ts": 1797462878000,
+   "date": "2026-12-17",
+   "time": "01:14",
+   "files": [],
+   "drive": null,
+   "phone": "972555532639"
+  },
+  {
+   "id": "AC447B5D16689BABB5C5FEDF70E22DB2",
+   "sender": "אשר רפאל מיימון",
+   "text": "כאן",
+   "ts": 1797463743000,
+   "date": "2026-12-17",
+   "time": "01:29",
+   "files": [],
+   "drive": null,
+   "phone": "972523003352"
+  },
+  {
+   "id": "3AC2E5E482ED23165636",
+   "sender": "Aviya",
+   "text": "לא עובד",
+   "ts": 1797463885000,
+   "date": "2026-12-17",
+   "time": "01:31",
+   "files": [],
+   "drive": null,
+   "phone": "972555532639"
+  },
+  {
+   "id": "ACD36680EBF7DCEB61C3DDF65651EF21",
+   "sender": "אשר רפאל מיימון",
+   "text": "",
+   "ts": 1797464574000,
+   "date": "2026-12-17",
+   "time": "01:42",
+   "files": [
+    {
+     "name": "שמואל א חלק ראשון מיכל ביטון.pdf",
+     "size": "6.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1jlckcBoUrMOv56sqm5Sr7XmnEUZpHSKs/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523003352"
   }
  ]
 }
