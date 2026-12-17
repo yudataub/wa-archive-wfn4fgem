@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ה",
- "updated": "2026-12-17T16:00:54.235Z",
+ "updated": "2026-12-17T22:13:49.654Z",
  "messages": [
   {
    "id": "A5377FAD78B4B8461679A0D3C3217098",
@@ -132,6 +132,69 @@
    "files": [],
    "drive": null,
    "phone": "972523764105"
+  },
+  {
+   "id": "A5A9ECCD1757889B1F80D7340B83857B",
+   "sender": "סטודיו שבלולי",
+   "text": "מישהי יכולה לצלם לי את פרק כג בקיצור?",
+   "ts": 1797543730000,
+   "date": "2026-12-17",
+   "time": "23:42",
+   "files": [],
+   "drive": null,
+   "phone": "972546758871"
+  },
+  {
+   "id": "3EB0D7430419838FE0CA66",
+   "sender": "אופירה",
+   "text": "https://www.classe.world/go/19p74fb9np3opc7j",
+   "ts": 1797545563000,
+   "date": "2026-12-18",
+   "time": "00:12",
+   "files": [],
+   "drive": null,
+   "phone": "972546233484"
+  },
+  {
+   "id": "3EB0EEB15221B2223D0064",
+   "sender": "אופירה",
+   "text": "יש כאן קישור",
+   "ts": 1797545564000,
+   "date": "2026-12-18",
+   "time": "00:12",
+   "files": [],
+   "drive": null,
+   "phone": "972546233484"
+  },
+  {
+   "id": "3EB06241FED118C847340D",
+   "sender": "אופירה",
+   "text": "",
+   "ts": 1797545598000,
+   "date": "2026-12-18",
+   "time": "00:13",
+   "files": [
+    {
+     "name": "פרק כג מאכלים בסעודה.pdf",
+     "size": "126KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1WgCNlF1XCbV9LZOOkkOydjwlb_uKufC5/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546233484"
+  },
+  {
+   "id": "3EB04B864074E02BAD54DD",
+   "sender": "אופירה",
+   "text": "חוברת עבודה שהכנתי על פרק כג",
+   "ts": 1797545602000,
+   "date": "2026-12-18",
+   "time": "00:13",
+   "files": [],
+   "drive": null,
+   "phone": "972546233484"
   }
  ]
 }

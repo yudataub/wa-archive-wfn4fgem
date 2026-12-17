@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-17T20:59:48.460Z",
+ "updated": "2026-12-17T22:08:49.594Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -3076,6 +3076,48 @@
    "files": [],
    "drive": null,
    "phone": "972508808857"
+  },
+  {
+   "id": "AC6641EC1F6D27812CC1C67BE86FEAA8",
+   "sender": "יעקב ביתן",
+   "text": "אפליקציה מהממממת רק בכיתה ד‘ לומדים רק מסכת סוכה לא תענית",
+   "ts": 1797541690000,
+   "date": "2026-12-17",
+   "time": "23:08",
+   "files": [],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "3EB044E6BB26C87E83E71C",
+   "sender": "אמיתי גואלמן",
+   "text": "*תרומות ומעשרות – לא רק בשיעור, אלא על הבמה!* \nהילדים עוזרים לפתור תעלומה בלשית חיה ומלאת הומור בפרדס – מבינים בבהירות את סדר ההפרשות (מהמקדש ועד היום), ומתחברים לשמחת המצווה ולציפייה לבניין בית המקדש.\n\n🎉 מבצע השקה: 10% הנחה למזמינים שיקיימו את המופע אצלם בחודש הקרוב – ועד ט\"ו בשבט (מספר התאריכים ביומן מוגבל).\n\n• מתאים לכיתות א'–ו'\n\nלפרטים ושריון תאריך: אסף יחזקאל – 050-8555808\n.\n🎬 כדי שתרגישו את האנרגיות מתיאטרון שלי צפו:\nhttps://youtube.com/shorts/ZkqZLlJZp14?feature=share\nסרטון המלצות:\nhttps://youtube.com/shorts/MBW1i6nrVAc?feature=share",
+   "ts": 1797545304000,
+   "date": "2026-12-18",
+   "time": "00:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "651KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13roQrgzH3m0OU3p57_bGWSz7TmhFKEYD/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13roQrgzH3m0OU3p57_bGWSz7TmhFKEYD&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972585374127"
+  },
+  {
+   "id": "3EB0284B021DA2D91211F5",
+   "sender": "אמיתי גואלמן",
+   "text": "",
+   "ts": 1797545309000,
+   "date": "2026-12-18",
+   "time": "00:08",
+   "files": [],
+   "drive": null,
+   "phone": "972585374127"
   }
  ]
 }

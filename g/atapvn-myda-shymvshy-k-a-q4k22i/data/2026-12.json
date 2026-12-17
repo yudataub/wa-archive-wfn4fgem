@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתאפון-מידע שימושי ק.אתא",
- "updated": "2026-12-17T19:47:47.149Z",
+ "updated": "2026-12-17T21:13:48.711Z",
  "messages": [
   {
    "id": "AC57A1B0CC15685574DB64B2477FA428",
@@ -2249,6 +2249,76 @@
    "files": [],
    "drive": null,
    "phone": "972527146142"
+  },
+  {
+   "id": "AC3BC6184A3B866A31D06797C47347DA",
+   "sender": "B",
+   "text": "*יגל יעקב ישמח ישראל*\nעלון מרתק לשולחן השבת📄\n🔸עלון מס' *96*🔸\n✍🏻הפצה בקריות והסביבה לזיכוי הרבים ✨\nכל תרומה עבור ההדפסה וההפצה תתקבל בברכה🙏🏻\nמס טלפון להעברה בביט: *054-3531751*📱\nהעבירו הפיצו והדפיסו לזיכוי הרבים 🙌🏻",
+   "ts": 1797542021000,
+   "date": "2026-12-17",
+   "time": "23:13",
+   "files": [],
+   "drive": null,
+   "phone": "972547264000"
+  },
+  {
+   "id": "AC7B214A952A5FCDA85CE236D319E54E",
+   "sender": "B",
+   "text": "",
+   "ts": 1797542021000,
+   "date": "2026-12-17",
+   "time": "23:13",
+   "files": [
+    {
+     "name": "yagel-vayigash.pdf",
+     "size": "1.5MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1XLopkJyvcbJJTG8jKWvPiHVucBjjaFkt/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547264000"
+  },
+  {
+   "id": "ACC44C1B4422B057E5FC85F19EED0CC8",
+   "sender": "B",
+   "text": "",
+   "ts": 1797542021000,
+   "date": "2026-12-17",
+   "time": "23:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "312KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Uy5N-HJrEA5HAOt8okb8EGP0Q85mn3Q9/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Uy5N-HJrEA5HAOt8okb8EGP0Q85mn3Q9&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547264000"
+  },
+  {
+   "id": "ACC8D85C48BEE5ECC938A8AC3FE8D6EC",
+   "sender": "B",
+   "text": "",
+   "ts": 1797542022000,
+   "date": "2026-12-17",
+   "time": "23:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "320KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/176nxfbYfEDiciY4J-9YlYGrT1jEN418H/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=176nxfbYfEDiciY4J-9YlYGrT1jEN418H&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547264000"
   }
  ]
 }
