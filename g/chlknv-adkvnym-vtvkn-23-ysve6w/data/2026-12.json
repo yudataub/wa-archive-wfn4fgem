@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "'חלקנו' - עדכונים ותוכן 23",
- "updated": "2026-12-11T11:32:56.241Z",
+ "updated": "2026-12-17T09:59:48.736Z",
  "messages": [
   {
    "id": "A56E8F77CC0D49435834ED9DC21AB103",
@@ -60,6 +60,46 @@
      "path": "https://drive.google.com/file/d/1pGX_8rNypi5WuHjQrdC9_shTaNbpuTUz/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1pGX_8rNypi5WuHjQrdC9_shTaNbpuTUz&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553390473"
+  },
+  {
+   "id": "A500134F0111EF0D0A5D66B4D28DCD11",
+   "sender": "מחלקת התוכן חלקי בקהילתי",
+   "text": "לאיתור הקהילה שלך >>>\nhttps://wa.me/97226260115?text=רוצה+קהילה+באזור+שלי",
+   "ts": 1797487469000,
+   "date": "2026-12-17",
+   "time": "08:04",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1ws1F_QBTVMGnsSsclUI4rzfvXhAlm1zP/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A500134F0111EF0D0A5D66B4D28DCD11_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1ws1F_QBTVMGnsSsclUI4rzfvXhAlm1zP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553390473"
+  },
+  {
+   "id": "A5C3A957AA01223D94775A3C6D1E50E8",
+   "sender": "מחלקת התוכן חלקי בקהילתי",
+   "text": "‏*לגשת לעניין*\n‏\n‏השבוע בעלון חלקנו 342 - מבית חלקי בקהילתי - לפרשת ויגש, מדלגים על המעקפים, מוותרים על המחסומים וניגשים לדבר על העניין עצמו. \n‏\n‏ 🖋️ *תורה אחת* הרב דניאל רייבין שליט\"א, מאיר את עינינו בראיית התורה ככוח המגבש ומאחד את עם ישראל כולו, ובית המדרש כמקום המפגש של כל דורש ה'.\n‏ \n‏🖋️ *תן לו את הכבוד המגיע לו* שמואל אלחרר מפרק את אשליית הכבוד, ואת הדברים שאנחנו עושים לכבודנו. ומציג את דמותו של יוסף האוסר את מרכבתו לכבוד אביו, וחושף מימד אחר של סוגיה זו.\n‏\n‏\n‏🖋️ *הפרטים הקטנים* אבי בויאר, בטור נוסף בסדרה 'פותחים שורות' על חלקו הקטן של כל אחד מחברי הקהילה, היוצרים יחד את השלם הגדול.\n‏\n‏\n‏🖊️*וגם...*\n‏שמעיה ריין על 'גשו נא אליי' ומפגש בגובה העניים\n‏אהוד בן יהודה עם החרדים החדשים, החדשים\n‏והרב דב הבלין מבקר בעיירה רחוקה אך ממותגת להפליא...\n‏\n‏לאיתור הקהילה הפעילה באזורך>>>\n‏https://wa.me/97226260115?text=רוצה+קהילה+באזור+שלי",
+   "ts": 1797501580000,
+   "date": "2026-12-17",
+   "time": "11:59",
+   "files": [
+    {
+     "name": "חלקנו 342 - ויגש.pdf",
+     "size": "2.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1aRybG-bpAWWjKefH8FIMWc1-LfKXit2i/view?usp=drivesdk",
+     "skipped": ""
     }
    ],
    "drive": null,

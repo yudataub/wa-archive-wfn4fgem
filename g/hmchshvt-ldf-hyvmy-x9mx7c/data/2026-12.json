@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-16T04:06:21.260Z",
+ "updated": "2026-12-17T05:16:28.192Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -465,6 +465,44 @@
      "path": "https://drive.google.com/file/d/1TAFl3Tgi55tQ_UfnbFR3KlhrL70J7gqL/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1TAFl3Tgi55tQ_UfnbFR3KlhrL70J7gqL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A22A47EA4780159C725",
+   "sender": ".",
+   "text": "״חורא מנא ליה״ (ערכין ל, א).",
+   "ts": 1797484565000,
+   "date": "2026-12-17",
+   "time": "07:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "68KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3A22A47EA4780159C725_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA4C8788E55E8BF032B",
+   "sender": ".",
+   "text": "״אתה שותה יין ישן״ (ערכין ל, ב).",
+   "ts": 1797484566000,
+   "date": "2026-12-17",
+   "time": "07:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "92KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3AA4C8788E55E8BF032B_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,

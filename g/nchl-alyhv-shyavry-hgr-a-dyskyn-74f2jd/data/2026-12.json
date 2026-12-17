@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נחל אליהו - שיעורי הגר\"א דיסקין",
- "updated": "2026-12-05T22:12:59.688Z",
+ "updated": "2026-12-17T12:55:35.604Z",
  "messages": [
   {
    "id": "ACBD250FAD563FDE8AD06606EBB66A34",
@@ -46,6 +46,25 @@
      "size": "1.5MB",
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/19MBvhR-mGpx-Qnp_FjLS4CvgIIPO3WOx/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972512266924"
+  },
+  {
+   "id": "AC59BD5A1DFDAFD978ED51A111130D1D",
+   "sender": "להגדיל תורה",
+   "text": "",
+   "ts": 1797512106000,
+   "date": "2026-12-17",
+   "time": "14:55",
+   "files": [
+    {
+     "name": "גליון 801 - פרשת ויגש תשפז.pdf",
+     "size": "4.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ymsFvMhL50Z2ZrpTvzGOPPenqrf0-eES/view?usp=drivesdk",
      "skipped": ""
     }
    ],

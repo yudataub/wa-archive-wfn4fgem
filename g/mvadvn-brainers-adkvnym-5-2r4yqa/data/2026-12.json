@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון Brainers עדכונים 5",
- "updated": "2026-12-16T18:24:27.908Z",
+ "updated": "2026-12-17T09:37:18.427Z",
  "messages": [
   {
    "id": "2ADA7509583A8997DCA1",
@@ -160,6 +160,26 @@
    "date": "2026-12-16",
    "time": "20:24",
    "files": [],
+   "drive": null,
+   "phone": "972522879192"
+  },
+  {
+   "id": "3EB0BCABA04D8413E198D5",
+   "sender": "לי ברקוביץ׳",
+   "text": "*ההקלטה של המפגש אתמול עלתה לאתר*\n\nבריינרים, ההקלטה של המפגש אתמול עם עידן רוט על ארבעת החוקים לכתיבת פרסונה שהופכת סוכני AI למדויקים עלתה לאתר.\n\nהיה מפגש ממוקד ופרקטי, עם כללים ברורים שאפשר ליישם כבר בשיחה הבאה עם הסוכן 🤖\n\n*יכולים להיכנס להקלטה ישירות מכאן:*\nhttps://go.brainai.co.il/RPersona\n\n📌 *מצגת תקציר המפגש ב-NotebookLM:*\nhttps://go.brainai.co.il/NT-Persona\n\nמאחלים לכולם סופ\"ש רגוע ושקט\n\n*צוות המועדון & עדן ביבס* 💙\n#בינה_אנושית_בעולם_מלאכותי",
+   "ts": 1797500234000,
+   "date": "2026-12-17",
+   "time": "11:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "161KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PM8Wdy9-y_AwyRcgkLCwKzqH9xJ5MZnw/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PM8Wdy9-y_AwyRcgkLCwKzqH9xJ5MZnw&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972522879192"
   }

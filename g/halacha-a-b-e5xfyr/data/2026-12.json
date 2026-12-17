@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-16T21:47:39.218Z",
+ "updated": "2026-12-17T19:23:27.285Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -1567,6 +1567,112 @@
      "size": "19.0MB",
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1Kf1BKBAy-mDL-vYTuaSu8X_fzTI-wSt8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC56F047DC7B073AF06EC583FE0CE348",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797486520000,
+   "date": "2026-12-17",
+   "time": "07:48",
+   "files": [
+    {
+     "name": ".חוברת כיבוד הורים כיתה-ב. מתוקן .pdf",
+     "size": "777KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/11X2GXeIjqwqfWbfYYv-Bf2meQyNZT0lQ/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC9EADE657565E465E8AB7DD126E6FF5",
+   "sender": "Oshrat",
+   "text": "יש אולי מערך על אמת ושקר?",
+   "ts": 1797513863000,
+   "date": "2026-12-17",
+   "time": "15:24",
+   "files": [],
+   "drive": null,
+   "phone": "972506549595"
+  },
+  {
+   "id": "ACA92E00F49AB6A038A96B2B23782F64",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797535382000,
+   "date": "2026-12-17",
+   "time": "21:23",
+   "files": [
+    {
+     "name": "סיפורי חסד חלק ב׳ – סטנדרט חדש.pdf",
+     "size": "2.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1SDNQXEJrPOs_JrQuaougRsrwhOXohFil/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC39821EECB6740C88BFC672D5090182",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797535383000,
+   "date": "2026-12-17",
+   "time": "21:23",
+   "files": [
+    {
+     "name": "סיפורי חסד חלק א׳ – סטנדרט חדש.pdf",
+     "size": "2.5MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1i_wxq7ZS9ZWBJd-pGhSZ24YtiqPiME91/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC6D18385E5711A26713728C206C4827",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797535384000,
+   "date": "2026-12-17",
+   "time": "21:23",
+   "files": [
+    {
+     "name": "סיפורי חסד – חוברת סיפורים בלבד.pdf",
+     "size": "2.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1YdCYfBhEejtIiITDd_IAIC7-sb9k1Yi0/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC756B6F3492AB583A553092DC95D46E",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797535385000,
+   "date": "2026-12-17",
+   "time": "21:23",
+   "files": [
+    {
+     "name": "לוח עשרים ימי חסד.pdf",
+     "size": "71KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ZvLz1j4-DOMRSSeq4w8Hb-1vNPEwaOHH/view?usp=drivesdk",
      "skipped": ""
     }
    ],

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בואו שעריו בתודה🙏",
- "updated": "2026-12-14T06:21:22.988Z",
+ "updated": "2026-12-17T06:58:45.897Z",
  "messages": [
   {
    "id": "A5C919E015EECE16CB7A0C382277E425",
@@ -149,6 +149,26 @@
      "path": "https://drive.google.com/file/d/17rEbpte2Q8vwLJQRY0xicLO-gsLXpWNb/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=17rEbpte2Q8vwLJQRY0xicLO-gsLXpWNb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502241426"
+  },
+  {
+   "id": "A54E0A2BFD80CA4ABD90079B778781AD",
+   "sender": "בית הבעל שם טוב",
+   "text": "",
+   "ts": 1797490705000,
+   "date": "2026-12-17",
+   "time": "08:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "128KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1NKsEHSX3A5MROArrDVpF_iSXpyRlRyFe/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1NKsEHSX3A5MROArrDVpF_iSXpyRlRyFe&sz=w1200"
     }
    ],
    "drive": null,

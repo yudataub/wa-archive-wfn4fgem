@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "כלים שלובים | AI ודיגיטל בהוראה 2# 🛟",
- "updated": "2026-12-07T06:53:34.707Z",
+ "updated": "2026-12-17T06:56:29.903Z",
  "messages": [
   {
    "id": "A56B5EDFB9EC5158A1BD0024EE032351",
@@ -22,6 +22,44 @@
    ],
    "drive": null,
    "phone": "972737154218"
+  },
+  {
+   "id": "3AE4465FD5AEFAFABC45",
+   "sender": "שני",
+   "text": "*מוזמנים למפגש למידה נוסף*\n*מבית 'כלים שלובים'*\nוהפעם?\nאיך אפשר להפוך את Gemini לעוזר אישי שחוסך זמן ומסייע בעבודת ההוראה?🤖 וובינר מעשי שיכיר לכם את האפשרויות של Gemini וימחיש איך בונים עוזר אישי שמותאם לצרכים שלכם.\n\n📅 יום ראשון | 27.12\n🕗 20:00\nקישור למפגש:\nhttps://us02web.zoom.us/meeting/register/xtke74R5QkKN64y7zg1N8w#/\nמחכים לכם!",
+   "ts": 1797490584000,
+   "date": "2026-12-17",
+   "time": "08:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "77KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3AE4465FD5AEFAFABC45_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507115008"
+  },
+  {
+   "id": "3AEFA008B7BE7C530449",
+   "sender": "שני",
+   "text": "",
+   "ts": 1797490587000,
+   "date": "2026-12-17",
+   "time": "08:56",
+   "files": [
+    {
+     "name": "וובינר כלים שלובים 27.12.26.pdf",
+     "size": "417KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1mtT7YwldL6Flk24Fw8Hxa07nzQUOBmXL/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507115008"
   }
  ]
 }

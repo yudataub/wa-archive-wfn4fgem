@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שמות 2 ויהושע",
- "updated": "2026-12-16T20:29:07.927Z",
+ "updated": "2026-12-17T13:52:52.228Z",
  "messages": [
   {
    "id": "AC260BAB33C0B0692CEF083CADCF80AD",
@@ -362,6 +362,59 @@
    ],
    "drive": null,
    "phone": "972549107081"
+  },
+  {
+   "id": "ACAC7E9B765D85CE356F986BE3AA3867",
+   "sender": "נירה צוריאל",
+   "text": "מחפשת מבצע על כיבוד הורים 🙏",
+   "ts": 1797489657000,
+   "date": "2026-12-17",
+   "time": "08:40",
+   "files": [],
+   "drive": null,
+   "phone": "972504101558"
+  },
+  {
+   "id": "AC20A3A08C36E24AB5EBD3D503DB0409",
+   "sender": "איריס זמיר",
+   "text": "יש דף פרשת שבוע מנוקד לכתה ג ?",
+   "ts": 1797515282000,
+   "date": "2026-12-17",
+   "time": "15:48",
+   "files": [],
+   "drive": null,
+   "phone": "972546159578"
+  },
+  {
+   "id": "AC792B43912EEDD62D8A9E31E5878D18",
+   "sender": "איריס זמיר",
+   "text": "",
+   "ts": 1797515536000,
+   "date": "2026-12-17",
+   "time": "15:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "232KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/16xWvQo5Cl6V4yYN2uZpMFRoxbMe9Z022/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=16xWvQo5Cl6V4yYN2uZpMFRoxbMe9Z022&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546159578"
+  },
+  {
+   "id": "ACC9717D115321669E88D6D8400B516C",
+   "sender": "איריס זמיר",
+   "text": "יש דף אחר אותיות גדולות יותר אוליי ?",
+   "ts": 1797515569000,
+   "date": "2026-12-17",
+   "time": "15:52",
+   "files": [],
+   "drive": null,
+   "phone": "972546159578"
   }
  ]
 }

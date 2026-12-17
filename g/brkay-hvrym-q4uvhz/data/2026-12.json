@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ברקאי הורים",
- "updated": "2026-12-16T20:47:40.374Z",
+ "updated": "2026-12-17T13:22:36.031Z",
  "messages": [
   {
    "id": "A5844BAA83CE7F56FEB882CC196E9DC7",
@@ -1405,6 +1405,231 @@
      "path": "https://drive.google.com/file/d/1epskMYjFwbvBtQObRwvypjibKaghLcmz/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1epskMYjFwbvBtQObRwvypjibKaghLcmz&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A5989B35237F3AC26ABEFBCD5CF8237D",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "הרבה נחת להורים היקרים\n\nהיה מעמד חידון מיוחד עוצמתי עם הרבה ידע מרגש של התלמידים.",
+   "ts": 1797505402000,
+   "date": "2026-12-17",
+   "time": "13:03",
+   "files": [],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A56584E46C2EC29D34073CAABC321A66",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506172000,
+   "date": "2026-12-17",
+   "time": "13:16",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "36.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1uoX0neIuGZZFC8qNv4Vq42K2t1P3rJvS/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A56584E46C2EC29D34073CAABC321A66_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1uoX0neIuGZZFC8qNv4Vq42K2t1P3rJvS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A5048CE899A43E6A588ACE7E28132E13",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506311000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "133KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Bs9T2XTuXGIkMS-JmiZkkKibCRSHLzRB/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Bs9T2XTuXGIkMS-JmiZkkKibCRSHLzRB&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A516929240F4FF4E24870B47815E06D2",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506311000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "117KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1T81c068O_IoPOMCuyGqMZTIz8w1Ry-ye/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1T81c068O_IoPOMCuyGqMZTIz8w1Ry-ye&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A58DB9B3B34E23B12644489DE822F2BA",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506311000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "140KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PDSGNfZSd4tWiGbL3AEbMmuXcTjc7lIp/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PDSGNfZSd4tWiGbL3AEbMmuXcTjc7lIp&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A59D5074DD9271E5418DA228F8C79421",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506311000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1Ucc7tKXgFyTO2jJyszdrtpETIhOmPAzs/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A59D5074DD9271E5418DA228F8C79421_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ucc7tKXgFyTO2jJyszdrtpETIhOmPAzs&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A5A7801A923AFAB5CD5F26C459AD8E6A",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506311000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1Xijn-wuRFON_IWxwAtivWkbg_nNHy78X/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5A7801A923AFAB5CD5F26C459AD8E6A_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1Xijn-wuRFON_IWxwAtivWkbg_nNHy78X&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A52D6EB678235DA06B898E8F88E2E587",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506312000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "161KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1XOgNJvfsVjrz-Nc4MqUOqJyRkw9oxME_/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1XOgNJvfsVjrz-Nc4MqUOqJyRkw9oxME_&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A587F3A121335EE3946EB3E49F625D90",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506312000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "108KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ccDyfPchplBsoIT5PnqrdyfOKt7EKxUZ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ccDyfPchplBsoIT5PnqrdyfOKt7EKxUZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A5F652745EBF0C504EFD9F54814E7F45",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1797506312000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "104KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/11NCYVF-eGZRkZFaFt1lPqpPtQ44dN-Kz/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=11NCYVF-eGZRkZFaFt1lPqpPtQ44dN-Kz&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A59678180063BC8E3723B2E951256CE7",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "קצת תיעודים מרגשים מהתלמידי חכמים שלכם/שלנו",
+   "ts": 1797506321000,
+   "date": "2026-12-17",
+   "time": "13:18",
+   "files": [],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A5830183D33E4B6F7E7445060CCADA81",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "לטובת ההורים המצטרפים החדשים ברוכים המצטרפים למשפחת ברקאי",
+   "ts": 1797513730000,
+   "date": "2026-12-17",
+   "time": "15:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1xCYUlVap_Gx3gGaB3IecqzzENhn8o-Sv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1xCYUlVap_Gx3gGaB3IecqzzENhn8o-Sv&sz=w1200"
     }
    ],
    "drive": null,

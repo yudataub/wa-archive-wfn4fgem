@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שיתוף תהליכי וכלי אימון",
- "updated": "2026-12-16T15:56:55.468Z",
+ "updated": "2026-12-17T17:49:55.867Z",
  "messages": [
   {
    "id": "3EB04E01C310ACC6674096",
@@ -200,6 +200,26 @@
    "date": "2026-12-16",
    "time": "17:56",
    "files": [],
+   "drive": null,
+   "phone": "972546090536"
+  },
+  {
+   "id": "3EB0C12EAF3FECB41832C3",
+   "sender": "קובי גטניו",
+   "text": "סוף שנה ואתם נהנים ממבצעים שווים ב -YSTORE -החנות הדיגיטלית של מכללת יוזמות\n\nמוצרי השראה, קורסים דיגיטליים וחוויות מעוררות השראה.\n\nהנחה אחרונה בהחלט לשנה הקרובה!\n\n 70% הנחה על כל הקורסים הדיגיטליים\n 15% הנחה על כל מוצרי ההשראה (לא כולל ספרים ומארזים)\n 20% הנחה על כל קולקציית הנרות \n\nקישור למבצעי החנות:\n\nhttps://shop.yozmotgroup.co.il/december-sale/\n\nההנחה מתעדכנת בקופה.\nהמבצעים בתוקף עד ה 31.12.2026. ללא כפל מבצעים. ט.ל.ח.\n\nקובי מנהל הקהילה",
+   "ts": 1797529770000,
+   "date": "2026-12-17",
+   "time": "19:49",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "187KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CNBnx1Tp0H3XMu5U7uyDsEL0pjOkUZju/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CNBnx1Tp0H3XMu5U7uyDsEL0pjOkUZju&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972546090536"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית מדרש 👨‍💻",
- "updated": "2026-12-15T08:09:51.931Z",
+ "updated": "2026-12-17T16:35:24.761Z",
  "messages": [
   {
    "id": "AC0495A8D0856AFBBAF82BFEFF3814A0",
@@ -107,6 +107,25 @@
    ],
    "drive": null,
    "phone": "972549991157"
+  },
+  {
+   "id": "A5C031A1F3F7821690F38804B8B71672",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1797525305000,
+   "date": "2026-12-17",
+   "time": "18:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "372KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1UxlwIyPE8ikR_6TNYNL2utAAEunycfBd/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1UxlwIyPE8ikR_6TNYNL2utAAEunycfBd&sz=w1200"
+    }
+   ],
+   "drive": null
   }
  ]
 }

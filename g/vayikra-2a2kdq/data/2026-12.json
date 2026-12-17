@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ויקרא 2 ושופטים",
- "updated": "2026-12-16T23:28:24.034Z",
+ "updated": "2026-12-17T10:01:18.758Z",
  "messages": [
   {
    "id": "3EB0CA4BC776C34C668CB7",
@@ -1263,6 +1263,80 @@
    "files": [],
    "drive": null,
    "phone": "972523127068"
+  },
+  {
+   "id": "AC3B4BD9EBB294B9B79FFF93DBC19E68",
+   "sender": "Zohara",
+   "text": "בוקר טוב\nאשמח להערכה חלופית בתורה על סימני טהרה בבעלי חיים🙏🏻",
+   "ts": 1797488082000,
+   "date": "2026-12-17",
+   "time": "08:14",
+   "files": [],
+   "drive": null,
+   "phone": "972527186804"
+  },
+  {
+   "id": "AC1AA0C033C71BCDD7999A3A2CF8B0C8",
+   "sender": "עדי",
+   "text": "",
+   "ts": 1797488597000,
+   "date": "2026-12-17",
+   "time": "08:23",
+   "files": [
+    {
+     "name": "אני משתף איתך את 'הערכה חלופית פרשת שמיני'.docx",
+     "size": "169KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1PdxTIjvLQloUcLp9iT_PJ80S9zI28QMI/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546806138"
+  },
+  {
+   "id": "ACA38C52CCC4A040BA97D73F2446A2F2",
+   "sender": "עדי",
+   "text": "עבודה מעולה- מצגת ביחיד או בזוגות , אני ממש ממליצה \nמכינה מחון ומשוב ותוך כדי שהם מציגים בכיתה, ממלאת אותו.",
+   "ts": 1797488629000,
+   "date": "2026-12-17",
+   "time": "08:23",
+   "files": [],
+   "drive": null,
+   "phone": "972546806138"
+  },
+  {
+   "id": "ACB25893A480EF3B5D9FAB968891B447",
+   "sender": "רוחמה",
+   "text": "בקר טוב משהי יכולה בבקשה לשלוח מצגות של פרק ג ויקרא?",
+   "ts": 1797489537000,
+   "date": "2026-12-17",
+   "time": "08:38",
+   "files": [],
+   "drive": null,
+   "phone": "972528770193"
+  },
+  {
+   "id": "AC01C649FEBF3DEC2CB6EABEDD77D11D",
+   "sender": "אורית הודיה",
+   "text": "בתאור הקבוצה יש קישור לכל המצגות",
+   "ts": 1797489608000,
+   "date": "2026-12-17",
+   "time": "08:40",
+   "files": [],
+   "drive": null,
+   "phone": "972509605150"
+  },
+  {
+   "id": "A506F498D9807E74DA80BBF59EE36082",
+   "sender": "שירה הרשקוביץ",
+   "text": "יש למישהו דף חמוד לסיכום דבורה הנביאה?",
+   "ts": 1797501650000,
+   "date": "2026-12-17",
+   "time": "12:00",
+   "files": [],
+   "drive": null,
+   "phone": "972545931189"
   }
  ]
 }

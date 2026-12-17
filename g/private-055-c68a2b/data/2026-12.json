@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות 055",
- "updated": "2026-12-10T12:51:05.120Z",
+ "updated": "2026-12-17T19:52:16.395Z",
  "messages": [
   {
    "id": "AC1EDCFD548DEF1368DD3BD0E73FB528",
@@ -130,6 +130,364 @@
    "drive": null,
    "thread": "אריה יונה",
    "phone": "972556785647"
+  },
+  {
+   "id": "AC955FF511B44AF2824F2ED3CB25B6C6",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797534608000,
+   "date": "2026-12-17",
+   "time": "21:10",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "18KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/164HO9aUq6oVcTk6HI7RDM8dOlhYCeU4N/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "A5310B6ECB8FC43975933A0E51D112DB",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1797534651000,
+   "date": "2026-12-17",
+   "time": "21:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "372KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/11Ps86UJRYZfSqBMj5zIjNIiCQr1aO-GA/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=11Ps86UJRYZfSqBMj5zIjNIiCQr1aO-GA&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "יהודה טאוב דירות אירוח בקרי אתא",
+   "phone": "972527139520"
+  },
+  {
+   "id": "ACE2934D0E44A802034024FFBD5F5716",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797534663000,
+   "date": "2026-12-17",
+   "time": "21:11",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "372KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1cM_vefDmsAt9PL_dz_bbLsbPReK0bKZj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1cM_vefDmsAt9PL_dz_bbLsbPReK0bKZj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC828D240AE8AFB01925CEABBBA0BCF4",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797534715000,
+   "date": "2026-12-17",
+   "time": "21:11",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "23KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1GHed4d0jFwGGTsLvJ7mSszaUNX8UCfYR/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "ACA3A2E02D44F798D62D171654136B42",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797534733000,
+   "date": "2026-12-17",
+   "time": "21:12",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "15KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1YnHCU9ULKGxGejdy6gh3jLKu2-WvBaRd/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC19EB3F548E5C050E753134F836EA56",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797534779000,
+   "date": "2026-12-17",
+   "time": "21:12",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "20KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1sYBLsw6-B39OP_fRzltedQrudRIrgNbA/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "ACF4DE8628D574C919BCC71684BB4DD4",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797534897000,
+   "date": "2026-12-17",
+   "time": "21:14",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "12KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1nEC4DmOoJKYQa-opxHJ8ZbaxSmXC5G3T/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "ACAAAF04DAF44194EBA5B10F434DDE4E",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797535151000,
+   "date": "2026-12-17",
+   "time": "21:19",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "18KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1HkJXioBVVqKzw3m8GnIcpxS10nR5Htf8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "ACDDE9506B15C94AE17DBF3560CD5317",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797535204000,
+   "date": "2026-12-17",
+   "time": "21:20",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "22KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1-5zvHNqOpFsbY29VARhfvPmhneh0gz-8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "ACC68145C732D9A41E056E9C1AC763CC",
+   "sender": "אני",
+   "text": "פרסם אינסטגרם וסטורי בפייסבוק",
+   "ts": 1797535247000,
+   "date": "2026-12-17",
+   "time": "21:20",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC6014A2F73223D2AFCA439879DDCCC1",
+   "sender": "אני",
+   "text": "הצטרף לכל הקבוצות שמצאת",
+   "ts": 1797535263000,
+   "date": "2026-12-17",
+   "time": "21:21",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC3BF01DB0E24421086C8A88EA95BCFC",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797535436000,
+   "date": "2026-12-17",
+   "time": "21:23",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "12KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1Ik1_uNGMtmHkQDucR7OMNDpkumQSn-WO/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "ACC89D9855122AA1F37BE87EE569B1B1",
+   "sender": "אני",
+   "text": "פרסם הערב ב-4 הקבוצות החדשות הגדולות",
+   "ts": 1797535503000,
+   "date": "2026-12-17",
+   "time": "21:25",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC7259FF168FF8E4330F8B3E75C29E56",
+   "sender": "אני",
+   "text": "מחר פרסם ב-4 הקבוצות הנותרות ובדוק את הממתינים",
+   "ts": 1797535578000,
+   "date": "2026-12-17",
+   "time": "21:26",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC928D0407353D1B64606BD8012EE772",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797535591000,
+   "date": "2026-12-17",
+   "time": "21:26",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "15KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1guUfD6WbWA1usKhREiFRwueTWqcUgeJ9/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC888DBCF66BCC4850E13D75765ABF31",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797535715000,
+   "date": "2026-12-17",
+   "time": "21:28",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "27KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1FRF8qd1rJom3OCoCobIRPbThKUm_GAsV/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "ACC1B064995874B62A3E4777630DA3AB",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797535824000,
+   "date": "2026-12-17",
+   "time": "21:30",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "32KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1oAwESsBnQb4LL0FoYNfex_QNrx9KnGua/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC93C452F5316370E5DD06B06AEC9331",
+   "sender": "אני",
+   "text": "המספר 054-2403081 הוא של הרב משה",
+   "ts": 1797535841000,
+   "date": "2026-12-17",
+   "time": "21:30",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC91C80FBFD20C5AFDB2DCB15C114F73",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797535854000,
+   "date": "2026-12-17",
+   "time": "21:30",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "8KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1BCWnljK2HoU00w4denKAUWRAvlMMdeB3/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC81666FCA08584C31439453DF6955F0",
+   "sender": "אני",
+   "text": "שלום הרב משה,\n\nבשעה טובה פרסמתי הערב את מודעת שיעור המשנה שלך בהרבה מקומות:\n\nבפייסבוק:\n• בפרופיל האישי שלי\n• ב־16 קבוצות שבהן הפוסט כבר עלה לאוויר: קבוצות של קרית אתא והקריות, קבוצות גמלאים ופנסיונרים, וקבוצות שיעורי תורה\n• בעוד 6 קבוצות הפוסט ממתין לאישור מנהלי הקבוצה\n\nבין הקבוצות הגדולות שבהן כבר פורסם:\nקרית אתא (כ־73,000 חברים), קריות חיפה והסביבה (כ־26,000), גמלאים, פנסיונים ומה שבינהם (כ־25,000), גימלאי ישראל בני 60 פלוס (כ־23,000), שיעורי תורה (כ־15,000), שיעורי תורה זיכוי הרבים (כ־11,000) והגיל השלישי בממום הראשון (כ־9,000).\n\nבאינסטגרם:\n• פוסט בפיד\n• סטורי\n\nבמודעה כתוב שהשיעור מתקיים בזום בימים א׳–ה׳ בשעה 18:30, שתי משיות ליום, בחינם, לגברים צעירים ומבוגרים, וההצטרפות בוואטסאפ 054-2403081.\n\nבעזרת ה׳ שיגיעו משתתתים רבים ונתחזק בלימוד המשווה.",
+   "ts": 1797535889000,
+   "date": "2026-12-17",
+   "time": "21:31",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה",
+   "phone": "972542403081"
+  },
+  {
+   "id": "AC3F3375425AA64DAE3890769AC46044",
+   "sender": "אני",
+   "text": "אתה יודע גם לייצר תמונות",
+   "ts": 1797537009000,
+   "date": "2026-12-17",
+   "time": "21:50",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC0C0B03C41D943B2AEB5ED20E5445BE",
+   "sender": "אני",
+   "text": "צור מודעה חדשה לשיעור המשנה",
+   "ts": 1797537117000,
+   "date": "2026-12-17",
+   "time": "21:51",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
   }
  ]
 }
