@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "כישורי חיים מהפרשה",
- "updated": "2026-12-17T22:26:49.856Z",
+ "updated": "2026-12-18T06:59:28.936Z",
  "messages": [
   {
    "id": "A585A1AA290FABD1FF4E3D4835243D0B",
@@ -243,6 +243,27 @@
    "date": "2026-12-18",
    "time": "00:26",
    "files": [],
+   "drive": null,
+   "phone": "972548496309"
+  },
+  {
+   "id": "4A1BA954B44662E1C6B5",
+   "sender": "יהודית שניאור",
+   "text": "",
+   "ts": 1797577162000,
+   "date": "2026-12-18",
+   "time": "08:59",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "7.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1jmIQlynUg-e-XULxUE5ISdKhDdagPK3l/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/4A1BA954B44662E1C6B5_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1jmIQlynUg-e-XULxUE5ISdKhDdagPK3l&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972548496309"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת חב\"ד ק.אתא",
- "updated": "2026-12-17T17:06:25.212Z",
+ "updated": "2026-12-18T13:55:29.274Z",
  "messages": [
   {
    "id": "AC2DE8A4B255264D467FCED4BB72938B",
@@ -2318,6 +2318,48 @@
    ],
    "drive": null,
    "phone": "972507257004"
+  },
+  {
+   "id": "ACCC55C95FC7B2CEF8F113AA0427E9E9",
+   "sender": "תמיד בשמחה",
+   "text": "סיפור לשבת 🌸 לעשות מה שצריך",
+   "ts": 1797597965000,
+   "date": "2026-12-18",
+   "time": "14:46",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "10.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1WSpJucc9tBzXpp7sPLB_X_z5ozsT1hS0/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACCC55C95FC7B2CEF8F113AA0427E9E9_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1WSpJucc9tBzXpp7sPLB_X_z5ozsT1hS0&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972555661480"
+  },
+  {
+   "id": "ACBCB11C58606DF8860DB4A70C963739",
+   "sender": "Moshe",
+   "text": "לא מספיק לבכות, קום לעשות! שבת שלום",
+   "ts": 1797602120000,
+   "date": "2026-12-18",
+   "time": "15:55",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "17.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1Vr5EXhVS_pQqUCAWfNh0hHMqAMcnDUTR/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACBCB11C58606DF8860DB4A70C963739_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1Vr5EXhVS_pQqUCAWfNh0hHMqAMcnDUTR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506456770"
   }
  ]
 }

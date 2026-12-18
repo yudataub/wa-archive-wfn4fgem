@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-17T05:16:28.192Z",
+ "updated": "2026-12-18T04:16:42.878Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -503,6 +503,26 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3AA4C8788E55E8BF032B_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A6FB90C166B59BCD2DB",
+   "sender": ".",
+   "text": "״מעת לעת״ (ערכין לא, א).",
+   "ts": 1797567386000,
+   "date": "2026-12-18",
+   "time": "06:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "132KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1lMqGe0iWWn6KvrAjwa7rBVilKfcQgiFR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1lMqGe0iWWn6KvrAjwa7rBVilKfcQgiFR&sz=w1200"
     }
    ],
    "drive": null,

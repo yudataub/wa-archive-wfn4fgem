@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חומרים על חומש דברים",
- "updated": "2026-12-17T20:02:16.577Z",
+ "updated": "2026-12-18T11:17:31.057Z",
  "messages": [
   {
    "id": "3A0425904A6AA6DC0A5C",
@@ -2204,6 +2204,55 @@
    "files": [],
    "drive": null,
    "phone": "972586767022"
+  },
+  {
+   "id": "AC5585B145A1FAB06664DADCD882B605",
+   "sender": "אתי",
+   "text": "יש עוד דפי עבודה כאלו מעולים לפרקים נוספים?",
+   "ts": 1797592464000,
+   "date": "2026-12-18",
+   "time": "13:14",
+   "files": [],
+   "drive": null,
+   "phone": "972526478257"
+  },
+  {
+   "id": "AC48A0803FFDCEA9DC7911FE0B3053F4",
+   "sender": "מוטי אלבז",
+   "text": "",
+   "ts": 1797592628000,
+   "date": "2026-12-18",
+   "time": "13:17",
+   "files": [
+    {
+     "name": "פרק י (2).docx",
+     "size": "18KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1SkgWMu7zAfTDS9a7ehiUyv40vO18Ztpg/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523486547"
+  },
+  {
+   "id": "AC64FEC78136B5475CCB96F2BA8901BD",
+   "sender": "מוטי אלבז",
+   "text": "",
+   "ts": 1797592630000,
+   "date": "2026-12-18",
+   "time": "13:17",
+   "files": [
+    {
+     "name": "פרקים יא-יב.docx",
+     "size": "23KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1GtGJ6zc2zwP-Qn3KxoYJr7OfwOJBIeK0/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523486547"
   }
  ]
 }

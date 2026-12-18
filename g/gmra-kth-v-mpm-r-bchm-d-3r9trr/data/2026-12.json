@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ו' מפמ\"ר בחמ\"ד",
- "updated": "2026-12-16T11:59:23.559Z",
+ "updated": "2026-12-18T08:17:28.148Z",
  "messages": [
   {
    "id": "AC0B37F0ADB0F69E4228DE416C11F062",
@@ -352,6 +352,48 @@
    "files": [],
    "drive": null,
    "phone": "972543488577"
+  },
+  {
+   "id": "ACCDD8BC98397DE4EC2545EEFD92A03A",
+   "sender": "בני בוסקילה",
+   "text": "",
+   "ts": 1797581817000,
+   "date": "2026-12-18",
+   "time": "10:16",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1GBQ1ZjPCfpJQTiBKFQRgU_EQt_qn1EwY/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACCDD8BC98397DE4EC2545EEFD92A03A_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1GBQ1ZjPCfpJQTiBKFQRgU_EQt_qn1EwY&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972586500722"
+  },
+  {
+   "id": "AC292860346E5033883AFFCDCC3825B3",
+   "sender": "בני בוסקילה",
+   "text": "",
+   "ts": 1797581818000,
+   "date": "2026-12-18",
+   "time": "10:16",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1iuNxzyzskKhf555TuopJz-gFFODJQDfO/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC292860346E5033883AFFCDCC3825B3_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1iuNxzyzskKhf555TuopJz-gFFODJQDfO&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972586500722"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "פרשת שבוע 2🌻",
- "updated": "2026-12-17T22:39:51.035Z",
+ "updated": "2026-12-18T09:07:30.979Z",
  "messages": [
   {
    "id": "3EB0E59185DEBAB11933D5",
@@ -1230,6 +1230,99 @@
    "files": [],
    "drive": null,
    "phone": "972527693680"
+  },
+  {
+   "id": "ACBA2E4DB836CE9642906F4F12D82BAD",
+   "sender": "אפי",
+   "text": "",
+   "ts": 1797568681000,
+   "date": "2026-12-18",
+   "time": "06:38",
+   "files": [
+    {
+     "name": "מרחיק קרובים מקרב רחוקים ויגש פרשה ובדיחה.docx",
+     "size": "1.2MB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1oM0Q0rBxXgbTLa5ib9keu-5uXxaYMg_x/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543118860"
+  },
+  {
+   "id": "AC2BD6E07BB7233E853CED97F88323AA",
+   "sender": "אפי",
+   "text": "https://drive.google.com/drive/folders/1svoV0WhaZ0Lbzr4kFqdwcL3fr_qVlSvZ?usp=sharing מרחיק קרובים",
+   "ts": 1797568683000,
+   "date": "2026-12-18",
+   "time": "06:38",
+   "files": [],
+   "drive": null,
+   "phone": "972543118860"
+  },
+  {
+   "id": "AC9C930733AFEE32AE1881B55BEE4565",
+   "sender": "אפי",
+   "text": "",
+   "ts": 1797568686000,
+   "date": "2026-12-18",
+   "time": "06:38",
+   "files": [
+    {
+     "name": "בין_הבור_למסך.pptx",
+     "size": "18.0MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1uODcvfAtqFDulTSzlFm_8lDJAzqbY4zq/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543118860"
+  },
+  {
+   "id": "3A73867C68E78CDEF02C",
+   "sender": "ורד",
+   "text": "ויגש של ושיננתם\nאשמח",
+   "ts": 1797573486000,
+   "date": "2026-12-18",
+   "time": "07:58",
+   "files": [],
+   "drive": null,
+   "phone": "972526547050"
+  },
+  {
+   "id": "AC2032094F5A61EA3E848CFD68712BFB",
+   "sender": "אבישג גהסי",
+   "text": "דפי צביעה לפרשה יש?",
+   "ts": 1797574155000,
+   "date": "2026-12-18",
+   "time": "08:09",
+   "files": [],
+   "drive": null,
+   "phone": "972546784506"
+  },
+  {
+   "id": "3EB0F61FB7E83998560768",
+   "sender": "מור",
+   "text": "דגוריאת בוקר",
+   "ts": 1797583585000,
+   "date": "2026-12-18",
+   "time": "10:46",
+   "files": [],
+   "drive": null,
+   "phone": "972523535247"
+  },
+  {
+   "id": "3AB301B6B9CBA273EA3B",
+   "sender": "קארין סחי🧚‍♂️",
+   "text": "בשנה שעברה ציינו בכיתות את השבת העולמית \nמישהי יודעת אם יש את זה גם השנה?",
+   "ts": 1797584837000,
+   "date": "2026-12-18",
+   "time": "11:07",
+   "files": [],
+   "drive": null,
+   "phone": "972527924202"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רעיונות פוגשים בינה",
- "updated": "2026-12-17T14:27:07.015Z",
+ "updated": "2026-12-18T13:38:03.410Z",
  "messages": [
   {
    "id": "AC57E644FE9FCC0314F43E4C823EC187",
@@ -2742,6 +2742,27 @@
    "date": "2026-12-17",
    "time": "16:26",
    "files": [],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "A5948056CECC224AFC97576AC34F4F0F",
+   "sender": "תמר חמאדה",
+   "text": "שלום חברים,\nהיום, במקום מאמר לסוף השבוע, בואו נכיר את הסוכן החדש של מטא: Muse (מיוז). מה הוא יודע לעשות? צפו בסרטון ותראו בעצמכם.\n\nאפשר לדבר איתו גם בצ'אט בוואטסאפ הרגיל, אבל כרגע לא ב-WhatsApp Business.\n\nלקריאה בעברית:\n https://www.gadgety.co.il/375233/muse-in-israel/\nלהצטרפות (מגיל 18):\n\n https://muse.ai/join\n\nממשו את קוד ההזמנה שלי HVC907 ב\"הגדרות\" תוך 48 שעות מרגע ההצטרפות, וכל אחד מאיתנו יקבל מיליארד אסימוני Muse.\n\nהקבוצה ננעלת לשבת  סופ\"ש נעים ושקט לכולם\nרעיונות פוגשים בינה\nתמר חמאדה",
+   "ts": 1797601073000,
+   "date": "2026-12-18",
+   "time": "15:37",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "7.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1Ti4oG708am63uyoFwjA2ouGbbcphtFHR/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5948056CECC224AFC97576AC34F4F0F_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ti4oG708am63uyoFwjA2ouGbbcphtFHR&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972505848342"
   }

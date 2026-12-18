@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-17T17:58:26.011Z",
+ "updated": "2026-12-18T08:58:00.819Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -885,6 +885,78 @@
    "files": [],
    "drive": null,
    "phone": "972509099670"
+  },
+  {
+   "id": "3A9D9D4F586E3338EEBD",
+   "sender": "דניאלה נגר",
+   "text": "תודה רבה",
+   "ts": 1797576823000,
+   "date": "2026-12-18",
+   "time": "08:53",
+   "files": [],
+   "drive": null,
+   "phone": "972527040527"
+  },
+  {
+   "id": "ACEC2984F667117B300844165E062010",
+   "sender": "בתאל סלם☺️",
+   "text": "בוקר טוב, יש דף עבודה על החצוצרה?",
+   "ts": 1797576936000,
+   "date": "2026-12-18",
+   "time": "08:55",
+   "files": [],
+   "drive": null,
+   "phone": "972506723773"
+  },
+  {
+   "id": "ACE16C39F1CCAE6ED81C25DB49A1D599",
+   "sender": "פנינה כ\"ץ",
+   "text": "זה ועוד נמצא בקובץ ששלחו פה",
+   "ts": 1797579328000,
+   "date": "2026-12-18",
+   "time": "09:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "141KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1KjcTuwjiPlI33l-WkMvrwP8hTZr4HlOn/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1KjcTuwjiPlI33l-WkMvrwP8hTZr4HlOn&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509452770"
+  },
+  {
+   "id": "AC94E48CE723451E59D7A3EFD04F18B7",
+   "sender": "סיון סעדו",
+   "text": "מחפשת מבחן לספר שמואל פרקים ח- י",
+   "ts": 1797579515000,
+   "date": "2026-12-18",
+   "time": "09:38",
+   "files": [],
+   "drive": null,
+   "phone": "972509345620"
+  },
+  {
+   "id": "ACACF142F00A89A5CAF5AE85459AB80C",
+   "sender": "Geula Cohen",
+   "text": "",
+   "ts": 1797584270000,
+   "date": "2026-12-18",
+   "time": "10:57",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "9KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1J02Q9AFR3VOcJLimblfJ-6GtizX-_gEK/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972503335052"
   }
  ]
 }

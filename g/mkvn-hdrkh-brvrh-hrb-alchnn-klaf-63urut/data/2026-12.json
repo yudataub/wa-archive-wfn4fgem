@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מכון הדרכה ברורה☆הרב אלחנן כלאף",
- "updated": "2026-12-17T10:00:18.753Z",
+ "updated": "2026-12-18T14:05:29.394Z",
  "messages": [
   {
    "id": "AC3BA716E6EFE563F1E0859A7C756187",
@@ -52,6 +52,37 @@
    ],
    "drive": null,
    "phone": "972527818887"
+  },
+  {
+   "id": "A52B055FA56D24D539238240EF4EB53F",
+   "sender": "נתי",
+   "text": "להזכירכם!!! מוצאי שבת מתחילה הסידרה באשדוד!!\nיום שלישי באשקלון!!\nסידרה משנה חיים!!\nשבת שלום🕯🕯",
+   "ts": 1797602726000,
+   "date": "2026-12-18",
+   "time": "16:05",
+   "files": [],
+   "drive": null,
+   "phone": "972547846191"
+  },
+  {
+   "id": "A53BFF185AE2A8C4785B3C5A66B0F7FF",
+   "sender": "נתי",
+   "text": "",
+   "ts": 1797602726000,
+   "date": "2026-12-18",
+   "time": "16:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "534KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1voSd9ann6xNNkTPo_ukHHUDI5wH-Je9R/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1voSd9ann6xNNkTPo_ukHHUDI5wH-Je9R&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547846191"
   }
  ]
 }
