@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מזכי הרבים",
- "updated": "2026-12-18T11:29:33.092Z",
+ "updated": "2026-12-19T19:16:45.366Z",
  "messages": [
   {
    "id": "AC0E6682584BA3D68A69BE121B244E5C",
@@ -1234,6 +1234,70 @@
    "files": [],
    "drive": null,
    "phone": "972527200640"
+  },
+  {
+   "id": "3EB02B4417820D885F1051",
+   "sender": "דוד חניה הפקות",
+   "text": "חברים\nשיעור תורה הערב באיזור בני ברק רמת גן מישהו יכול להמליץ?",
+   "ts": 1797702668000,
+   "date": "2026-12-19",
+   "time": "19:51",
+   "files": [],
+   "drive": null,
+   "phone": "972529551584"
+  },
+  {
+   "id": "ACB5915E22DF3F6C4BC99FFEBD40A10C",
+   "sender": "~דן ידין עמו~🙏",
+   "text": "שבוע טוב, למישהו יש זמני הצום במודעה ערוכה?",
+   "ts": 1797707687000,
+   "date": "2026-12-19",
+   "time": "21:14",
+   "files": [],
+   "drive": null,
+   "phone": "972502511514"
+  },
+  {
+   "id": "ACC400CD35C4357267539745C0380FE7",
+   "sender": "👑",
+   "text": "בבקשה",
+   "ts": 1797707720000,
+   "date": "2026-12-19",
+   "time": "21:15",
+   "files": [],
+   "drive": null,
+   "phone": "972515009000"
+  },
+  {
+   "id": "ACEA31884A58058F72D65C36FCDC573E",
+   "sender": "👑",
+   "text": "",
+   "ts": 1797707720000,
+   "date": "2026-12-19",
+   "time": "21:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "310KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zFdAb-jxLYaLTI_8kk2jAResRi7vtjPr/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zFdAb-jxLYaLTI_8kk2jAResRi7vtjPr&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515009000"
+  },
+  {
+   "id": "AC39BE8E2ACE11FE84A36C9120E1680E",
+   "sender": "~דן ידין עמו~🙏",
+   "text": "השם ישמח אותך ❤‍🔥",
+   "ts": 1797707799000,
+   "date": "2026-12-19",
+   "time": "21:16",
+   "files": [],
+   "drive": null,
+   "phone": "972502511514"
   }
  ]
 }

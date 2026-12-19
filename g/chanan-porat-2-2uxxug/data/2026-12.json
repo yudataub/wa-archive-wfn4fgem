@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הרב חנן פורת",
- "updated": "2026-12-17T08:01:16.962Z",
+ "updated": "2026-12-19T17:33:19.572Z",
  "messages": [
   {
    "id": "AC4B1F670137BD6822FB0051D6F0CD0E",
@@ -479,6 +479,25 @@
    "files": [],
    "drive": null,
    "phone": "972528914106"
+  },
+  {
+   "id": "ACBF0B19741E2C01F78C01EE2E960149",
+   "sender": "סימונה חן",
+   "text": "",
+   "ts": 1797701579000,
+   "date": "2026-12-19",
+   "time": "19:32",
+   "files": [
+    {
+     "name": "עשרה בטבת- חנן פורת111 מצגת רמבם.pptx",
+     "size": "18.5MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1j2wYjHBUUTn-kzJD9I-DSvGu7G7rYIZc/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546204854"
   }
  ]
 }

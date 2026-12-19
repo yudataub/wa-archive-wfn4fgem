@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נחל אליהו - שיעורי הגר\"א דיסקין",
- "updated": "2026-12-17T12:55:35.604Z",
+ "updated": "2026-12-19T17:44:15.423Z",
  "messages": [
   {
    "id": "ACBD250FAD563FDE8AD06606EBB66A34",
@@ -65,6 +65,36 @@
      "size": "4.2MB",
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1ymsFvMhL50Z2ZrpTvzGOPPenqrf0-eES/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972512266924"
+  },
+  {
+   "id": "ACFD4569CC1BB324098AB3EA32FEE144",
+   "sender": "להגדיל תורה",
+   "text": "📎 *נחל אליהו - פרשת ויחי* \n\n💿 הרב *אליהו דיסקין* שליט\"א \n🗓️ שיעורי פרשת *ויחי* משנים קודמות \n\n📌 שיעור *א'* -\nלקלס מתוך *הקושי* | *נושא בעול* עם חברו | *קדושת* הראיה\n\n📌 שיעור *ב'* -\nהזהרו *מהצבועים* | *חכמת* גדולי ישראל | *היבדלות* מתרבות הרחוב\n\n📌 שיעור *ג'* -\nשיויתי השי\"ת לנגדי תמיד, *כיצד?!* | לבקש על *כל* דבר | לבוא לתפילה *בזמן*\n\n📌 שיעור *ד'* -\nעבודת *המידות* | *קידוש ה'* וההפך | *עמל* התורה *ומנוחת* הנפש, ועוד \n\n📌 שיעור *ה'* -\n*לישועתך* קיותי | עניני מחילה *בלב* | *ועוד* הארות והערות\n\n📌 שיעור *ו'* -\n*ביאורים הארות והערות*\n\n📌 מסר קצר [תשפ\"א] - *תתפלל בשפה שלך!* \n📌 מסר קצר [תשפ\"ב] - *אי שקט של מנוחת הנפש* \n📌 מסר קצר [תשפ\"ג] - *מעביר על מידותיו ומשתכר*\n\n🎥🎙️שיעורים 👈 https://www.kolhalashon.com/he/regularSite/ravs/270?urlFilters=25:6288%7C14:12%7C&orderBy=9\n🎙️🎥 מסרים 👈 https://www.kolhalashon.com/he/regularSite/ravs/270?urlFilters=25:276869%7C14:11%7C&orderBy=9\n\n📲 להצטרפות:https://boti.bot/ShQDIoB9H11",
+   "ts": 1797702233000,
+   "date": "2026-12-19",
+   "time": "19:43",
+   "files": [],
+   "drive": null,
+   "phone": "972512266924"
+  },
+  {
+   "id": "AC5EF7239D4405B0A42554C60CEE0519",
+   "sender": "להגדיל תורה",
+   "text": "",
+   "ts": 1797702245000,
+   "date": "2026-12-19",
+   "time": "19:44",
+   "files": [
+    {
+     "name": "פרשת ויחי - הרב אליהו דיסקין.pdf",
+     "size": "1.4MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1FsQxuTQ0bZaoqBvgPKgjXZJmjsLeh-l5/view?usp=drivesdk",
      "skipped": ""
     }
    ],

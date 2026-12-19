@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת המורים של גוגל GEG",
- "updated": "2026-12-04T14:20:08.438Z",
+ "updated": "2026-12-19T18:52:46.458Z",
  "messages": [
   {
    "id": "ACAC8385B07A0A5F96F40BCD309A8DAB",
@@ -28,6 +28,26 @@
      "type": "image/jpeg",
      "path": "media/2026-12/ACC7070EF330DC0F71819BE5AD7D59F5_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525121007"
+  },
+  {
+   "id": "ACEF0A51CDB5795F82A70C688AE3DA6D",
+   "sender": "עומרי אירם",
+   "text": "2 עדכונים שיחסכו לכם זמן ושדרגו לכם את ההוראה: 😃\n\n1 - מעכשיו אתם שולטים אם Gemini Notebook יחפש באינטרנט וב-Drive או יענה רק מהחומר במחברת שלכם. \n\n2 - יוצרים פודקאסט, קומיקס ואתר אינטראקטיבי בקלות מתוך החומרים שלכם ב-Gemini Notebook. הופכים כל חומר יבש לסיפור מעניין! \n\nושאלה אחת - במה תרצו הדרכה לקראת סוף המחצית? (הסקר מחכה לכם בלינק ❤️ )\n\nהכל כאן:\nhttps://listmonk.gegisrael.com/w/42\n\nשבוע טוב 🙏\nעומרי אירם\nמוביל GEG ישראל, קהילת אנשי החינוך של Google",
+   "ts": 1797706337000,
+   "date": "2026-12-19",
+   "time": "20:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "130KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1tqgbyaGeT-AyHnEZ8vllA0zAfkHzZlYc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1tqgbyaGeT-AyHnEZ8vllA0zAfkHzZlYc&sz=w1200"
     }
    ],
    "drive": null,

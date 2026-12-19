@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-18T12:43:04.299Z",
+ "updated": "2026-12-19T19:15:15.340Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -3332,6 +3332,96 @@
    "files": [],
    "drive": null,
    "phone": "972545236548"
+  },
+  {
+   "id": "ACBBA6B3D1711BBA481A73F8E609C96E",
+   "sender": "אין עוד מלבדו!",
+   "text": "יש אולי מצגות על עשרה בטבת תואמת גיל?",
+   "ts": 1797700026000,
+   "date": "2026-12-19",
+   "time": "19:07",
+   "files": [],
+   "drive": null,
+   "phone": "972522161966"
+  },
+  {
+   "id": "A5EAC649CC8BE409A30267D5414ABE07",
+   "sender": "אליהו טרבלסי",
+   "text": "",
+   "ts": 1797700257000,
+   "date": "2026-12-19",
+   "time": "19:10",
+   "files": [
+    {
+     "name": "לימוד בחברותא - גדולים וקטנים - עשרה בטבת.pdf",
+     "size": "4.9MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/11fhUvFNT_h6FN50GJFV8iz62V1DF6Fcx/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544518399"
+  },
+  {
+   "id": "AC20987CEC8E0165146E52CFE7F4BF85",
+   "sender": "ערן גדות",
+   "text": "שבוע טוב רבנים יקרים !!!\nמצרף קישור למצגת שהכנתי על הרקע ל 10 בטבת. \n\nhttps://docs.google.com/presentation/d/1alCxhUczI7vshrFLe0OQ_e29eB70krlV/edit?usp=drivesdk&ouid=108409623530350625865&rtpof=true&sd=true\nמוזמנים להשתמש ולהעביר",
+   "ts": 1797704410000,
+   "date": "2026-12-19",
+   "time": "20:20",
+   "files": [],
+   "drive": null,
+   "phone": "972503071376"
+  },
+  {
+   "id": "A589D85EC0DCAA64B39F97DAE732709C",
+   "sender": "קליקרים דור השביעי",
+   "text": "",
+   "ts": 1797705237000,
+   "date": "2026-12-19",
+   "time": "20:33",
+   "files": [
+    {
+     "name": "jerusalem-escape-room-with-logo-7aea275c.pdf",
+     "size": "290KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1V_VTR7fA6q65A6C21DdaXq8laNW00ZcB/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522487703"
+  },
+  {
+   "id": "A5DB0E444E599DBC453A49FF3A5ECDCD",
+   "sender": "קליקרים דור השביעי",
+   "text": "צום עשרה בטבת\n\nחדר בריחה לכיתות ג' ד'\n\nתהנו!",
+   "ts": 1797705238000,
+   "date": "2026-12-19",
+   "time": "20:33",
+   "files": [],
+   "drive": null,
+   "phone": "972522487703"
+  },
+  {
+   "id": "AC4EE92DE4176CDD1844AEC2E34F49CB",
+   "sender": "אריה ליפו",
+   "text": "",
+   "ts": 1797707696000,
+   "date": "2026-12-19",
+   "time": "21:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "100KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC4EE92DE4176CDD1844AEC2E34F49CB_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586733866"
   }
  ]
 }

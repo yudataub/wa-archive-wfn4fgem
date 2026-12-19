@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-16T13:01:22.657Z",
+ "updated": "2026-12-19T18:37:44.657Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -126,6 +126,26 @@
    "files": [],
    "drive": null,
    "phone": "972505740112"
+  },
+  {
+   "id": "ACE667EAE084E2A0CCF6861F93066B8F",
+   "sender": "מוריה טל",
+   "text": "",
+   "ts": 1797705448000,
+   "date": "2026-12-19",
+   "time": "20:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "319KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/18t6e97vkycczL8KHUS0wUl2KHWHvAcEo/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=18t6e97vkycczL8KHUS0wUl2KHWHvAcEo&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548835520"
   }
  ]
 }

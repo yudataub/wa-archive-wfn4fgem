@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ד'",
- "updated": "2026-12-18T07:36:59.490Z",
+ "updated": "2026-12-19T21:02:21.659Z",
  "messages": [
   {
    "id": "3EB0A564B713158D70B77F",
@@ -122,6 +122,186 @@
    "files": [],
    "drive": null,
    "phone": "972542307375"
+  },
+  {
+   "id": "AC9B2C41C4DD7FE7BEE7FF72AFD5B023",
+   "sender": "יואל לחיאני",
+   "text": "",
+   "ts": 1797700647000,
+   "date": "2026-12-19",
+   "time": "19:17",
+   "files": [
+    {
+     "name": "DOC-20261218-WA0007_261219_191702.pdf",
+     "size": "2.4MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1MU_kKibtoyUmbQpENTVxV7w4RrEvFYtt/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972548025517"
+  },
+  {
+   "id": "AC2B74A0AAE4DCC889D6CB04DBBB5593",
+   "sender": "יואל לחיאני",
+   "text": "מצגת על ההספק השבועי כולל סיכום להכתבה",
+   "ts": 1797700678000,
+   "date": "2026-12-19",
+   "time": "19:17",
+   "files": [],
+   "drive": null,
+   "phone": "972548025517"
+  },
+  {
+   "id": "ACE7AA5DEE7C4E3908C2903B8B37E9F9",
+   "sender": "מיכל😇",
+   "text": "מקסים תודה רבה",
+   "ts": 1797702132000,
+   "date": "2026-12-19",
+   "time": "19:42",
+   "files": [],
+   "drive": null,
+   "phone": "972528987298"
+  },
+  {
+   "id": "3EB0328E176158CB89781B",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "https://www.kol-toda.co.il/chagim/s/tevet.html",
+   "ts": 1797704199000,
+   "date": "2026-12-19",
+   "time": "20:16",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "3EB08AEB1AF34FEAD438B6",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "יש כאן גם מצגות עם הלכות",
+   "ts": 1797704227000,
+   "date": "2026-12-19",
+   "time": "20:17",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "ACD3AFFF5CFC4D4CBF6801E26813AC14",
+   "sender": "שירה בידני",
+   "text": "זה לא קשור להלכה\nאבל אם למישהו יש דף יפה בשביל שהתלמידות יכינו להורים לא. הורים\nאשמח לקבל בפרטי",
+   "ts": 1797704524000,
+   "date": "2026-12-19",
+   "time": "20:22",
+   "files": [],
+   "drive": null,
+   "phone": "972528902623"
+  },
+  {
+   "id": "ACDCE232A16F689283220B333AC0DDFB",
+   "sender": "שרית דאודי- יקב תקוע",
+   "text": "https://share.gemini.google/kREG9eK3KACe",
+   "ts": 1797706289000,
+   "date": "2026-12-19",
+   "time": "20:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "43KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACDCE232A16F689283220B333AC0DDFB_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972542307375"
+  },
+  {
+   "id": "ACB0646815F4246151AA2ED07F5EDD64",
+   "sender": "שרית דאודי- יקב תקוע",
+   "text": "https://share.gemini.google/REl9AkK2mOhf",
+   "ts": 1797706290000,
+   "date": "2026-12-19",
+   "time": "20:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "41KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACB0646815F4246151AA2ED07F5EDD64_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972542307375"
+  },
+  {
+   "id": "ACE4ACB8D2E062918BC2E2E0FC10E173",
+   "sender": "שרית דאודי- יקב תקוע",
+   "text": "https://share.gemini.google/gpsoMBCodckO",
+   "ts": 1797706290000,
+   "date": "2026-12-19",
+   "time": "20:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "41KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACE4ACB8D2E062918BC2E2E0FC10E173_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972542307375"
+  },
+  {
+   "id": "AC7AC0DF4E2E4A0EDF7BA40EDC5CCE60",
+   "sender": "שרית דאודי- יקב תקוע",
+   "text": "",
+   "ts": 1797706291000,
+   "date": "2026-12-19",
+   "time": "20:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "102KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1NiQ1Tf727ZpahUaHO3wdTIprRhFpATK3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1NiQ1Tf727ZpahUaHO3wdTIprRhFpATK3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542307375"
+  },
+  {
+   "id": "ACD577A09DE5785236E33F61070E6736",
+   "sender": "שרית דאודי- יקב תקוע",
+   "text": "",
+   "ts": 1797706291000,
+   "date": "2026-12-19",
+   "time": "20:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "218KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1AAAfVaIZnpOL7IzOVW_H6jeLeyM3_P99/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1AAAfVaIZnpOL7IzOVW_H6jeLeyM3_P99&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542307375"
+  },
+  {
+   "id": "ACAA91755B313AFF705DD2AC0EF1A47C",
+   "sender": "נורית אלטמן",
+   "text": "מומלץ",
+   "ts": 1797714139000,
+   "date": "2026-12-19",
+   "time": "23:02",
+   "files": [],
+   "drive": null,
+   "phone": "972525888501"
   }
  ]
 }

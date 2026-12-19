@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שות מומחים ואנשי טיפול והדרכה",
- "updated": "2026-12-18T12:01:03.564Z",
+ "updated": "2026-12-19T17:03:19.013Z",
  "messages": [
   {
    "id": "AC686F7ED59A51AB3F980AE2936D35AD",
@@ -4024,6 +4024,26 @@
    "files": [],
    "drive": null,
    "phone": "972504403887"
+  },
+  {
+   "id": "ACF2AE5CC8EE2BD9D2E8AA02A22DED2C",
+   "sender": "אורה שושן",
+   "text": "",
+   "ts": 1797699794000,
+   "date": "2026-12-19",
+   "time": "19:03",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "596KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1woleZvdueTez1SIHTukr9bJDG6MGYRIf/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1woleZvdueTez1SIHTukr9bJDG6MGYRIf&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527710448"
   }
  ]
 }

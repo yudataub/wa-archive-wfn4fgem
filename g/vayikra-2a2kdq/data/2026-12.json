@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ויקרא 2 ושופטים",
- "updated": "2026-12-18T09:02:30.880Z",
+ "updated": "2026-12-19T21:04:21.697Z",
  "messages": [
   {
    "id": "3EB0CA4BC776C34C668CB7",
@@ -1359,6 +1359,134 @@
    "files": [],
    "drive": null,
    "phone": "972509902506"
+  },
+  {
+   "id": "ACF08B36585088ABA8E1212F9F3E5128",
+   "sender": "חני וורמסר",
+   "text": "אפשר לשלוח את זה שוב?",
+   "ts": 1797699765000,
+   "date": "2026-12-19",
+   "time": "19:02",
+   "files": [],
+   "drive": null,
+   "phone": "972526858185"
+  },
+  {
+   "id": "AC036E6380AB363F0CB6227E2762A033",
+   "sender": "אתי סגל",
+   "text": "יש למשהו חומר על שירת דבורה?",
+   "ts": 1797713491000,
+   "date": "2026-12-19",
+   "time": "22:51",
+   "files": [],
+   "drive": null,
+   "phone": "972525770397"
+  },
+  {
+   "id": "ACA723F239299BD7EEE76557213D5D79",
+   "sender": "רחלי מנדלסון",
+   "text": "",
+   "ts": 1797714220000,
+   "date": "2026-12-19",
+   "time": "23:03",
+   "files": [
+    {
+     "name": "מילון מונחים לשירת דבורה.docx",
+     "size": "21KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1dwtONkXCTcb0WS4vNsDwzZnDOY7xpjGm/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584960699"
+  },
+  {
+   "id": "AC944F1371C2BD99E7B0ED3EEF019D0C",
+   "sender": "רחלי מנדלסון",
+   "text": "",
+   "ts": 1797714222000,
+   "date": "2026-12-19",
+   "time": "23:03",
+   "files": [
+    {
+     "name": "שירת דבורה.pdf",
+     "size": "66KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1wqqp8wYJ29V3A33RcgPFNuf3W3TXs0Wy/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584960699"
+  },
+  {
+   "id": "ACBFEACF71886787E387F2608332F096",
+   "sender": "רחלי מנדלסון",
+   "text": "",
+   "ts": 1797714222000,
+   "date": "2026-12-19",
+   "time": "23:03",
+   "files": [
+    {
+     "name": "חידון שירת דבורה עם תשובות (1).pdf",
+     "size": "47KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1YMi-CoPJIt2EfK7_QkVYUJt3G0J1yhUP/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584960699"
+  },
+  {
+   "id": "AC3D3957B3FF80A0D920FC8BB221BF2C",
+   "sender": "רחלי מנדלסון",
+   "text": "",
+   "ts": 1797714223000,
+   "date": "2026-12-19",
+   "time": "23:03",
+   "files": [
+    {
+     "name": "דף עבודה שירת דבורה .pdf",
+     "size": "52KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Nnrq3s3M1ZZJ4LnK6BiHgKNQhOhXV7ns/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584960699"
+  },
+  {
+   "id": "ACEF0EE7857CFF9685416B3CE17DEB7E",
+   "sender": "רחלי מנדלסון",
+   "text": "כאן יש חוברת שלימה וגם על שירת דבורה",
+   "ts": 1797714224000,
+   "date": "2026-12-19",
+   "time": "23:03",
+   "files": [
+    {
+     "name": "חוברת עבודה שופטים.pdf",
+     "size": "1.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1K6JEBL5netjc9h8sM5jK9G-_LKk_pirI/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584960699"
+  },
+  {
+   "id": "AC960B2C050DE7C1328374926DD3E0AD",
+   "sender": "אתי סגל",
+   "text": "תודה רבה",
+   "ts": 1797714240000,
+   "date": "2026-12-19",
+   "time": "23:04",
+   "files": [],
+   "drive": null,
+   "phone": "972525770397"
   }
  ]
 }

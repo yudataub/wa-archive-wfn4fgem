@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם ai 3️⃣",
- "updated": "2026-12-17T18:42:26.670Z",
+ "updated": "2026-12-19T17:36:19.654Z",
  "messages": [
   {
    "id": "A589596DC1F52F3ACF8F281943F03910",
@@ -593,6 +593,26 @@
    ],
    "drive": null,
    "phone": "972522548451"
+  },
+  {
+   "id": "3EB060C64C37DCAEA0D640",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*עץ התפתחות מאויר בסגנון פיקסל ארט לתלייה בכיתה*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 19/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1797701763000,
+   "date": "2026-12-19",
+   "time": "19:36",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "433KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1lwiKm2pHTTW86bEhNFLruiwEw9QFifUu/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1lwiKm2pHTTW86bEhNFLruiwEw9QFifUu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
   }
  ]
 }

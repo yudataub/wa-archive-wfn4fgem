@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-12-17T13:20:21.806Z",
+ "updated": "2026-12-19T17:53:19.888Z",
  "messages": [
   {
    "id": "3EB0A8719BB4AAC396A5F6",
@@ -364,6 +364,46 @@
    ],
    "drive": null,
    "phone": "972523930628"
+  },
+  {
+   "id": "3EB07E9F5847CD5BCD2DC6",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*עץ התפתחות מאויר בסגנון פיקסל ארט לתלייה בכיתה*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 19/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1797701905000,
+   "date": "2026-12-19",
+   "time": "19:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "433KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1lvPEMiZU91vjaKFl_-5cgpyQND1oy1uh/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1lvPEMiZU91vjaKFl_-5cgpyQND1oy1uh&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB06893549EB4431E5661",
+   "sender": "מרים",
+   "text": "ח מ ו ד !!!",
+   "ts": 1797702792000,
+   "date": "2026-12-19",
+   "time": "19:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "752KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1eOyyGRCIrYJkJs8La0TeJx4clhnee_07/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1eOyyGRCIrYJkJs8La0TeJx4clhnee_07&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522548451"
   }
  ]
 }

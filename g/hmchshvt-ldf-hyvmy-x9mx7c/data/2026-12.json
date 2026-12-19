@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-18T04:16:42.878Z",
+ "updated": "2026-12-19T15:38:13.516Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -523,6 +523,26 @@
      "path": "https://drive.google.com/file/d/1lMqGe0iWWn6KvrAjwa7rBVilKfcQgiFR/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1lMqGe0iWWn6KvrAjwa7rBVilKfcQgiFR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A01F4850B432CE4D61A",
+   "sender": ".",
+   "text": "״חומה ולא שור איגר״ (ערכין לב, א).",
+   "ts": 1797694680000,
+   "date": "2026-12-19",
+   "time": "17:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "175KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1b0uu5sOZiwNAsNM4lRTdCUd6vO_wfNbQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1b0uu5sOZiwNAsNM4lRTdCUd6vO_wfNbQ&sz=w1200"
     }
    ],
    "drive": null,

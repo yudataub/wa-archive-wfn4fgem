@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-17T19:23:27.285Z",
+ "updated": "2026-12-19T20:45:51.403Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -1678,6 +1678,184 @@
    ],
    "drive": null,
    "phone": "972547426770"
+  },
+  {
+   "id": "AC9808AC03335C965E928E121F67AC98",
+   "sender": "אחינעם",
+   "text": "שבוע טוב \nלמישהו יש דף עבודה שקשור לקמצא ובר קמצא?",
+   "ts": 1797698242000,
+   "date": "2026-12-19",
+   "time": "18:37",
+   "files": [],
+   "drive": null,
+   "phone": "972586788467"
+  },
+  {
+   "id": "AC43BFFBD9271FF5C5AE42300A7D401B",
+   "sender": "Ys",
+   "text": "https://drive.google.com/drive/folders/1VBU9aDDSXGpHOqId3h5Ei_wVbcgPoKFL",
+   "ts": 1797706966000,
+   "date": "2026-12-19",
+   "time": "21:02",
+   "files": [],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "ACD0056458D2B2AB89233CF4D327AD30",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797706967000,
+   "date": "2026-12-19",
+   "time": "21:02",
+   "files": [
+    {
+     "name": "חבילת עשרה בטבת א׳–ו׳.pdf",
+     "size": "4.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1M_60aah9Kp03-Jx9WweBKRfZk22TMyb_/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC9D04EB24F813F41AFEDB7C23B64739",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797706970000,
+   "date": "2026-12-19",
+   "time": "21:02",
+   "files": [
+    {
+     "name": "עשרה בטבת - דפי צביעה.pdf",
+     "size": "26.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1uCvJ6BRW620wt1TOuDbWv2kX-s5fQtUI/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "ACCE72288807A4C98BDF6FD0140C9E68",
+   "sender": "עמיהוד שילה",
+   "text": "",
+   "ts": 1797708849000,
+   "date": "2026-12-19",
+   "time": "21:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "88KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACCE72288807A4C98BDF6FD0140C9E68_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584960972"
+  },
+  {
+   "id": "AC093F0F91AA29E1C21564C94063932B",
+   "sender": "עמיהוד שילה",
+   "text": "עברתי על כל הקובץ הזה. כל התמונות של ירושלים זה כיפת הסלע...\nאיפה בית המקדש???",
+   "ts": 1797708886000,
+   "date": "2026-12-19",
+   "time": "21:34",
+   "files": [],
+   "drive": null,
+   "phone": "972584960972"
+  },
+  {
+   "id": "ACD72B130C517658C144995CC41CC1D7",
+   "sender": "Ys",
+   "text": "ישר כח... אשלח שיסודר",
+   "ts": 1797709140000,
+   "date": "2026-12-19",
+   "time": "21:39",
+   "files": [],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "ACB54E41514817B8CFA17DBDD55C2670",
+   "sender": "עמיהוד שילה",
+   "text": "🤝",
+   "ts": 1797709356000,
+   "date": "2026-12-19",
+   "time": "21:42",
+   "files": [],
+   "drive": null,
+   "phone": "972584960972"
+  },
+  {
+   "id": "AC624C89407970F38D22398C81D7ED6D",
+   "sender": "דניאל אברמוביץ",
+   "text": "שבוע מה מלמדים בכיתות א כעת איזה נושא?",
+   "ts": 1797710090000,
+   "date": "2026-12-19",
+   "time": "21:54",
+   "files": [],
+   "drive": null,
+   "phone": "972542575721"
+  },
+  {
+   "id": "AC0E2B618A2D87C302B290F260C6C860",
+   "sender": "אחינעם",
+   "text": "עשרה בטבת, ואז אפשר אולי עוד מצווה ולעבור לברכות",
+   "ts": 1797710124000,
+   "date": "2026-12-19",
+   "time": "21:55",
+   "files": [],
+   "drive": null,
+   "phone": "972586788467"
+  },
+  {
+   "id": "AC9A896FAE805A395AC8DE3C03D0A51B",
+   "sender": "אחינעם",
+   "text": "אני עוברת אחרי עשרה בטבת לברכות כיוון שיש לי רק שעה אחת בשבוע ולוקח זמן ללמד את כל הברכות",
+   "ts": 1797710143000,
+   "date": "2026-12-19",
+   "time": "21:55",
+   "files": [],
+   "drive": null,
+   "phone": "972586788467"
+  },
+  {
+   "id": "ACF07E4A0E019476F854D900E9784CC3",
+   "sender": "עמיהוד שילה",
+   "text": "בינתיים נא למחוק את הקודם. שלא תצא תקלה מתחת ידינו חלילה",
+   "ts": 1797711811000,
+   "date": "2026-12-19",
+   "time": "22:23",
+   "files": [],
+   "drive": null,
+   "phone": "972584960972"
+  },
+  {
+   "id": "ACA22F9F3AD827F9A47F1459B4079606",
+   "sender": "עמיהוד שילה",
+   "text": "יישר כח שמחקת",
+   "ts": 1797711847000,
+   "date": "2026-12-19",
+   "time": "22:24",
+   "files": [],
+   "drive": null,
+   "phone": "972584960972"
+  },
+  {
+   "id": "AC34AC33BA6D2559205C53BBC7A7B3E7",
+   "sender": "זהבה",
+   "text": "אשמח לחומרים לכיתה א בנושא ברכות",
+   "ts": 1797713122000,
+   "date": "2026-12-19",
+   "time": "22:45",
+   "files": [],
+   "drive": null,
+   "phone": "972502833330"
   }
  ]
 }

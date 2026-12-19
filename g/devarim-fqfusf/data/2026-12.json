@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חומרים על חומש דברים",
- "updated": "2026-12-18T11:17:31.057Z",
+ "updated": "2026-12-19T19:01:16.571Z",
  "messages": [
   {
    "id": "3A0425904A6AA6DC0A5C",
@@ -2253,6 +2253,17 @@
    ],
    "drive": null,
    "phone": "972523486547"
+  },
+  {
+   "id": "AC26F7940D97612E7438B94C12C1D716",
+   "sender": "נתן",
+   "text": "https://drive.google.com/drive/folders/1B7_NTNeckBLIxXFXxTxOZvPxFqML_hmy\n\nתחפשו כאן",
+   "ts": 1797706875000,
+   "date": "2026-12-19",
+   "time": "21:01",
+   "files": [],
+   "drive": null,
+   "phone": "972528308062"
   }
  ]
 }

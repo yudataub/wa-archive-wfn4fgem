@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משחק השבת - משחק לפרשה 4",
- "updated": "2026-12-16T09:14:56.696Z",
+ "updated": "2026-12-19T15:29:47.654Z",
  "messages": [
   {
    "id": "3EB01550856878474582A8",
@@ -84,6 +84,26 @@
    "date": "2026-12-16",
    "time": "11:14",
    "files": [],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "AC7776E1E3C7045711A09917FAAD2E41",
+   "sender": "עמי חניא",
+   "text": "היום היום היום היום היום \n\n🎯 צוללים עם אורקוויז מתחת לפני הים!!💙\n\n📆 מוצאי שבת פרשת ויגש, 19.12.26, ט' טבת\n🕗 מתחילים ב-18:45 בדיוק!\n\nלקבוצת העדכונים:\n\nהתחברות לחידון:\n🔗 https://orquiz-game.clap.co.il/player.html?code=0000",
+   "ts": 1797694170000,
+   "date": "2026-12-19",
+   "time": "17:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "715KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1M5xv6W9AySgN-MSKtke9v4gQ7Nl3AYiP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1M5xv6W9AySgN-MSKtke9v4gQ7Nl3AYiP&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972546702328"
   }

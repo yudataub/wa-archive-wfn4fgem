@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ג",
- "updated": "2026-12-17T12:41:51.227Z",
+ "updated": "2026-12-19T21:04:21.703Z",
  "messages": [
   {
    "id": "3AB3CAE976264EF9597E",
@@ -128,6 +128,98 @@
    "files": [],
    "drive": null,
    "phone": "972505772322"
+  },
+  {
+   "id": "ACE444F6AEF4DA1DBF87C2C6414D9AA4",
+   "sender": "אלחנן שטראוס",
+   "text": "שבוע טוב. בעבר שלחו פה דף אינפוגרפיקה על תענית פרק א. יש אולי למישהו את הדף?",
+   "ts": 1797712695000,
+   "date": "2026-12-19",
+   "time": "22:38",
+   "files": [],
+   "drive": null,
+   "phone": "972507788680"
+  },
+  {
+   "id": "AC858113F42C7D42E567D49E05643C82",
+   "sender": "דוד קויתי",
+   "text": "",
+   "ts": 1797713536000,
+   "date": "2026-12-19",
+   "time": "22:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "352KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-0N9jB6PX3VpTGTLeCpWJa-Ppc4YS9ZT/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-0N9jB6PX3VpTGTLeCpWJa-Ppc4YS9ZT&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547953317"
+  },
+  {
+   "id": "ACFBA6B5F1252893CA6F78B9402610BD",
+   "sender": "דוד קויתי",
+   "text": "אשמח שתביעו מה דעתכם.",
+   "ts": 1797713536000,
+   "date": "2026-12-19",
+   "time": "22:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "378KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1qv19EmBpxZPrQZpe-rQ0Nzv1sZg3jTGj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1qv19EmBpxZPrQZpe-rQ0Nzv1sZg3jTGj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547953317"
+  },
+  {
+   "id": "AC749E05AF26DC8FCDD78DD7077A1423",
+   "sender": "מאיר אוחנה",
+   "text": "אני הכנתי משהו ממש לאחרונה.  כמה דקות אשלח בכיף בול בנושא זה",
+   "ts": 1797714109000,
+   "date": "2026-12-19",
+   "time": "23:01",
+   "files": [],
+   "drive": null,
+   "phone": "972543085455"
+  },
+  {
+   "id": "AC113E399B8D8F0EE07C891360B7D414",
+   "sender": "מאיר אוחנה",
+   "text": "",
+   "ts": 1797714242000,
+   "date": "2026-12-19",
+   "time": "23:04",
+   "files": [
+    {
+     "name": "חדשות-מאירות-תעניות-גדול-368d661d.pptx_20261219_230238_0000.pdf",
+     "size": "3.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1StX8D4J2VQR_SDG0G1whhvhp1XP5bBvt/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543085455"
+  },
+  {
+   "id": "ACA9674344EDCD3B0830F64A47A36841",
+   "sender": "מאיר אוחנה",
+   "text": "בבקשה אשמח לתגובות ותובנות",
+   "ts": 1797714252000,
+   "date": "2026-12-19",
+   "time": "23:04",
+   "files": [],
+   "drive": null,
+   "phone": "972543085455"
   }
  ]
 }

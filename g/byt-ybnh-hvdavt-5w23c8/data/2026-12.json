@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית יבנה הודעות",
- "updated": "2026-12-18T14:05:33.850Z",
+ "updated": "2026-12-19T18:55:16.489Z",
  "messages": [
   {
    "id": "AC406EA2A62F7488E5AB4AFD94334E70",
@@ -2704,6 +2704,213 @@
    "ts": 1797602733000,
    "date": "2026-12-18",
    "time": "16:05",
+   "files": [],
+   "drive": null,
+   "phone": "972542707965"
+  },
+  {
+   "id": "AC1789C5649A428574A45BEBE8E36574",
+   "sender": "הילה",
+   "text": "",
+   "ts": 1797698863000,
+   "date": "2026-12-19",
+   "time": "18:47",
+   "files": [
+    {
+     "name": "יום מהותי  (1).pdf",
+     "size": "4.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1hxmJ3CL5bpCTB-0_1gz460PHY7Aipu29/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972502411466"
+  },
+  {
+   "id": "ACC49EBD6EC83A92B34BD125A089FEA9",
+   "sender": "הילה",
+   "text": "צוות יקר,\n\n*לקראת יום מהות\"י, מצורף קובץ ובו דגשים והנחיות חשובות לקראת יום זה. אבקש מכולם לקרוא את הקובץ בעיון ולהיערך בהתאם.*\n\nמחנכים יקרים,\nמחר בעז\"ה תקבלו את כלל הציוד והחומרים הנדרשים לצורך ההיערכות ליום מהות\"י.\n\nבנוסף, מחר תקבלו *תיקי כיתה הכוללים חוצצים ושמרדפים.*\n\nכלל הצוות,\nחשוב להקפיד על ניהול ועדכון שוטף של הקלסר, ולוודא שכלל צוות הכיתה שותף למידע הרלוונטי, מכיר את התכנים ומעדכן את הנתונים הנדרשים. הקלסר נועד לשמש כלי עבודה משותף, מסודר ונגיש לכלל אנשי הצוות העובדים בכיתה.\n\nנבקש להקפיד על שמירת הקלסר ולעדכן באופן שוטף, מתוך אחריות משותפת ורצף עבודה חינוכי.\n\nתודה על שיתוף הפעולה וההיערכות.\n\nשבוע טוב ומבורך! 🌸",
+   "ts": 1797698863000,
+   "date": "2026-12-19",
+   "time": "18:47",
+   "files": [],
+   "drive": null,
+   "phone": "972502411466"
+  },
+  {
+   "id": "3EB0A06E4ACC6A842405A5",
+   "sender": "יעקב ביניאשוילי",
+   "text": "חברותות לכיתות ב-ג.pdf",
+   "ts": 1797701030000,
+   "date": "2026-12-19",
+   "time": "19:23",
+   "files": [
+    {
+     "name": "חברותות לכיתות ב-ג.pdf",
+     "size": "1.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1m1dPpGqZEWgkzzsGPiMhpxPW2FbmZCaS/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533818775"
+  },
+  {
+   "id": "3EB085963C674451CF6E7E",
+   "sender": "יעקב ביניאשוילי",
+   "text": "- עשרה בטבת צביעה.pdf",
+   "ts": 1797701032000,
+   "date": "2026-12-19",
+   "time": "19:23",
+   "files": [
+    {
+     "name": "- עשרה בטבת צביעה.pdf",
+     "size": "567KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1p2iREIGCnKaiqSbR84Z8mjXTCyVMU9L4/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533818775"
+  },
+  {
+   "id": "3EB06EEAECEED9128BB8B2",
+   "sender": "יעקב ביניאשוילי",
+   "text": "עשרה בטבת דף צביעה לכיתה א.pdf",
+   "ts": 1797701033000,
+   "date": "2026-12-19",
+   "time": "19:23",
+   "files": [
+    {
+     "name": "עשרה בטבת דף צביעה לכיתה א.pdf",
+     "size": "482KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1F9teDYIHmz-VOVDOU5EhGWGjMgQqZkaE/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533818775"
+  },
+  {
+   "id": "3EB054A6263B3F70FC78BD",
+   "sender": "יעקב ביניאשוילי",
+   "text": "חברותות לכיתות ד-ה.pdf",
+   "ts": 1797701034000,
+   "date": "2026-12-19",
+   "time": "19:23",
+   "files": [
+    {
+     "name": "חברותות לכיתות ד-ה.pdf",
+     "size": "1.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1aAtrLT4XMWU3_FbrV_Vdvt1bz9ZgJdUo/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533818775"
+  },
+  {
+   "id": "3EB0392DF1F7CD340B20C1",
+   "sender": "יעקב ביניאשוילי",
+   "text": "מתיחת קו עשרה בטבת.pdf",
+   "ts": 1797701036000,
+   "date": "2026-12-19",
+   "time": "19:23",
+   "files": [
+    {
+     "name": "מתיחת קו עשרה בטבת.pdf",
+     "size": "626KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1dDldZwrIBtZFs8qFieqaUDjiMnnzYXyY/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533818775"
+  },
+  {
+   "id": "ACDD8DFBE7A7D0293FEB8F33B31BB1DE",
+   "sender": "עליזה בן חיים",
+   "text": "צוות יקר,\nמחר, בעז״ה, אהיה בפגישה באגף החינוך בין השעות 10:00–12:00.\n\nצום מועיל! 🌷",
+   "ts": 1797701318000,
+   "date": "2026-12-19",
+   "time": "19:28",
+   "files": [],
+   "drive": null,
+   "phone": "972542707965"
+  },
+  {
+   "id": "3EB0F58A81C9ACCB585D93",
+   "sender": "יעקב ביניאשוילי",
+   "text": "שבוע טוב\nמחר אי\"ה יתקיים טקס בית ספרי ולא למידה בחברותות כמו שחילקנו בעבר.\nהדפים הנ\"ל לשימושכם- כרצונכם בתוך הכיתה.",
+   "ts": 1797701321000,
+   "date": "2026-12-19",
+   "time": "19:28",
+   "files": [],
+   "drive": null,
+   "phone": "972533818775"
+  },
+  {
+   "id": "3EB04D5F5C7272476F5E9A",
+   "sender": "יעקב ביניאשוילי",
+   "text": "עשרה בטבת- חנן פורת111 מצגת רמבם.pptx",
+   "ts": 1797701656000,
+   "date": "2026-12-19",
+   "time": "19:34",
+   "files": [
+    {
+     "name": "עשרה בטבת- חנן פורת111 מצגת רמבם.pptx",
+     "size": "18.5MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/14ulQKpNxiQeo1TbL1GpzV-gwmN8SlMi9/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972533818775"
+  },
+  {
+   "id": "3EB09092322271A136ECDA",
+   "sender": "דורית חניה",
+   "text": "שבוע טוב מורים יקרים, מצ\"ב לוז ישיבות פדגוגיות לשבוע הקרוב,בדקו היכן אתם משובצים כמשתתפים בישיבות וכמחליפים בכיתות. תודה לכלם על ההירתמות.🌷🌷",
+   "ts": 1797704175000,
+   "date": "2026-12-19",
+   "time": "20:16",
+   "files": [
+    {
+     "name": "ישיבות פדגוגיות מחצית א-4.docx",
+     "size": "16KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1cXvYWKrU3c-o3kNj464ElVLIHGMSSqSG/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972505924155"
+  },
+  {
+   "id": "AC17CCB035477DC25116AB6C90297910",
+   "sender": "עליזה בן חיים",
+   "text": "צוות יקר,\nאנו שמחים ומתרגשים לברך את הדסה, שחוזרת אלינו מחר בעז״ה מחופשת הלידה. ❤️\n\nהדסה היקרה, מאחלים לך חזרה נעימה ומוצלחת, השתלבות קלה והרבה רגעים טובים ומשמחים.🌸",
+   "ts": 1797704936000,
+   "date": "2026-12-19",
+   "time": "20:28",
+   "files": [],
+   "drive": null,
+   "phone": "972542707965"
+  },
+  {
+   "id": "AC1C37396E45765455A99843225FDD38",
+   "sender": "עליזה בן חיים",
+   "text": "נבקש להודות ללאה גאולה היקרה, שמילאה את מקומה של הדסה במסירות, באחריות ובמקצועיות. תודה רבה על ההשקעה והנתינה לאורך התקופה!🌷",
+   "ts": 1797706496000,
+   "date": "2026-12-19",
+   "time": "20:54",
    "files": [],
    "drive": null,
    "phone": "972542707965"
