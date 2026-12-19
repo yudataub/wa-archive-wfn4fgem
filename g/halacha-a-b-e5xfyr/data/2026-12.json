@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-19T20:45:51.403Z",
+ "updated": "2026-12-19T21:36:52.213Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -1856,6 +1856,55 @@
    "files": [],
    "drive": null,
    "phone": "972502833330"
+  },
+  {
+   "id": "AC2376BAC7BA1B97934FAAD4083C3B40",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797716123000,
+   "date": "2026-12-19",
+   "time": "23:35",
+   "files": [
+    {
+     "name": ".חוברת חידונים עשרה בטבת א׳–ב׳ מתוקן.pdf",
+     "size": "490KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1hwJUhLJ7_uocBeUP-bKdSc95396GIu_g/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC5EFCAC83E89F269B117D84A1C1AF03",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1797716145000,
+   "date": "2026-12-19",
+   "time": "23:35",
+   "files": [
+    {
+     "name": ".דפים עשרה בטבת א׳–ו׳ מתוקן .pdf",
+     "size": "4.6MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1E_QIT9h3ok7vhetJWYER6Ap4fkJ01keu/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC07A2EFED44BE3B1858E488E0E259EB",
+   "sender": "Ys",
+   "text": "היו עוד טעויות... תודה על ההערה",
+   "ts": 1797716189000,
+   "date": "2026-12-19",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972547426770"
   }
  ]
 }

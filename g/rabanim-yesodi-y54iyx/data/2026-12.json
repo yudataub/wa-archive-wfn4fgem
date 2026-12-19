@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-19T19:15:15.340Z",
+ "updated": "2026-12-19T22:55:23.497Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -3422,6 +3422,64 @@
    ],
    "drive": null,
    "phone": "972586733866"
+  },
+  {
+   "id": "3EB01C02AC2BDE80E253D9",
+   "sender": "חנניה מלכה",
+   "text": "תהנו",
+   "ts": 1797720715000,
+   "date": "2026-12-20",
+   "time": "00:51",
+   "files": [
+    {
+     "name": "עשרה_בטבת_מהחורבן_לזיכרון.pptx",
+     "size": "11.1MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1wqFKVmW61q4Qr3H81GBEd36JkhXW7LXY/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525669881"
+  },
+  {
+   "id": "3EB0CFD847F4AFADE28C81",
+   "sender": "חנניה מלכה",
+   "text": "",
+   "ts": 1797720716000,
+   "date": "2026-12-20",
+   "time": "00:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "417KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1lPFazkD2E6LuYtTyqKDKpKdlIqCXcKt3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1lPFazkD2E6LuYtTyqKDKpKdlIqCXcKt3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525669881"
+  },
+  {
+   "id": "3EB0892C11AC03DA3C2479",
+   "sender": "אליהו טרבלסי",
+   "text": "עשרה_בטבת_אינפוגרפיקה_ודף_עבודה_261219_231420.pdf",
+   "ts": 1797720896000,
+   "date": "2026-12-20",
+   "time": "00:54",
+   "files": [
+    {
+     "name": "עשרה_בטבת_אינפוגרפיקה_ודף_עבודה_261219_231420.pdf",
+     "size": "7.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1UoO2Z_rcO5QmCR9rJ5xQSjT9ObJaxeSy/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544518399"
   }
  ]
 }

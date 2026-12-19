@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ויקרא 2 ושופטים",
- "updated": "2026-12-19T21:04:21.697Z",
+ "updated": "2026-12-19T22:18:22.889Z",
  "messages": [
   {
    "id": "3EB0CA4BC776C34C668CB7",
@@ -1487,6 +1487,107 @@
    "files": [],
    "drive": null,
    "phone": "972525770397"
+  },
+  {
+   "id": "AC4E9E84140D3818837E2525C7A5875F",
+   "sender": "זאביק 😉",
+   "text": "https://youtu.be/aX7O0NiVUJc?si=0sgVZL2whFrvuE47",
+   "ts": 1797714527000,
+   "date": "2026-12-19",
+   "time": "23:08",
+   "files": [],
+   "drive": null,
+   "phone": "972545702150"
+  },
+  {
+   "id": "AC55956A555B3C6C167BFCCEF27ECE8C",
+   "sender": "רחלי מנדלסון",
+   "text": "",
+   "ts": 1797714923000,
+   "date": "2026-12-19",
+   "time": "23:15",
+   "files": [
+    {
+     "name": "שירת דבורה (6).pptx",
+     "size": "20.6MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1o1W-uXwONDaJk6Wg9qssWC6zp0DMw4mW/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584960699"
+  },
+  {
+   "id": "3EB05B0CA1DCC92AD1033E",
+   "sender": "אביחי",
+   "text": "אני הייתי מציע להסביר לתלמידים מה זה שירה? ומה זה אומר? וגם מה ההבדל בין השירות בתורה? (מה ההבדל בין שירת האזינו לשאר השירות?)",
+   "ts": 1797716322000,
+   "date": "2026-12-19",
+   "time": "23:38",
+   "files": [],
+   "drive": null,
+   "phone": "972525393128"
+  },
+  {
+   "id": "3EB04613B8181DB04D47FC",
+   "sender": "אביבה אריאל",
+   "text": "אני חושבת שכדאי להתמקד בפסוקים בשירה שמוסיפים מידע על המסופר בפרק ד.\nלמשל: הפחד ששרר בארץ - לא גרו בערים ללא חומה, הפסיקו ללכת בדרכים הראשיות, הנס שה' עשה במלחמה, השבטים שהצטרפו למלחמה וכו'.",
+   "ts": 1797718003000,
+   "date": "2026-12-20",
+   "time": "00:06",
+   "files": [],
+   "drive": null,
+   "phone": "972547661481"
+  },
+  {
+   "id": "3EB0AA1D75EF06C75E23FC",
+   "sender": "אביבה אריאל",
+   "text": "אנסה תיכף לשלוח בסיס לדף שיוכל לעזור",
+   "ts": 1797718029000,
+   "date": "2026-12-20",
+   "time": "00:07",
+   "files": [],
+   "drive": null,
+   "phone": "972547661481"
+  },
+  {
+   "id": "3EB0F65F04A21783DB31CF",
+   "sender": "אביבה אריאל",
+   "text": "זה דף שהכנתי בעבר ברמה גבוהה ומתאים לאחר לימוד מעמיק של השירה (אין זמן בשלב הזה של השנה ללימוד מעמיק...)",
+   "ts": 1797718596000,
+   "date": "2026-12-20",
+   "time": "00:16",
+   "files": [
+    {
+     "name": "סיכום שירת דבורה.doc",
+     "size": "37KB",
+     "type": "application/msword",
+     "path": "https://docs.google.com/document/d/14LXrUbYYDGXOvhEzxpMSMfIcK8dox_FO/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547661481"
+  },
+  {
+   "id": "3EB0005B589093BE0FC7E7",
+   "sender": "אביבה אריאל",
+   "text": "נעזרתי בבינה מלאכותית, נתתי לו הוראות מבוססות על דף הסיכום ברמה הגבוהה, מקוה שיועיל.",
+   "ts": 1797718692000,
+   "date": "2026-12-20",
+   "time": "00:18",
+   "files": [
+    {
+     "name": "שירת דבורה - מה מוסיפה השירה על פרק ד.docx",
+     "size": "29KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1Uo-eG0t9AWwxp4_cbh7DIHfdKbaLBZT1/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547661481"
   }
  ]
 }

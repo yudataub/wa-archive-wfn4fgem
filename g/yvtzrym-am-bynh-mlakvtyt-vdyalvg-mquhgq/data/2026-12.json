@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יוצרים עם בינה מלאכותית ודיאלוג",
- "updated": "2026-12-19T20:41:52.759Z",
+ "updated": "2026-12-19T21:16:23.320Z",
  "messages": [
   {
    "id": "AC2C9EDC6D669ABCC99A48694C4708B9",
@@ -2534,7 +2534,8 @@
      "path": "https://drive.google.com/file/d/1fObkzBbnb0P9mte9DYT6Aclw6uqPiWRg/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/3EB01FEB8D0FB19660764A_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1fObkzBbnb0P9mte9DYT6Aclw6uqPiWRg&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1fObkzBbnb0P9mte9DYT6Aclw6uqPiWRg&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yvtzrym-am-bynh-mlakvtyt-vdyalvg-mquhgq-3/v/2026-12/3EB01FEB8D0FB19660764A_0.mp4"
     }
    ],
    "drive": null,
@@ -2574,7 +2575,8 @@
      "path": "https://drive.google.com/file/d/1iouhDaxUmrkH_HZbsX1N69adaAlpwWL6/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/3EB0F2EDD9A8BA8A565868_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1iouhDaxUmrkH_HZbsX1N69adaAlpwWL6&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1iouhDaxUmrkH_HZbsX1N69adaAlpwWL6&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yvtzrym-am-bynh-mlakvtyt-vdyalvg-mquhgq-3/v/2026-12/3EB0F2EDD9A8BA8A565868_0.mp4"
     }
    ],
    "drive": null,
@@ -2673,6 +2675,28 @@
    "files": [],
    "drive": null,
    "phone": "972537602231"
+  },
+  {
+   "id": "ACF269ADB62A3B8B41DBCCB28E6DB1D3",
+   "sender": "Sigalit",
+   "text": "Check out Muse, your personal AI agent. Redeem my code in Settings within 48 hours of joining and we'll both get 1 billion Muse tokens.\n\nCode: 9JHJH9\nhttps://muse.ai/join",
+   "ts": 1797714877000,
+   "date": "2026-12-19",
+   "time": "23:14",
+   "files": [],
+   "drive": null,
+   "phone": "972524779394"
+  },
+  {
+   "id": "AC1AFBD35EE9788BC245C4E2406A8E78",
+   "sender": "Sigalit",
+   "text": "אם מישהו צריך עוד קוד למיוז https://muse.ai/join\n9JHJH9",
+   "ts": 1797714919000,
+   "date": "2026-12-19",
+   "time": "23:15",
+   "files": [],
+   "drive": null,
+   "phone": "972524779394"
   }
  ]
 }

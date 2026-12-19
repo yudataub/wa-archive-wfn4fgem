@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יד 2 ופרסומות רכסים והסביבה",
- "updated": "2026-12-19T21:02:51.673Z",
+ "updated": "2026-12-19T21:37:22.256Z",
  "messages": [
   {
    "id": "4AD5D0ABCC6130108E22",
@@ -11189,7 +11189,8 @@
      "path": "https://drive.google.com/file/d/1TZshzHC1pZV3OlFswEt8eKgYtlQZa5V4/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/2A815B1306BB26D03DD2_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1TZshzHC1pZV3OlFswEt8eKgYtlQZa5V4&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1TZshzHC1pZV3OlFswEt8eKgYtlQZa5V4&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-3/v/2026-12/2A815B1306BB26D03DD2_0.mp4"
     }
    ],
    "drive": null,
@@ -11416,6 +11417,27 @@
    ],
    "drive": null,
    "phone": "972526699371"
+  },
+  {
+   "id": "ACD4CC0E1949C0F52B57B74089ACB640",
+   "sender": "חי פלס",
+   "text": "",
+   "ts": 1797716212000,
+   "date": "2026-12-19",
+   "time": "23:36",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.0MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1XZOYhhQN3udKZlaxyavOEEyql86KwPG-/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACD4CC0E1949C0F52B57B74089ACB640_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1XZOYhhQN3udKZlaxyavOEEyql86KwPG-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534793576"
   }
  ]
 }

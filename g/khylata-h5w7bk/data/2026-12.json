@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילאתא",
- "updated": "2026-12-19T20:14:20.899Z",
+ "updated": "2026-12-19T21:59:52.606Z",
  "messages": [
   {
    "id": "AC48A80EAD4142E4A68CF5FC613284BB",
@@ -3827,11 +3827,78 @@
      "path": "https://drive.google.com/file/d/1vigV52BhE0pyi7IzYmfyzV7-H2W8SYKO/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC0B6E6F89FA672B4552C915685CCCAB_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1vigV52BhE0pyi7IzYmfyzV7-H2W8SYKO&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1vigV52BhE0pyi7IzYmfyzV7-H2W8SYKO&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylata-h5w7bk/v/2026-12/AC0B6E6F89FA672B4552C915685CCCAB_0.mp4"
     }
    ],
    "drive": null,
    "phone": "972524858838"
+  },
+  {
+   "id": "AC37794757EC6CD742975F7081A551C1",
+   "sender": "רוית נאומה",
+   "text": "בס\"ד\n\nחברים יש ילד בכיתה ז' שאין לו אוכל לקחת לבית הספר מחר ,וגם היום בקושי אכל ..\n\nמשהו יכול לעזור עם כיכר לחם ? / פיתות \nקצת ירקות ,חומוס / פסטרמה...\n\nמשהו שיאכל ?\nגרים באיזור שביט .\n0553348786 לתיאום ...",
+   "ts": 1797716562000,
+   "date": "2026-12-19",
+   "time": "23:42",
+   "files": [],
+   "drive": null,
+   "phone": "972508353555"
+  },
+  {
+   "id": "AC067E37D72890A258D7D956B292C173",
+   "sender": "רוית נאומה",
+   "text": "חבל שיפסיד לימודים",
+   "ts": 1797716574000,
+   "date": "2026-12-19",
+   "time": "23:42",
+   "files": [],
+   "drive": null,
+   "phone": "972508353555"
+  },
+  {
+   "id": "AC9AEAD011A0AE826E5E68DC1B9FDE97",
+   "sender": "רוית נאומה",
+   "text": "גם היום כמעט לא אכל",
+   "ts": 1797716593000,
+   "date": "2026-12-19",
+   "time": "23:43",
+   "files": [],
+   "drive": null,
+   "phone": "972508353555"
+  },
+  {
+   "id": "ACFACA854552CF5F9D17A62F0AA1F179",
+   "sender": "רוית נאומה",
+   "text": "חסד גדול בע\"ה",
+   "ts": 1797716600000,
+   "date": "2026-12-19",
+   "time": "23:43",
+   "files": [],
+   "drive": null,
+   "phone": "972508353555"
+  },
+  {
+   "id": "3A37DE857DE8901DE188",
+   "sender": "מיזלס אריה ופנינה",
+   "text": "סליחה תעבירי אלעל בפרטי את השם והקתובת ומבטיח  לטפל בדרך  נכונה",
+   "ts": 1797717219000,
+   "date": "2026-12-19",
+   "time": "23:53",
+   "files": [],
+   "drive": null,
+   "phone": "972526099048"
+  },
+  {
+   "id": "ACC7B923CBAFED73D05E5D3E0C970DE5",
+   "sender": "רוית נאומה",
+   "text": "תודה רבה",
+   "ts": 1797717583000,
+   "date": "2026-12-19",
+   "time": "23:59",
+   "files": [],
+   "drive": null,
+   "phone": "972508353555"
   }
  ]
 }

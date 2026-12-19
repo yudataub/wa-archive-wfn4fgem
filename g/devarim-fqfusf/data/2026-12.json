@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חומרים על חומש דברים",
- "updated": "2026-12-19T19:01:16.571Z",
+ "updated": "2026-12-19T21:22:53.440Z",
  "messages": [
   {
    "id": "3A0425904A6AA6DC0A5C",
@@ -2264,6 +2264,36 @@
    "files": [],
    "drive": null,
    "phone": "972528308062"
+  },
+  {
+   "id": "AC1D0AAED8BBE15FE9A65EEE4F950C48",
+   "sender": "יונית זאדה",
+   "text": "תודה רבה🙏🏼🩷",
+   "ts": 1797715038000,
+   "date": "2026-12-19",
+   "time": "23:17",
+   "files": [],
+   "drive": null,
+   "phone": "972525470887"
+  },
+  {
+   "id": "AC84A695FF79B8F3237EA2ED0F6CD9AD",
+   "sender": "זהבה בן שבת",
+   "text": "חיברתי מבחן על פרשת עקב",
+   "ts": 1797715363000,
+   "date": "2026-12-19",
+   "time": "23:22",
+   "files": [
+    {
+     "name": "תורה מבחן פרשת עקב.pdf",
+     "size": "274KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1N4Zuir8IEjDeX9B3Vc45M8N9uNeHvpvq/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972529406112"
   }
  ]
 }

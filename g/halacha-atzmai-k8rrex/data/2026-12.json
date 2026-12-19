@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-19T18:57:45.036Z",
+ "updated": "2026-12-19T22:22:22.942Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -641,6 +641,56 @@
    "files": [],
    "drive": null,
    "phone": "972527710613"
+  },
+  {
+   "id": "AC7F5152D1605D53C9B507E97A9DED83",
+   "sender": "יעל אילן",
+   "text": "",
+   "ts": 1797715350000,
+   "date": "2026-12-19",
+   "time": "23:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "154KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1N4Ru8d95-HB4vx3RcaMk4Hb_CSheQcW7/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1N4Ru8d95-HB4vx3RcaMk4Hb_CSheQcW7&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526661583"
+  },
+  {
+   "id": "AC5B2BC31133D556E270FA025B6C302B",
+   "sender": "יעל אילן",
+   "text": "יחידת לימוד בנושא,שבת-\n1. הבנות המדהימות  הביאו חפצים משמעותיים בשבת עבורן, והיו שיתופים מרגשים.\nיצאתי נרגשת ממשמעות השבת בבתים השונים, מהחווית שהבנות חוות ושותפות להן.\n2. 2 תחנות של דפי עבודה בנושא הבדלה, אב מלאכה ותולדה.\n3. הבנות מכינות משחקים בהקשר לנלמד במחשבים- רביעיות, טריוויה, קהות, משחק זיכרון ועוד",
+   "ts": 1797715518000,
+   "date": "2026-12-19",
+   "time": "23:25",
+   "files": [],
+   "drive": null,
+   "phone": "972526661583"
+  },
+  {
+   "id": "ACCE532879901081B6F98DC0B29CF937",
+   "sender": "לימור",
+   "text": "",
+   "ts": 1797718938000,
+   "date": "2026-12-20",
+   "time": "00:22",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "54KB",
+     "type": "image/webp",
+     "path": "media/2026-12/ACCE532879901081B6F98DC0B29CF937_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544672279"
   }
  ]
 }

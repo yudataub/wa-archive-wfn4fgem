@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "עדכוני הקהילה – חב\"ד ק. אתא והסביבה",
- "updated": "2026-12-19T18:57:45.039Z",
+ "updated": "2026-12-19T21:17:21.902Z",
  "messages": [
   {
    "id": "AC8AC116ED99560AFA4D58FC8992A543",
@@ -1211,9 +1211,21 @@
      "path": "https://drive.google.com/file/d/1t_AKBdfbgnFWZjN8KcwXhVCNzlyz8LRX/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACA5D8DD529E7E5CA2477746056B40D8_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1t_AKBdfbgnFWZjN8KcwXhVCNzlyz8LRX&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1t_AKBdfbgnFWZjN8KcwXhVCNzlyz8LRX&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-adkvny-hkhylh-chb-d-k-ata-vhsbybh-mtkb9n/v/2026-12/ACA5D8DD529E7E5CA2477746056B40D8_0.mp4"
     }
    ],
+   "drive": null,
+   "phone": "972545707911"
+  },
+  {
+   "id": "ACB0BF3AA8F49C1B4B4B93D523908004",
+   "sender": "Yosi Mor",
+   "text": "🌷 *מזל טוב!* 🌷\n\nלר' *נתנאל* שיחי' *ציוני* ולזוגתו,\nלרגל *הולדת הבת*!\n\nולסבא ר' *ירון* שיחי' *אברהם* ומשפחתו\nלרגל הולדת *הנכדה*!\n\nשיזכו לגדלה לתורה, לחופה, ולמעשים טובים! 😃",
+   "ts": 1797715023000,
+   "date": "2026-12-19",
+   "time": "23:17",
+   "files": [],
    "drive": null,
    "phone": "972545707911"
   }
