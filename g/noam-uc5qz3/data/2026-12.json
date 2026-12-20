@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם",
- "updated": "2026-12-19T19:27:47.003Z",
+ "updated": "2026-12-20T13:28:08.945Z",
  "messages": [
   {
    "id": "AC25B5D44EC34BD5796FC99728FE7B2F",
@@ -5077,6 +5077,483 @@
    "files": [],
    "drive": null,
    "phone": "972534596413"
+  },
+  {
+   "id": "ACBB7271BA316823032ADF95264E8FEE",
+   "sender": "אורלי אוחנה",
+   "text": "כיתות הבנים יצאו רק כשאקרא בכריזה.",
+   "ts": 1797749620000,
+   "date": "2026-12-20",
+   "time": "08:53",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "4A76CE36D6851C7B83AA",
+   "sender": "אביטל אסרף",
+   "text": "",
+   "ts": 1797752308000,
+   "date": "2026-12-20",
+   "time": "09:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "64KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/4A76CE36D6851C7B83AA_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972556640892"
+  },
+  {
+   "id": "AC10AF879E8B3FFD2BE8ED5079AC02C2",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797753995000,
+   "date": "2026-12-20",
+   "time": "10:06",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1Ofvvj7_LxJX03-HcEUIEsizDz7eDuzcv/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC10AF879E8B3FFD2BE8ED5079AC02C2_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ofvvj7_LxJX03-HcEUIEsizDz7eDuzcv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC95645C13F959D870ADAF0E6BFDBACC",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754057000,
+   "date": "2026-12-20",
+   "time": "10:07",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1wZ5LNKK2j_7MdH6R1BeqiyokVanuSlL-/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC95645C13F959D870ADAF0E6BFDBACC_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1wZ5LNKK2j_7MdH6R1BeqiyokVanuSlL-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "ACEB113FE70B17734D489342B37B819A",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754178000,
+   "date": "2026-12-20",
+   "time": "10:09",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "33.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1lAnKMRump4uA_XEeFxZ9iuV8TZUNVhgl/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACEB113FE70B17734D489342B37B819A_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1lAnKMRump4uA_XEeFxZ9iuV8TZUNVhgl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC48FF0A114AB69633D06A1486E6565D",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754205000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "160KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1tDWnQFMTAlxzM2CkTzPId_WVs8uxfWB_/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1tDWnQFMTAlxzM2CkTzPId_WVs8uxfWB_&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC8A3FDBF9583EE0C78ADF28416BED81",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754205000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "158KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1znnEL5ZychUZHwjKG2WVHxI6QZZ1Kk7T/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1znnEL5ZychUZHwjKG2WVHxI6QZZ1Kk7T&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC8BEE51F564E05D75740CB5C132F7FB",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754205000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "170KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1mnUscS6q4OtmnB8O2hKUkor67nZLXN7Y/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1mnUscS6q4OtmnB8O2hKUkor67nZLXN7Y&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "ACE185EE9B5BD6C958B51E57314C2251",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754205000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "173KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1i6-bF0CZsa5EinRqjaZH98HKCNTRy8AM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1i6-bF0CZsa5EinRqjaZH98HKCNTRy8AM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC1FA2A4F448DB0EFD6ED766D1DB151A",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754206000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "133KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1HkLxjDdnEXd7hWsfivwqzVV8RmOwZVDE/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1HkLxjDdnEXd7hWsfivwqzVV8RmOwZVDE&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC49E3696133A29497E0434436F1E2C3",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754206000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "164KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1L1ByreHbLgkC56-kwtBqJ8_0YmImCJJ3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1L1ByreHbLgkC56-kwtBqJ8_0YmImCJJ3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC57AC81AB3EB00F93464361C81FC989",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754206000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "189KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1a3BB18EeYHpzMb9b1rPBlUa6VVT1tvWm/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1a3BB18EeYHpzMb9b1rPBlUa6VVT1tvWm&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC91C54CEA9843F20F2D048992500473",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754206000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "30.0MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1CYDMPLAeuvJyKVSq_tWWyWjk7q1wWQ5h/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC91C54CEA9843F20F2D048992500473_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1CYDMPLAeuvJyKVSq_tWWyWjk7q1wWQ5h&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "ACF0DE9EDED49DECA8814CB9F61BC59C",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754206000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "159KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1I4uXBd5UzNgGAsmN5Kw22yi30Z8Hd9-K/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1I4uXBd5UzNgGAsmN5Kw22yi30Z8Hd9-K&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "AC0874EDB595E991D7E0E2A3E82AB9D4",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754207000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "189KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1bHUwdGNeLd3_jsj3K4wpSRT4U5QhyLxX/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1bHUwdGNeLd3_jsj3K4wpSRT4U5QhyLxX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "ACDF2CF9D54E6092997C74D1FD18C416",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754207000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "183KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1O2X3MkuWKSRxlSCwb39sirUe2J3dNc7Y/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1O2X3MkuWKSRxlSCwb39sirUe2J3dNc7Y&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "ACF1723BBD778CC5ED34FF4F88570C01",
+   "sender": "~sara amor",
+   "text": "",
+   "ts": 1797754207000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "163KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1FWUZyy7sFQXuCMoYc4vrSyvlONDuuaBw/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1FWUZyy7sFQXuCMoYc4vrSyvlONDuuaBw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972515241998"
+  },
+  {
+   "id": "ACE9A7AB5AC56D1D06045624F882D8A4",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1797763657000,
+   "date": "2026-12-20",
+   "time": "12:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "131KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Y9u2K6aDpy2YRZlSQXEBKW4Xu1zLxuqa/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Y9u2K6aDpy2YRZlSQXEBKW4Xu1zLxuqa&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "3AE2B903E9152BD141DC",
+   "sender": "אביטל אסרף",
+   "text": "",
+   "ts": 1797766334000,
+   "date": "2026-12-20",
+   "time": "13:32",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "578KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1x6QI3-F50LFr8U6rrSjmu8a79MglUpHD/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1x6QI3-F50LFr8U6rrSjmu8a79MglUpHD&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972556640892"
+  },
+  {
+   "id": "ACF7AECF86703BF1A4542AD78C9F8B5B",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1797766641000,
+   "date": "2026-12-20",
+   "time": "13:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "190KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1L-1sWUpEZfA2gwjlj3pnw6WEHUuJsoWN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1L-1sWUpEZfA2gwjlj3pnw6WEHUuJsoWN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC0B167F3E25857C3C6B009B3CEF956A",
+   "sender": "הילה שמר",
+   "text": "בבקשה למלא",
+   "ts": 1797766660000,
+   "date": "2026-12-20",
+   "time": "13:37",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACCC5B986E918095FA9369FF7903017B",
+   "sender": "מלכה טרבלסי",
+   "text": "*הורים יקרים!*\nבשמחה והתרגשות 🥳 פתחנו השבוע את `חודש לחזות בנעם` לאור חזונם של הרצי\"ה ותלמידו חנן פורת, \nזהו חודש רשתי, של *כל בתי ספר נעם ברשת נעם צביה.* 🤩\n\nבמהלך החודש, בכל יום חמישי תפתח חידה שבועית באתר! 🔐\n\n*החידה נושאת פרסים!*🥳🤩\n\nשימו לב,\nיש חידה מותאמת לכיתות א-ג, ויש חידה מותאמת לכיתות ד-ו.\n\nמוזמנים להכנס לקישור, להסתכל בחידה, ולהכניס את התשובה-\n_מה מסתתר מאחורי האיור?!_🤔\n\nhttps://lichyot-benoam.aviadelya.chatgpt.site/#riddles",
+   "ts": 1797766982000,
+   "date": "2026-12-20",
+   "time": "13:43",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "ACB419772969C2017B2278279B8BCB10",
+   "sender": "נשואה למלך ואמא לנסיכים👑",
+   "text": "https://canva.link/mysbbtc6s3c7vw2\nשיעורי חינוך מתוך אמונה החודש טבת, שיבוא עלינו לטובה ולברכה🩵",
+   "ts": 1797767132000,
+   "date": "2026-12-20",
+   "time": "13:45",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "369KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sG3XX73O4JjVcFXnOqDnu2foQlzUh3tP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sG3XX73O4JjVcFXnOqDnu2foQlzUh3tP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972555686935"
+  },
+  {
+   "id": "AC83508DAC7651D2B73CF06DF2973F28",
+   "sender": "מלי",
+   "text": "שינויי מערכת ליום שני הבא-יא בטבת-21.12\n1. שעה ראשונה-ב2'רבקי יעקובסון.\n2. שעה שניה- ב2-מיכל סוויסה.\n 4. שעה רביעית- ב2-הרב שמואל מקמל.\n5. שעה חמישית- ב2-רחל תהילה סטחי.\n6. שעה  שישית-ב2-רחל תהילה סטחי",
+   "ts": 1797771909000,
+   "date": "2026-12-20",
+   "time": "15:05",
+   "files": [],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "ACF52DD7FBC6F3106671CDF2FE30D525",
+   "sender": "מלי",
+   "text": "שינוי מערכת נוסף למחר\n 1.שעה ראשונה-א2-שירן\n 3.שעה שלישית-א2-נעמי גמליאל\n 5.שעה חמישית-א2-חדוה דיין\n6.שעה שישית-א2-שרה עמור.",
+   "ts": 1797773262000,
+   "date": "2026-12-20",
+   "time": "15:27",
+   "files": [],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "ACEFFFB885B6C409D0547DCC179077B0",
+   "sender": "מלי",
+   "text": "",
+   "ts": 1797773272000,
+   "date": "2026-12-20",
+   "time": "15:27",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "87KB",
+     "type": "image/webp",
+     "path": "media/2026-12/ACEFFFB885B6C409D0547DCC179077B0_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522376845"
   }
  ]
 }

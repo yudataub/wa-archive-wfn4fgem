@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-19T21:36:52.213Z",
+ "updated": "2026-12-20T06:58:31.260Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -1902,6 +1902,17 @@
    "ts": 1797716189000,
    "date": "2026-12-19",
    "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "ACB51F7676AB735E9B8532210B3CE6F8",
+   "sender": "Ys",
+   "text": "https://drive.google.com/drive/folders/0B8-ZH1QylxUFTVJEZkQtR0ZrOHc?resourcekey=0-OcR9N2n003qUp39v6HWoRQ",
+   "ts": 1797749892000,
+   "date": "2026-12-20",
+   "time": "08:58",
    "files": [],
    "drive": null,
    "phone": "972547426770"

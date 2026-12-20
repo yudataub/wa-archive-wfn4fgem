@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "וותיקין של שבת ",
- "updated": "2026-12-18T05:42:27.804Z",
+ "updated": "2026-12-20T17:10:41.430Z",
  "messages": [
   {
    "id": "ACC6D9C38F275F329B2B46D2449FFFBF",
@@ -167,6 +167,25 @@
    "files": [],
    "drive": null,
    "phone": "972534712840"
+  },
+  {
+   "id": "AC15DBDD9266C904E37A58217DA24124",
+   "sender": "שרגא שינובר",
+   "text": "",
+   "ts": 1797786636000,
+   "date": "2026-12-20",
+   "time": "19:10",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "23KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC15DBDD9266C904E37A58217DA24124_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544207687"
   }
  ]
 }

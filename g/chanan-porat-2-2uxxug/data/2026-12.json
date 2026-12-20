@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הרב חנן פורת",
- "updated": "2026-12-19T17:33:19.572Z",
+ "updated": "2026-12-20T13:20:07.603Z",
  "messages": [
   {
    "id": "AC4B1F670137BD6822FB0051D6F0CD0E",
@@ -498,6 +498,174 @@
    ],
    "drive": null,
    "phone": "972546204854"
+  },
+  {
+   "id": "3EB0F577F509C9850238D3",
+   "sender": "ציפי",
+   "text": "אפשר בבקשה את הקובץ שוב?",
+   "ts": 1797751773000,
+   "date": "2026-12-20",
+   "time": "09:29",
+   "files": [],
+   "drive": null,
+   "phone": "972523230156"
+  },
+  {
+   "id": "ACA9EF9DB34B2E6F6F8F6D79E6250C35",
+   "sender": "אשר כהן",
+   "text": "",
+   "ts": 1797752399000,
+   "date": "2026-12-20",
+   "time": "09:39",
+   "files": [
+    {
+     "name": "p2024802360.pdf",
+     "size": "64KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1LhcCSD8NucvIa3rbZS9nUCdIAYWejnwH/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528498555"
+  },
+  {
+   "id": "ACF508D0557609889B7040933737573C",
+   "sender": "רונית",
+   "text": "אני מחפשת משפט יפה של חנן פורת בנושא עין טובה.\nתודה🙏",
+   "ts": 1797755334000,
+   "date": "2026-12-20",
+   "time": "10:28",
+   "files": [],
+   "drive": null,
+   "phone": "972526201908"
+  },
+  {
+   "id": "ACE3C88C1B37599AA6290068CE0DA18C",
+   "sender": "בתיה מסיקה",
+   "text": "",
+   "ts": 1797757111000,
+   "date": "2026-12-20",
+   "time": "10:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "100KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACE3C88C1B37599AA6290068CE0DA18C_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972504499750"
+  },
+  {
+   "id": "ACD53B85D60A536444F250C4FA531071",
+   "sender": "בתיה מסיקה",
+   "text": "יש מלא מידע בגי פי טי תרשמי הוא נותן הכל",
+   "ts": 1797757137000,
+   "date": "2026-12-20",
+   "time": "10:58",
+   "files": [],
+   "drive": null,
+   "phone": "972504499750"
+  },
+  {
+   "id": "AC72FB9E1028408633A81726DE47622F",
+   "sender": "תהילה חורי",
+   "text": "הצאט אינו תמיד מקור רשמי ונכון...כדאי להיכנס לאתר מינהל החינוך הדתי, דמות החמד, אמרות כנף",
+   "ts": 1797762071000,
+   "date": "2026-12-20",
+   "time": "12:21",
+   "files": [],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "ACF17FE5938BCDFF5C00A4F1589FBA42",
+   "sender": "שירנ.י 😊",
+   "text": "יש שיר על דמות החמד?",
+   "ts": 1797762979000,
+   "date": "2026-12-20",
+   "time": "12:36",
+   "files": [],
+   "drive": null,
+   "phone": "972527813340"
+  },
+  {
+   "id": "ACFE48FCE318EBB1C9C4E19351F47776",
+   "sender": ".",
+   "text": "יש כמה  . לאיזה גיל את מחפשת ?",
+   "ts": 1797766220000,
+   "date": "2026-12-20",
+   "time": "13:30",
+   "files": [],
+   "drive": null,
+   "phone": "972547128262"
+  },
+  {
+   "id": "3EB0D75C5BBE7127BA9985",
+   "sender": "צמד חמד",
+   "text": "מתקשרת",
+   "ts": 1797766927000,
+   "date": "2026-12-20",
+   "time": "13:42",
+   "files": [],
+   "drive": null,
+   "phone": "972553183037"
+  },
+  {
+   "id": "AC151849DB48651532A07287AA205175",
+   "sender": "שירנ.י 😊",
+   "text": "שמתאים ליסודי א-ו, אשמח כמה שירים",
+   "ts": 1797768123000,
+   "date": "2026-12-20",
+   "time": "14:02",
+   "files": [],
+   "drive": null,
+   "phone": "972527813340"
+  },
+  {
+   "id": "AC40EA640054F6A2A623F426C3BFB39F",
+   "sender": "תהילה חורי",
+   "text": "יש שיר מקסים של החמד\nנמצא באתר מינהל החינוך הדתי",
+   "ts": 1797772462000,
+   "date": "2026-12-20",
+   "time": "15:14",
+   "files": [],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "ACC6A644CB80EC24E34C98D53BA9FFBF",
+   "sender": "תהילה חורי",
+   "text": "https://did.li/MxaJw",
+   "ts": 1797772600000,
+   "date": "2026-12-20",
+   "time": "15:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "125KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13N3LzsSo-pLzi49mGwrHyF1pA3n0VHgv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13N3LzsSo-pLzi49mGwrHyF1pA3n0VHgv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "ACE82DCB7ECA4BC483C886FEB33B3DE0",
+   "sender": "עפרה",
+   "text": "https://youtube.com/watch?v=sC4DzMpKNco&feature=shared",
+   "ts": 1797772802000,
+   "date": "2026-12-20",
+   "time": "15:20",
+   "files": [],
+   "drive": null,
+   "phone": "972542541771"
   }
  ]
 }

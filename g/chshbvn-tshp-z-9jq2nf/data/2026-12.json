@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חשבון תשפ\"ז🍭🥰",
- "updated": "2026-12-17T09:55:48.692Z",
+ "updated": "2026-12-20T10:03:34.279Z",
  "messages": [
   {
    "id": "AC9C220D1C44CA78FC365F1DEFCE2D50",
@@ -126,6 +126,36 @@
      "path": "https://drive.google.com/file/d/1dMn3Aq2r2NYIERdHBHYig-m_a58S1FTI/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1dMn3Aq2r2NYIERdHBHYig-m_a58S1FTI&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "AC63F5FF2197E6E614F40B705C0DBD45",
+   "sender": "מלכה טרבלסי",
+   "text": "היום מתקיים וובינר ראשון לתכנית מחוזית ייחודית לצמצום פערים וקידום הישגים לתלמידי כיתה ה׳.\nהוובינר יהיה מוקלט.\nמוזמנים להיכנס לוובינר ולשמוע על התכנית.",
+   "ts": 1797761005000,
+   "date": "2026-12-20",
+   "time": "12:03",
+   "files": [],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "ACE4E30F5D767A9116EE1CFC46682FC6",
+   "sender": "מלכה טרבלסי",
+   "text": "",
+   "ts": 1797761005000,
+   "date": "2026-12-20",
+   "time": "12:03",
+   "files": [
+    {
+     "name": "וובינר 1.pdf",
+     "size": "137KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1t1ZdoYIWrupiGG-zD6SXo3LKjxOWbRyV/view?usp=drivesdk",
+     "skipped": ""
     }
    ],
    "drive": null,

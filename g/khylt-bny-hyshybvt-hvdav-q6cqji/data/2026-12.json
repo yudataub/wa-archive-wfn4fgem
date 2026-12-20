@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת בני הישיבות-הודעות",
- "updated": "2026-12-19T20:00:20.684Z",
+ "updated": "2026-12-20T16:12:40.419Z",
  "messages": [
   {
    "id": "ACE2065A6591534228848589AFF83762",
@@ -3457,6 +3457,119 @@
    "files": [],
    "drive": null,
    "phone": "972549420410"
+  },
+  {
+   "id": "ACDEA199B4189D6803B55E7AF05DE480",
+   "sender": "יעקב קרלינסקי",
+   "text": "תיקון:\nמנחה בכולל הר\"ן: 12:20",
+   "ts": 1797760700000,
+   "date": "2026-12-20",
+   "time": "11:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "64KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACDEA199B4189D6803B55E7AF05DE480_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972552748485"
+  },
+  {
+   "id": "A5B14046F8413226FC9271C43D12DFA7",
+   "sender": "מוישי ולדמן",
+   "text": "*ניתן להשיג קלפים של חבורת תרי\"ג 24/6 במכונה בבית כנסת הגדול\nהמייסדים 15*",
+   "ts": 1797774845000,
+   "date": "2026-12-20",
+   "time": "15:54",
+   "files": [],
+   "drive": null,
+   "phone": "972507924828"
+  },
+  {
+   "id": "A5DA730B089B8543FD572A4B11F9328A",
+   "sender": "מוישי ולדמן",
+   "text": "",
+   "ts": 1797774845000,
+   "date": "2026-12-20",
+   "time": "15:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1y6IxySuAoX1CR30QZPcjI9mSTqeXbf3o/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1y6IxySuAoX1CR30QZPcjI9mSTqeXbf3o&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507924828"
+  },
+  {
+   "id": "A5E23E04952E5E94F45F37DDD9CE955E",
+   "sender": "קופת החסד קרית אתא",
+   "text": "\"ציון במשפט תפדה, ושביה בצדקה\".\n *אגרא דתעניתא - צדקה* !\nזוכרים את השכנים גם בצום \nhttps://nedar.im/TOrq",
+   "ts": 1797775452000,
+   "date": "2026-12-20",
+   "time": "16:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "173KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1uTt3EFb5IMeYH7P_dn740Kif4_1c-Acy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1uTt3EFb5IMeYH7P_dn740Kif4_1c-Acy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553087073"
+  },
+  {
+   "id": "A59E912F579DA59048E7849666AE224E",
+   "sender": "מוישי ולדמן",
+   "text": "",
+   "ts": 1797776418000,
+   "date": "2026-12-20",
+   "time": "16:20",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "1.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1K9WxmDsF5HJwN-ATbm_8Dpms9DWW9yb6/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A59E912F579DA59048E7849666AE224E_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1K9WxmDsF5HJwN-ATbm_8Dpms9DWW9yb6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507924828"
+  },
+  {
+   "id": "A566871F7DACBD0F4B4DC32082486D5C",
+   "sender": "א.ו",
+   "text": "מי יכול לארגן תור זריז לצילום שיניים פנורמי מחר בבוקר?",
+   "ts": 1797782413000,
+   "date": "2026-12-20",
+   "time": "18:00",
+   "files": [],
+   "drive": null,
+   "phone": "972546334224"
+  },
+  {
+   "id": "AC780A965CD8B1B6EC0C7E883A8996DC",
+   "sender": "איתמר",
+   "text": "רלוונטי?",
+   "ts": 1797783163000,
+   "date": "2026-12-20",
+   "time": "18:12",
+   "files": [],
+   "drive": null,
+   "phone": "972528907838"
   }
  ]
 }

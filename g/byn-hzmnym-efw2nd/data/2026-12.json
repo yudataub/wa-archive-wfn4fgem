@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-19T19:31:45.608Z",
+ "updated": "2026-12-20T13:57:08.246Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -2090,6 +2090,66 @@
    ],
    "drive": null,
    "phone": "972534332141"
+  },
+  {
+   "id": "A5FE4AC182DE6AEF0AA70261C1307823",
+   "sender": "אחוזת אלפא",
+   "text": "✨ שבת משפחתית מפנקת באחוזת אלפא! ✨\nשתי שבתות פנויות להזמנה – פרשת וארא ופרשת יתרו.\nוילת אירוח יוקרתית במושב בית הגדי, עם 9 חדרי שינה, בריכה מקורה ומחוממת, ג׳קוזי, חצר ענקית ומתחם פרטי לכל המשפחה.\nחוויה משפחתית בלתי נשכחת באווירה מושלמת לשבת. \n📞 לפרטים ולשריון – מוזמנים לפנות בפרטי.\n0503332857",
+   "ts": 1797753977000,
+   "date": "2026-12-20",
+   "time": "10:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "244KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Xnv0njxlMop41d784oooHLsV0cI1eePe/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Xnv0njxlMop41d784oooHLsV0cI1eePe&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972503332857"
+  },
+  {
+   "id": "3EB0ABABC1B35F0EAB84EE",
+   "sender": "סוכן אחוותא",
+   "text": "🕯️ *שבת פרשת ויחי עוד פנויה – ובמחיר מיוחד*\n\n📅 חמישי עד מוצאי שבת, 24–26.12 (י״ד–ט״ז טבת)\n💰 *8,000 ₪ בלבד* לכל הווילה, חמישי–שבת\n\n🏡 *אחוותא – ביישוב החרדי מיצד בגוש עציון*\n🛏️ 10 חדרי שינה\n🍽️ חדר אוכל ומטבח מאובזר, כשר למהדרין\n🌄 נוף פתוח למדבר יהודה\n🕍 בתי כנסת ועירוב ביישוב\n\nהמחיר לשבת זו בלבד, לראשון שסוגר.\n\n📞 להזמנות: 053-5523266\n🌐 achvata.com",
+   "ts": 1797763874000,
+   "date": "2026-12-20",
+   "time": "12:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "234KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1fXqPvRRNvpGKX-U7iJTL8RSmEEy3W2WF/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1fXqPvRRNvpGKX-U7iJTL8RSmEEy3W2WF&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972535523266"
+  },
+  {
+   "id": "A5AF85C6E0177075DCFEA98F3D05C4A3",
+   "sender": "שושנה שטיינר",
+   "text": "",
+   "ts": 1797775023000,
+   "date": "2026-12-20",
+   "time": "15:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "266KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1LwLMZddbTxyqTweOMoXj45RRJgpypBT2/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1LwLMZddbTxyqTweOMoXj45RRJgpypBT2&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545415296"
   }
  ]
 }

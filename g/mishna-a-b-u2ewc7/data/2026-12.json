@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר כתות א'-ב'",
- "updated": "2026-12-17T21:10:18.715Z",
+ "updated": "2026-12-20T07:25:01.673Z",
  "messages": [
   {
    "id": "3EB079FB89F7A1300CEA9F",
@@ -288,6 +288,36 @@
    "files": [],
    "drive": null,
    "phone": "972507865214"
+  },
+  {
+   "id": "ACF8AA1ECCF5FBB84D4790C8BE2B87F3",
+   "sender": "Ziva Eliasian",
+   "text": "השלום והברכה אפשר לשלוח חוברתעל מסכת אבות פרק ב",
+   "ts": 1797751246000,
+   "date": "2026-12-20",
+   "time": "09:20",
+   "files": [],
+   "drive": null,
+   "phone": "972504106665"
+  },
+  {
+   "id": "ACDC6D5F053A5F2E41D38256389E1D1D",
+   "sender": "רחל רביץ",
+   "text": "",
+   "ts": 1797751473000,
+   "date": "2026-12-20",
+   "time": "09:24",
+   "files": [
+    {
+     "name": "חוברת פרק ב.pdf",
+     "size": "10.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1HiVRAIzothAqXW0dwqRvVEwDepD8UX1t/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587110272"
   }
  ]
 }

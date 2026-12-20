@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתא שלנו גם בווצאפ 1",
- "updated": "2026-12-19T18:07:50.107Z",
+ "updated": "2026-12-20T10:28:04.695Z",
  "messages": [
   {
    "id": "A5263D1B53F49DCBA38BFB538130BF0E",
@@ -260,6 +260,46 @@
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1b2olXSzjxBluaU4-dI9w79vhM8ltqYga/view?usp=drivesdk",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A512702A38D6DBE4BFA4A6E23B6D383F",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1797746190000,
+   "date": "2026-12-20",
+   "time": "07:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "568KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1nqqeLjdyonLKb2O3WLhOtWT_VrJOhvu6/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1nqqeLjdyonLKb2O3WLhOtWT_VrJOhvu6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A527EC02DDA7F08D0B21287E985D12BE",
+   "sender": "אתא שלנו",
+   "text": "*הזדמנות בלעדית לסוף שנת המס!*⏳\n\nרכסים מתרחבת בצעדי ענק והעסק שלכם חייב להיות בפרונט!📍\n\n*בעלי עסקים, קליניקות ומשרדים ברכסים והסביבה במקום להמשיך לשלם שכירות, נכנסים לנכס משלכם בתנאים חסרי תקדים:*\n\n🔹 מחיר השקה החל מ ~960,000 ₪~ 910,000 ₪\n🔹 הון עצמי החל מ-180,000 ₪ + מע\"מ\n🔹 עד 80% מימון ופריסה ל-25 שנה \n🔹 גרייס עד שנתיים - תשלום ריבית בלבד\n🔹 פטור משמאות \n\n*כפוף לאישור הבנק\n\nמתקדמים לרומטק ומרוויחים, לחצו כאן לפרטים👇\nhttps://wa.me/972733585808?text=אשמח+לפרטים+על+רומטק+ברכסים",
+   "ts": 1797762459000,
+   "date": "2026-12-20",
+   "time": "12:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "239KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/10G4lHG2hno69KOFGv29zV7eVyJIGMv1y/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=10G4lHG2hno69KOFGv29zV7eVyJIGMv1y&sz=w1200"
     }
    ],
    "drive": null,

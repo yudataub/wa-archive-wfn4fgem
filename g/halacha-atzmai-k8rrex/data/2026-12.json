@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-19T22:22:22.942Z",
+ "updated": "2026-12-20T14:20:38.592Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -691,6 +691,57 @@
    ],
    "drive": null,
    "phone": "972544672279"
+  },
+  {
+   "id": "3EB05900BB0AFA16624AF7",
+   "sender": "Gili Zehavi",
+   "text": "כמה מפגשים אמורים להיות בסך הכל?",
+   "ts": 1797760505000,
+   "date": "2026-12-20",
+   "time": "11:55",
+   "files": [],
+   "drive": null,
+   "phone": "972507813420"
+  },
+  {
+   "id": "ACF65A67DB94E19B63545E8DE2416193",
+   "sender": "𝕄𝕚𝕔𝕙𝕒𝕝 𝕊𝕙𝕒𝕞𝕣𝕚",
+   "text": "משחק חידון אינטראקטיבי בנושא שבת לכיתה ה",
+   "ts": 1797776405000,
+   "date": "2026-12-20",
+   "time": "16:20",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "129KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1YKbwPX1vb9uIH9pH1QS1r0Tdnjs5_srK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1YKbwPX1vb9uIH9pH1QS1r0Tdnjs5_srK&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505704000"
+  },
+  {
+   "id": "AC6BD51B37040D707C6BC1AFB01CBF63",
+   "sender": "𝕄𝕚𝕔𝕙𝕒𝕝 𝕊𝕙𝕒𝕞𝕣𝕚",
+   "text": "פעילות בתחנות לכבוד חנוכה - בוגרים וצעירים",
+   "ts": 1797776415000,
+   "date": "2026-12-20",
+   "time": "16:20",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "223KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1WuJJFLNDhqxW75MBCagj1NgAId-SZRGN/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1WuJJFLNDhqxW75MBCagj1NgAId-SZRGN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972505704000"
   }
  ]
 }

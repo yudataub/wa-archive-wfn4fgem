@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "וירא-ויחי2 כתה ב' חמ\"ד  ע",
- "updated": "2026-12-17T21:14:18.713Z",
+ "updated": "2026-12-20T19:42:43.804Z",
  "messages": [
   {
    "id": "AC0132B5C90F50392F5FF39DEAE3EAED",
@@ -271,6 +271,107 @@
    "files": [],
    "drive": null,
    "phone": "972546758882"
+  },
+  {
+   "id": "ACFC1827B675CE09310712CA9F3DFA6D",
+   "sender": "נעמה ארנון",
+   "text": "אפשר בבקשה לשלוח שוב?",
+   "ts": 1797760981000,
+   "date": "2026-12-20",
+   "time": "12:03",
+   "files": [],
+   "drive": null,
+   "phone": "972542061902"
+  },
+  {
+   "id": "ACC480A7BAFF639669FAD04EC65FB368",
+   "sender": "ARAZI SHARONA",
+   "text": "",
+   "ts": 1797791133000,
+   "date": "2026-12-20",
+   "time": "20:25",
+   "files": [
+    {
+     "name": "התמצאות בחומש דף צביעה.pdf",
+     "size": "806KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1IXbxDZ3bNQ55Jyfdx1a7ZHp_7ymoxM18/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972502123444"
+  },
+  {
+   "id": "AC420DDAB50827DA478851159905036C",
+   "sender": "יונת קרסנטי",
+   "text": "מקסים\nיש כאלו לפרקים מתקדמים?",
+   "ts": 1797791204000,
+   "date": "2026-12-20",
+   "time": "20:26",
+   "files": [],
+   "drive": null,
+   "phone": "972528640616"
+  },
+  {
+   "id": "AC3F855646A0DF8F3AAD3EE421F1FB68",
+   "sender": "יעל",
+   "text": "",
+   "ts": 1797795224000,
+   "date": "2026-12-20",
+   "time": "21:33",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "42KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC3F855646A0DF8F3AAD3EE421F1FB68_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523465441"
+  },
+  {
+   "id": "AC2C73FB2A8CDFAE5EE985D70C7294C3",
+   "sender": "יעל",
+   "text": "תודההה רבההה מאוד רעיונות מקסימים, ממש נפלא",
+   "ts": 1797795240000,
+   "date": "2026-12-20",
+   "time": "21:34",
+   "files": [],
+   "drive": null,
+   "phone": "972523465441"
+  },
+  {
+   "id": "AC8F8D60833E15E3B8F889248A6236DA",
+   "sender": ".",
+   "text": "אשמח לקובץ הזה בבקשה. תודה רבה",
+   "ts": 1797795581000,
+   "date": "2026-12-20",
+   "time": "21:39",
+   "files": [],
+   "drive": null,
+   "phone": "972586281373"
+  },
+  {
+   "id": "AC0F7D78849245FC6ED231020B953DE7",
+   "sender": "נעמה 💐",
+   "text": "",
+   "ts": 1797795737000,
+   "date": "2026-12-20",
+   "time": "21:42",
+   "files": [
+    {
+     "name": "פוסטרים_פרשת_חיי_שרה_261126_154446_261220_214134.pdf",
+     "size": "2.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1rHuRUwHE5NHbnaIJr2e-HMA4d9XRser_/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584110025"
   }
  ]
 }

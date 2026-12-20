@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משחק השבת - משחק לפרשה 4",
- "updated": "2026-12-19T15:29:47.654Z",
+ "updated": "2026-12-20T07:00:31.337Z",
  "messages": [
   {
    "id": "3EB01550856878474582A8",
@@ -104,6 +104,17 @@
      "thumb": "https://drive.google.com/thumbnail?id=1M5xv6W9AySgN-MSKtke9v4gQ7Nl3AYiP&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB0765F08A7CA5946F5EE",
+   "sender": "עמי חניא",
+   "text": "*משחקים לעשרה בטבת*\nמשחקים להדפסה, משחקים אונליין, והסברים\nhttps://clap.co.il/aHG",
+   "ts": 1797750020000,
+   "date": "2026-12-20",
+   "time": "09:00",
+   "files": [],
    "drive": null,
    "phone": "972546702328"
   }

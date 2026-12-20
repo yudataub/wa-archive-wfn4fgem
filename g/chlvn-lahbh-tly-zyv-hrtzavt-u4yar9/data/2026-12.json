@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חלון לאהבה-טלי זיו הרצאות",
- "updated": "2026-12-14T11:46:12.475Z",
+ "updated": "2026-12-20T18:01:42.216Z",
  "messages": [
   {
    "id": "ACCD42D9E81A3A2AF4F2FA374D2554FD",
@@ -40,6 +40,17 @@
      "thumb": "https://drive.google.com/thumbnail?id=15l21L7QV2j714naEIeDGBhqmtGIMMR-3&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972544918799"
+  },
+  {
+   "id": "AC26055C1AD57C070CDDCB81E4D34FFF",
+   "sender": "טלי זיו",
+   "text": "https://nivkh1-bit.github.io/kalila-winter-course/",
+   "ts": 1797789677000,
+   "date": "2026-12-20",
+   "time": "20:01",
+   "files": [],
    "drive": null,
    "phone": "972544918799"
   }

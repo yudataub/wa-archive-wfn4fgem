@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-19T19:19:15.409Z",
+ "updated": "2026-12-20T11:37:35.921Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -1042,6 +1042,48 @@
    "files": [],
    "drive": null,
    "phone": "972522822589"
+  },
+  {
+   "id": "ACBD96C92B1DDA2ABA9DD58929B3A69F",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1797748963000,
+   "date": "2026-12-20",
+   "time": "08:42",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "205KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1liP2TA_mhlhVuNeSOotdzR1uuocsRuGp/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1liP2TA_mhlhVuNeSOotdzR1uuocsRuGp&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "ACAAB0F708989B3C38653546894BB78D",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*\nלהבדיל - *לעילוי נשמת ליאור חיים בן לואיזה*",
+   "ts": 1797748977000,
+   "date": "2026-12-20",
+   "time": "08:42",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC7B9FC75A8A89D3AAAE39DD94F2C200",
+   "sender": "שלום בוצחק",
+   "text": "📢📣📢📣\n\n*חברים יקרים שימו לב ❤️* \n*תפילת מנחה של תענית י' בטבת כולל ספר תורה, ולאחר מכן תפילת ערבית, תתקיים בבית הכנסת-\"אוהל מאיר\"*\n\n*בשעה 16:20*\n\n*ברוכים הבאים!*",
+   "ts": 1797766633000,
+   "date": "2026-12-20",
+   "time": "13:37",
+   "files": [],
+   "drive": null,
+   "phone": "972504261741"
   }
  ]
 }

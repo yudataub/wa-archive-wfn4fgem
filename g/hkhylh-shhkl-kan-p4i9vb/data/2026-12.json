@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הקהילה שהכל כאן !!!",
- "updated": "2026-12-19T20:53:51.505Z",
+ "updated": "2026-12-20T17:14:41.462Z",
  "messages": [
   {
    "id": "A59F4B355D0D103E0D10D24A2BD3E2FB",
@@ -1122,6 +1122,47 @@
    "files": [],
    "drive": null,
    "phone": "972545499100"
+  },
+  {
+   "id": "A5D0174D3288D045AC2730760E31028B",
+   "sender": "אריאל דדון",
+   "text": "",
+   "ts": 1797753541000,
+   "date": "2026-12-20",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "28.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1oyeFLzYXS2UUXL8QXsN5yXb9301s3HJ8/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5D0174D3288D045AC2730760E31028B_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1oyeFLzYXS2UUXL8QXsN5yXb9301s3HJ8&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587875261"
+  },
+  {
+   "id": "A58A453FCB664CA61243DBBAF7A697C8",
+   "sender": "אין עוד מלבדו",
+   "text": "🛑🛟🛑🛟🛑🛟\nהכל כאן ...!!!.\n5 קהילות שיש בהם הכל.👇🏻👇🏻👇🏻\n🛑 פרסום !!!....\n  🛑 שיווק\n    🛑 העצמה\n      🛑 חדשות\n        🛑 כיף\n          🛑 פנאי\n📌📌  ומה לא..!!\n\nכנסו ותראו בעצמכם.\n👇🏻🫵🏻👇🏻🫵🏻👇🏻\n\n🛑🛑🛑🛑🛑🛑",
+   "ts": 1797786867000,
+   "date": "2026-12-20",
+   "time": "19:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "176KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/15WHi3mzhaTod09fvPp25G_DxeQZR426F/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=15WHi3mzhaTod09fvPp25G_DxeQZR426F&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534001558"
   }
  ]
 }

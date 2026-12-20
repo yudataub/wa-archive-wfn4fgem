@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ו'",
- "updated": "2026-12-15T21:52:10.622Z",
+ "updated": "2026-12-20T20:55:19.588Z",
  "messages": [
   {
    "id": "A5F68FFA85DD524571179AB3195DBDF6",
@@ -122,6 +122,110 @@
    ],
    "drive": null,
    "phone": "972526389955"
+  },
+  {
+   "id": "ACA579639390616B1FC9897EF9D825E6",
+   "sender": "תחיה נינצינסקי",
+   "text": "אפשר להקפיץ שוב בבקשה",
+   "ts": 1797798146000,
+   "date": "2026-12-20",
+   "time": "22:22",
+   "files": [],
+   "drive": null,
+   "phone": "972586767022"
+  },
+  {
+   "id": "3EB0246F84B79C77B09605",
+   "sender": "זהבה",
+   "text": "דף עבודה חנוכה על פי קצשוע מקור חיים החדש.pdf",
+   "ts": 1797798246000,
+   "date": "2026-12-20",
+   "time": "22:24",
+   "files": [
+    {
+     "name": "דף עבודה חנוכה על פי קצשוע מקור חיים החדש.pdf",
+     "size": "200KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1vsoziX3E9S1Viniw5SSwBeEqWI2-xPOi/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972502833330"
+  },
+  {
+   "id": "A5211FC08DF465AA7AF6D84128C406BD",
+   "sender": "אוֹריה",
+   "text": "ערב מבורך,\n\nאם יש למישהו מבחן על הנושאים:\nהדלקת נרות שבת \nקבלת שבת\nמוצאי שבת והבדלה\n\nאו על חלק מהם, \nאשמח מאד לקבל.\n\nתודה רבה!",
+   "ts": 1797799814000,
+   "date": "2026-12-20",
+   "time": "22:50",
+   "files": [],
+   "drive": null,
+   "phone": "972585357978"
+  },
+  {
+   "id": "AC7A1F470A9C566AAF05BF25F4A247C9",
+   "sender": "יצחק ינון סלאב",
+   "text": "",
+   "ts": 1797799873000,
+   "date": "2026-12-20",
+   "time": "22:51",
+   "files": [
+    {
+     "name": "מבחן בהלכה הלכות שבת.docx",
+     "size": "28KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1OvaSvqN6YtBEcg3AxsqIQ2tJDRAIebqo/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972585803058"
+  },
+  {
+   "id": "A535CF528712B4C385D9096776A9D472",
+   "sender": "אוֹריה",
+   "text": "תודה רבה!!",
+   "ts": 1797799902000,
+   "date": "2026-12-20",
+   "time": "22:51",
+   "files": [],
+   "drive": null,
+   "phone": "972585357978"
+  },
+  {
+   "id": "AC0ADCBAE57DA40197D1FBD951D0B4FD",
+   "sender": "זהבה",
+   "text": "שאלות יפות. אבל המבחן לא ארוך מידי?",
+   "ts": 1797800065000,
+   "date": "2026-12-20",
+   "time": "22:54",
+   "files": [],
+   "drive": null,
+   "phone": "972502833330"
+  },
+  {
+   "id": "AC9B7107820619383D3094DE4055654C",
+   "sender": "יצחק ינון סלאב",
+   "text": "אולי, כן",
+   "ts": 1797800075000,
+   "date": "2026-12-20",
+   "time": "22:54",
+   "files": [],
+   "drive": null,
+   "phone": "972585803058"
+  },
+  {
+   "id": "AC94ADE85104E4EBBD809B530CCBD0D1",
+   "sender": "יצחק ינון סלאב",
+   "text": "המוקצה מאוד קשה, כדאי לשנות",
+   "ts": 1797800102000,
+   "date": "2026-12-20",
+   "time": "22:55",
+   "files": [],
+   "drive": null,
+   "phone": "972585803058"
   }
  ]
 }

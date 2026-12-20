@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חנן פורת - דמות",
- "updated": "2026-12-19T20:42:51.366Z",
+ "updated": "2026-12-20T18:29:42.598Z",
  "messages": [
   {
    "id": "A597F6063DCEE04D72304B1AF5256B4C",
@@ -1912,6 +1912,466 @@
    "files": [],
    "drive": null,
    "phone": "972525669644"
+  },
+  {
+   "id": "3EB08597213BEB7F275D7F",
+   "sender": "יגאל אלימלך",
+   "text": "גם אני שואל ??",
+   "ts": 1797737735000,
+   "date": "2026-12-20",
+   "time": "05:35",
+   "files": [],
+   "drive": null,
+   "phone": "972546909056"
+  },
+  {
+   "id": "ACA734FE714695A5FE1F6E66299E7F3B",
+   "sender": "פנינה",
+   "text": "הערכה לא נישלחת לביהס, היא מוכנה באתר החמ\"ד. מוזמנים להדפיס ולהשתמש.",
+   "ts": 1797742610000,
+   "date": "2026-12-20",
+   "time": "06:56",
+   "files": [],
+   "drive": null,
+   "phone": "972504525348"
+  },
+  {
+   "id": "3EB0F96C9D0A503A642F52",
+   "sender": "יגאל אלימלך",
+   "text": "אפשר לקבל הכוונה באתר:  איפה בדיוק ??",
+   "ts": 1797745598000,
+   "date": "2026-12-20",
+   "time": "07:46",
+   "files": [],
+   "drive": null,
+   "phone": "972546909056"
+  },
+  {
+   "id": "AC96B648B0A02EFE37F5D08F80A6DBE0",
+   "sender": "לאה איצקוביץ",
+   "text": "https://meyda.education.gov.il/files/hemed/rabanim/porat/posters.pdf",
+   "ts": 1797745673000,
+   "date": "2026-12-20",
+   "time": "07:47",
+   "files": [],
+   "drive": null,
+   "phone": "972546761624"
+  },
+  {
+   "id": "ACB9D7E5C5702EFA7C7A0DA78E8E2AF8",
+   "sender": "לאה איצקוביץ",
+   "text": "https://meyda.education.gov.il/files/hemed/Rabanim/porat/ganim/resume.pdf",
+   "ts": 1797745674000,
+   "date": "2026-12-20",
+   "time": "07:47",
+   "files": [],
+   "drive": null,
+   "phone": "972546761624"
+  },
+  {
+   "id": "AC28C15640B9F0F7650652EC27361A37",
+   "sender": "מור קליין",
+   "text": "אפשר לשלוח שוב את הסרטון המאוייר שעשו לילדים על הרב חנן?",
+   "ts": 1797759895000,
+   "date": "2026-12-20",
+   "time": "11:44",
+   "files": [],
+   "drive": null,
+   "phone": "972548054816"
+  },
+  {
+   "id": "AC07AB5275D46FD5CF31C972FF129D4F",
+   "sender": "רקפת כהן",
+   "text": "https://youtu.be/VegXXNdmxEM?feature=shared",
+   "ts": 1797760217000,
+   "date": "2026-12-20",
+   "time": "11:50",
+   "files": [],
+   "drive": null,
+   "phone": "972546842313"
+  },
+  {
+   "id": "ACE5A827B2265732C82A437C081B9746",
+   "sender": "רקפת כהן",
+   "text": "זה?",
+   "ts": 1797760220000,
+   "date": "2026-12-20",
+   "time": "11:50",
+   "files": [],
+   "drive": null,
+   "phone": "972546842313"
+  },
+  {
+   "id": "AC6AFCB3BBAB4E6291DBA18131E2CF3D",
+   "sender": "מור קליין",
+   "text": "כן. תודה",
+   "ts": 1797760235000,
+   "date": "2026-12-20",
+   "time": "11:50",
+   "files": [],
+   "drive": null,
+   "phone": "972548054816"
+  },
+  {
+   "id": "3ACC3755712ECE715017",
+   "sender": "קרן",
+   "text": "אשמח אם מישהו הכין מסיבת סידור שקשורה לרב חנן",
+   "ts": 1797761117000,
+   "date": "2026-12-20",
+   "time": "12:05",
+   "files": [],
+   "drive": null,
+   "phone": "972533309982"
+  },
+  {
+   "id": "AC2FFC33ACC14DCE7E756024647AC61F",
+   "sender": "תהילה חורי",
+   "text": "חמ\"ד נועם תושיה לאורו של דמות החמ\"ד-הרב חנן פורת זצ\"ל\nזכות גדולה ותודה על כל החומרים המדהימים!\nמבצע אור וטוב, משחקים לאורו ועוד בדרך....",
+   "ts": 1797761420000,
+   "date": "2026-12-20",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "145KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19-wEid7NIGBXW0CEI3ND8Pwq8RBJk7Vw/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19-wEid7NIGBXW0CEI3ND8Pwq8RBJk7Vw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC2DD402265F411A55205D3137F95487",
+   "sender": "תהילה חורי",
+   "text": "",
+   "ts": 1797761421000,
+   "date": "2026-12-20",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "171KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yk09gM6FMejlAzSaceZ4JPpftu6kqmJt/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yk09gM6FMejlAzSaceZ4JPpftu6kqmJt&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC6B2481528D824C617789F081F00EE1",
+   "sender": "תהילה חורי",
+   "text": "",
+   "ts": 1797761424000,
+   "date": "2026-12-20",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "198KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13CsBHBUcDYwh2fFQXcQVL58BBoISRPUP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13CsBHBUcDYwh2fFQXcQVL58BBoISRPUP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC3D0854A79A72696C87E881D4CE8BA4",
+   "sender": "תהילה חורי",
+   "text": "",
+   "ts": 1797761425000,
+   "date": "2026-12-20",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "206KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-QgVjh1pEZFNB51pGYq7AewIakSRoXYs/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-QgVjh1pEZFNB51pGYq7AewIakSRoXYs&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "ACDDA0EEF5D68F72B00201CC661FD518",
+   "sender": "תהילה חורי",
+   "text": "",
+   "ts": 1797761425000,
+   "date": "2026-12-20",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "194KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CRJ9EbSE7lCgKPlwUiXwSFhy1PjfDALi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CRJ9EbSE7lCgKPlwUiXwSFhy1PjfDALi&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC12E466464343E029F552DDCAFD876B",
+   "sender": "תהילה חורי",
+   "text": "",
+   "ts": 1797761426000,
+   "date": "2026-12-20",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "152KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1BRlSBRbdAuMJbT3vUf66y3oILxa3qYTe/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1BRlSBRbdAuMJbT3vUf66y3oILxa3qYTe&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "ACACF1A9AF76EC859EA173EBC690398F",
+   "sender": "תהילה חורי",
+   "text": "",
+   "ts": 1797761427000,
+   "date": "2026-12-20",
+   "time": "12:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "149KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1bfTXkBb29B1IOvRy76CLJG3nft8afyq6/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1bfTXkBb29B1IOvRy76CLJG3nft8afyq6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC686E41A947C5920A6DDE971198A4D9",
+   "sender": "רבקה פרץ",
+   "text": "אני לא מצליחה להוריד כקובץ. אשמח לעזרה🙏",
+   "ts": 1797771528000,
+   "date": "2026-12-20",
+   "time": "14:58",
+   "files": [],
+   "drive": null,
+   "phone": "972506969463"
+  },
+  {
+   "id": "4A02987C7252D15385F8",
+   "sender": "שיר",
+   "text": "",
+   "ts": 1797772377000,
+   "date": "2026-12-20",
+   "time": "15:12",
+   "files": [
+    {
+     "name": "Safari.pdf",
+     "size": "12.9MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1LfNxN7EkBAozgkC2kn1n8iKXo9pimd7q/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549750769"
+  },
+  {
+   "id": "4AD0F62BA800A971C839",
+   "sender": "שיר",
+   "text": "",
+   "ts": 1797772379000,
+   "date": "2026-12-20",
+   "time": "15:12",
+   "files": [
+    {
+     "name": "Safari.pdf",
+     "size": "552KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1E7x0x6M-uQZCkR6xK0HyjuB7otmeUlRG/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549750769"
+  },
+  {
+   "id": "A5152CCC16D8BFAB4EFAE722EBEA1A7D",
+   "sender": "אלינור ח הלוי",
+   "text": "אשמח לדף צביעה של הרב חנן פורת עם כיתוב שנות חיו.",
+   "ts": 1797772790000,
+   "date": "2026-12-20",
+   "time": "15:19",
+   "files": [],
+   "drive": null,
+   "phone": "972527185522"
+  },
+  {
+   "id": "3EB02CCEF86B16D443B4ED",
+   "sender": "פנינה",
+   "text": "מקסים! הקבצים- אתם הכנתם או מוכן מהחמ''ד? וגם הדמות הגדולה של חנו",
+   "ts": 1797789869000,
+   "date": "2026-12-20",
+   "time": "20:04",
+   "files": [],
+   "drive": null,
+   "phone": "972545593996"
+  },
+  {
+   "id": "3EB0DFFC96DB7296CCB5B0",
+   "sender": "אופירה",
+   "text": "יש מקום עם מלאי של סרטונים קצרים על הרב חנן פורת?",
+   "ts": 1797790026000,
+   "date": "2026-12-20",
+   "time": "20:07",
+   "files": [],
+   "drive": null,
+   "phone": "972546233484"
+  },
+  {
+   "id": "ACD0F88B7D7597052378029EE7E30985",
+   "sender": "תהילה חורי",
+   "text": "המשחקים מתוך המרחב של חינוך חברתי ערכי🌟\nהמידע מתוך הערכה של הרב שיינובר\nוהדמות הדפסנו בדפוס",
+   "ts": 1797790054000,
+   "date": "2026-12-20",
+   "time": "20:07",
+   "files": [],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC6B936302696A86F6A624E221D26388",
+   "sender": "תהילה חורי",
+   "text": "במרחב של חינוך חברתי ערכי לדמות החמד",
+   "ts": 1797790070000,
+   "date": "2026-12-20",
+   "time": "20:07",
+   "files": [],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "AC224490A60A1D999D29AE1C8C192E27",
+   "sender": "תהילה חורי",
+   "text": "https://chevrati-erci-chemed.my.canva.site/rav-chanan",
+   "ts": 1797790094000,
+   "date": "2026-12-20",
+   "time": "20:08",
+   "files": [],
+   "drive": null,
+   "phone": "972542529235"
+  },
+  {
+   "id": "3AD5FCA70F598BCD2619",
+   "sender": "אסנת",
+   "text": "הפלקטים עוצבו או נרכשו?",
+   "ts": 1797790543000,
+   "date": "2026-12-20",
+   "time": "20:15",
+   "files": [],
+   "drive": null,
+   "phone": "972546278725"
+  },
+  {
+   "id": "3A4614A13E3571889E73",
+   "sender": "אסנת",
+   "text": "מהמם\nמאיפה הזמנתם אשמח לדעת",
+   "ts": 1797790650000,
+   "date": "2026-12-20",
+   "time": "20:17",
+   "files": [],
+   "drive": null,
+   "phone": "972546278725"
+  },
+  {
+   "id": "3EB003DF54BE9BFFCD1E05",
+   "sender": "דקלה",
+   "text": "",
+   "ts": 1797790777000,
+   "date": "2026-12-20",
+   "time": "20:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "272KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ljlGUDi7qRNRKSOSOcQI2h19vuwm1odJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ljlGUDi7qRNRKSOSOcQI2h19vuwm1odJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525253836"
+  },
+  {
+   "id": "3EB0EA4F7EC01A6150700F",
+   "sender": "דקלה",
+   "text": "",
+   "ts": 1797790779000,
+   "date": "2026-12-20",
+   "time": "20:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "339KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1viIOTTRaNIMS2QjK5UcFFQ4wpcrPvnkc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1viIOTTRaNIMS2QjK5UcFFQ4wpcrPvnkc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525253836"
+  },
+  {
+   "id": "3A1C771E8C47F2A892E7",
+   "sender": "קרן",
+   "text": "https://share.gemini.google/XcZUdtrA1eKV",
+   "ts": 1797790802000,
+   "date": "2026-12-20",
+   "time": "20:20",
+   "files": [],
+   "drive": null,
+   "phone": "972533309982"
+  },
+  {
+   "id": "A5CEDB31E2C3E92019FECBEE0F644681",
+   "sender": "אליהו טרבלסי",
+   "text": "https://claude.ai/artifact/8hgMwatdMWpfiZzePuLUHm",
+   "ts": 1797791249000,
+   "date": "2026-12-20",
+   "time": "20:27",
+   "files": [],
+   "drive": null,
+   "phone": "972544518399"
+  },
+  {
+   "id": "3EB0437C198DC1B2F08AE9",
+   "sender": "אופירה",
+   "text": "מקסים!",
+   "ts": 1797791361000,
+   "date": "2026-12-20",
+   "time": "20:29",
+   "files": [],
+   "drive": null,
+   "phone": "972546233484"
   }
  ]
 }

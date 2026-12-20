@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון AI פרקטי #1",
- "updated": "2026-12-15T18:20:20.672Z",
+ "updated": "2026-12-20T09:02:04.702Z",
  "messages": [
   {
    "id": "3EB0650EF2DB91A0B22B54",
@@ -193,6 +193,26 @@
    "date": "2026-12-15",
    "time": "20:20",
    "files": [],
+   "drive": null,
+   "phone": "972504649722"
+  },
+  {
+   "id": "3EB0394477236F74DC9B10",
+   "sender": "בר שאלתיאל",
+   "text": "שבוע טוב לחברות וחברי המועדון 💜\n\n*השבוע מחכים לכם במועדון 3 לייבים!*\n\n🔹 *קורס סוכני AI: מפגש 1*\n\nיום שני, 21.12, בשעה 17:00\n\nהמפגש הראשון בקורס הסוכנים עם בר שאלתיאל.\n\nנכיר את מיוז - סוכן הAI החדש של מטא שטורף את כל הקלפים:\nhttps://practice-ai.co.il/events/ai-agents-course-live-2026-12-21\n\n🔹 *יצירת וידאו ויראלי עם סוכני AI* - יום שלישי, 22.12, בשעה 20:30\n\nבלייב עם זוהר וענונו, מייסד Kolbo.AI, נראה איך יוצרים סרטונים ויראליים: \nhttps://practice-ai.co.il/events/viral-content-agents-live-2026-12-22\n\n🔹 *שיווק ויצירת תוכן עם AI: מפגש 3*\nיום רביעי, 23.12, בשעה 10:00 בבוקר\nהמפגש השלישי בקורס התוכן עם בר שאלתיאל. הוקים שעוצרים גלילה ומבנים לפוסטים שעובדים, ויוצאים עם פוסטים מוכנים לפרסום \nhttps://practice-ai.co.il/events/content-creation-live-2026-12-21\n\n*הכניסה לכל לייב היא דרך הקישור שלו במועדון 👆*\n\nמחכים לראותכם 💜",
+   "ts": 1797757303000,
+   "date": "2026-12-20",
+   "time": "11:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "229KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1W4pba0Povh6d_2w6YZja8C7Y1IAJ88X5/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1W4pba0Povh6d_2w6YZja8C7Y1IAJ88X5&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972504649722"
   }

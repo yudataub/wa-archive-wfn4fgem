@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-19T22:55:23.497Z",
+ "updated": "2026-12-20T20:22:19.062Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -3480,6 +3480,257 @@
    ],
    "drive": null,
    "phone": "972544518399"
+  },
+  {
+   "id": "ACA870B8708C5D6B7113E25D58C91201",
+   "sender": "kipnis adi",
+   "text": "בוקר טוב, איזה הוספות בתפילה אתם מוסיפים בכיתות בעשרה בטבת (צומות)?",
+   "ts": 1797742633000,
+   "date": "2026-12-20",
+   "time": "06:57",
+   "files": [],
+   "drive": null,
+   "phone": "972526024650"
+  },
+  {
+   "id": "A5EBF295BA68E34624CC268C4383879A",
+   "sender": "מתן - עולם של תוכן",
+   "text": "",
+   "ts": 1797747286000,
+   "date": "2026-12-20",
+   "time": "08:14",
+   "files": [
+    {
+     "name": "סליחות יסודי.pdf",
+     "size": "292KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/13ZHD7_IyJqKNngkXHr8L1U4ndY4DmnsE/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543979764"
+  },
+  {
+   "id": "A5013AE0CAFF3146357C17C444B2A112",
+   "sender": "מתן - עולם של תוכן",
+   "text": "אבינו מלכנו",
+   "ts": 1797747289000,
+   "date": "2026-12-20",
+   "time": "08:14",
+   "files": [],
+   "drive": null,
+   "phone": "972543979764"
+  },
+  {
+   "id": "AC07CFBEAD06BBD00683CB11CAEA48CB",
+   "sender": "אריה ליפו",
+   "text": "",
+   "ts": 1797749583000,
+   "date": "2026-12-20",
+   "time": "08:53",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "16.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/15FHAarmW6lxHmJt_fuq-zVjqT4WpoEGL/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC07CFBEAD06BBD00683CB11CAEA48CB_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=15FHAarmW6lxHmJt_fuq-zVjqT4WpoEGL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972586733866"
+  },
+  {
+   "id": "ACB9574C11639E7923C3FD9C47B83BDE",
+   "sender": "Nativ",
+   "text": "טופל...\nhttps://youtu.be/vUik2t59tDE",
+   "ts": 1797757142000,
+   "date": "2026-12-20",
+   "time": "10:59",
+   "files": [],
+   "drive": null,
+   "phone": "972507800165"
+  },
+  {
+   "id": "ACE4870B8823D50B881E27D090DDF3DB",
+   "sender": "Alon Cohen",
+   "text": "https://www.facebook.com/share/p/1FJ8QcbzQX/",
+   "ts": 1797781334000,
+   "date": "2026-12-20",
+   "time": "17:42",
+   "files": [],
+   "drive": null,
+   "phone": "972502322329"
+  },
+  {
+   "id": "A5BF8D8C8CF54B9D4B622769CE71F664",
+   "sender": "כהן שמואל",
+   "text": "",
+   "ts": 1797783062000,
+   "date": "2026-12-20",
+   "time": "18:11",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "32.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1W1UWOWXBgvna50PSD5SU4LaXx8ZZsNXU/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5BF8D8C8CF54B9D4B622769CE71F664_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1W1UWOWXBgvna50PSD5SU4LaXx8ZZsNXU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526708042"
+  },
+  {
+   "id": "A5CD75CAE3CFE9E42728291D8CC181DF",
+   "sender": "כהן שמואל",
+   "text": "",
+   "ts": 1797783062000,
+   "date": "2026-12-20",
+   "time": "18:11",
+   "files": [
+    {
+     "name": "הגינה הכשרה שלנו.pdf",
+     "size": "14.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1iVguJQi-r0mFDEEAWujK-JZ_SPSTFmxG/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526708042"
+  },
+  {
+   "id": "A5B6E1BC946646E76E62FBA20E52B329",
+   "sender": "כהן שמואל",
+   "text": "כהיערכות לט\"ו בשבט אצלינו בבית ספר, ביקשו הנחיות לקראת הנטיעות בגינה הבית ספרית. מצרף☝🏻",
+   "ts": 1797783085000,
+   "date": "2026-12-20",
+   "time": "18:11",
+   "files": [],
+   "drive": null,
+   "phone": "972526708042"
+  },
+  {
+   "id": "ACA5B00E4D1337C88B8D851F834C60D4",
+   "sender": "יוני גנוט",
+   "text": "לכל אחי ורעיי הרבנים האהובים ה' עמכם😍 ברצוני להזמינכם להופעת ההשקה החגיגית לאלבום המשותף עם בני נ\"י \"נגוניך אבי\" \nבנמל תל אביב.\nמופע חד פעמי עם הרכב מלא ואיכותי והרבה הפתעות.\nנשמח מאוד בבואכם🙏 לינק להזמנת כרטיסים:\nhttps://bama.acum.org.il/%d7%99%d7%95%d7%a0%d7%99-%d7%95%d7%9c%d7%91%d7%99%d7%90-%d7%92%d7%a0%d7%95%d7%98/",
+   "ts": 1797787044000,
+   "date": "2026-12-20",
+   "time": "19:17",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1A91dNK9TgA9dsY9o1w2qQxqvAMrhRDcE/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACA5B00E4D1337C88B8D851F834C60D4_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1A91dNK9TgA9dsY9o1w2qQxqvAMrhRDcE&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972503972976"
+  },
+  {
+   "id": "3A1A26BFCCE679EE6597",
+   "sender": "עותניאל מנצור",
+   "text": "",
+   "ts": 1797787186000,
+   "date": "2026-12-20",
+   "time": "19:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "313KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PNUuYstjAnsSyvE08NOPQnGS8yD5gbkv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PNUuYstjAnsSyvE08NOPQnGS8yD5gbkv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524700429"
+  },
+  {
+   "id": "3A35E3FB114458C07FDB",
+   "sender": "עותניאל מנצור",
+   "text": "https://youtube.com/shorts/7ycGCn0yxZ8\n>>> \nרבנים יקרים!\nאני שמח להזמין אתכם להגיע לכנס הארצי לרבני בתי הספר שיתקיים אי\"ה בה' שבט (13.01) במכללת אורות ישראל ברחובות!\n\n🔗 לתכנית המלאה ולרישום: https://www.orot-israel.co.il/%D7%9B%D7%A0%D7%A1-%D7%A8%D7%91%D7%A0%D7%99%D7%9D.htm\n\nמצפה לראותכם וללמוד יחד!\nהרב ד״ר עותניאל מנצור\nהמפקח הארצי על רבני בתי הספר",
+   "ts": 1797787193000,
+   "date": "2026-12-20",
+   "time": "19:19",
+   "files": [],
+   "drive": null,
+   "phone": "972524700429"
+  },
+  {
+   "id": "AC9379F4D31966C32A42204101CB642D",
+   "sender": "יעקב ביתן",
+   "text": "אני צריך אירוע לילדים והורים כיתה ו‘ הייתי מעוניין בהצעת מחיר והאם אתה עובד עם גפן",
+   "ts": 1797787424000,
+   "date": "2026-12-20",
+   "time": "19:23",
+   "files": [],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "A52E195E62D50C38BC977098C6E7B2EE",
+   "sender": "המוהל הרב יאיר אסולין",
+   "text": "https://youtube.com/shorts/7ycGCn0yxZ8\n>>> \nרבנים יקרים!\nאני שמח להזמין אתכם להגיע לכנס הארצי לרבני בתי הספר שיתקיים אי\"ה בה' שבט (13.01) במכללת אורות ישראל ברחובות!\n\n🔗 לתכנית המלאה ולרישום: https://www.orot-israel.co.il/%D7%9B%D7%A0%D7%A1-%D7%A8%D7%91%D7%A0%D7%99%D7%9D.htm\n\nמצפה לראותכם וללמוד יחד!\nהרב ד״ר עותניאל מנצור\nהמפקח הארצי על רבני בתי הספר",
+   "ts": 1797791946000,
+   "date": "2026-12-20",
+   "time": "20:39",
+   "files": [],
+   "drive": null,
+   "phone": "972508733084"
+  },
+  {
+   "id": "A58F42F8FF775F35E3D0DD4B5B901962",
+   "sender": "המוהל הרב יאיר אסולין",
+   "text": "",
+   "ts": 1797791946000,
+   "date": "2026-12-20",
+   "time": "20:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "313KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1SDtRuA-WE4W86k3W7CAEZArALAr-xg5e/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SDtRuA-WE4W86k3W7CAEZArALAr-xg5e&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508733084"
+  },
+  {
+   "id": "3EB077E03BFEBC53D2F6C6",
+   "sender": "שמואל בן מיכאל",
+   "text": "נדב כהן",
+   "ts": 1797796300000,
+   "date": "2026-12-20",
+   "time": "21:51",
+   "files": [],
+   "drive": null,
+   "phone": "972502498983"
+  },
+  {
+   "id": "AC6CC969DA5B2BC6DBF4CB45265CED7B",
+   "sender": "Alon Cohen",
+   "text": "https://www.facebook.com/share/p/1Wa9dMEum9/",
+   "ts": 1797798129000,
+   "date": "2026-12-20",
+   "time": "22:22",
+   "files": [],
+   "drive": null,
+   "phone": "972502322329"
   }
  ]
 }

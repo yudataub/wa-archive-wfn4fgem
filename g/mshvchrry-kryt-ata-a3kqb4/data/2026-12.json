@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משוחררי קרית אתא",
- "updated": "2026-12-17T15:56:54.179Z",
+ "updated": "2026-12-20T10:40:04.895Z",
  "messages": [
   {
    "id": "3EB04A710337C4E03E77CA",
@@ -202,6 +202,26 @@
      "path": "https://drive.google.com/file/d/1bcBY-Z4afkZYsVwTa4DpIk-hjgB4QBZN/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1bcBY-Z4afkZYsVwTa4DpIk-hjgB4QBZN&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528114222"
+  },
+  {
+   "id": "AC343D0A2360C0B3FDB34C6B10227914",
+   "sender": "רכזת חיילים משוחררים",
+   "text": "📢 *חיילים משוחררים ומסיימי שירות לאומי,* \n*שירות התעסוקה מגיע לקרית אתא לפגישות אישיות. במטרה לסייע במציאת עבודה ובהתאמת הכשרות מקצועיות.*\n\n🗓️ מועד הפגישות: יום שני, 04/01\n ⏰ שעות: 16:00-18:00\n 📍 מיקום: מרכז צעירים, מורדי הגטאות 24.\n\nהנכם מוזמנים להירשם ולשבץ את עצמכם בטבלת השעות בקישור הבא:\n\nhttps://docs.google.com/spreadsheets/d/1PyNgSvdgxrEI5RBfqP3iaLeKwngyLUmsQDkPAq0wEPQ/edit?usp=sharing\n\nנשמח לראותכם!",
+   "ts": 1797763188000,
+   "date": "2026-12-20",
+   "time": "12:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "255KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1YlfakkP4EMzguy3hBOpojSPxjUupxOwt/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1YlfakkP4EMzguy3hBOpojSPxjUupxOwt&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "עדכוני הקהילה – חב\"ד ק. אתא והסביבה",
- "updated": "2026-12-19T21:17:21.902Z",
+ "updated": "2026-12-20T17:07:11.357Z",
  "messages": [
   {
    "id": "AC8AC116ED99560AFA4D58FC8992A543",
@@ -1226,6 +1226,69 @@
    "date": "2026-12-19",
    "time": "23:17",
    "files": [],
+   "drive": null,
+   "phone": "972545707911"
+  },
+  {
+   "id": "AC41E12C5BEDF0D606A78F2C13D10FC0",
+   "sender": "Yosi Mor",
+   "text": "⭐ *מזל טוב!* ⭐\n\nלר' *מוישי* שיחי' *וייס* ולזוגתו,\nלרגל *הולדת הבן*!\n\nשיזכו לגדלו לתורה, לחופה, ולמעשים טובים! 😃",
+   "ts": 1797752516000,
+   "date": "2026-12-20",
+   "time": "09:41",
+   "files": [],
+   "drive": null,
+   "phone": "972545707911"
+  },
+  {
+   "id": "ACF435A19DFC6D1DBC44055AFAFF38B7",
+   "sender": "Yosi Mor",
+   "text": "📣 היום, עשרה בטבת,\nמניין של הישיבה\nלתפילת מנחה: *13:00* 🕐",
+   "ts": 1797761958000,
+   "date": "2026-12-20",
+   "time": "12:19",
+   "files": [],
+   "drive": null,
+   "phone": "972545707911"
+  },
+  {
+   "id": "AC34F3CCE91066ECA162923E23803220",
+   "sender": "Yosi Mor",
+   "text": "📣 טעימה מהמטבח היהודי …\n\n… הערב בשעה *21:00* 🕘‼️\n\n‏---\n*עדכוני הקהילה* - קהילת חב\"ד קרית אתא\n\n_*להצטרפות:*_",
+   "ts": 1797762101000,
+   "date": "2026-12-20",
+   "time": "12:21",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.0MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1ZEmkpFWMOBTBEpg6SxizwkiOPAr8MiFs/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC34F3CCE91066ECA162923E23803220_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1ZEmkpFWMOBTBEpg6SxizwkiOPAr8MiFs&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545707911"
+  },
+  {
+   "id": "ACCEEF753B114A196B14B9D88FBE6754",
+   "sender": "Yosi Mor",
+   "text": "פתחתם את הצום? קפה? אכלתם? אגרתם כוחות? יופי! אין תירוצים! 🤩\nהיום ב-21:00 עד 22:00❕",
+   "ts": 1797786412000,
+   "date": "2026-12-20",
+   "time": "19:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "193KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1q97sfMzQ26_uRztiJBd-C-VZPzu4PG20/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1q97sfMzQ26_uRztiJBd-C-VZPzu4PG20&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972545707911"
   }

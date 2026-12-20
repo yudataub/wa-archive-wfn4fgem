@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מור קנדי - פשוט למשחק 11",
- "updated": "2026-12-08T12:45:29.457Z",
+ "updated": "2026-12-20T17:31:12.940Z",
  "messages": [
   {
    "id": "A528EB54C46DF54A1FCDA7B9B13606F2",
@@ -31,6 +31,17 @@
      "thumb": "https://drive.google.com/thumbnail?id=1EZN1Mhf8WXigkhTaNFq-CsNFr4_1efeq&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972547461614"
+  },
+  {
+   "id": "A5669C0A14280FBD9C7B905149D7CE6A",
+   "sender": "מור קנדי פשוט למשחק",
+   "text": "שעות אחרונות להוספת משחק ללוח המשחקים. מחר אבחר את השניים שיזכו בסדנה:\nhttps://funlearning.co.il/2026/12/international-games-day-community-board/",
+   "ts": 1797787860000,
+   "date": "2026-12-20",
+   "time": "19:31",
+   "files": [],
    "drive": null,
    "phone": "972547461614"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני העל-יסודי",
- "updated": "2026-12-18T07:34:29.456Z",
+ "updated": "2026-12-20T17:20:11.569Z",
  "messages": [
   {
    "id": "3A3F17504DB1C311DA8C",
@@ -886,6 +886,37 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972524700429"
+  },
+  {
+   "id": "3ABFF41F892FB349D485",
+   "sender": "עותניאל מנצור",
+   "text": "",
+   "ts": 1797787200000,
+   "date": "2026-12-20",
+   "time": "19:20",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "313KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gUQNEz7iRA8c1FSjQ7OX1FcbI7ysrIBy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gUQNEz7iRA8c1FSjQ7OX1FcbI7ysrIBy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524700429"
+  },
+  {
+   "id": "3AA9EA5613D5755F0E7B",
+   "sender": "עותניאל מנצור",
+   "text": "https://youtube.com/shorts/7ycGCn0yxZ8\n>>> \nרבנים יקרים!\nאני שמח להזמין אתכם להגיע לכנס הארצי לרבני בתי הספר שיתקיים אי\"ה בה' שבט (13.01) במכללת אורות ישראל ברחובות!\n\n🔗 לתכנית המלאה ולרישום: https://www.orot-israel.co.il/%D7%9B%D7%A0%D7%A1-%D7%A8%D7%91%D7%A0%D7%99%D7%9D.htm\n\nמצפה לראותכם וללמוד יחד!\nהרב ד״ר עותניאל מנצור\nהמפקח הארצי על רבני בתי הספר",
+   "ts": 1797787204000,
+   "date": "2026-12-20",
+   "time": "19:20",
+   "files": [],
    "drive": null,
    "phone": "972524700429"
   }

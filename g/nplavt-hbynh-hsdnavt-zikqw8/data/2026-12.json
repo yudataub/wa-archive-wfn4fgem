@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-12-19T17:53:19.888Z",
+ "updated": "2026-12-20T08:08:32.449Z",
  "messages": [
   {
    "id": "3EB0A8719BB4AAC396A5F6",
@@ -404,6 +404,67 @@
    ],
    "drive": null,
    "phone": "972522548451"
+  },
+  {
+   "id": "3EB0FE11CCC54DEE316B73",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "בוקר טוב 🌿 אספתי לכם שישה רעיונות מפתיעים שאפשר לבקש מ־Muse.\nאיזה מספר הכי מסקרן אתכם? כתבו לי 1–6.\n\nלתכנים נוספים, הצטרפו לקבוצה שלי ״הוראה יצירתית עם AI״:",
+   "ts": 1797753501000,
+   "date": "2026-12-20",
+   "time": "09:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "276KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rvc-c82yTWJUUQMoyxaaDp2Yj59T84b4/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rvc-c82yTWJUUQMoyxaaDp2Yj59T84b4&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB05B0A26972D07EA3AFA",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "הנה דוגמה לאווטאר מדבר שמסביר שיעור.\n*המלצה חמה:* לפני שיוצרים סרטון אווטאר מדבר, בקשו קודם רק את ההקלטה. האזינו, בדקו שההגייה וההטעמה מושלמות, ורק אז בקשו ליצור את הסרטון עם הסאונד המאושר.",
+   "ts": 1797753516000,
+   "date": "2026-12-20",
+   "time": "09:58",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "870KB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1_K7h0ID8aKXE_Qm6Ns-De0TRT7TQFcTA/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB05B0A26972D07EA3AFA_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1_K7h0ID8aKXE_Qm6Ns-De0TRT7TQFcTA&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB04ABA2B005FC8368D48",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "תקופת המבחנים מתקרבת, וזה הזמן להיעזר במקריא המבחנים שפיתחתי.\n\nבניתי אותו בשביל מורים שצריכים להכין הקראה לתלמידים שלהם. מעלים את המבחן כקובץ PDF או כתמונה, המערכת מחלקת אותו לשאלות, והתלמיד מקשיב להקראה של כל שאלה בנפרד, בקצב שלו.\n\nאפשר לערוך את ההקראה, ולהיעזר בנקדן המובנה כדי להוסיף ניקוד במקומות שבהם ההגייה לא ברורה.\n\nמוזמנים לנסות:\nhttps://examaccess-pro-v2.onrender.com\n\nזה עדיין כלי חדש, אז אם משהו לא עובד, אשמח שתכתבו לי.\n\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\n✨ שירה",
+   "ts": 1797754104000,
+   "date": "2026-12-20",
+   "time": "10:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "274KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1AZllg1H9Jm7fner53WL0jU1f_wWRYrwQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1AZllg1H9Jm7fner53WL0jU1f_wWRYrwQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
   }
  ]
 }
