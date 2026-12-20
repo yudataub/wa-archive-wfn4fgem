@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בזווית אחרת | כלים בחינם לרבנים ומרצים",
- "updated": "2026-12-20T21:03:19.709Z",
+ "updated": "2026-12-20T22:13:20.802Z",
  "messages": [
   {
    "id": "3EB04867034BD9F17B8A6E",
@@ -10751,6 +10751,48 @@
    "files": [],
    "drive": null,
    "phone": "972527190180"
+  },
+  {
+   "id": "ACC6F2F2FF476C077BF3F7A7BED1E26A",
+   "sender": "רועי כהן",
+   "text": "\"בדקנו. השיעור החדש לא הגיע אלינו, ההעלאה נקטעה בהתחלה בגלל החיבור. תנסה שוב כשאתה מחובר ל־WiFi יציב. בזמן ההעלאה תשאיר את המסך דלוק ואל תצא מהדף, עד שכתוב 'עלה ✓'. אם זה שוב נתקע, תשלח לי את הסרטון בוואטסאפ ואעלה אותו בשבילך.\"",
+   "ts": 1797801086000,
+   "date": "2026-12-20",
+   "time": "23:11",
+   "files": [],
+   "drive": null,
+   "phone": "972542104147"
+  },
+  {
+   "id": "A56C724FCEF1FC37205ABBE559F8D794",
+   "sender": "אלירן סעידיאן",
+   "text": "תודה רבה",
+   "ts": 1797802574000,
+   "date": "2026-12-20",
+   "time": "23:36",
+   "files": [],
+   "drive": null,
+   "phone": "972526446736"
+  },
+  {
+   "id": "ACD31935C923DA6D9EA487223C8DB9D1",
+   "sender": "מורשת רב מאיר שלמה זצוק\"ל",
+   "text": "",
+   "ts": 1797804769000,
+   "date": "2026-12-21",
+   "time": "00:12",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "129KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1EForHbvC_FqMeoOBmWC5rIYDUzolbCX-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1EForHbvC_FqMeoOBmWC5rIYDUzolbCX-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527660731"
   }
  ]
 }

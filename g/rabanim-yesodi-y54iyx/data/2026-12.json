@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-20T20:22:19.062Z",
+ "updated": "2026-12-20T21:35:50.248Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -3537,7 +3537,8 @@
      "path": "https://drive.google.com/file/d/15FHAarmW6lxHmJt_fuq-zVjqT4WpoEGL/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC07CFBEAD06BBD00683CB11CAEA48CB_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=15FHAarmW6lxHmJt_fuq-zVjqT4WpoEGL&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=15FHAarmW6lxHmJt_fuq-zVjqT4WpoEGL&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-2/v/2026-12/AC07CFBEAD06BBD00683CB11CAEA48CB_0.mp4"
     }
    ],
    "drive": null,
@@ -3580,7 +3581,8 @@
      "path": "https://drive.google.com/file/d/1W1UWOWXBgvna50PSD5SU4LaXx8ZZsNXU/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A5BF8D8C8CF54B9D4B622769CE71F664_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1W1UWOWXBgvna50PSD5SU4LaXx8ZZsNXU&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1W1UWOWXBgvna50PSD5SU4LaXx8ZZsNXU&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-3/v/2026-12/A5BF8D8C8CF54B9D4B622769CE71F664_0.mp4"
     }
    ],
    "drive": null,
@@ -3631,7 +3633,8 @@
      "path": "https://drive.google.com/file/d/1A91dNK9TgA9dsY9o1w2qQxqvAMrhRDcE/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACA5B00E4D1337C88B8D851F834C60D4_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1A91dNK9TgA9dsY9o1w2qQxqvAMrhRDcE&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1A91dNK9TgA9dsY9o1w2qQxqvAMrhRDcE&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-3/v/2026-12/ACA5B00E4D1337C88B8D851F834C60D4_0.mp4"
     }
    ],
    "drive": null,
@@ -3731,6 +3734,28 @@
    "files": [],
    "drive": null,
    "phone": "972502322329"
+  },
+  {
+   "id": "3EB050551CE202482C54AC",
+   "sender": "עובד נתן",
+   "text": "ממש יפה, ישר כח",
+   "ts": 1797802197000,
+   "date": "2026-12-20",
+   "time": "23:29",
+   "files": [],
+   "drive": null,
+   "phone": "972524380505"
+  },
+  {
+   "id": "AC8C5E21F1B0DFC2EBEF2C895C21A8F1",
+   "sender": "Daniel",
+   "text": "למסקנה, עברנו את ה20?",
+   "ts": 1797802540000,
+   "date": "2026-12-20",
+   "time": "23:35",
+   "files": [],
+   "drive": null,
+   "phone": "972526617255"
   }
  ]
 }
