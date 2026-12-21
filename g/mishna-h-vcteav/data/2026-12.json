@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה כתה ה מפמ\"ר",
- "updated": "2026-12-21T19:39:54.718Z",
+ "updated": "2026-12-21T21:34:52.083Z",
  "messages": [
   {
    "id": "3A1DADC29B19E14B2470",
@@ -444,6 +444,28 @@
    "files": [],
    "drive": null,
    "phone": "972522229882"
+  },
+  {
+   "id": "3EB063A4969A94F328AAAA",
+   "sender": "חן לביא",
+   "text": "סליחה אני רואה את כמות הבקשות שלכם🙏 אני יוצרת פשוט קישור פתוח. אשלח",
+   "ts": 1797888718000,
+   "date": "2026-12-21",
+   "time": "23:31",
+   "files": [],
+   "drive": null,
+   "phone": "972587708082"
+  },
+  {
+   "id": "3EB0CB2BE6AC509BFB5164",
+   "sender": "חן לביא",
+   "text": "https://drive.google.com/drive/folders/13QjmpitO21NA0IvQ_nwpLgrKDfHosu0v?usp=sharing",
+   "ts": 1797888868000,
+   "date": "2026-12-21",
+   "time": "23:34",
+   "files": [],
+   "drive": null,
+   "phone": "972587708082"
   }
  ]
 }

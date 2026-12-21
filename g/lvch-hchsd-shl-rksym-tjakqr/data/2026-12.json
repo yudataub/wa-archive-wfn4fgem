@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-21T20:29:51.080Z",
+ "updated": "2026-12-21T22:40:44.409Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -6942,7 +6942,8 @@
      "path": "https://drive.google.com/file/d/1Ejwgr_JRyLPYLK-uNSfR4OHq9ktArJsr/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACB144ADE7F0DB78802B6DDA5AD2F4E8_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1Ejwgr_JRyLPYLK-uNSfR4OHq9ktArJsr&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1Ejwgr_JRyLPYLK-uNSfR4OHq9ktArJsr&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-shl-rksym-tjakqr/v/2026-12/ACB144ADE7F0DB78802B6DDA5AD2F4E8_0.mp4"
     }
    ],
    "drive": null,
@@ -7293,6 +7294,37 @@
    "files": [],
    "drive": null,
    "phone": "972583214490"
+  },
+  {
+   "id": "ACB2122EA2F64041D217FA6662E9D071",
+   "sender": "1",
+   "text": "",
+   "ts": 1797890184000,
+   "date": "2026-12-21",
+   "time": "23:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "125KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gcR8_FgsyeTnbbDJazAzLW-q9s2sBhui/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gcR8_FgsyeTnbbDJazAzLW-q9s2sBhui&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528372111"
+  },
+  {
+   "id": "ACE9737E6AF42DA5ED11DB98ADB28B8D",
+   "sender": "Orel Aslan",
+   "text": "*חברים יקרים יולדת בהחייאה!!!*\nאלינור בת חגית \n*עכשיו עכשיו עכשיו*",
+   "ts": 1797892841000,
+   "date": "2026-12-22",
+   "time": "00:40",
+   "files": [],
+   "drive": null,
+   "phone": "972555515929"
   }
  ]
 }

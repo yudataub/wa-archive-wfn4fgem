@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קופת החסד קרית אתא - גברים",
- "updated": "2026-12-21T18:52:19.537Z",
+ "updated": "2026-12-21T21:11:21.729Z",
  "messages": [
   {
    "id": "AC0A656C9D7021E0CEA3E27AFCB55519",
@@ -1659,11 +1659,32 @@
      "path": "https://drive.google.com/file/d/13xJdORjYlV9rppdRQKX2q6AoaSidSloQ/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A583FEED027A4D9EBF10DC9214ED998C_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=13xJdORjYlV9rppdRQKX2q6AoaSidSloQ&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=13xJdORjYlV9rppdRQKX2q6AoaSidSloQ&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-kvpt-hchsd-kryt-ata-gbry-iszaxh/v/2026-12/A583FEED027A4D9EBF10DC9214ED998C_0.mp4"
     }
    ],
    "drive": null,
    "phone": "972583214490"
+  },
+  {
+   "id": "AC655359A73370148FFEBADDF4428F5B",
+   "sender": "שמואל מלול",
+   "text": "*מעמד כבוד התורה נערך בקרית אתא* בהשתתפות מאות מתושבי העיר, רבני העיר ורבני הקהילות, ראש העיר יעקב פרץ,  יו\"ר המועצה\"ד רפי אילוז, חברי מועצה\"ע יוני מנחם שלום ממליה ויוסף חזן. \nשהגיעו לחלוק כבוד למרן הראשון לציון הרב יצחק יוסף שליט\"א.\nמרן נשא דברי חיזוק והתעוררות, לצד שיח קרוב עם הקהל ובני הקהילה המקומית.\nוהביע הערכה לעמלי התורה וחיזוק המוסדות התורניים בעיר.\nבסיום המעמד נרשמה התרוממות רוח גדולה בקרב המשתתפים, שזכו לברכות ולרגעים של השראה.\n\n*‏להצטרפות לקבוצת הווטסאפ שלנו*",
+   "ts": 1797887462000,
+   "date": "2026-12-21",
+   "time": "23:11",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "258KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ASCyHP3JFLKcaTXlvu2YKV-xYJjLgbJy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ASCyHP3JFLKcaTXlvu2YKV-xYJjLgbJy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504247737"
   }
  ]
 }
