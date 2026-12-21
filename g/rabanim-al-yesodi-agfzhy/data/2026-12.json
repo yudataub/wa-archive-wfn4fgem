@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני העל-יסודי",
- "updated": "2026-12-20T17:20:11.569Z",
+ "updated": "2026-12-21T18:11:18.890Z",
  "messages": [
   {
    "id": "3A3F17504DB1C311DA8C",
@@ -919,6 +919,99 @@
    "files": [],
    "drive": null,
    "phone": "972524700429"
+  },
+  {
+   "id": "3EB068A0FBB4971109349D",
+   "sender": "eliel",
+   "text": "שלום\nיש איזו דרך לקבוע פגישה לתלמידים עם הראשון לציון הרב דוד יוסף?\nאיש קשר?",
+   "ts": 1797850876000,
+   "date": "2026-12-21",
+   "time": "13:01",
+   "files": [],
+   "drive": null,
+   "phone": "972528915211"
+  },
+  {
+   "id": "AC1E79B1952DEFF59673765CC5C70FE2",
+   "sender": "הרב יוסף קורקוס",
+   "text": "לימוד גמרא לשם שמים לתלמידים המעוניינים לסיים מסכת שלימה.",
+   "ts": 1797868319000,
+   "date": "2026-12-21",
+   "time": "17:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "221KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ZdGRXg_sjDnRE6JY_HcECFAPAP4z8y0-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ZdGRXg_sjDnRE6JY_HcECFAPAP4z8y0-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545321263"
+  },
+  {
+   "id": "AC9837695F0D2276FF021062A82BDED9",
+   "sender": "אלחנן איזק",
+   "text": "",
+   "ts": 1797876445000,
+   "date": "2026-12-21",
+   "time": "20:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "438KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1WNmujICCq7p9UGKvIp5y8urK_BDThcMW/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1WNmujICCq7p9UGKvIp5y8urK_BDThcMW&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526709769"
+  },
+  {
+   "id": "AC92298A499583757520F76486395BFD",
+   "sender": "אלחנן איזק",
+   "text": "*שמי אלחנן איזק* מומחה להתמודדות עם כפייתיות, מלווה הורים ומתמודדים.\n מזמין אתכם למפגש חינמי בו נחשף למקורות יסודיים המדברים על ואל המקום בו נמצאים המתמודדים ומעניקים כוח, דרך ותקווה לצמיחה נכונה בעז\"ה.\n אני עצמי התמודדתי ומשם אני מדבר.\n יום שני יח טבת (28.12) בשעה 19:00 בזום (קישור ישלח למייל). להרשמה 👈: https://docs.google.com/forms/d/e/1FAIpQLSdsodgFjs8Y57m-cgGypnom6Pg1kYp5Ni22Sjxj8YUUZGZzWg/viewform?usp=header\n כאן תוכלו לקרוא עלי ועל מה שאני עושה👈\nhttps://drive.google.com/file/d/1HHVh1H4iVu6AxtbDbTTrTNqb6pSvqzcH/view\n*אלחנן איזק* \n0526709769             \nלשליחת ווטסאפ 👈\nhttps://wa.me/972526709769?text=אשמח+לפרטים",
+   "ts": 1797876446000,
+   "date": "2026-12-21",
+   "time": "20:07",
+   "files": [],
+   "drive": null,
+   "phone": "972526709769"
+  },
+  {
+   "id": "AC5B6ADCAFF1711169701386FA26E5EC",
+   "sender": "אלעד",
+   "text": "",
+   "ts": 1797876669000,
+   "date": "2026-12-21",
+   "time": "20:11",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "310KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1tSdDxmEN4BgBKBFaDCBdgWgTCXvOnzv7/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1tSdDxmEN4BgBKBFaDCBdgWgTCXvOnzv7&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509018403"
+  },
+  {
+   "id": "ACEE991DC0FC8A32959F1266FC171A2E",
+   "sender": "אלעד",
+   "text": "לרישום ליום החשיפה\nhttps://21landing.zst.co.il/rishfei-lev\nלהצטרפות לקבוצה שקטה של עדכונים",
+   "ts": 1797876670000,
+   "date": "2026-12-21",
+   "time": "20:11",
+   "files": [],
+   "drive": null,
+   "phone": "972509018403"
   }
  ]
 }

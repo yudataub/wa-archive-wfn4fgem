@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-20T13:57:08.246Z",
+ "updated": "2026-12-21T14:23:15.004Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -2150,6 +2150,46 @@
    ],
    "drive": null,
    "phone": "972545415296"
+  },
+  {
+   "id": "A5F8E18EFEB88550646BFC57FD2E48C9",
+   "sender": "בן ישי",
+   "text": "",
+   "ts": 1797847603000,
+   "date": "2026-12-21",
+   "time": "12:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "507KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1eRpNBAVw0en806US6v92Z8vD4HSAWGDx/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1eRpNBAVw0en806US6v92Z8vD4HSAWGDx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525516470"
+  },
+  {
+   "id": "AC9BDCBCD814256A316E1BEA3E5218CB",
+   "sender": "#",
+   "text": "",
+   "ts": 1797862976000,
+   "date": "2026-12-21",
+   "time": "16:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "265KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1UnB57DrkzxH4MP0_IGPDQHy6mnunWOlq/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1UnB57DrkzxH4MP0_IGPDQHy6mnunWOlq&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972559943930"
   }
  ]
 }

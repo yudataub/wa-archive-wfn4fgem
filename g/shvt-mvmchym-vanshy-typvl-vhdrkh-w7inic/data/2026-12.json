@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שות מומחים ואנשי טיפול והדרכה",
- "updated": "2026-12-20T18:01:12.198Z",
+ "updated": "2026-12-21T18:27:49.130Z",
  "messages": [
   {
    "id": "AC686F7ED59A51AB3F980AE2936D35AD",
@@ -4097,6 +4097,47 @@
    "files": [],
    "drive": null,
    "phone": "972544918799"
+  },
+  {
+   "id": "AC5D03FD19DFFBED70CAB45FF6A9A1D3",
+   "sender": "אביאל צברי",
+   "text": "ערב טוב \nמחפש מטפל מנוסה מאוד למטופל עם דיכאון עמוק. מטופל תרופתית , ללא הטבה.\n\nבנתיבות והאזור הצמוד.\n\nפרטים נוספים בפרטי🙏",
+   "ts": 1797875646000,
+   "date": "2026-12-21",
+   "time": "19:54",
+   "files": [],
+   "drive": null,
+   "phone": "972549990455"
+  },
+  {
+   "id": "ACBB9960E7FF270108AB14494892C61A",
+   "sender": "רובל קדוש",
+   "text": "@233844192104591",
+   "ts": 1797875695000,
+   "date": "2026-12-21",
+   "time": "19:54",
+   "files": [],
+   "drive": null,
+   "phone": "972527560112"
+  },
+  {
+   "id": "ACD301856FBB8E1C934DD004F08E8F94",
+   "sender": "Neta Shemesh",
+   "text": "",
+   "ts": 1797877645000,
+   "date": "2026-12-21",
+   "time": "20:27",
+   "files": [
+    {
+     "name": "מענים טיפוליים (1).pdf",
+     "size": "244KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1jBtiW4VxJwcfQFfjKbr6UqbZSy44WI3Z/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545711060"
   }
  ]
 }

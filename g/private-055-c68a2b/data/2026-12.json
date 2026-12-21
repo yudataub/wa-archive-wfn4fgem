@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות 055",
- "updated": "2026-12-18T07:52:27.772Z",
+ "updated": "2026-12-21T06:02:30.403Z",
  "messages": [
   {
    "id": "AC1EDCFD548DEF1368DD3BD0E73FB528",
@@ -500,6 +500,74 @@
    "drive": null,
    "thread": "משה ורחל טאוב",
    "phone": "972542403081"
+  },
+  {
+   "id": "ACA115757A034A6F607AAF473E0201C0",
+   "sender": "אני",
+   "text": "פרסם את המודעה החדשה בקבוצת הרצאות של רבנים",
+   "ts": 1797832820000,
+   "date": "2026-12-21",
+   "time": "08:00",
+   "files": [],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC3A4057E6370A8453D21510DA09BF41",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797832896000,
+   "date": "2026-12-21",
+   "time": "08:01",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "26KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1QSY6vVJ9WaxJSNrXEAFDezK6aknkjzIz/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC61A227E56CB703C30EBF42BF24745C",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797832924000,
+   "date": "2026-12-21",
+   "time": "08:02",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "23KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1fcZ-NyGZvfCR1e-8Vv1I0WchAfDk8YjD/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
+  },
+  {
+   "id": "AC1002DE3741044738712E01E3507DE1",
+   "sender": "אני",
+   "text": "",
+   "ts": 1797832948000,
+   "date": "2026-12-21",
+   "time": "08:02",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "18KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1c0Zo4F2BYBI9Rpz9cPYs6xneZpZBvCUW/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "thread": "אריה יונה"
   }
  ]
 }

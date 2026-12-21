@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מסירות ומציאות רחוב בקרית אתא",
- "updated": "2026-12-17T10:32:49.203Z",
+ "updated": "2026-12-21T07:00:37.947Z",
  "messages": [
   {
    "id": "3AF9B0EAC17B99D08E67",
@@ -463,6 +463,142 @@
    ],
    "drive": null,
    "phone": "972522828512"
+  },
+  {
+   "id": "AC61C702B260A32F1863C1ACF739E712",
+   "sender": "ויקטוריה",
+   "text": "בוקר טוב \nמחפשת ראנר בצבע בורדו כזה",
+   "ts": 1797828403000,
+   "date": "2026-12-21",
+   "time": "06:46",
+   "files": [],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "AC254CDDF46710F27D9AFFFEB2204A5B",
+   "sender": "ויקטוריה",
+   "text": "",
+   "ts": 1797828404000,
+   "date": "2026-12-21",
+   "time": "06:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "65KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC254CDDF46710F27D9AFFFEB2204A5B_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "ACC91725BBFD884132AE6D1D406527DD",
+   "sender": "ויקטוריה",
+   "text": "האם מישהי מוסרת או יודעת היכן לרכוש \nתודה",
+   "ts": 1797828404000,
+   "date": "2026-12-21",
+   "time": "06:46",
+   "files": [],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "ACA9A4736488274E0B8FC480FB22F321",
+   "sender": "יעקובה",
+   "text": "אני חושבת שבסטוק אפשר למצוא",
+   "ts": 1797834260000,
+   "date": "2026-12-21",
+   "time": "08:24",
+   "files": [],
+   "drive": null,
+   "phone": "972507119828"
+  },
+  {
+   "id": "2AF996076E7B2E770A08",
+   "sender": "שוהם פיננסים",
+   "text": "גם כל חנות בדים",
+   "ts": 1797834996000,
+   "date": "2026-12-21",
+   "time": "08:36",
+   "files": [],
+   "drive": null,
+   "phone": "972526660231"
+  },
+  {
+   "id": "ACC18F316FF3F05722D5E13D0E3AD154",
+   "sender": "ויקטוריה",
+   "text": "תודה , אחפש",
+   "ts": 1797836235000,
+   "date": "2026-12-21",
+   "time": "08:57",
+   "files": [],
+   "drive": null,
+   "phone": "972528969584"
+  },
+  {
+   "id": "2A9D6E66FE9F0D337A33",
+   "sender": "שוהם פיננסים",
+   "text": "למסירה מעילים לבנים חדשים",
+   "ts": 1797836392000,
+   "date": "2026-12-21",
+   "time": "08:59",
+   "files": [],
+   "drive": null,
+   "phone": "972526660231"
+  },
+  {
+   "id": "2A62710ED8E7FB4C59B2",
+   "sender": "שוהם פיננסים",
+   "text": "",
+   "ts": 1797836401000,
+   "date": "2026-12-21",
+   "time": "09:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "212KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1JbAthx1Z0hI9l6WPVnROmjniCaf_tS39/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1JbAthx1Z0hI9l6WPVnROmjniCaf_tS39&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526660231"
+  },
+  {
+   "id": "2ADD51CDFEADD7F11987",
+   "sender": "שוהם פיננסים",
+   "text": "",
+   "ts": 1797836401000,
+   "date": "2026-12-21",
+   "time": "09:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "263KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/12mjYfZB7CVmHnG0AXmDco1TxZaU-yYa1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=12mjYfZB7CVmHnG0AXmDco1TxZaU-yYa1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526660231"
+  },
+  {
+   "id": "2A9A6156C0842B567B28",
+   "sender": "שוהם פיננסים",
+   "text": "ופיג׳מות חמות לילדות ובגדים לגילאים 10-14 בנים ובנות",
+   "ts": 1797836424000,
+   "date": "2026-12-21",
+   "time": "09:00",
+   "files": [],
+   "drive": null,
+   "phone": "972526660231"
   }
  ]
 }

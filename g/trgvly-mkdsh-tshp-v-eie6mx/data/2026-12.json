@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "תרגולי מקדש תשפ''ו",
- "updated": "2026-12-18T13:07:34.696Z",
+ "updated": "2026-12-21T15:39:46.243Z",
  "messages": [
   {
    "id": "AC3DC99163BFD6021A7C34208CDB4357",
@@ -77,6 +77,26 @@
    "files": [],
    "drive": null,
    "phone": "972556699894"
+  },
+  {
+   "id": "A5774666CB2662BBFD9122FA2E8D40BD",
+   "sender": "שלחו הודעה",
+   "text": "📢 אבו עלי אקספרס — עכשיו גם בוואטסאפ!\n\nההצלחה מטלגרם מגיעה לוואטסאפ 🔥\nהצטרפו וקבלו את העדכונים ישירות לוואטסאפ שלכם",
+   "ts": 1797867562000,
+   "date": "2026-12-21",
+   "time": "17:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "179KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1svzTuoi6-HT8tcjPpZAXPbUyzE85HVIz/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1svzTuoi6-HT8tcjPpZAXPbUyzE85HVIz&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972538995574"
   }
  ]
 }

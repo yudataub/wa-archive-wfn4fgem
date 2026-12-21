@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-20T03:47:59.443Z",
+ "updated": "2026-12-21T04:11:28.545Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -563,6 +563,26 @@
      "path": "https://drive.google.com/file/d/1fHMgBa0kjQAXOezBcedgo7OhH7KF1rct/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1fHMgBa0kjQAXOezBcedgo7OhH7KF1rct&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AB67C487D16900BF26C",
+   "sender": ".",
+   "text": "״כהן שבא ומקריב קרבנותיו״ (רש״י ערכין לד, א).",
+   "ts": 1797826258000,
+   "date": "2026-12-21",
+   "time": "06:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "166KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1GRalS0X6hXS9CWy6BnzLeBk21M7AK6kx/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1GRalS0X6hXS9CWy6BnzLeBk21M7AK6kx&sz=w1200"
     }
    ],
    "drive": null,

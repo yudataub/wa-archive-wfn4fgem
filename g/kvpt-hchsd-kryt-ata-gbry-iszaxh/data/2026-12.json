@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קופת החסד קרית אתא - גברים",
- "updated": "2026-12-20T16:06:40.321Z",
+ "updated": "2026-12-21T18:52:19.537Z",
  "messages": [
   {
    "id": "AC0A656C9D7021E0CEA3E27AFCB55519",
@@ -1583,6 +1583,87 @@
    "files": [],
    "drive": null,
    "phone": "972587132636"
+  },
+  {
+   "id": "ACC395838960263380ECC3538E0EC77D",
+   "sender": "חזקי סולומונס",
+   "text": "",
+   "ts": 1797830988000,
+   "date": "2026-12-21",
+   "time": "07:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "246KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1MQSP2zz9p07g4VL0BWDKWqs_b_yqkkHB/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1MQSP2zz9p07g4VL0BWDKWqs_b_yqkkHB&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587161155"
+  },
+  {
+   "id": "ACED2E862990A5A54C4D67659A97E4A4",
+   "sender": "אמונה נותנת את הכוח",
+   "text": "לבירורים \n0533424207",
+   "ts": 1797855871000,
+   "date": "2026-12-21",
+   "time": "14:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "157KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1EHLNMZMfk22rVLjwJm2AbluzTxIVSvFR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1EHLNMZMfk22rVLjwJm2AbluzTxIVSvFR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525962026"
+  },
+  {
+   "id": "A59041FF4467DD2855FE50943E893BF0",
+   "sender": "בית המפתח",
+   "text": "",
+   "ts": 1797859093000,
+   "date": "2026-12-21",
+   "time": "15:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "197KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13L7Rn8fqcAegLRljCngQoMYycaHg0erV/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13L7Rn8fqcAegLRljCngQoMYycaHg0erV&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972556666000"
+  },
+  {
+   "id": "A583FEED027A4D9EBF10DC9214ED998C",
+   "sender": "עזריאל גנץ",
+   "text": "*צומת יגור חסום לכל הכיוונים בעקבות הפגנת הימין המתקיימת במקום.*\n\nהמשטרה מפנה את הנהגים לדרכים חלופיות, אך בשלב זה אינה פועלת לפינוי המפגינים.\n\nמומלץ להימנע מהגעה לאזור.\n\n*להצטרפות לסטטוס החרדי בצפון לחצו כאן 👇*\nhttps://wa.me/972509122190?text=אני%20רוצה%20להצטרף%20לסטטוס%20החרדי%20בצפון",
+   "ts": 1797879124000,
+   "date": "2026-12-21",
+   "time": "20:52",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/13xJdORjYlV9rppdRQKX2q6AoaSidSloQ/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A583FEED027A4D9EBF10DC9214ED998C_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=13xJdORjYlV9rppdRQKX2q6AoaSidSloQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972583214490"
   }
  ]
 }

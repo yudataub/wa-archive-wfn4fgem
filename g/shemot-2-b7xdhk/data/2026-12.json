@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שמות 2 ויהושע",
- "updated": "2026-12-20T17:29:11.697Z",
+ "updated": "2026-12-21T17:58:18.634Z",
  "messages": [
   {
    "id": "AC260BAB33C0B0692CEF083CADCF80AD",
@@ -459,6 +459,336 @@
    "files": [],
    "drive": null,
    "phone": "972586379408"
+  },
+  {
+   "id": "AC6F566F9E16AF0E3AD54981B210D661",
+   "sender": ".",
+   "text": "בוקר טוב\nמחפשת דף חזרה ומבחן ליהושע פרקים א-ה",
+   "ts": 1797825697000,
+   "date": "2026-12-21",
+   "time": "06:01",
+   "files": [],
+   "drive": null,
+   "phone": "972586693454"
+  },
+  {
+   "id": "ACB5E843E4C599E3D94A9DF85AE88590",
+   "sender": ".",
+   "text": "אפשר לשלוח שוב את כל דפי העבודה על המכות בבקשה?",
+   "ts": 1797825819000,
+   "date": "2026-12-21",
+   "time": "06:03",
+   "files": [],
+   "drive": null,
+   "phone": "972586693454"
+  },
+  {
+   "id": "3AD8D208C85AEC905EBF",
+   "sender": "עמית ויצמן",
+   "text": "מהמםםם אפשר לשלוח שוב?",
+   "ts": 1797833797000,
+   "date": "2026-12-21",
+   "time": "08:16",
+   "files": [],
+   "drive": null,
+   "phone": "972526262760"
+  },
+  {
+   "id": "3EB0C6225678FF7B3F8D07",
+   "sender": "מיכל שרביט",
+   "text": "אפשר להקפיץ את החוברת שוב?🙏",
+   "ts": 1797834254000,
+   "date": "2026-12-21",
+   "time": "08:24",
+   "files": [],
+   "drive": null,
+   "phone": "972535392813"
+  },
+  {
+   "id": "3EB06EBCBC65E611A59BF2",
+   "sender": "אתי צדוק",
+   "text": "מחפשת תמונות של 10 המכות לתליה בכתה",
+   "ts": 1797837253000,
+   "date": "2026-12-21",
+   "time": "09:14",
+   "files": [],
+   "drive": null,
+   "phone": "972543166720"
+  },
+  {
+   "id": "3EB0B7405A5B59F88C79DA",
+   "sender": "פסי סילבר",
+   "text": "יש למרפד מחשבת בצלאל בבני ברק פלקט מהמם",
+   "ts": 1797838645000,
+   "date": "2026-12-21",
+   "time": "09:37",
+   "files": [],
+   "drive": null,
+   "phone": "972538238573"
+  },
+  {
+   "id": "3EB0F2F504C120D88D8E25",
+   "sender": "פסי סילבר",
+   "text": "יש להם גם אתר ורכישה מהאתר",
+   "ts": 1797838647000,
+   "date": "2026-12-21",
+   "time": "09:37",
+   "files": [],
+   "drive": null,
+   "phone": "972538238573"
+  },
+  {
+   "id": "AC529E653BB2D251056265A70584077C",
+   "sender": "ליזה חייט",
+   "text": "אפשר לשלוח שוב🙏🏻🙏🏻",
+   "ts": 1797842534000,
+   "date": "2026-12-21",
+   "time": "10:42",
+   "files": [],
+   "drive": null,
+   "phone": "972534953842"
+  },
+  {
+   "id": "3EB0C14C1203D73D395284",
+   "sender": "ליזה חייט",
+   "text": "אפשר גם את זה",
+   "ts": 1797842829000,
+   "date": "2026-12-21",
+   "time": "10:47",
+   "files": [],
+   "drive": null,
+   "phone": "972534953842"
+  },
+  {
+   "id": "AC333C0EF2670AA15F36B1DF51928B3E",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843029000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת כִּנִּים - דף עבודה.pdf",
+     "size": "204KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1JkLWQ7GI4TwhRYj-uLTctdm1fmMHlZE7/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "ACDCC5D12C98BC74B552CA0932FFE54A",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843031000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת חֹשֶׁךְ  - דף עבודה.pdf",
+     "size": "81KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Fp_JCJAHLQF01tswQ-wxXSr4uSsUuhTv/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "ACEA3D60E9E1A7018F0D572C26DAC9F5",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843031000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת דָּם - דף עבודה.pdf",
+     "size": "165KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1re5GSwbhV_u09qz4dmxQuZin5uARbept/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "AC0446F7924C0B23DEDAA85F16C3166D",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843032000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת בְּכוֹרוֹת - דף עבודה.pdf",
+     "size": "117KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1n0YLvdwRYiZF6RdQT-T-lDOqfSx8X5P3/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "AC749C2BC2E1D425BC3E346251084E79",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843032000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת אַרְבֶּה - דף עבודה.pdf",
+     "size": "98KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1hoypx0xzApOr6DlFye2aoUhljFv_sUCZ/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "AC82769DA0E4BB43397002497F98589A",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843033000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת שְׁחִין- דף עבודה.pdf",
+     "size": "120KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1wRhJQVXRVZuDZ2fCratLy9vS7xcvQMHs/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "ACF673840B497820E37D70C17D36E107",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843033000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת עָרֹב - דף עבודה.pdf",
+     "size": "82KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/16l8Z9YqdE0pGPMw1RH9B29rUXsD8WXvj/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "ACAA1B0C3D44B7282E8A454FD99F9742",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843034000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת צְפַרְדֵּעַ - דף עבודה.pdf",
+     "size": "85KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1zZq9zTfU0GcnKtsXOXvF8xx_MVdUZ-02/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "AC9550607946285914B929A8712F937C",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843035000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת בָּרָד - דף עבודה.pdf",
+     "size": "115KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1hGjkl4A45s5fjybiPR0MMgBAMkIZbm6O/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "ACCDA8327D8A0DD156592136B90D65D7",
+   "sender": "הודיה קליגר",
+   "text": "",
+   "ts": 1797843035000,
+   "date": "2026-12-21",
+   "time": "10:50",
+   "files": [
+    {
+     "name": "מַכַּת דֶּבֶר - דף עבודה.pdf",
+     "size": "155KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1PJey-AWfTbxJSmHt1rDyFjieQYuFweuo/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "AC02FF8FFD8E49BD7E455EB3139741F2",
+   "sender": "ליזה חייט",
+   "text": "",
+   "ts": 1797843147000,
+   "date": "2026-12-21",
+   "time": "10:52",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "93KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC02FF8FFD8E49BD7E455EB3139741F2_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972534953842"
+  },
+  {
+   "id": "3A1DCA02F73663044978",
+   "sender": "Etty",
+   "text": "אוריה אפשר להיות חוצפנית ולבקש עם ניקוד? כשיהיה זמן… בלי לחץ :)",
+   "ts": 1797872245000,
+   "date": "2026-12-21",
+   "time": "18:57",
+   "files": [],
+   "drive": null,
+   "phone": "17864195888"
+  },
+  {
+   "id": "ACB24C2B578B7389E0F2573DA6D1CEF3",
+   "sender": "אוריה גיגי",
+   "text": "תבקשי הצ'אט",
+   "ts": 1797875880000,
+   "date": "2026-12-21",
+   "time": "19:58",
+   "files": [],
+   "drive": null,
+   "phone": "972546858039"
   }
  ]
 }

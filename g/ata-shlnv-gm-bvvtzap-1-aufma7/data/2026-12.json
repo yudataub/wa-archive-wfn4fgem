@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתא שלנו גם בווצאפ 1",
- "updated": "2026-12-20T10:28:04.695Z",
+ "updated": "2026-12-21T08:54:09.776Z",
  "messages": [
   {
    "id": "A5263D1B53F49DCBA38BFB538130BF0E",
@@ -300,6 +300,25 @@
      "path": "https://drive.google.com/file/d/10G4lHG2hno69KOFGv29zV7eVyJIGMv1y/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=10G4lHG2hno69KOFGv29zV7eVyJIGMv1y&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "3EB0F7E2A638D9A6CA75D7",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1797843242000,
+   "date": "2026-12-21",
+   "time": "10:54",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "16KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1JCBN6l2F5jfKDDxDYfWuM2aaCBG70_vz/view?usp=drivesdk",
+     "skipped": ""
     }
    ],
    "drive": null,

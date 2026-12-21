@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ד'",
- "updated": "2026-12-19T21:02:21.659Z",
+ "updated": "2026-12-21T17:58:48.649Z",
  "messages": [
   {
    "id": "3EB0A564B713158D70B77F",
@@ -302,6 +302,68 @@
    "files": [],
    "drive": null,
    "phone": "972525888501"
+  },
+  {
+   "id": "3A30A79AF78367EC7DC3",
+   "sender": "פזית משיח",
+   "text": "מחפשת עבודת כיתה בנושא שבת",
+   "ts": 1797874813000,
+   "date": "2026-12-21",
+   "time": "19:40",
+   "files": [],
+   "drive": null,
+   "phone": "972523899517"
+  },
+  {
+   "id": "ACF29082502F73C259FEA076DBCA003C",
+   "sender": "שרון שריר",
+   "text": "",
+   "ts": 1797875809000,
+   "date": "2026-12-21",
+   "time": "19:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "210KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-ZPda2ej3eL17I4Im3kaVF7Wyr12VMa1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-ZPda2ej3eL17I4Im3kaVF7Wyr12VMa1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528613004"
+  },
+  {
+   "id": "AC2432A80B5231132A4932B78AE6E506",
+   "sender": "שרון שריר",
+   "text": "",
+   "ts": 1797875810000,
+   "date": "2026-12-21",
+   "time": "19:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "492KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ihcFOrY1vQfiRLEpZ5bkexXB_lZwiMMU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ihcFOrY1vQfiRLEpZ5bkexXB_lZwiMMU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528613004"
+  },
+  {
+   "id": "3A4928BE34DD5DCBAB6D",
+   "sender": "פזית משיח",
+   "text": "אשמח לדפי עבודה בנושא שבת 🙏",
+   "ts": 1797875908000,
+   "date": "2026-12-21",
+   "time": "19:58",
+   "files": [],
+   "drive": null,
+   "phone": "972523899517"
   }
  ]
 }

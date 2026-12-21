@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון Brainers עדכונים 5",
- "updated": "2026-12-20T13:23:37.654Z",
+ "updated": "2026-12-21T15:24:46.013Z",
  "messages": [
   {
    "id": "2ADA7509583A8997DCA1",
@@ -198,6 +198,26 @@
      "path": "https://drive.google.com/file/d/1ao2uzzaGOXaC4QoxEoa0EmCm-5PMlMDb/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1ao2uzzaGOXaC4QoxEoa0EmCm-5PMlMDb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522879192"
+  },
+  {
+   "id": "3EB0B94D8EBA89CA2C39EA",
+   "sender": "לי ברקוביץ׳",
+   "text": "*תזכורת על המפגש ברביעי* 📌\n\n*בריינרים יקרים,* השבוע חוזר אלינו שוב *אופק לוי*, מומחה לבניית סוכני AI ומתכנת, והפעם עם הצעד הבא בעבודה עם סוכנים - להוציא אותם מהמחשב לענן.\n\nנבין מה זה ענן, מתי כדאי לעבוד בו ואיך בונים ומנהלים בו סוכנים, ונראה לדוגמה איך בונים סוכן לוואטסאפ שמחובר לשרת בענן, כדי שיוכל לעבוד *24/7 גם כשהמחשב שלנו כבוי* 🤖\n\n*נפגשים כרגיל ב 20:30* 🕐\n\nהלינק לזום ישלח בסמוך לשעת המפגש והמפגש יוקלט ויעלה לאתר המועדון למחרת\n\n*צוות המועדון & עדן ביבס* 💙\n#בינה_אנושית_בעולם_מלאכותי",
+   "ts": 1797866682000,
+   "date": "2026-12-21",
+   "time": "17:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "419KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1LiwHVWTpQn1g0P-SGR_CUBcgT7kdBXL7/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1LiwHVWTpQn1g0P-SGR_CUBcgT7kdBXL7&sz=w1200"
     }
    ],
    "drive": null,

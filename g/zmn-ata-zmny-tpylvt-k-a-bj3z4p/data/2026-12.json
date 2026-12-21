@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-20T11:37:35.921Z",
+ "updated": "2026-12-21T18:02:48.738Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -1084,6 +1084,99 @@
    "files": [],
    "drive": null,
    "phone": "972504261741"
+  },
+  {
+   "id": "AC1F5B2C2285E40E660061B08070181A",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1797835581000,
+   "date": "2026-12-21",
+   "time": "08:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "210KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zOEhME4_BpXKN1mGZVttK-ABQhE8ZD1k/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zOEhME4_BpXKN1mGZVttK-ABQhE8ZD1k&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC30C26AAB0827882D968C4E3CBA6C90",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*\nלהבדיל - *לעילוי נשמת ליאור חיים בן לואיזה*",
+   "ts": 1797835589000,
+   "date": "2026-12-21",
+   "time": "08:46",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC4845EAC1C76CB069EBF81B8D282B0C",
+   "sender": "יניב",
+   "text": "",
+   "ts": 1797841570000,
+   "date": "2026-12-21",
+   "time": "10:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "200KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1I30PsqkPU-rwnYiGu6jhYtiR1ZpS-7xC/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1I30PsqkPU-rwnYiGu6jhYtiR1ZpS-7xC&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544482293"
+  },
+  {
+   "id": "AC148C66279DB2E18F530BE36DF6C5A7",
+   "sender": "חביב אברהם",
+   "text": "דדמ",
+   "ts": 1797842128000,
+   "date": "2026-12-21",
+   "time": "10:35",
+   "files": [],
+   "drive": null,
+   "phone": "972584412307"
+  },
+  {
+   "id": "AC4B9C4149C926D9E7F1D4637128C2BA",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1797876149000,
+   "date": "2026-12-21",
+   "time": "20:02",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "533KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rSxYmruy4J6HYgVjq3VpmitagQSQxMRY/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rSxYmruy4J6HYgVjq3VpmitagQSQxMRY&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "ACC44DDB21D643E40D8013A82B79C2CF",
+   "sender": "מרדכי",
+   "text": "*הערב מתחילים*\nשיעור ה'חברותא' 20 דקות לדף! מהרב נפתלי וסרמן\n*שיעור חווייתי שנמסר באופן המורגש כחברותא שלך*",
+   "ts": 1797876150000,
+   "date": "2026-12-21",
+   "time": "20:02",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
   }
  ]
 }

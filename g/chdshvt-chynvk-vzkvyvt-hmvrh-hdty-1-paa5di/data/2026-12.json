@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חדשות חינוך וזכויות המורה הדתי #1",
- "updated": "2026-12-20T12:09:06.481Z",
+ "updated": "2026-12-21T13:23:44.050Z",
  "messages": [
   {
    "id": "A53ACC63092E99B8AB1F766709CD05B4",
@@ -424,6 +424,27 @@
      "path": "https://drive.google.com/file/d/1HU_Di7rrh6iB9iNqPClw23B-gEy2bcb0/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1HU_Di7rrh6iB9iNqPClw23B-gEy2bcb0&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202812"
+  },
+  {
+   "id": "A55A38405B7870FA3582B7CBB15B78EC",
+   "sender": "אוריאל פדידה",
+   "text": "סרטון קומי של המורה השחקן שחר מור המצויין!!!  שהתארס ממש לאחרונה בכותל...מזל טוב!  \n*הצטרפו לחדשות חינוך וזכויות המורה הדתי*",
+   "ts": 1797859411000,
+   "date": "2026-12-21",
+   "time": "15:23",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1r3w66XtAYb82Zf-1CXOtXAhNhz6qvS-5/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A55A38405B7870FA3582B7CBB15B78EC_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1r3w66XtAYb82Zf-1CXOtXAhNhz6qvS-5&sz=w1200"
     }
    ],
    "drive": null,

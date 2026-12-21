@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ה מפמ\"ר בחמ\"ד",
- "updated": "2026-12-03T12:54:50.178Z",
+ "updated": "2026-12-21T09:37:33.719Z",
  "messages": [
   {
    "id": "ACFA229ADF36C8F5D7FA9C532BAE200C",
@@ -13,6 +13,26 @@
    "files": [],
    "drive": null,
    "phone": "972527710613"
+  },
+  {
+   "id": "ACFE0304FC5AD8AA68CEBFA2D09ABCA7",
+   "sender": "נועם כהן 🇮🇱",
+   "text": "שלום לכולם, אני נועם, בניתי את לישנא, אתר חינמי שבו תלמידים מתרגלים ארמית וגמרא במשחקים: דו קרב, חידונים, דף גמרא שלוחצים על מילה ומקבלים פירוש, ורצף יומי.\nלמורים יש מרחב כיתות עם קוד כיתה, משימות ומעקב התקדמות.\nהנה סרטון של חצי דקה שמראה איך זה נראה בכיתה: \nמתחילים בחינם: lishna.org\nאו חפשו בגוגל: לישנא לימוד ארמית חווייתי\nמורה שרוצה פיילוט חינם לכיתה אחת, מוזמן לכתוב לי בפרטי.",
+   "ts": 1797845828000,
+   "date": "2026-12-21",
+   "time": "11:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "232KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Rynd9KXt3XSA05ous6-cCcXdloOY5hKv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Rynd9KXt3XSA05ous6-cCcXdloOY5hKv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972512300271"
   }
  ]
 }
