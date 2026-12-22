@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "פרשת שבוע 2🌻",
- "updated": "2026-12-21T17:34:18.149Z",
+ "updated": "2026-12-22T07:35:58.569Z",
  "messages": [
   {
    "id": "3EB0E59185DEBAB11933D5",
@@ -1356,6 +1356,142 @@
    "files": [],
    "drive": null,
    "phone": "972523484363"
+  },
+  {
+   "id": "ACC6D9E734DAA496049512E540FBFBBC",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1797917379000,
+   "date": "2026-12-22",
+   "time": "07:29",
+   "files": [
+    {
+     "name": "ויחי-כתב-רשי-כרמית-גרמאי.pdf",
+     "size": "438KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/15reVJZ9NoCm9L3g80u-pwpDUlkBHiHTr/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "AC54794935A8BDD74E0297151ED81F60",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1797917383000,
+   "date": "2026-12-22",
+   "time": "07:29",
+   "files": [
+    {
+     "name": "ויחי-דף-לפרשה-כרמית-גרמאי.pdf",
+     "size": "724KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/18IsuDoWz69GmCHJ8te608-l77udEHuBo/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "AC5DEC8CF3F653ED525AC286E264E649",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1797917385000,
+   "date": "2026-12-22",
+   "time": "07:29",
+   "files": [
+    {
+     "name": "ויחי-חידון-א-ב-מנוקד-כרמית-גרמאי.pdf",
+     "size": "387KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1yrUbqTv63fzSlQoftDm0DK3NvDQa0yUO/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "ACADA43231645ACA6EEAEB0D9FF2919C",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1797917387000,
+   "date": "2026-12-22",
+   "time": "07:29",
+   "files": [
+    {
+     "name": "ויחי-דף-לפרשה-מנוקד-כרמית-גרמאי.pdf",
+     "size": "860KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Z1NjsV3bCM8UvHREULROeMDSQ9gg05ci/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "AC5CBA8E289EEBF4D89BB78FC810A085",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1797917388000,
+   "date": "2026-12-22",
+   "time": "07:29",
+   "files": [
+    {
+     "name": "ויחי-חידון-א-ב-כרמית-גרמאי.pdf",
+     "size": "407KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/17Ux-a-PnX8tWoN0bWUD7Hy-SEpvzfc7S/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "AC73DAB54A02BADC44FE914A47D3890B",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1797917390000,
+   "date": "2026-12-22",
+   "time": "07:29",
+   "files": [
+    {
+     "name": "ויחי-ושננתם-דף-שאלות.pdf",
+     "size": "838KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1xlEGhH7j_b8L6N_K4AJMux9-GC6bplSw/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "AC3A1A19A20EEBC984AFD47B8F87E9E6",
+   "sender": "אריאלה שחר",
+   "text": "בוקר טוב,אפשר לשלוח תפזורת?תודה",
+   "ts": 1797918190000,
+   "date": "2026-12-22",
+   "time": "07:43",
+   "files": [],
+   "drive": null,
+   "phone": "972546225561"
+  },
+  {
+   "id": "3A5E931F7D7CDD74854C",
+   "sender": "שילת חורי",
+   "text": "היי אפשר את הדף הזה רק לפרשת ויחי ?",
+   "ts": 1797924930000,
+   "date": "2026-12-22",
+   "time": "09:35",
+   "files": [],
+   "drive": null,
+   "phone": "972534933833"
   }
  ]
 }

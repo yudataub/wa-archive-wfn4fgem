@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חממה לפדגוגיה דיגיטלית2",
- "updated": "2026-12-21T07:43:31.984Z",
+ "updated": "2026-12-22T13:23:41.746Z",
  "messages": [
   {
    "id": "4AF17AE0A410D21C1D2C",
@@ -71,6 +71,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1hJTLq2hVHQKDxQEiwQXV1ps7JEs7nVPi&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972508656311"
+  },
+  {
+   "id": "3A940F7C63238290E7CE",
+   "sender": "ורד פרידמן",
+   "text": "",
+   "ts": 1797945811000,
+   "date": "2026-12-22",
+   "time": "15:23",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "228KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1qIZpVo0u4hsWM8e65ks82ed9UdOluQlI/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1qIZpVo0u4hsWM8e65ks82ed9UdOluQlI&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508656311"
+  },
+  {
+   "id": "3A9063A6C947E8CBAA82",
+   "sender": "ורד פרידמן",
+   "text": "**טעימות דיגיטליות״* - מפגשים להעשרת היכולות הטכנו פדגוגיות בהוראה ובלמידה\n\nוהפעם - עם כלי הבינה המלאכותית של גוגל בדגש ללמידה\nמומלץ להגיע - ראו פרטים בפרסום\n\nקישור לזום - \nhttps://gordonacademy.zoom.us/j/82906585821?from=addon",
+   "ts": 1797945817000,
+   "date": "2026-12-22",
+   "time": "15:23",
+   "files": [],
    "drive": null,
    "phone": "972508656311"
   }

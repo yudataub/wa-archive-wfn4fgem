@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ה",
- "updated": "2026-12-18T09:07:30.984Z",
+ "updated": "2026-12-22T21:06:49.263Z",
  "messages": [
   {
    "id": "A5377FAD78B4B8461679A0D3C3217098",
@@ -283,6 +283,47 @@
    "files": [],
    "drive": null,
    "phone": "972559707857"
+  },
+  {
+   "id": "ACCD4B115916FC9F53AC26F2EE6AF9A5",
+   "sender": "מיכל כהן עוגה באהבה",
+   "text": "אני מחפשת מצגת בנושא ברכת חמשת מיני דגן",
+   "ts": 1797968464000,
+   "date": "2026-12-22",
+   "time": "21:41",
+   "files": [],
+   "drive": null,
+   "phone": "972524027423"
+  },
+  {
+   "id": "AC69570D5E2DE0683776A009C21FC506",
+   "sender": "יצחק ינון סלאב",
+   "text": "חלק ראשון עוסק בתרומות ומעשרות",
+   "ts": 1797970435000,
+   "date": "2026-12-22",
+   "time": "22:13",
+   "files": [
+    {
+     "name": "Halacha_Riddle_Quest_(2).pdf",
+     "size": "31.4MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1lznRikAc7ySqwt1elwcSYekmQ3PaFoIm/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972585803058"
+  },
+  {
+   "id": "A5CFFD39F91C0D2A84EB34A3CA832B81",
+   "sender": "לבונה פז",
+   "text": "קובץ מדהים\nאשמח ממש אם יש לעוד פרקים\nיישר כח גדול🙏🏻",
+   "ts": 1797973593000,
+   "date": "2026-12-22",
+   "time": "23:06",
+   "files": [],
+   "drive": null,
+   "phone": "972584242303"
   }
  ]
 }

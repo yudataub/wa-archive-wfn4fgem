@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "עדכוני תקשוב- משפחת נעם💻❤️",
- "updated": "2026-12-19T19:25:15.512Z",
+ "updated": "2026-12-22T05:52:26.939Z",
  "messages": [
   {
    "id": "AC5BDEEFE5A7357DD7BDDC8B68EC2166",
@@ -118,6 +118,58 @@
    "ts": 1797708309000,
    "date": "2026-12-19",
    "time": "21:25",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC78063C53A63877652014B643E1F2C2",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1797918715000,
+   "date": "2026-12-22",
+   "time": "07:51",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "17.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1EJ2mrJguu740PT6U8h2wx26PuOqZbmmw/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC78063C53A63877652014B643E1F2C2_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1EJ2mrJguu740PT6U8h2wx26PuOqZbmmw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC8F63CBE7D5F0087655216C4555C46F",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1797918715000,
+   "date": "2026-12-22",
+   "time": "07:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "194KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1MESUw4vG57RIvOKGHu4S5iIrWxyh9Ntf/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1MESUw4vG57RIvOKGHu4S5iIrWxyh9Ntf&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACE4646A122B18910861D3BCA6E4C01D",
+   "sender": "הילה שמר",
+   "text": "צוות יקר, בוקר טוב ☀️\nמצרפת סרטון הדרכה והסבר כיצד ניתן להוריד דוח התנהגות תלמידים ממשו״ב, שיכול לשמש אתכם לקראת יום הורים.\n*תודה רבה, והמשך יום נפלא!* ❤️",
+   "ts": 1797918740000,
+   "date": "2026-12-22",
+   "time": "07:52",
    "files": [],
    "drive": null,
    "phone": "972534596413"

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שאנן בנים כללי📚",
- "updated": "2026-12-21T12:09:12.905Z",
+ "updated": "2026-12-22T06:44:27.807Z",
  "messages": [
   {
    "id": "ACB21F8FE61F977062FC1B13B584DD3C",
@@ -1100,6 +1100,74 @@
    "files": [],
    "drive": null,
    "phone": "972503737325"
+  },
+  {
+   "id": "AC9923CBFA3C24FF9CBBC66ED60081D7",
+   "sender": "בנימין",
+   "text": "בוקר טוב \nיש למישהו חומר על סכנה ותופעות המדיה והטלפון? חומר שמתאים לשיעור לבני נוער.\nתודה רבה",
+   "ts": 1797921419000,
+   "date": "2026-12-22",
+   "time": "08:36",
+   "files": [],
+   "drive": null,
+   "phone": "972524605770"
+  },
+  {
+   "id": "3EB001F0A8C6443196914A",
+   "sender": "יצחק פייגלין",
+   "text": "",
+   "ts": 1797921776000,
+   "date": "2026-12-22",
+   "time": "08:42",
+   "files": [
+    {
+     "name": "חוברת מקורות לסוגיות המדיה 2019.pdf למחשב.pdf",
+     "size": "610KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/11GHrHyolFe7DFss7isTQw5mAYjM-ntli/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524879911"
+  },
+  {
+   "id": "3EB04BF78FE0B4C71E3642",
+   "sender": "יצחק פייגלין",
+   "text": "",
+   "ts": 1797921777000,
+   "date": "2026-12-22",
+   "time": "08:42",
+   "files": [
+    {
+     "name": "חוברת מחקרים עזים בקדושה אינרקטיב 2.pdf",
+     "size": "528KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1JJ_prV3MRuZJKQkxw9VAxEarRLutBt_M/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524879911"
+  },
+  {
+   "id": "3EB0C77F2933E3C92B7E44",
+   "sender": "יצחק פייגלין",
+   "text": "",
+   "ts": 1797921844000,
+   "date": "2026-12-22",
+   "time": "08:44",
+   "files": [
+    {
+     "name": "דף מקורות בנושא אינטרנט - הלל מרצבך.pdf",
+     "size": "294KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Imh7p5Yd0IpWX6_42jbStlj86ROhu7bw/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524879911"
   }
  ]
 }

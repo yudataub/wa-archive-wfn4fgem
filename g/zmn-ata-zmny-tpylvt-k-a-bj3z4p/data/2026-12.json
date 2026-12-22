@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-21T18:02:48.738Z",
+ "updated": "2026-12-22T20:54:49.003Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -1177,6 +1177,58 @@
    "files": [],
    "drive": null,
    "phone": "972522822589"
+  },
+  {
+   "id": "AC48322C8F1032089AB8F5530061DBDE",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1797921914000,
+   "date": "2026-12-22",
+   "time": "08:45",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "208KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1nFBTO4kiGccnUcG0uIqA_5E4oUg3vhuK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1nFBTO4kiGccnUcG0uIqA_5E4oUg3vhuK&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC46044BE2AB549FFB2677CBBC6B3508",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*\nלהבדיל - *לעילוי נשמת ליאור חיים בן לואיזה*",
+   "ts": 1797921926000,
+   "date": "2026-12-22",
+   "time": "08:45",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "ACBF0514AC863263447EE5D2E465A4CA",
+   "sender": "נתן.קל יועץ ומנטור זוגי",
+   "text": "",
+   "ts": 1797972871000,
+   "date": "2026-12-22",
+   "time": "22:54",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "16.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1foifC6NF-OTIXuXavhkrzbah7mKcuPrl/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACBF0514AC863263447EE5D2E465A4CA_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1foifC6NF-OTIXuXavhkrzbah7mKcuPrl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546598043"
   }
  ]
 }

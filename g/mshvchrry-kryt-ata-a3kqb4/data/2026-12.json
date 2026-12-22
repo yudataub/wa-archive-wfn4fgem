@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משוחררי קרית אתא",
- "updated": "2026-12-20T10:40:04.895Z",
+ "updated": "2026-12-22T08:37:59.592Z",
  "messages": [
   {
    "id": "3EB04A710337C4E03E77CA",
@@ -222,6 +222,25 @@
      "path": "https://drive.google.com/file/d/1YlfakkP4EMzguy3hBOpojSPxjUupxOwt/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1YlfakkP4EMzguy3hBOpojSPxjUupxOwt&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528114222"
+  },
+  {
+   "id": "3EB051FDE55390B6E8B9A0",
+   "sender": "רכזת חיילים משוחררים",
+   "text": "גם אחרי ששירות המילואים מסתיים, החוויות והתחושות מהשירות עשויות להמשיך ללוות אותנו.\n\n*חשוב שתדעו - יש לכם למי לפנות!* \nריכזנו עבורכם את מעני הסיוע והתמיכה הנפשית במהלך שירות המילואים ולאחריו.\n\n*לאיגרת המלאה ולכלל מעני הסיוע:* \nhttps://go.idf.il/y8b8i3d5z4\n\n*ובכתבה באתר המילואים:*\n https://go.idf.il/l3r0z6p7e0\n\nשתפו את ההודעה עם מי שחייבים לדעת.\nמודעות מצילה חיים 👐🏼\n\n*מילואים 360 | כולנו מגויסים* 💙",
+   "ts": 1797928658000,
+   "date": "2026-12-22",
+   "time": "10:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "97KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3EB051FDE55390B6E8B9A0_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,

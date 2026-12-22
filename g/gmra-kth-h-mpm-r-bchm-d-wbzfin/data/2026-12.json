@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ה מפמ\"ר בחמ\"ד",
- "updated": "2026-12-21T09:37:40.467Z",
+ "updated": "2026-12-22T17:07:13.516Z",
  "messages": [
   {
    "id": "AC20524E0230690E0D30DED36C6ACECC",
@@ -53,6 +53,26 @@
    ],
    "drive": null,
    "phone": "972512300271"
+  },
+  {
+   "id": "AC4F8543595E136626FA1D7947F89A5D",
+   "sender": "אלעד טאוב",
+   "text": "📚 חדש ברשת: מילה ארמית ליום!\n\nמה פירוש \"מַאי\"? בכל שורט נכיר מילה מהגמרא, נבין מה היא אומרת ונעצור לחידון קצר. בפעם הבאה שנפגוש אותה בגמרא, כבר נדע מה היא אומרת.\n\nלצפייה ושימו עוקב בערוץ \"אלעד טאוב - חינוך יהודי בעין טובה\":\nhttps://youtube.com/playlist?list=PLQdSpFWnQe0k&si=v1-IpWRA3B0yHfOZ",
+   "ts": 1797959216000,
+   "date": "2026-12-22",
+   "time": "19:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "192KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1eAl9a6ChgyyihT7oJlMTCKRwEjzvTUy0/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1eAl9a6ChgyyihT7oJlMTCKRwEjzvTUy0&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546228770"
   }
  ]
 }

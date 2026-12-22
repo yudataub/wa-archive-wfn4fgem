@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-21T04:11:28.545Z",
+ "updated": "2026-12-22T05:36:03.874Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -583,6 +583,46 @@
      "path": "https://drive.google.com/file/d/1GRalS0X6hXS9CWy6BnzLeBk21M7AK6kx/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1GRalS0X6hXS9CWy6BnzLeBk21M7AK6kx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3ABCCC53EB10144FE303",
+   "sender": ".",
+   "text": "״לרבות את האשה״ (תמורה ב, ב).",
+   "ts": 1797917736000,
+   "date": "2026-12-22",
+   "time": "07:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "136KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rlAQkZdtQMLbx-8ChUsoNo0tw4YPFzrw/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rlAQkZdtQMLbx-8ChUsoNo0tw4YPFzrw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AD896AAC581D380E234",
+   "sender": ".",
+   "text": "״קטן מהו שימיר״ (תמורה ב, ב).",
+   "ts": 1797917747000,
+   "date": "2026-12-22",
+   "time": "07:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "138KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1SbOJhnj8V6auOSxOo956JPclyLwu63SY/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SbOJhnj8V6auOSxOo956JPclyLwu63SY&sz=w1200"
     }
    ],
    "drive": null,

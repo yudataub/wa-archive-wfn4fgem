@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שיתוף תהליכי וכלי אימון",
- "updated": "2026-12-21T14:35:45.219Z",
+ "updated": "2026-12-22T18:03:14.904Z",
  "messages": [
   {
    "id": "3EB04E01C310ACC6674096",
@@ -260,6 +260,57 @@
      "thumb": "https://drive.google.com/thumbnail?id=1O6qKKdf7wPUooznqVFALu_1YNKg1uRuJ&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972546090536"
+  },
+  {
+   "id": "ACC7314AA0DCEAFD94ADB57BCA1318B1",
+   "sender": "קובי גטניו",
+   "text": "הכל או כלום!!- נפגשים היום\n\nיום שלישי 22/12 שעה 20:00 נארח את אירנה סליטה מאמנת אישית ורגשית כדי ללמוד על התקדמות רגשית בתהליך אימוני.\n\nרוב האנשים לא נופלים בסוף התהליך, אלא באמצע.\nהם מתחילים שינוי ומתקדמים יפה, ואז מגיע תסכול: מתאמן שעזב, משימה שנדחתה, ערב שהלך למסך.\n\nברגע כזה רובנו מאשימים את עצמנו ומרגישים שלא התקדמנו בכלל.\nבמפגש נראה איך הופכים את הנפילה לנתון שאפשר לעבוד איתו.\n\nמודדים כמה זמן התסכול מחזיק אותנו, על מה אנחנו מוותרים בגללו, ואיך הזמן הזה מתקצר מפעם לפעם.\n\nקישור לשידור ינתן היום בשעה 19:30\n\nקובי מנהל הקהילה",
+   "ts": 1797917737000,
+   "date": "2026-12-22",
+   "time": "07:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "121KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1xzSbNehfRK-WFhIeRCVss7giYaYptVF-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1xzSbNehfRK-WFhIeRCVss7giYaYptVF-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546090536"
+  },
+  {
+   "id": "3EB067248EFD92AC9AC0E7",
+   "sender": "קובי גטניו",
+   "text": "נפגשים היום בשעה 20:00 לשידור לייב בקישור הבא:https://yozmotgroup.zoom.us/j/84782818738",
+   "ts": 1797960282000,
+   "date": "2026-12-22",
+   "time": "19:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "1.5MB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Wr_x2CJtfAId1JlJks0INqUUwGfcKSl4/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Wr_x2CJtfAId1JlJks0INqUUwGfcKSl4&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546090536"
+  },
+  {
+   "id": "AC1A9A6F15CB79C8DA04AB0FBCD00A26",
+   "sender": "קובי גטניו",
+   "text": "מתחילים עכשיו",
+   "ts": 1797962589000,
+   "date": "2026-12-22",
+   "time": "20:03",
+   "files": [],
    "drive": null,
    "phone": "972546090536"
   }

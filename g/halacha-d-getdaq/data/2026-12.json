@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ד'",
- "updated": "2026-12-21T17:58:48.649Z",
+ "updated": "2026-12-22T19:48:47.820Z",
  "messages": [
   {
    "id": "3EB0A564B713158D70B77F",
@@ -364,6 +364,137 @@
    "files": [],
    "drive": null,
    "phone": "972523899517"
+  },
+  {
+   "id": "AC94F6879C7ACE58BF419C259410B6A1",
+   "sender": "אליהו חתוכה",
+   "text": "נכנסתי לא מזמן. אשמח בבקשה  למצגות בנושא שבת וכשרות בבקשה  קצת דחוף.",
+   "ts": 1797929593000,
+   "date": "2026-12-22",
+   "time": "10:53",
+   "files": [],
+   "drive": null,
+   "phone": "972503457007"
+  },
+  {
+   "id": "ACE80DDFB29677444D5D7E8B1714C987",
+   "sender": "חני יצחק",
+   "text": "יש למישהו הנחיות ללמידת תפילת העמידה ?",
+   "ts": 1797930847000,
+   "date": "2026-12-22",
+   "time": "11:14",
+   "files": [],
+   "drive": null,
+   "phone": "972533357702"
+  },
+  {
+   "id": "AC3B24A6978D25E0EA83F7A551E39B44",
+   "sender": "צופיה",
+   "text": "",
+   "ts": 1797934665000,
+   "date": "2026-12-22",
+   "time": "12:17",
+   "files": [
+    {
+     "name": "DOC-20261218-WA0007_261219_191702.pdf",
+     "size": "2.4MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1A1w3j2Ij1lhLMJBTJ-F7qs8bqOaq7HUv/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972512771970"
+  },
+  {
+   "id": "ACBBCB95358D49E738384E07B48ACF50",
+   "sender": "מירי עמר",
+   "text": "https://canva.link/5e4umg9z0gdpspk",
+   "ts": 1797966104000,
+   "date": "2026-12-22",
+   "time": "21:01",
+   "files": [],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "ACE8B3EFADC57C374A531534F1341C87",
+   "sender": "מירי עמר",
+   "text": "https://youtu.be/0gzwWrF-hZU?si=SLkm626oeUxbQ-eX",
+   "ts": 1797966105000,
+   "date": "2026-12-22",
+   "time": "21:01",
+   "files": [],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "ACBE152E593A13FE8F041CC70A790E55",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1797966107000,
+   "date": "2026-12-22",
+   "time": "21:01",
+   "files": [
+    {
+     "name": "Halacha_Grade6_Shabbat_Candles_2_Lessons.docx",
+     "size": "20KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/143_1-awm795yqXdcALHerM6ZFXYI1iVg/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "AC7DC252FC25A49C8744C1BAC889413D",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1797966157000,
+   "date": "2026-12-22",
+   "time": "21:02",
+   "files": [
+    {
+     "name": "%D7%9E%D7%A2%D7%A8%D7%9A_%D7%A9%D7%A0%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%A4%D7%99%D7%9C%D7%AA_%D7%.docx",
+     "size": "11KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1t4Qe2EzWEEjCqa72EMbBXNqeN3QIUaGv/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "AC7D690D28F83F355259F47593AD3FBB",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1797966158000,
+   "date": "2026-12-22",
+   "time": "21:02",
+   "files": [
+    {
+     "name": "%D7%AA%D7%A4%D7%96%D7%95%D7%A8%D7%AA_%D7%AA%D7%A4%D7%99%D7%9C%D7%AA_%D7%A9%D7%9E%D7%95%D7%A0%D7%94_%D7%A2%D7%A9%D7%A8%D7%9.docx",
+     "size": "11KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1yQPzSymmDfPpMWfNMnk550NpWp_FvgIK/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "AC18C272B2FC5B235E31663CFA9240CA",
+   "sender": "מירי עמר",
+   "text": "🗓️ *מה לומדים בהלכה בחודש טבת?*\n_כיתות ב׳–ו׳ · לפי תוכנית משרד החינוך תשפ״ז_\n\nמורים יקרים, דף חדש מוכן לכם 🌟\nבכל כיתה – מה לומדים החודש, ולצד כל נושא קישורים ישירים לחידונים, למשחקים ולחומרים שמתאימים בדיוק לו.\n\n👈 https://www.kol-toda.co.il/halacha/tevet-tashpaz.html\n\n━━━━━━━━━━━━━━━\n\n⚖️ *וגם: מדור ההלכה – בסידור חדש!*\nנכנסים ורואים מיד מה יש:\n\n🎯 *חידוני הלכה בשלוש רמות*\n      על פי פניני הלכה\n\n📜 *חידוני מקור חיים*\n      כל תשעת השערים\n\n🎲 *משחקי הלכה*\n\n🎬 *מצגות הלכה*\n\n📖 *לומדים הלכה*\n      מנוקד ומאויר\n\n📚 *חומרים למורים לפי נושא*\n      ברכות · תפילה · שבת · כשרות\n      כיבוד הורים · שמירת הלשון · צדקה ועוד\n\nמערכי שיעור, דפי עבודה, מבחנים ומצגות –\n*הכול במקום אחד, ובחינם* 💙\n\n👈 https://www.kol-toda.co.il/halacha/\n\n━━━━━━━━━━━━━━━\nמוזמנים לשתף עם מורים והורים 🙏",
+   "ts": 1797968914000,
+   "date": "2026-12-22",
+   "time": "21:48",
+   "files": [],
+   "drive": null,
+   "phone": "972509345612"
   }
  ]
 }

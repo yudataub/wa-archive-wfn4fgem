@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-20T10:43:34.954Z",
+ "updated": "2026-12-22T09:25:00.383Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -217,6 +217,26 @@
    ],
    "drive": null,
    "phone": "972506283577"
+  },
+  {
+   "id": "AC86FCEE0FB7C5B9C1F4EAED0FBACBC5",
+   "sender": "חנה יורב",
+   "text": "",
+   "ts": 1797931489000,
+   "date": "2026-12-22",
+   "time": "11:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "249KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1SCp9AMmMTQPhYDMr2Dj5pAL4RvMPRrVq/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SCp9AMmMTQPhYDMr2Dj5pAL4RvMPRrVq&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544419837"
   }
  ]
 }

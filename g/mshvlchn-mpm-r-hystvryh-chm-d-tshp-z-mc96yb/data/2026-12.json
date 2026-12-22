@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משולחן מפמ\"ר היסטוריה חמ\"ד תשפ\"ז",
- "updated": "2026-12-21T04:55:05.834Z",
+ "updated": "2026-12-22T05:04:52.716Z",
  "messages": [
   {
    "id": "AC8DE8B24304FCBDF2EC9CBE369A5A15",
@@ -160,6 +160,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1h000D_Qy1lJsC_YkyY85WwYFDyTLLYNr&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "AC97F05B52FF479A0E5BBEFAF9020A26",
+   "sender": "יוסי לונדין",
+   "text": "בעזרת ה'\n*יום שלישי 20:30*\n*מפגש מפמר היסטוריה חמד*🥳 📜 \nמוזמנים לשלוח שאלות/בקשות עד יום שלישי ב13 בקישור לטופס המצורף. 📃📯\nhttps://forms.gle/TrGTriWbArbg7VYZA\n\nבואו בשמחה🪻\nד\"ר יוסי לונדין מפמ\"ר היסטוריה חמ\"ד\nוצוות ההדרכה. \n\nhttps://edu-il.zoom.us/j/88957862599?pwd=9F9q36MW4DlFKPHmcji6SayYFkE5Ny.1",
+   "ts": 1797915877000,
+   "date": "2026-12-22",
+   "time": "07:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "276KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1S0ezw-a40e39GQ0VnYlqkbwYzcODf9J6/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1S0ezw-a40e39GQ0VnYlqkbwYzcODf9J6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "ACBB7024AA2C8A8F77C9ED327CCBDEC4",
+   "sender": "יוסי לונדין",
+   "text": "מזכיר. בע\"ה הערב",
+   "ts": 1797915879000,
+   "date": "2026-12-22",
+   "time": "07:04",
+   "files": [],
    "drive": null,
    "phone": "972526071630"
   }

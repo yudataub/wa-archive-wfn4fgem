@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-21T20:22:50.990Z",
+ "updated": "2026-12-22T11:25:02.276Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -795,6 +795,26 @@
    ],
    "drive": null,
    "phone": "972587891416"
+  },
+  {
+   "id": "ACE3E9B091AC109A07A6763FC97A7F16",
+   "sender": "~עדי פינטו~",
+   "text": "",
+   "ts": 1797938694000,
+   "date": "2026-12-22",
+   "time": "13:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "204KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1HOoRR_i6l2fDbZCd0T7FfPazv0JSB_KT/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1HOoRR_i6l2fDbZCd0T7FfPazv0JSB_KT&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972536233532"
   }
  ]
 }

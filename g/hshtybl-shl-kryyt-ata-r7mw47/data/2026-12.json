@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "השטיבל של קריית אתא ",
- "updated": "2026-12-21T05:30:06.357Z",
+ "updated": "2026-12-22T15:26:37.070Z",
  "messages": [
   {
    "id": "A525D1EB91F908133450FC8D42EEBDBA",
@@ -390,6 +390,66 @@
    ],
    "drive": null,
    "phone": "972587161155"
+  },
+  {
+   "id": "3AFB44B2FFFBCB8D895B",
+   "sender": "ליביה אבני",
+   "text": "",
+   "ts": 1797948369000,
+   "date": "2026-12-22",
+   "time": "16:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "309KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1IatBoHagRp1GSGWtJMBPGQ3MKvqeV5fH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1IatBoHagRp1GSGWtJMBPGQ3MKvqeV5fH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528582605"
+  },
+  {
+   "id": "3A8A0C51680547505819",
+   "sender": "ליביה אבני",
+   "text": "",
+   "ts": 1797948370000,
+   "date": "2026-12-22",
+   "time": "16:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "206KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1lRPkeVkS5QeNNA2686TxgaXPWlVEEhhP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1lRPkeVkS5QeNNA2686TxgaXPWlVEEhhP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528582605"
+  },
+  {
+   "id": "3A5F80C28E6AF8587050",
+   "sender": "ליביה אבני",
+   "text": "",
+   "ts": 1797953170000,
+   "date": "2026-12-22",
+   "time": "17:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "252KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zqsE9itNUHrxOa4Vn6YlKPWqpaZxBf68/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zqsE9itNUHrxOa4Vn6YlKPWqpaZxBf68&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528582605"
   }
  ]
 }

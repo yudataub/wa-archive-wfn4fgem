@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ו'",
- "updated": "2026-12-21T14:12:44.848Z",
+ "updated": "2026-12-22T06:19:27.357Z",
  "messages": [
   {
    "id": "A5F68FFA85DD524571179AB3195DBDF6",
@@ -267,6 +267,77 @@
    "files": [],
    "drive": null,
    "phone": "972586767022"
+  },
+  {
+   "id": "3ABC593927A9A5F7AFD1",
+   "sender": "רחלי שוורץ",
+   "text": "אפשר לקבל שוב את הקבצים?",
+   "ts": 1797920194000,
+   "date": "2026-12-22",
+   "time": "08:16",
+   "files": [],
+   "drive": null,
+   "phone": "972524885022"
+  },
+  {
+   "id": "3A4D059B950FEDB6C9E3",
+   "sender": "רחלי שוורץ",
+   "text": "אשמח לקבל גם שוב",
+   "ts": 1797920213000,
+   "date": "2026-12-22",
+   "time": "08:16",
+   "files": [],
+   "drive": null,
+   "phone": "972524885022"
+  },
+  {
+   "id": "3A3850F3C358D5C1DE79",
+   "sender": "רחלי שוורץ",
+   "text": "ואם יש למעשהו דף עבודה על חלק של ברכות השחר והתורה",
+   "ts": 1797920232000,
+   "date": "2026-12-22",
+   "time": "08:17",
+   "files": [],
+   "drive": null,
+   "phone": "972524885022"
+  },
+  {
+   "id": "AC6A3032D525F4E502108F95FB39F354",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1797920354000,
+   "date": "2026-12-22",
+   "time": "08:19",
+   "files": [
+    {
+     "name": "Morning_Hand_Washing_Guide_(2).pdf",
+     "size": "14.6MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1NojXU6IlKaL6shrpjn18fmQkO2kZJha2/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "AC9208F6AA29C7215F542584100CC6F4",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1797920355000,
+   "date": "2026-12-22",
+   "time": "08:19",
+   "files": [
+    {
+     "name": "מה קריאת התורה 124-128.pdf",
+     "size": "144KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1C7TpscbkeAzjS1gyUayMJEHPbdooAaaa/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
   }
  ]
 }

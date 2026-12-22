@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משרות במערכת החינוך (ביסודי וק. יסודי)#️⃣🔍",
- "updated": "2026-12-21T21:37:52.125Z",
+ "updated": "2026-12-22T15:45:37.529Z",
  "messages": [
   {
    "id": "ACFB470DC33DCD3125211FC6919C9993",
@@ -1080,6 +1080,26 @@
    "files": [],
    "drive": null,
    "phone": "972533056147"
+  },
+  {
+   "id": "AC2C978268D1F8D296C8CC0D5B157FF5",
+   "sender": "ורד סבג",
+   "text": "",
+   "ts": 1797954329000,
+   "date": "2026-12-22",
+   "time": "17:45",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "165KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1TaNLWIWaUi7k0E__AENkLbGI_z0tSFRa/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1TaNLWIWaUi7k0E__AENkLbGI_z0tSFRa&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972524677794"
   }
  ]
 }
