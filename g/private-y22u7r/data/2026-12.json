@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הודעות פרטיות",
- "updated": "2026-12-22T20:19:48.431Z",
+ "updated": "2026-12-22T21:15:49.444Z",
  "messages": [
   {
    "id": "AC594F8AEF66E49F1C146EC2C4747F83",
@@ -17946,7 +17946,8 @@
      "path": "https://drive.google.com/file/d/1yvXBTHxG990EzMSN8TpSQfMN5-bUYhVk/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC56FD5A8D2A26D4D3BC4DFDC15B5A34_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1yvXBTHxG990EzMSN8TpSQfMN5-bUYhVk&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1yvXBTHxG990EzMSN8TpSQfMN5-bUYhVk&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-private-y22u7r-3/v/2026-12/AC56FD5A8D2A26D4D3BC4DFDC15B5A34_0.mp4"
     }
    ],
    "drive": null,
@@ -17997,6 +17998,18 @@
    "drive": null,
    "thread": "יהודה טאוב דירות אירוח בקרי אתא",
    "phone": "972542565586"
+  },
+  {
+   "id": "3AE754A29B76419C0578",
+   "sender": "גל",
+   "text": "היי יהודה טאוב, בקשר לדירה להשכרה שפרסמת באתר ad, האם עדיין רלוונטי?",
+   "ts": 1797974136000,
+   "date": "2026-12-22",
+   "time": "23:15",
+   "files": [],
+   "drive": null,
+   "thread": "גל",
+   "phone": "972547724218"
   }
  ]
 }

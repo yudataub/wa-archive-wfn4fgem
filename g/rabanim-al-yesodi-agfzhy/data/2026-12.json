@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני העל-יסודי",
- "updated": "2026-12-22T18:45:46.023Z",
+ "updated": "2026-12-22T21:18:49.519Z",
  "messages": [
   {
    "id": "3A3F17504DB1C311DA8C",
@@ -1382,6 +1382,26 @@
    ],
    "drive": null,
    "phone": "972524591311"
+  },
+  {
+   "id": "ACB2664028E3A08B5287228BB839420B",
+   "sender": "הרב יוסף קורקוס",
+   "text": "",
+   "ts": 1797974301000,
+   "date": "2026-12-22",
+   "time": "23:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "276KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ziRfZDpf8CSAjapU3XEsl9v6FKsmhmbc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ziRfZDpf8CSAjapU3XEsl9v6FKsmhmbc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545321263"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🕎בית מדרש קהילתי ק.אתא✡️",
- "updated": "2026-12-22T20:30:18.548Z",
+ "updated": "2026-12-22T22:37:58.032Z",
  "messages": [
   {
    "id": "ACBE4EA5E221B893403BDD3FAC95A8B7",
@@ -3944,11 +3944,45 @@
      "path": "https://drive.google.com/file/d/1rerK_u5c7-12MmklfmRnb7g3FUt61odm/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC6B31E02410EBD70BA58918006C2F9F_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1rerK_u5c7-12MmklfmRnb7g3FUt61odm&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1rerK_u5c7-12MmklfmRnb7g3FUt61odm&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byt-mdrsh-khylty-k-ata-v7gamj-2/v/2026-12/AC6B31E02410EBD70BA58918006C2F9F_0.mp4"
     }
    ],
    "drive": null,
    "phone": "972545614454"
+  },
+  {
+   "id": "ACCA1184B9EA43E69FA71CCE5DAFCF85",
+   "sender": "מי שמאמין לא מפחד",
+   "text": "מפגינים, יש כלי חדש 📍\nמפת ההפגנות – כל ההפגנות בארץ על מפה אחת: איפה, מתי וכמה מגיעים, בזמן אמת.\nנכנסים, רואים מה קורה קרוב אליכם ומסמנים \"אני מגיע/ה\".\n\nhttps://protest-map.vercel.app\n\nתעבירו הלאה – זה חובה על מנת להפיל את הממשלה הנוראה הזאת ✊",
+   "ts": 1797973791000,
+   "date": "2026-12-22",
+   "time": "23:09",
+   "files": [],
+   "drive": null,
+   "phone": "972524709727"
+  },
+  {
+   "id": "ACEC9AB23429EE961AFA80B5E7FD6713",
+   "sender": "אוריאל",
+   "text": "https://www.facebook.com/reel/1354491743436236/?mibextid=rS40aB7S9Ucbxw6v",
+   "ts": 1797979052000,
+   "date": "2026-12-23",
+   "time": "00:37",
+   "files": [],
+   "drive": null,
+   "phone": "972546660233"
+  },
+  {
+   "id": "AC5F4B9FC04CC24D88B49144E45EF892",
+   "sender": "אוריאל",
+   "text": "ענקקק",
+   "ts": 1797979059000,
+   "date": "2026-12-23",
+   "time": "00:37",
+   "files": [],
+   "drive": null,
+   "phone": "972546660233"
   }
  ]
 }

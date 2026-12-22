@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רעיונות פוגשים בינה",
- "updated": "2026-12-22T20:55:17.087Z",
+ "updated": "2026-12-22T21:22:36.646Z",
  "messages": [
   {
    "id": "AC57E644FE9FCC0314F43E4C823EC187",
@@ -3481,6 +3481,25 @@
    "files": [],
    "drive": null,
    "phone": "972524764325"
+  },
+  {
+   "id": "AC57681C17AED682E9484756A704C462",
+   "sender": "Firooz 💎",
+   "text": "",
+   "ts": 1797974520000,
+   "date": "2026-12-22",
+   "time": "23:22",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "43KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC57681C17AED682E9484756A704C462_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972505728193"
   }
  ]
 }
