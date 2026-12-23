@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-23T18:52:39.132Z",
+ "updated": "2026-12-23T21:56:40.680Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -7563,7 +7563,8 @@
      "path": "https://drive.google.com/file/d/1bejxRDk-LQoQAWon7wl5A1PcE2ETtCcu/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC1E6F4DF1B11975FA567B461997EB3D_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1bejxRDk-LQoQAWon7wl5A1PcE2ETtCcu&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1bejxRDk-LQoQAWon7wl5A1PcE2ETtCcu&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-shl-rksym-tjakqr/v/2026-12/AC1E6F4DF1B11975FA567B461997EB3D_0.mp4"
     }
    ],
    "drive": null,
@@ -7903,6 +7904,28 @@
    "files": [],
    "drive": null,
    "phone": "972548188032"
+  },
+  {
+   "id": "AC01E0D24A99D3BE1733547AC0B079EA",
+   "sender": "חני - המתווכת שלך בקריות😊",
+   "text": "מצנן נייד למסירה",
+   "ts": 1798062594000,
+   "date": "2026-12-23",
+   "time": "23:49",
+   "files": [],
+   "drive": null,
+   "phone": "972543236066"
+  },
+  {
+   "id": "ACF96A0CA8A83AA0E8D57876F6E5B9B8",
+   "sender": "חני - המתווכת שלך בקריות😊",
+   "text": "נתפס",
+   "ts": 1798062983000,
+   "date": "2026-12-23",
+   "time": "23:56",
+   "files": [],
+   "drive": null,
+   "phone": "972543236066"
   }
  ]
 }
