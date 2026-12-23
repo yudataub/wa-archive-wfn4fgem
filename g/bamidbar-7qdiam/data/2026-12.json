@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-22T17:16:43.719Z",
+ "updated": "2026-12-23T21:04:39.790Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -1547,6 +1547,138 @@
    ],
    "drive": null,
    "phone": "972556608835"
+  },
+  {
+   "id": "3EB0F3D8A7667FF5D72225",
+   "sender": "אוסנת בן שלוש",
+   "text": "בוקר טוב רוצה להכין לתלמידים שלי משימת הערכה של תוצר וכיוצא בזה לפרשת נשא יש למשהו דרך לעזור לי?",
+   "ts": 1798011593000,
+   "date": "2026-12-23",
+   "time": "09:39",
+   "files": [],
+   "drive": null,
+   "phone": "972525990110"
+  },
+  {
+   "id": "AC19B4E36F219515CEBBA94AA04F183A",
+   "sender": ".",
+   "text": "",
+   "ts": 1798055579000,
+   "date": "2026-12-23",
+   "time": "21:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "88KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC19B4E36F219515CEBBA94AA04F183A_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543971883"
+  },
+  {
+   "id": "ACE3959D673C540288A0C49552F6F834",
+   "sender": ".",
+   "text": "הצעות דפי עבודה לשמואל א פרק  ה- ו",
+   "ts": 1798055614000,
+   "date": "2026-12-23",
+   "time": "21:53",
+   "files": [],
+   "drive": null,
+   "phone": "972543971883"
+  },
+  {
+   "id": "AC02897F76FF7AE8C58ED34DB75F69DA",
+   "sender": ".",
+   "text": "",
+   "ts": 1798055630000,
+   "date": "2026-12-23",
+   "time": "21:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "95KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC02897F76FF7AE8C58ED34DB75F69DA_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543971883"
+  },
+  {
+   "id": "ACDB4A491FC5481E476623240BCB3E8A",
+   "sender": ".",
+   "text": "",
+   "ts": 1798055631000,
+   "date": "2026-12-23",
+   "time": "21:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "135KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1B7p9POyerabG0dL_CmwwB1JZtXmVzM1M/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1B7p9POyerabG0dL_CmwwB1JZtXmVzM1M&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972543971883"
+  },
+  {
+   "id": "AC95134AE67ABAA8BDBD38C45D52555D",
+   "sender": ".",
+   "text": "גוזרים ומדביקים לריבועים המתאימים",
+   "ts": 1798055649000,
+   "date": "2026-12-23",
+   "time": "21:54",
+   "files": [],
+   "drive": null,
+   "phone": "972543971883"
+  },
+  {
+   "id": "AC866EB06C2E9F9A7C32C38E3593C327",
+   "sender": ".",
+   "text": "",
+   "ts": 1798055672000,
+   "date": "2026-12-23",
+   "time": "21:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "86KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC866EB06C2E9F9A7C32C38E3593C327_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543971883"
+  },
+  {
+   "id": "ACEBD4DFCB75CD0206CF3D3D27BEBA9F",
+   "sender": "מוריה גיז ( גמליאל )",
+   "text": "*יש למישהו רעיון יפה, חמוד ופשוט ליצירה של המנורה לכבוד פרשת בעלותך?*",
+   "ts": 1798055773000,
+   "date": "2026-12-23",
+   "time": "21:56",
+   "files": [],
+   "drive": null,
+   "phone": "972528360228"
+  },
+  {
+   "id": "AC9460B6CDF109CDAACBAD49A63F2C36",
+   "sender": "אביגיל צימר",
+   "text": "אפשר להביא מטבע של 10 אגורות, לשים מאחורי הדף ולקשקש עם עפרון, וכך יוצא הסמל של המנורה...",
+   "ts": 1798059878000,
+   "date": "2026-12-23",
+   "time": "23:04",
+   "files": [],
+   "drive": null,
+   "phone": "972533517327"
   }
  ]
 }

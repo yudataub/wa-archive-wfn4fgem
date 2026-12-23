@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-22T09:25:00.383Z",
+ "updated": "2026-12-23T14:05:45.759Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -237,6 +237,68 @@
    ],
    "drive": null,
    "phone": "972544419837"
+  },
+  {
+   "id": "ACAA25911C4F046E810975E2BA79ECD3",
+   "sender": "26",
+   "text": "דרוש/דרושה סייע/ת לבית ספר בטירת הכרמל  לפרטים ובירורים הרב שלמה נוימן \n+972523140533",
+   "ts": 1798004749000,
+   "date": "2026-12-23",
+   "time": "07:45",
+   "files": [],
+   "drive": null,
+   "phone": "972584273346"
+  },
+  {
+   "id": "AC4186BCBDCDD2873F848D225FA491F4",
+   "sender": "יעקב כהן",
+   "text": "*דרוש/ה מלמד*\n\nלבית ספר יסודי ממ\"ד בנשר, דרוש מלמד לשעות קודש.\n\n8 שעות שבועיות.\n\nהחל מתחילת ינואר.\n\nהעבודה בסביבה נעימה ונוחה, מעולה למי שרוצה להעביר את יסודות עמינו לדור הבא.\n\nלא תופס לשנת סטאז', אבל מובטחת הנאה צרופה.\n\nלפרטים נוספים\nנדב 0528081575",
+   "ts": 1798016861000,
+   "date": "2026-12-23",
+   "time": "11:07",
+   "files": [],
+   "drive": null,
+   "phone": "972585153942"
+  },
+  {
+   "id": "ACA36ADE93DF64267B85C952762D1A43",
+   "sender": "אריאלה",
+   "text": "",
+   "ts": 1798034290000,
+   "date": "2026-12-23",
+   "time": "15:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "253KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ThxOfHv2eUNn6rCJq5XCfo35v-mjWCoy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ThxOfHv2eUNn6rCJq5XCfo35v-mjWCoy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502023077"
+  },
+  {
+   "id": "ACE5DC0B8787D4F208EB3B17817492A5",
+   "sender": "אריאלה",
+   "text": "",
+   "ts": 1798034740000,
+   "date": "2026-12-23",
+   "time": "16:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "225KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1FbPY_rE07j88aFBxdQtNwENVIVSazRnL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1FbPY_rE07j88aFBxdQtNwENVIVSazRnL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502023077"
   }
  ]
 }

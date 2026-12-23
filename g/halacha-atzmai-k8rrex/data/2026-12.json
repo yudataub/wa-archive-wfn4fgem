@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-22T11:25:02.276Z",
+ "updated": "2026-12-23T12:30:43.293Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -815,6 +815,117 @@
    ],
    "drive": null,
    "phone": "972536233532"
+  },
+  {
+   "id": "AC009E257F980F222AD59903D7D2DFA9",
+   "sender": "אביעד מאיר קרבלו",
+   "text": "",
+   "ts": 1798011260000,
+   "date": "2026-12-23",
+   "time": "09:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "77KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC009E257F980F222AD59903D7D2DFA9_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549701213"
+  },
+  {
+   "id": "AC73C7FFF06EF1061A759CE70AF40411",
+   "sender": "🌹🌹",
+   "text": "תחנות בנושא מוצש והבדלה\nתחנה 1 איתי- מקרים עם טעויות.\nתחנה 2 לידי- עבודה בחוברת\nתחנה 3 במרחב בינגו\nתחנה 4 במרחב תפזורת",
+   "ts": 1798017515000,
+   "date": "2026-12-23",
+   "time": "11:18",
+   "files": [],
+   "drive": null,
+   "phone": "972506390946"
+  },
+  {
+   "id": "A57E85109641067E2AF594E8B78393C3",
+   "sender": "הדר אונגר",
+   "text": "קבוצת לידי - תרגול עצמאי בחוברת",
+   "ts": 1798028255000,
+   "date": "2026-12-23",
+   "time": "14:17",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "228KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sG9a32DdAZ2oCosh-j9htcgxHw2wPymE/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sG9a32DdAZ2oCosh-j9htcgxHw2wPymE&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545955133"
+  },
+  {
+   "id": "A5236ED8568C1C594AB04EFB56655986",
+   "sender": "הדר אונגר",
+   "text": "קבוצת 'במרחב' 1- משחק בינגו",
+   "ts": 1798028300000,
+   "date": "2026-12-23",
+   "time": "14:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "214KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14EMEo8XVIMTv0eckxNP4vDGTMsZR_KI1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14EMEo8XVIMTv0eckxNP4vDGTMsZR_KI1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545955133"
+  },
+  {
+   "id": "A522105C90987484329BE23DE59A1237",
+   "sender": "הדר אונגר",
+   "text": "קבוצת 'במרחב' 2 - משחק רביעיות",
+   "ts": 1798028333000,
+   "date": "2026-12-23",
+   "time": "14:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "132KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19IUeeiujyuz2LxITcgYs7AuD7opVclZQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19IUeeiujyuz2LxITcgYs7AuD7opVclZQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545955133"
+  },
+  {
+   "id": "3AF39067CB2BD88FCD10",
+   "sender": "רואי פרנץ",
+   "text": "",
+   "ts": 1798029030000,
+   "date": "2026-12-23",
+   "time": "14:30",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1s1ly8rrXt7MP10ON-so4o4q1gVqXlHYb/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3AF39067CB2BD88FCD10_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1s1ly8rrXt7MP10ON-so4o4q1gVqXlHYb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509036036"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "החיים עם AI",
- "updated": "2026-12-20T14:37:40.027Z",
+ "updated": "2026-12-23T06:40:21.021Z",
  "messages": [
   {
    "id": "3A01A3944E379DFD4C24",
@@ -432,6 +432,59 @@
      "path": "https://drive.google.com/file/d/17CEQzt-aHogFvVpjHVmJNS15Pya7D8KO/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=17CEQzt-aHogFvVpjHVmJNS15Pya7D8KO&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504401565"
+  },
+  {
+   "id": "3A14304587195B9F14D6",
+   "sender": "הילה נאור",
+   "text": "היום הולך להיות מטורף 🤯\n\nהיום ב 11:00 אני עולה להרצאה בכנס Business AI, והולכת לחשוף בפניכם משהו מאוד מאוד מעניין. כדאי לכם לעלות להרצאה הזאת.\n\nהסרטון הזה? זה קוקי שלי, המיוז של מטה, פוגש את גדעון, המיוז של דורון. הם כבר מתאמים ביניהם דברים לבד. ככה נראים החיים עם AI.\n\nההרשמה להרצאה כאן:\nhttps://www.sendmsg.co.il/ai-summit?ref=ais_hila_naor",
+   "ts": 1798007928000,
+   "date": "2026-12-23",
+   "time": "08:38",
+   "files": [],
+   "drive": null,
+   "phone": "972504401565"
+  },
+  {
+   "id": "3AD05F4BAF4A8E89AC38",
+   "sender": "הילה נאור",
+   "text": "היום הולך להיות מטורף 🤯\n\nהיום ב 11:00 אני עולה להרצאה בכנס Business AI, והולכת לחשוף בפניכם משהו מאוד מאוד מעניין. כדאי לכם לעלות להרצאה הזאת.\n\nהסרטון הזה? זה קוקי שלי, המיוז של מטה, פוגש את גדעון, המיוז של דורון. הם כבר מתאמים ביניהם דברים לבד. ככה נראים החיים עם AI.\n\nההרשמה להרצאה כאן:\nhttps://www.sendmsg.co.il/ai-summit?ref=ais_hila_naor",
+   "ts": 1798007986000,
+   "date": "2026-12-23",
+   "time": "08:39",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1Pfxg-8ehVWOe9dlWG26WUDrL4FGt0v9h/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3AD05F4BAF4A8E89AC38_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1Pfxg-8ehVWOe9dlWG26WUDrL4FGt0v9h&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504401565"
+  },
+  {
+   "id": "3AA3ED38B13A52FC424F",
+   "sender": "הילה נאור",
+   "text": "",
+   "ts": 1798008002000,
+   "date": "2026-12-23",
+   "time": "08:40",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1rQr4EKeabjzSRlykH09P0vS4WFn22jVd/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3AA3ED38B13A52FC424F_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1rQr4EKeabjzSRlykH09P0vS4WFn22jVd&sz=w1200"
     }
    ],
    "drive": null,

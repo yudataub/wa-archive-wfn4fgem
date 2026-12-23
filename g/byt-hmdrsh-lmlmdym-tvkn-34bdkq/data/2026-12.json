@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית המדרש למלמדים - תוכן",
- "updated": "2026-12-15T06:36:20.413Z",
+ "updated": "2026-12-23T15:17:03.811Z",
  "messages": [
   {
    "id": "3EB001F0B6ABE373BD1EB1",
@@ -27,6 +27,56 @@
      "size": "1.2MB",
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1bPI1pResXyn7wBoSaqrX5OxIyzZ0l0FB/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "3EB0282E22C180E8F7AA82",
+   "sender": "יהודה ויינר",
+   "text": "",
+   "ts": 1798039004000,
+   "date": "2026-12-23",
+   "time": "17:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "187KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/18BjkQBgXH0VPskmA2H4628AnNHJZL19m/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=18BjkQBgXH0VPskmA2H4628AnNHJZL19m&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "3EB0724718950F0292D73D",
+   "sender": "יהודה ויינר",
+   "text": "*אוֹר הַפָּרָשָׁה  – ויחי*\n\n*ברכות יעקב לבניו, ומה למדנו מיעקב*?\n\nמצורף לימוד תוכן הפרשה *בשפה קולחת ומאירה,* \n*המעוררת את לב הילדים לאמונה, לאהבת תורה ולמידות טובות*. \nוכן \"ממתק לשבת\" - סיפורים קצרים ומיוחדים, חידות והפעלות מותאמות גיל \nב *'אור הפרשה'* של השבוע. 💫\nכאן: https://n9.cl/fsrpe\n*מוזמנים להעביר את הדף למי שאתם רוצים.*\n\n*רוצים לקבל את 'אור הפרשה' למייל שלכם כל שבוע ללא עלות?!*\nהרשמו כאן https://melamdim-join.vercel.app\n\n*בשבוע הבא זה קורה!!*  פתיחת השלוחה באריאל - \n*מפגש הפתיחה אי\"ה ביום שלישי יט' טבת*\nלהרשמה ולפרטים מוזמנים להכנס לקישור: https://melamdim-shluchot-lp.vercel.app/\n\nשבת שלום, בשורות טובות, שפע ישועות ונחמות! 💐\n\nלהצטרפות לקבוצה:  https://tinyurl.com/2hnyhw3j",
+   "ts": 1798039005000,
+   "date": "2026-12-23",
+   "time": "17:16",
+   "files": [],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "3EB0394994EA9C7D8A0AD5",
+   "sender": "יהודה ויינר",
+   "text": "",
+   "ts": 1798039023000,
+   "date": "2026-12-23",
+   "time": "17:17",
+   "files": [
+    {
+     "name": "12 - אור הפרשה - ויחי - מעוצב להדפסה (2).pdf",
+     "size": "1.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1UJkqyRa1ReoR269ZfB-TUtP2uisuXo2u/view?usp=drivesdk",
      "skipped": ""
     }
    ],

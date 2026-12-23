@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שערי הלכה ומשפט - כללי 3",
- "updated": "2026-12-22T20:42:18.750Z",
+ "updated": "2026-12-23T14:51:47.105Z",
  "messages": [
   {
    "id": "A58B34DBADDF1F66B5A1BBCDA25915C3",
@@ -6508,6 +6508,281 @@
    "files": [],
    "drive": null,
    "phone": "972523115064"
+  },
+  {
+   "id": "4AD1CB5408FCE478FB26",
+   "sender": "אופיר כהן",
+   "text": "האם טבעת רינג לאפיה צריכה טבילה?",
+   "ts": 1798005021000,
+   "date": "2026-12-23",
+   "time": "07:50",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "200KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1l4NmYL0ZBv7tdhyYqTh74q5mh2R05nuA/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1l4NmYL0ZBv7tdhyYqTh74q5mh2R05nuA&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202689"
+  },
+  {
+   "id": "AC5EED0C35CE92EC037EC263CC115822",
+   "sender": "Moshe Itshak Amar",
+   "text": "בלי ברכה",
+   "ts": 1798005083000,
+   "date": "2026-12-23",
+   "time": "07:51",
+   "files": [],
+   "drive": null,
+   "phone": "33659789541"
+  },
+  {
+   "id": "AC730FDE4FFDBD580545340C1A3DCCC4",
+   "sender": "שרונה בדש",
+   "text": "כן",
+   "ts": 1798007030000,
+   "date": "2026-12-23",
+   "time": "08:23",
+   "files": [],
+   "drive": null,
+   "phone": "972522540262"
+  },
+  {
+   "id": "AC48F5769BFC77D3A3AE86FF31F026BB",
+   "sender": "Elazar",
+   "text": "??",
+   "ts": 1798012325000,
+   "date": "2026-12-23",
+   "time": "09:52",
+   "files": [],
+   "drive": null,
+   "phone": "972529140092"
+  },
+  {
+   "id": "AC2C6C2551EF386386F93C61A8B43FC5",
+   "sender": "הרב אוריאל בצר",
+   "text": "@243954276634793",
+   "ts": 1798013156000,
+   "date": "2026-12-23",
+   "time": "10:05",
+   "files": [],
+   "drive": null,
+   "phone": "972533890390"
+  },
+  {
+   "id": "3AE18B6187B500396A89",
+   "sender": "אופיר כהן",
+   "text": "שלום\nחתכתי בצל עם סכין בשרית נקייה שלא היתה הרבה זמן בשימוש\nהאם הבצל פרווה?",
+   "ts": 1798025643000,
+   "date": "2026-12-23",
+   "time": "13:34",
+   "files": [],
+   "drive": null,
+   "phone": "972506202689"
+  },
+  {
+   "id": "ACB0AB6A5AB73476B01905DF221A8990",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "ספרדים כן",
+   "ts": 1798025708000,
+   "date": "2026-12-23",
+   "time": "13:35",
+   "files": [],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "AC1B65B8AB36CCF838AF2642E877F1BA",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "",
+   "ts": 1798025714000,
+   "date": "2026-12-23",
+   "time": "13:35",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "9KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1K5zFmH8buT6JeVDvNb-RZVsGiC8lkboI/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "3ABC3AD442D6F2D2C1B8",
+   "sender": "ᒪIOᖇ ᘔMIᖇᗩ ᗰAGALASHVILI ",
+   "text": "",
+   "ts": 1798028981000,
+   "date": "2026-12-23",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "34KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3ABC3AD442D6F2D2C1B8_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972527863354"
+  },
+  {
+   "id": "3A1F95BA47DABEA4CDBD",
+   "sender": "ᒪIOᖇ ᘔMIᖇᗩ ᗰAGALASHVILI ",
+   "text": "האם זה מותר לשימוש בשבת רק מים קרים",
+   "ts": 1798028983000,
+   "date": "2026-12-23",
+   "time": "14:29",
+   "files": [],
+   "drive": null,
+   "phone": "972527863354"
+  },
+  {
+   "id": "AC35C7495353474BD11EC743DAF6F107",
+   "sender": "y0544521992",
+   "text": "אם לא נדלקת נורה וכדומה מותר",
+   "ts": 1798029165000,
+   "date": "2026-12-23",
+   "time": "14:32",
+   "files": [],
+   "drive": null,
+   "phone": "972544521992"
+  },
+  {
+   "id": "3A7BF02CCFDEE15C5D44",
+   "sender": "ᒪIOᖇ ᘔMIᖇᗩ ᗰAGALASHVILI ",
+   "text": "תודה רבה",
+   "ts": 1798029194000,
+   "date": "2026-12-23",
+   "time": "14:33",
+   "files": [],
+   "drive": null,
+   "phone": "972527863354"
+  },
+  {
+   "id": "ACC4549A146C8FB8FBA1FB8C5AA3398D",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "אסור להשתמש יש פעולה חשמלית",
+   "ts": 1798029298000,
+   "date": "2026-12-23",
+   "time": "14:34",
+   "files": [],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "3A54DB2307188F2D5879",
+   "sender": "ᒪIOᖇ ᘔMIᖇᗩ ᗰAGALASHVILI ",
+   "text": "באמת? אבל בחיבור לחשמל תמידי ומקרר את המים",
+   "ts": 1798029348000,
+   "date": "2026-12-23",
+   "time": "14:35",
+   "files": [],
+   "drive": null,
+   "phone": "972527863354"
+  },
+  {
+   "id": "ACB0BADB75A582CC4A4CB58B8EC1C046",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "נכון אבל יש פעולה חשמלית ממה שידוע לי במכשיר מאחור \nתבדקו לפני יכול להיות שבסוג מכשיר החדש אין וזה מכני",
+   "ts": 1798029387000,
+   "date": "2026-12-23",
+   "time": "14:36",
+   "files": [],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "3A5E47490B806AE9F554",
+   "sender": "ᒪIOᖇ ᘔMIᖇᗩ ᗰAGALASHVILI ",
+   "text": "איך ניתן לבדוק?",
+   "ts": 1798029414000,
+   "date": "2026-12-23",
+   "time": "14:36",
+   "files": [],
+   "drive": null,
+   "phone": "972527863354"
+  },
+  {
+   "id": "ACDC10074584A923194E060D021BE1DF",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "",
+   "ts": 1798029455000,
+   "date": "2026-12-23",
+   "time": "14:37",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "59KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1v2yVzkdCDcBLw9qjkr8RISkgIvbroQ7a/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "3A2B337C14B94F917E9B",
+   "sender": "ᒪIOᖇ ᘔMIᖇᗩ ᗰAGALASHVILI ",
+   "text": "אוקיי האמת שיש לנו מתקן ממש ישן עוד משל נביעות רצינו לקנות מתקן חדש ממי עדן ואמרו שאין אישור עליו לשבת אז רצינו לדעת כי במה שיש בבית של נביעות אנחנו משתמשים כל שבת לא חשבו שיש בעיה",
+   "ts": 1798029535000,
+   "date": "2026-12-23",
+   "time": "14:38",
+   "files": [],
+   "drive": null,
+   "phone": "972527863354"
+  },
+  {
+   "id": "AC8984F0EDFBF3F9A54A73CBF047D66A",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "יש כל כך הרבה סוגי מכשירים כך שאי אפשר לענות בלי בדיקה תבדקו תשאלו ואז נוכל לענות",
+   "ts": 1798029929000,
+   "date": "2026-12-23",
+   "time": "14:45",
+   "files": [],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "AC5D76EA0F544141907EEE48600CBA63",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "במים החמים ודאי שאסור כמובן גם כך כי יש גוף הרתחה",
+   "ts": 1798029947000,
+   "date": "2026-12-23",
+   "time": "14:45",
+   "files": [],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "3AD0C0BD16C7CCA1209A",
+   "sender": "ᒪIOᖇ ᘔMIᖇᗩ ᗰAGALASHVILI ",
+   "text": "תודה רבה",
+   "ts": 1798035329000,
+   "date": "2026-12-23",
+   "time": "16:15",
+   "files": [],
+   "drive": null,
+   "phone": "972527863354"
+  },
+  {
+   "id": "AC8BCE5648C57A71BD94518DD2848404",
+   "sender": "שרונה בדש",
+   "text": "שאלה \nבמידה וקניתי מוצר לכבוד שבת קודש חייבים להשתמש בה רק לקראת השבת?",
+   "ts": 1798037482000,
+   "date": "2026-12-23",
+   "time": "16:51",
+   "files": [],
+   "drive": null,
+   "phone": "972522540262"
   }
  ]
 }

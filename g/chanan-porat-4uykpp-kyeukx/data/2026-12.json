@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חנן פורת - דמות",
- "updated": "2026-12-22T19:39:47.608Z",
+ "updated": "2026-12-23T12:15:12.925Z",
  "messages": [
   {
    "id": "A597F6063DCEE04D72304B1AF5256B4C",
@@ -2598,6 +2598,137 @@
    "files": [],
    "drive": null,
    "phone": "972542192709"
+  },
+  {
+   "id": "AC6EB42EB4A1AC7E988B61200F98E60E",
+   "sender": "רקפת כהן",
+   "text": "https://hemed.education.gov.il/pre-elementary-school/#p_bb270b93-eb98-46be-8592-352fe8327031",
+   "ts": 1798005365000,
+   "date": "2026-12-23",
+   "time": "07:56",
+   "files": [],
+   "drive": null,
+   "phone": "972546842313"
+  },
+  {
+   "id": "ACC943A0F514EE3928CD205E65ED5B3A",
+   "sender": "רקפת כהן",
+   "text": "ללקיחת אחריות ואהבת הזולת - תראי כאן את הסיפור של יערה מור -\"מי מפחד מהלב\" .  נכתב לערכה של הגנים   מתאים בהחלט לכיתות הראשונות של בית הספר.",
+   "ts": 1798005435000,
+   "date": "2026-12-23",
+   "time": "07:57",
+   "files": [],
+   "drive": null,
+   "phone": "972546842313"
+  },
+  {
+   "id": "3A6FEC588091890AD33D",
+   "sender": "אתי",
+   "text": "מחפשת חברותות שמתאימות לכיתות ה בנות\n\nבנושא הרב חנן פורת",
+   "ts": 1798022205000,
+   "date": "2026-12-23",
+   "time": "12:36",
+   "files": [],
+   "drive": null,
+   "phone": "972508762019"
+  },
+  {
+   "id": "ACA20F02C8FE25B3E22CE35A136861C1",
+   "sender": "אורן יהודה",
+   "text": "",
+   "ts": 1798027236000,
+   "date": "2026-12-23",
+   "time": "14:00",
+   "files": [
+    {
+     "name": "כל הסיפור.pdf",
+     "size": "36.4MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1e8yRa8G_vqvXXYE-E48Mq2vFinnce6UQ/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522918633"
+  },
+  {
+   "id": "AC559FB089A4854D4EF3DAADB61944F6",
+   "sender": "אורן יהודה",
+   "text": "",
+   "ts": 1798027238000,
+   "date": "2026-12-23",
+   "time": "14:00",
+   "files": [
+    {
+     "name": "החלק השני.pdf",
+     "size": "7.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1HKuIH4ebMHDGBkbnbue4_xHYVBz8st5w/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522918633"
+  },
+  {
+   "id": "AC47C566D49E17EE7765D25D3E841FFE",
+   "sender": "אורן יהודה",
+   "text": "",
+   "ts": 1798027246000,
+   "date": "2026-12-23",
+   "time": "14:00",
+   "files": [
+    {
+     "name": "החלק הראשון השיבה_אל_העץ_הבודד.pdf",
+     "size": "27.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1MtBXwh--cN57VyQgACpXtCBMfpNqRsE2/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522918633"
+  },
+  {
+   "id": "AC0FC9EAF992D4EC392C1716D3ADF4CC",
+   "sender": "אורן יהודה",
+   "text": "קומיקס על הרב חנן פורת שהכנתי\nאולי יהיה לכם לעזר",
+   "ts": 1798027248000,
+   "date": "2026-12-23",
+   "time": "14:00",
+   "files": [],
+   "drive": null,
+   "phone": "972522918633"
+  },
+  {
+   "id": "ACB68096357AA50B6190D30297D8312B",
+   "sender": "אורן יהודה",
+   "text": "",
+   "ts": 1798028054000,
+   "date": "2026-12-23",
+   "time": "14:14",
+   "files": [
+    {
+     "name": "דף חברותות לכיתות ה' בנות - הרב חנן פורת זצ-ל.docx",
+     "size": "132KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1lZ7amCChcyX_Il7ds7fRJwlP52Q9Jma8/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522918633"
+  },
+  {
+   "id": "AC264456644644F459EE624641FDE41D",
+   "sender": "אורן יהודה",
+   "text": "אולי יתאים לבית הספר שלך",
+   "ts": 1798028094000,
+   "date": "2026-12-23",
+   "time": "14:14",
+   "files": [],
+   "drive": null,
+   "phone": "972522918633"
   }
  ]
 }

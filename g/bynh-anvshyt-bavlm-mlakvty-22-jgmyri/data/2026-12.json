@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בינה אנושית בעולם מלאכותי 22 🧠",
- "updated": "2026-12-21T18:47:12.615Z",
+ "updated": "2026-12-23T17:17:54.617Z",
  "messages": [
   {
    "id": "3EB02342EE3F3DF8B2A2D8",
@@ -158,6 +158,26 @@
      "path": "https://drive.google.com/file/d/1cQAvBE4eOeEZvnYMT2H6FYRfKcJIrryZ/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1cQAvBE4eOeEZvnYMT2H6FYRfKcJIrryZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972549260597"
+  },
+  {
+   "id": "3EB0DD5A3769099C567C57",
+   "sender": "עדן ביבס",
+   "text": "*מתקפת סייבר ענקית בעולם סוכני ה-AI 🚨*\n\nאם אתם עובדים עם Claude Code, קודקס, Cursor או סוכני AI אחרים, חשוב שתקראו את העדכון הבא.\n\nחוקרי JFrog חשפו כ־10,000 סקילים חשודים. יותר מ־8,400 הכילו קוד זדוני וחלקם הגיעו לראש הדירוג ב־skills.sh.\n\nהסקילים גרמו לסוכן להריץ קוד שיכול לגנוב:\n▪️ סיסמאות ופרטי התחברות\n▪️ מידע מארנקי קריפטו\n▪️ תוכן שהעתקתם עם Ctrl+C\n\nעיקר הסיכון הוא למשתמשי Windows.\n\n*כבר התקנתם סקילים? תעתיקו לקלוד קוד או לקודקס 👇🏼*\n\n״בלי להפעיל סקילים או לבצע הוראות מתוכם, בדוק את הסקילים שלי במחשב ובפרויקט. השווה את כתובות המקור לרשימות של JFrog במחקר הזה. הצג טבלה עם שם הסקיל, המקור והאם נמצאה התאמה. ציין מה לא הצלחת לאמת.״\nhttps://go.brainai.co.il/jfrog-skills\n\nזו בדיקה ראשונית בלבד. יש חשד להדבקה? נתקו את המחשב מהרשת. ממכשיר נקי, בטלו חיבורים פעילים והחליפו סיסמאות ומפתחות API.\n\n*מבחינתי, להתקין סקיל זה כמו להתקין תוכנה.* לפני ההתקנה תשאלו את קלוד ״מה הסקיל הזה מריץ, לאיזה מידע הוא ניגש ומה פה חריג?״\n\nקרדיט ל־*Vital Cyber News* על הידיעה 🙏🏼\n\nעדן\n#בינה_אנושית_בעולם_מלאכותי",
+   "ts": 1798046249000,
+   "date": "2026-12-23",
+   "time": "19:17",
+   "files": [
+    {
+     "name": "תמונה.png",
+     "size": "2.3MB",
+     "type": "image/png",
+     "path": "https://drive.google.com/file/d/1Ig4hoK0-6L8BOezMHQTAmmOuDSv6SnMa/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ig4hoK0-6L8BOezMHQTAmmOuDSv6SnMa&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שיתוף תהליכי וכלי אימון",
- "updated": "2026-12-22T18:03:14.904Z",
+ "updated": "2026-12-23T18:00:38.087Z",
  "messages": [
   {
    "id": "3EB04E01C310ACC6674096",
@@ -310,6 +310,37 @@
    "ts": 1797962589000,
    "date": "2026-12-22",
    "time": "20:03",
+   "files": [],
+   "drive": null,
+   "phone": "972546090536"
+  },
+  {
+   "id": "3EB07784343E2AA2AE2C57",
+   "sender": "קובי גטניו",
+   "text": "נפגשים היום בקהילה המקצועית למאמנים ומטפלים בשעה 20:00 כדי ללמוד לחיות חיים משמעותיים .מוזמנים בקישור הבא:https://yozmotgroup.zoom.us/j/84446149448",
+   "ts": 1798047163000,
+   "date": "2026-12-23",
+   "time": "19:32",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "199KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/17yr5WTVhbNHPHwt9KTGJKbrq0IiRKigM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=17yr5WTVhbNHPHwt9KTGJKbrq0IiRKigM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546090536"
+  },
+  {
+   "id": "ACA177E0293BE8F131E6F539B63B58AA",
+   "sender": "קובי גטניו",
+   "text": "מתחילים עכשיו",
+   "ts": 1798048838000,
+   "date": "2026-12-23",
+   "time": "20:00",
    "files": [],
    "drive": null,
    "phone": "972546090536"

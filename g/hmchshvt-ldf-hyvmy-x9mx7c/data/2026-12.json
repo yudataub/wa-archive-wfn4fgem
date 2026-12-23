@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-22T05:36:03.874Z",
+ "updated": "2026-12-23T05:09:57.666Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -623,6 +623,26 @@
      "path": "https://drive.google.com/file/d/1SbOJhnj8V6auOSxOo956JPclyLwu63SY/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1SbOJhnj8V6auOSxOo956JPclyLwu63SY&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA4877CCC284C2705EC",
+   "sender": ".",
+   "text": "״נשבע לשנות את הידוע לאדם״ (רש״י תמורה ג, ב).",
+   "ts": 1798002494000,
+   "date": "2026-12-23",
+   "time": "07:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "130KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sOuHP0bpbwEC_yQ3ME7RUhe9wmn-n1v0/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sOuHP0bpbwEC_yQ3ME7RUhe9wmn-n1v0&sz=w1200"
     }
    ],
    "drive": null,

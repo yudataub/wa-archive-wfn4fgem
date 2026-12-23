@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "דרישת ציון, הצעה לתיקון לחטא המרגלים",
- "updated": "2026-12-18T08:43:00.616Z",
+ "updated": "2026-12-23T16:38:06.184Z",
  "messages": [
   {
    "id": "AC09147DFEEAEF6D64E1E75B332ADD8C",
@@ -32,6 +32,37 @@
    "ts": 1797583356000,
    "date": "2026-12-18",
    "time": "10:42",
+   "files": [],
+   "drive": null,
+   "phone": "972526794650"
+  },
+  {
+   "id": "ACF9961D7DA48DA9A46B6CC478EAA74F",
+   "sender": "קרן",
+   "text": "https://shemeshbegivon.com/",
+   "ts": 1798043862000,
+   "date": "2026-12-23",
+   "time": "18:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "153KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1_23uRjSvs9JtfMT732hIp3qefZRVgLmo/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1_23uRjSvs9JtfMT732hIp3qefZRVgLmo&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526794650"
+  },
+  {
+   "id": "ACA8A61AD3BED688AF2802DE3A96F240",
+   "sender": "קרן",
+   "text": "אמנם לא קשור לקבוצה, אבל יכול להועיל הרבה ללומדי גמרא והדף היומי.\n\n *שאלות אמריקאיות לחזרה על רוב הש\"ס,* ובקרוב על כל הש\"ס!\nמוזמנים להתנסות.\n\nנערך על ידי הרב יחזקאל גבעון שליט\"א- אחד מחברי הקבוצה",
+   "ts": 1798043869000,
+   "date": "2026-12-23",
+   "time": "18:37",
    "files": [],
    "drive": null,
    "phone": "972526794650"

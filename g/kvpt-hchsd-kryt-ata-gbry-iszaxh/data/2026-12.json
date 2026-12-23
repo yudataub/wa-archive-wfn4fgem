@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קופת החסד קרית אתא - גברים",
- "updated": "2026-12-22T21:05:49.226Z",
+ "updated": "2026-12-23T13:10:14.425Z",
  "messages": [
   {
    "id": "AC0A656C9D7021E0CEA3E27AFCB55519",
@@ -1707,6 +1707,46 @@
    "files": [],
    "drive": null,
    "phone": "972507924828"
+  },
+  {
+   "id": "ACA89AB9A5F0CB48D759B4E65414396B",
+   "sender": "שף יוסי וגשל🔪🔪🔪",
+   "text": "",
+   "ts": 1798018477000,
+   "date": "2026-12-23",
+   "time": "11:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "201KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/117i-CjRcv1Pdg2JlA61abvsiDHcdPfWq/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=117i-CjRcv1Pdg2JlA61abvsiDHcdPfWq&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534571559"
+  },
+  {
+   "id": "AC0BE58760F59194EA2823E90513DE15",
+   "sender": "אריאל",
+   "text": "הגיעו הרבה בגדי תינוקות וילדים\nהיום בסניף קרית אתא פותחים שולחנות\nבין 19:00-21:00\nנוף הכרמל 13 \nיהיה שמח בעה\n\nארגון רועי לא יחסר",
+   "ts": 1798031412000,
+   "date": "2026-12-23",
+   "time": "15:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "286KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PygOzmCbvASVR8ghrh1sz7ASZa7MhEQe/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PygOzmCbvASVR8ghrh1sz7ASZa7MhEQe&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525302839"
   }
  ]
 }

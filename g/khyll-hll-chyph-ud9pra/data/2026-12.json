@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילל - הלל חיפה 🤩",
- "updated": "2026-12-21T15:36:46.198Z",
+ "updated": "2026-12-23T12:58:14.172Z",
  "messages": [
   {
    "id": "3BCB6369401A09E11637",
@@ -164,6 +164,37 @@
      "thumb": "https://drive.google.com/thumbnail?id=1a_GpiRYyTZVdbncyFJwNboa9ZWwrzg4v&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972526953311"
+  },
+  {
+   "id": "3A5C393CB1B496E3E1D9",
+   "sender": "Aria",
+   "text": "היי לכולם! 💜\nבוחרים את הספל החדש של הלל חיפה, ורוצים לשמוע אתכם.\nמצורפת תמונה עם שלושת העיצובים. איזה ספל הייתם רוצים? הצביעו בסקר 👇",
+   "ts": 1798030633000,
+   "date": "2026-12-23",
+   "time": "14:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "145KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1FasFcU6DjtQyrTgOrVofboUZd68Xtwr2/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1FasFcU6DjtQyrTgOrVofboUZd68Xtwr2&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526953311"
+  },
+  {
+   "id": "3A2B22D59AF19E539E60",
+   "sender": "Aria",
+   "text": "[סקר]",
+   "ts": 1798030671000,
+   "date": "2026-12-23",
+   "time": "14:57",
+   "files": [],
    "drive": null,
    "phone": "972526953311"
   }
