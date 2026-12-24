@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ד\"ר שירלי הרשקו 1",
- "updated": "2026-12-21T05:38:06.477Z",
+ "updated": "2026-12-24T06:05:18.249Z",
  "messages": [
   {
    "id": "A59FAA5D36B4F4730586B10D377F022F",
@@ -250,6 +250,26 @@
    ],
    "drive": null,
    "phone": "972587151020"
+  },
+  {
+   "id": "3EB05CED8AB82D72B2BBD2",
+   "sender": "Shirley Hershko",
+   "text": "לפרטים שלחו הודעת ווצאפ למספר הזה: https://wa.me/972587151020",
+   "ts": 1798092298000,
+   "date": "2026-12-24",
+   "time": "08:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "219KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rNcv6o1M9_Q10oTo763sBIzJ4T8E-hDh/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rNcv6o1M9_Q10oTo763sBIzJ4T8E-hDh&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523722656"
   }
  ]
 }

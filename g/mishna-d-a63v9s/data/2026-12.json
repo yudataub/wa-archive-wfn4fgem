@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ד'",
- "updated": "2026-12-21T12:21:13.142Z",
+ "updated": "2026-12-24T15:26:25.683Z",
  "messages": [
   {
    "id": "ACA8C7C7C3EA61BB4E0A763BD9B9B70A",
@@ -164,6 +164,26 @@
    "files": [],
    "drive": null,
    "phone": "972556860156"
+  },
+  {
+   "id": "AC317DBD65ABF738045E424740FF358B",
+   "sender": "אלקנה שטראוס",
+   "text": "*לפתיחה עם קישורים חמים:*\nhttps://drive.google.com/file/d/1m5bVBrz-5hfO1WCtE61XdZsig4Sq5zoM/view?usp=sharing",
+   "ts": 1798125958000,
+   "date": "2026-12-24",
+   "time": "17:25",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "168KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1U-Uj2KD_37fd2-XR2O59i1w0TC1tzlCu/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1U-Uj2KD_37fd2-XR2O59i1w0TC1tzlCu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527710613"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ו'",
- "updated": "2026-12-22T06:19:27.357Z",
+ "updated": "2026-12-24T06:59:08.114Z",
  "messages": [
   {
    "id": "A5F68FFA85DD524571179AB3195DBDF6",
@@ -338,6 +338,25 @@
    ],
    "drive": null,
    "phone": "972509345612"
+  },
+  {
+   "id": "ACE93C7FB1880657CA8C69F962A2AC3B",
+   "sender": "ישראל ויסקוט",
+   "text": "",
+   "ts": 1798095537000,
+   "date": "2026-12-24",
+   "time": "08:58",
+   "files": [
+    {
+     "name": "מבחן גשמים ושבת מיומנויות וידע_261224_085735.pdf",
+     "size": "273KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1yMxoPY4CmIjqOM0F7XqcmpXaRtWo6sQn/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972508738650"
   }
  ]
 }

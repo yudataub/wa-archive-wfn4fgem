@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ה",
- "updated": "2026-12-23T20:12:40.489Z",
+ "updated": "2026-12-24T07:52:39.147Z",
  "messages": [
   {
    "id": "A5377FAD78B4B8461679A0D3C3217098",
@@ -346,6 +346,55 @@
    "files": [],
    "drive": null,
    "phone": "972584900785"
+  },
+  {
+   "id": "A504ED8F0A7F80A9C4CC38982D9D8F95",
+   "sender": "לבונה פז",
+   "text": "",
+   "ts": 1798098740000,
+   "date": "2026-12-24",
+   "time": "09:52",
+   "files": [
+    {
+     "name": "תשובות_למורה_פרק_כה.docx",
+     "size": "11KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1akdMsFYZ9ntoqSALy0YPznDE_PsERLyk/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584242303"
+  },
+  {
+   "id": "A56DF3B1013706A1BCEE46B9B2B78D90",
+   "sender": "לבונה פז",
+   "text": "",
+   "ts": 1798098741000,
+   "date": "2026-12-24",
+   "time": "09:52",
+   "files": [
+    {
+     "name": "דפי_עבודה_פרק_כה.docx",
+     "size": "799KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1Lvr2hvaFtBaYSwBNECSYvAr_4Zq3pI33/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584242303"
+  },
+  {
+   "id": "A5857D4E77AD7CF160D9C57F0F8D3693",
+   "sender": "לבונה פז",
+   "text": "לטובת הכלל\nתהנו🙏🏻\nנסמך על הספר מקור חיים לתלמיד.",
+   "ts": 1798098743000,
+   "date": "2026-12-24",
+   "time": "09:52",
+   "files": [],
+   "drive": null,
+   "phone": "972584242303"
   }
  ]
 }

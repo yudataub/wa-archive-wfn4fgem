@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "במדבר ושמואל א",
- "updated": "2026-12-23T21:20:10.015Z",
+ "updated": "2026-12-24T10:21:46.463Z",
  "messages": [
   {
    "id": "AC7D0812CF086B99670F259C1A218B25",
@@ -1701,6 +1701,159 @@
    "files": [],
    "drive": null,
    "phone": "972507570338"
+  },
+  {
+   "id": "3A2666EF0EB1FE20EB19",
+   "sender": "בתאל בתיה",
+   "text": "מצגת/שיעור פתיחה לנושא המרגלים  ספר במדבר",
+   "ts": 1798090517000,
+   "date": "2026-12-24",
+   "time": "07:35",
+   "files": [],
+   "drive": null,
+   "phone": "972509001811"
+  },
+  {
+   "id": "3A589EEC38F4C2146F62",
+   "sender": "בתאל בתיה",
+   "text": "??",
+   "ts": 1798090518000,
+   "date": "2026-12-24",
+   "time": "07:35",
+   "files": [],
+   "drive": null,
+   "phone": "972509001811"
+  },
+  {
+   "id": "ACF17308A1233C5B364C3268ED2FC269",
+   "sender": "מוטי אלבז",
+   "text": "",
+   "ts": 1798094200000,
+   "date": "2026-12-24",
+   "time": "08:36",
+   "files": [
+    {
+     "name": "פרשת שלח לך פרק יג' פסוקים א-טז' (2).pptx",
+     "size": "88KB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1MSx2vPaNtsNCOIRUaLgFe2RjzOTsiiaP/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523486547"
+  },
+  {
+   "id": "AC828D1624E2793CD8EB34137D70C915",
+   "sender": "מוטי אלבז",
+   "text": "",
+   "ts": 1798094202000,
+   "date": "2026-12-24",
+   "time": "08:36",
+   "files": [
+    {
+     "name": "שלח לך פרק יג' פסוקים יז'--כד.pptx",
+     "size": "2.8MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1HwetwHBbgj8CdHV0BSe2c1LgTkdc7yXv/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523486547"
+  },
+  {
+   "id": "ACC22D1902C58C80E325232FAF61048B",
+   "sender": "מוטי אלבז",
+   "text": "",
+   "ts": 1798094203000,
+   "date": "2026-12-24",
+   "time": "08:36",
+   "files": [
+    {
+     "name": "שלח לך פרק יג פסוקים כו- סוף הפרק (1).pptx",
+     "size": "8.1MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1DVm6QS1iif_bM48US_r-7AV5pUYMr4aB/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523486547"
+  },
+  {
+   "id": "ACABF01F2528C842AB471562AC98C23B",
+   "sender": "פייגי",
+   "text": "אשמח לקצר לימוד של הלכה",
+   "ts": 1798095609000,
+   "date": "2026-12-24",
+   "time": "09:00",
+   "files": [],
+   "drive": null,
+   "phone": "972553034348"
+  },
+  {
+   "id": "AC4AEE6509F49D2D830E9B6A827DF897",
+   "sender": "פייגי",
+   "text": "מיקוד בהלכה",
+   "ts": 1798096223000,
+   "date": "2026-12-24",
+   "time": "09:10",
+   "files": [],
+   "drive": null,
+   "phone": "972553034348"
+  },
+  {
+   "id": "2A74581CFE4563D32235",
+   "sender": "אלישבע",
+   "text": "מחפשת תמונה איור של מתנות הנשיאים ( איך נראתה הכף, הקערה, מזרק, והעגלות)\nתודה 🙏",
+   "ts": 1798107227000,
+   "date": "2026-12-24",
+   "time": "12:13",
+   "files": [],
+   "drive": null,
+   "phone": "972553071317"
+  },
+  {
+   "id": "4A8E2003274C23520ED5",
+   "sender": "אפרת כהן",
+   "text": "",
+   "ts": 1798107532000,
+   "date": "2026-12-24",
+   "time": "12:18",
+   "files": [
+    {
+     "name": "פרשת נשא פרק ז' קורבנות הנשיאים.pptx",
+     "size": "3.7MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1f7fMUQEsXnUIbbwHposvSon2byHSvtoE/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972504565559"
+  },
+  {
+   "id": "3AB892730FA80212D677",
+   "sender": "אפרת כהן",
+   "text": "יש את זה במצגת",
+   "ts": 1798107534000,
+   "date": "2026-12-24",
+   "time": "12:18",
+   "files": [],
+   "drive": null,
+   "phone": "972504565559"
+  },
+  {
+   "id": "2A039CEADB89D540E2D7",
+   "sender": "אלישבע",
+   "text": "תודה\nלא ראיתי כף?",
+   "ts": 1798107697000,
+   "date": "2026-12-24",
+   "time": "12:21",
+   "files": [],
+   "drive": null,
+   "phone": "972553071317"
   }
  ]
 }

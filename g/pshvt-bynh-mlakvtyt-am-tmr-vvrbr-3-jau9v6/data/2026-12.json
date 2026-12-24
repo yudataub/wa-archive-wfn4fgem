@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "פשוט בינה מלאכותית עם תמר וורבר ⭐3",
- "updated": "2026-12-23T18:09:55.886Z",
+ "updated": "2026-12-24T16:55:03.502Z",
  "messages": [
   {
    "id": "A5030D9244F339D691831694430E8753",
@@ -114,6 +114,26 @@
    "date": "2026-12-23",
    "time": "20:09",
    "files": [],
+   "drive": null,
+   "phone": "972544624120"
+  },
+  {
+   "id": "A5887EC537FEF457E692609DD03122A8",
+   "sender": "תמר וורבר",
+   "text": "פנו אליי לא מעט לפרטי ושאלו מה ההבדל בין מודל שפה לסוכן AI?\n\nבקצרה: \nמודל שפה, כמו צ'אט GPT, הוא המוח - מבין, כותב ועונה. \n\nסוכן AI, כמו Muse, הוא מוח + ידיים - משתמש בכלים, זוכר, מתכנן ומבצע משימות.\n\nתמר וורבר\n> פשוט טכנו-פדגוגיה \n\n*מוזמנים לצרף וגם להצטרף לקבוצות שלי*\n https://linktr.ee/EASYEDTECH",
+   "ts": 1798131273000,
+   "date": "2026-12-24",
+   "time": "18:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "153KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1DQ6mhVtP9RisDqlbPuXfwIfm-Q0j7ITo/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1DQ6mhVtP9RisDqlbPuXfwIfm-Q0j7ITo&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972544624120"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה כתה ה מפמ\"ר",
- "updated": "2026-12-23T15:11:17.494Z",
+ "updated": "2026-12-24T15:26:25.647Z",
  "messages": [
   {
    "id": "3A1DADC29B19E14B2470",
@@ -573,6 +573,45 @@
    "files": [],
    "drive": null,
    "phone": "972509545406"
+  },
+  {
+   "id": "3EB06BF216150BC532780F",
+   "sender": "אורית וינגרטן",
+   "text": "",
+   "ts": 1798112232000,
+   "date": "2026-12-24",
+   "time": "13:37",
+   "files": [
+    {
+     "name": "עבודה עצמית בכיתה מסכת ראש השנה פרק א משניות א עד ד.docx",
+     "size": "18KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1DXFvvSJYuZAzJmGGFH1fBITgZWdQ85AZ/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972503295515"
+  },
+  {
+   "id": "AC0B51A2C1ACC6A1F9FB529AC0A563DC",
+   "sender": "אלקנה שטראוס",
+   "text": "*לפתיחה עם קישורים חמים:*\nhttps://drive.google.com/file/d/1m5bVBrz-5hfO1WCtE61XdZsig4Sq5zoM/view?usp=sharing",
+   "ts": 1798125958000,
+   "date": "2026-12-24",
+   "time": "17:25",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "168KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Of1j5MJdlE8prqABhTNfYwwjGNp-dpQR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Of1j5MJdlE8prqABhTNfYwwjGNp-dpQR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527710613"
   }
  ]
 }

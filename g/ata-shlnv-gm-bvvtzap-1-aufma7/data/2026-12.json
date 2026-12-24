@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתא שלנו גם בווצאפ 1",
- "updated": "2026-12-21T08:54:09.776Z",
+ "updated": "2026-12-24T12:34:48.584Z",
  "messages": [
   {
    "id": "A5263D1B53F49DCBA38BFB538130BF0E",
@@ -318,6 +318,25 @@
      "size": "16KB",
      "type": "audio/ogg; codecs=opus",
      "path": "https://drive.google.com/file/d/1JCBN6l2F5jfKDDxDYfWuM2aaCBG70_vz/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "3EB000CCD513C0E34B16B0",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1798115671000,
+   "date": "2026-12-24",
+   "time": "14:34",
+   "files": [
+    {
+     "name": "558 לדיגיטל.pdf",
+     "size": "5.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ZhYlzK1T1giWDjnQ1Bn5nACnzRtHHFVu/view?usp=drivesdk",
      "skipped": ""
     }
    ],

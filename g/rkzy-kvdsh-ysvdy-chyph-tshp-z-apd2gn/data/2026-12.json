@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רכזי קודש יסודי חיפה תשפ\"ז✨",
- "updated": "2026-12-21T17:26:18.008Z",
+ "updated": "2026-12-24T16:57:27.401Z",
  "messages": [
   {
    "id": "ACB81472DC3453B5CC46BE25111E460E",
@@ -901,6 +901,37 @@
    ],
    "drive": null,
    "phone": "972549688729"
+  },
+  {
+   "id": "3AE086578FAD6CBFE2EE",
+   "sender": "אלעזר",
+   "text": "*לפתיחה עם קישורים חמים:*\nhttps://drive.google.com/file/d/1m5bVBrz-5hfO1WCtE61XdZsig4Sq5zoM/view?usp=sharing",
+   "ts": 1798131407000,
+   "date": "2026-12-24",
+   "time": "18:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "168KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19IFKZ-DRmwwkafkA31Ega5LNy7gYSU4H/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19IFKZ-DRmwwkafkA31Ega5LNy7gYSU4H&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533334930"
+  },
+  {
+   "id": "3AEC699E9946970C8E66",
+   "sender": "אלעזר",
+   "text": "מחזור חדש של ההשתלמות במשנה. מומלץ!!",
+   "ts": 1798131435000,
+   "date": "2026-12-24",
+   "time": "18:57",
+   "files": [],
+   "drive": null,
+   "phone": "972533334930"
   }
  ]
 }

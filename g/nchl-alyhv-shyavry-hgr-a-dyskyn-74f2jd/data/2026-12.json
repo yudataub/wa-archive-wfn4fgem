@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נחל אליהו - שיעורי הגר\"א דיסקין",
- "updated": "2026-12-19T17:44:15.423Z",
+ "updated": "2026-12-24T14:49:00.829Z",
  "messages": [
   {
    "id": "ACBD250FAD563FDE8AD06606EBB66A34",
@@ -95,6 +95,25 @@
      "size": "1.4MB",
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1FsQxuTQ0bZaoqBvgPKgjXZJmjsLeh-l5/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972512266924"
+  },
+  {
+   "id": "AC3BCAF240A0ABD4908075217AB60C64",
+   "sender": "להגדיל תורה",
+   "text": "",
+   "ts": 1798123716000,
+   "date": "2026-12-24",
+   "time": "16:48",
+   "files": [
+    {
+     "name": "גליון 802 - פרשת ויחי תשפז.pdf",
+     "size": "4.2MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1G5yqB7Cra7TH01RAvkyri0VZrdJv9bkQ/view?usp=drivesdk",
      "skipped": ""
     }
    ],

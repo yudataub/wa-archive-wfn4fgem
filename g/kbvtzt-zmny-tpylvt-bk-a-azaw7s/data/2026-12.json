@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קבוצת זמני תפילות בק.א.",
- "updated": "2026-12-13T16:03:39.674Z",
+ "updated": "2026-12-24T15:21:25.706Z",
  "messages": [
   {
    "id": "ACBF96A5AAF60A7C1F4BFCA5D4D4506C",
@@ -42,6 +42,36 @@
      "thumb": "https://drive.google.com/thumbnail?id=1_6XPgaoM2W4gTWTj42l-v-2CIwzO2VPL&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "AC2A3D9B054E86B23BB56957F280CA15",
+   "sender": "Ronen I Tayar 2",
+   "text": "",
+   "ts": 1798125679000,
+   "date": "2026-12-24",
+   "time": "17:21",
+   "files": [
+    {
+     "name": "Or_Natan_04_Vayechi_print.pdf",
+     "size": "2.7MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1fJDV6-pJdjTmHt-JKWNevN_Zl10R21qA/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "AC2BAABAF5BEF42B4487B0E9BE333EFA",
+   "sender": "Ronen I Tayar 2",
+   "text": "עלון לשבת שאני מוציא לע\"נ אבי מורי ע\"ה . להדפיס לשבת ולהפיץ",
+   "ts": 1798125680000,
+   "date": "2026-12-24",
+   "time": "17:21",
+   "files": [],
    "drive": null,
    "phone": "972546328697"
   }

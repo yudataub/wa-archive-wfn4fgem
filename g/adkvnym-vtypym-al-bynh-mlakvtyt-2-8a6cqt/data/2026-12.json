@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "עדכונים וטיפים על בינה מלאכותית #2",
- "updated": "2026-12-23T17:23:54.772Z",
+ "updated": "2026-12-24T16:42:03.264Z",
  "messages": [
   {
    "id": "A51C9F8699134DAE8C876F3799E587A9",
@@ -415,6 +415,46 @@
    "files": [],
    "drive": null,
    "phone": "972505714100"
+  },
+  {
+   "id": "ACC69BC10BFCF93E77D8C646035AE77A",
+   "sender": "nada imran",
+   "text": "",
+   "ts": 1798098121000,
+   "date": "2026-12-24",
+   "time": "09:42",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "71KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACC69BC10BFCF93E77D8C646035AE77A_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547553806"
+  },
+  {
+   "id": "3A8B6FF81CC818CC0104",
+   "sender": "דביר ביטון",
+   "text": "חברת OpenAI שיפרה את יצירת הסאונד ב ChatGPT ובקודקס. מעכשיו אפשר ליצור ולשלב כמה שכבות של סאונד בסטריאו, מאפקטים ורעשי רקע ועד מוזיקה אינסטרומנטלית ודיבור.\n\nאם אתם בונים משחק בקודקס, למשל, תוכלו לבקש ממנו להוסיף גשם ברקע, צעדים של הדמות על המדרכה וקול של מכונית שחולפת משמאל לימין.\n\nאז הלכתי לבדוק את המוצר מה שנקרא והאמת שזה ממש מגניב \n\nhttps://deploymentsafety.openai.com/sound",
+   "ts": 1798130513000,
+   "date": "2026-12-24",
+   "time": "18:41",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/16QruL7TPq01yD_UOwcFY3xQHB12NF4Fu/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3A8B6FF81CC818CC0104_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=16QruL7TPq01yD_UOwcFY3xQHB12NF4Fu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972585777177"
   }
  ]
 }

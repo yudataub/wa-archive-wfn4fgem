@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ג",
- "updated": "2026-12-22T06:28:57.549Z",
+ "updated": "2026-12-24T18:53:29.775Z",
  "messages": [
   {
    "id": "3AB3CAE976264EF9597E",
@@ -385,6 +385,39 @@
    "files": [],
    "drive": null,
    "phone": "972587708082"
+  },
+  {
+   "id": "A5B3E1853C46FC27172750C66E12CF9E",
+   "sender": "Dvora Lea Photography",
+   "text": "https://drive.google.com/drive/folders/1fGKlxRFckP-DI7aiad56v6OEN4ZWOxd7",
+   "ts": 1798106140000,
+   "date": "2026-12-24",
+   "time": "11:55",
+   "files": [],
+   "drive": null,
+   "phone": "972585670944"
+  },
+  {
+   "id": "AC9061C261731F8CED1800D6F0EE6D54",
+   "sender": "אלעד חיים זנודה",
+   "text": "יש למישהו רעיונות למשימות הערכה במשנה לכיתה ד?",
+   "ts": 1798138388000,
+   "date": "2026-12-24",
+   "time": "20:53",
+   "files": [],
+   "drive": null,
+   "phone": "972546668378"
+  },
+  {
+   "id": "ACED1919B61366048183AFABF8FA4AA6",
+   "sender": "אלעד חיים זנודה",
+   "text": "מסכת סוכה",
+   "ts": 1798138389000,
+   "date": "2026-12-24",
+   "time": "20:53",
+   "files": [],
+   "drive": null,
+   "phone": "972546668378"
   }
  ]
 }

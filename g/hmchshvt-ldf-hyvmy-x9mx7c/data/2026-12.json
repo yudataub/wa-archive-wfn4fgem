@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-23T05:09:57.666Z",
+ "updated": "2026-12-24T04:08:42.415Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -643,6 +643,26 @@
      "path": "https://drive.google.com/file/d/1sOuHP0bpbwEC_yQ3ME7RUhe9wmn-n1v0/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1sOuHP0bpbwEC_yQ3ME7RUhe9wmn-n1v0&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A84520A639F4DEC3BA4",
+   "sender": ".",
+   "text": "״היו לפניו שתי כלכלות״ (תמורה ד, א).",
+   "ts": 1798085289000,
+   "date": "2026-12-24",
+   "time": "06:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "132KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1NNUenh1wu_FG5-UC4gclOeCI4trosiT3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1NNUenh1wu_FG5-UC4gclOeCI4trosiT3&sz=w1200"
     }
    ],
    "drive": null,

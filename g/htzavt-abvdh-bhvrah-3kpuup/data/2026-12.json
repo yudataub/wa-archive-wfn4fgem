@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-23T14:05:45.759Z",
+ "updated": "2026-12-24T09:50:45.838Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -299,6 +299,26 @@
    ],
    "drive": null,
    "phone": "972502023077"
+  },
+  {
+   "id": "ACEE269226CF286F1A2C578A34762499",
+   "sender": "ענת לנקרי",
+   "text": "",
+   "ts": 1798105843000,
+   "date": "2026-12-24",
+   "time": "11:50",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "132KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1YaOnmdJzJHOVbGs6DR6oYWYtkC8-ur7a/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1YaOnmdJzJHOVbGs6DR6oYWYtkC8-ur7a&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522378396"
   }
  ]
 }

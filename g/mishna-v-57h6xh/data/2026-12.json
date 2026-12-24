@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ו'",
- "updated": "2026-12-23T19:45:40.018Z",
+ "updated": "2026-12-24T16:29:56.925Z",
  "messages": [
   {
    "id": "AC1D6ECF54188E50D0837921198FFE44",
@@ -110,6 +110,81 @@
    "files": [],
    "drive": null,
    "phone": "972523431077"
+  },
+  {
+   "id": "ACF0C6E65F4B6C8C3D2215C5C872E37C",
+   "sender": "אלקנה שטראוס",
+   "text": "*לפתיחה עם קישורים חמים:*\nhttps://drive.google.com/file/d/1m5bVBrz-5hfO1WCtE61XdZsig4Sq5zoM/view?usp=sharing",
+   "ts": 1798125958000,
+   "date": "2026-12-24",
+   "time": "17:25",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "168KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1qKxdHJ6SqV_STq2qm9X5U1YlrLyifyX1/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1qKxdHJ6SqV_STq2qm9X5U1YlrLyifyX1&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527710613"
+  },
+  {
+   "id": "A5283D21335283FA72934134D9ADBCCC",
+   "sender": "ראובן קייקוב",
+   "text": "אפשר לדעת מה שעות הלמידה ?",
+   "ts": 1798129306000,
+   "date": "2026-12-24",
+   "time": "18:21",
+   "files": [],
+   "drive": null,
+   "phone": "972587479790"
+  },
+  {
+   "id": "3EB08BEFCC7C1D05A5FD91",
+   "sender": "אלקנה שטראוס",
+   "text": "זו השתלמות א-סנכרונית כך שכל אחד לומד וצופה בסרטונים בזמן ובאופן שמתאים לו",
+   "ts": 1798129460000,
+   "date": "2026-12-24",
+   "time": "18:24",
+   "files": [],
+   "drive": null,
+   "phone": "972527710613"
+  },
+  {
+   "id": "A566E5287F3FCD1EAF827BE3B6428C79",
+   "sender": "ראובן קייקוב",
+   "text": "לא הבנתי, אני יכול גם ביום אחר לאו דווקא ביום שני ?",
+   "ts": 1798129568000,
+   "date": "2026-12-24",
+   "time": "18:26",
+   "files": [],
+   "drive": null,
+   "phone": "972587479790"
+  },
+  {
+   "id": "3EB017E797185B2282E378",
+   "sender": "אלקנה שטראוס",
+   "text": "נכון. יש סרטונים שאתה צופה בהם בזמן שנוח לך. הפרסום שלהם יהיה בימי שני אחת לשבועיים",
+   "ts": 1798129749000,
+   "date": "2026-12-24",
+   "time": "18:29",
+   "files": [],
+   "drive": null,
+   "phone": "972527710613"
+  },
+  {
+   "id": "3EB01429F29BC64507056C",
+   "sender": "אלקנה שטראוס",
+   "text": "מבנה יחידה:\n1. צפיה בסרטונים\n2. יישום הנלמד בהוראה בכיתה\n3. כתיבת רפלקציה",
+   "ts": 1798129780000,
+   "date": "2026-12-24",
+   "time": "18:29",
+   "files": [],
+   "drive": null,
+   "phone": "972527710613"
   }
  ]
 }
