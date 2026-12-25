@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מעלים בקודש - נעם תשפז",
- "updated": "2026-12-23T20:01:57.991Z",
+ "updated": "2026-12-25T11:18:00.783Z",
  "messages": [
   {
    "id": "3EB0E25F3BA8B54AD2F986",
@@ -519,6 +519,38 @@
    "files": [],
    "drive": null,
    "phone": "972525802694"
+  },
+  {
+   "id": "A518115E080B0A70540A63019E2719C6",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "📖 סיום חומש בראשית – פניני הפרשה! 35 מסיימים עם כל 12 הכתרים, מי שכמעט הגיעו, וכל אספני הכתרים. חזק חזק ונתחזק!\n\n▶️ יוטיוב: https://youtu.be/ScYUKwejzwo\n📁 דרייב: https://drive.google.com/file/d/1-zKRQknH-30fKviMmG8ou0-GeP3XGEoQ/view",
+   "ts": 1798197457000,
+   "date": "2026-12-25",
+   "time": "13:17",
+   "files": [],
+   "drive": null,
+   "phone": "972527139520"
+  },
+  {
+   "id": "A5D47A27F65301F2E185781361F19F10",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1798197457000,
+   "date": "2026-12-25",
+   "time": "13:17",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "22.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1zGWPap_maNnRJv7yCLBPNcEuDr05i7L6/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5D47A27F65301F2E185781361F19F10_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1zGWPap_maNnRJv7yCLBPNcEuDr05i7L6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527139520"
   }
  ]
 }

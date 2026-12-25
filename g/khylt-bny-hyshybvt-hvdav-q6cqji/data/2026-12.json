@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת בני הישיבות-הודעות",
- "updated": "2026-12-24T20:57:32.312Z",
+ "updated": "2026-12-25T12:44:04.112Z",
  "messages": [
   {
    "id": "ACE2065A6591534228848589AFF83762",
@@ -4074,6 +4074,191 @@
    "files": [],
    "drive": null,
    "phone": "972522695075"
+  },
+  {
+   "id": "ACC68663714510A73F6AC034F479B874",
+   "sender": "איתמר",
+   "text": "רפואה שלמה בקרוב ממש",
+   "ts": 1798151284000,
+   "date": "2026-12-25",
+   "time": "00:28",
+   "files": [],
+   "drive": null,
+   "phone": "972528907838"
+  },
+  {
+   "id": "ACF36075FA0A203DCBEAC7F15FCAAA7D",
+   "sender": "אלקנה",
+   "text": "מאיר גיאת מזמין את הציבור לקידוש",
+   "ts": 1798180562000,
+   "date": "2026-12-25",
+   "time": "08:36",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "206KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rDGDbh22UGrcmgFQeNlYK_t1PybJNZ5X/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rDGDbh22UGrcmgFQeNlYK_t1PybJNZ5X&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972529407610"
+  },
+  {
+   "id": "A54532B3E1D5F9559A6B21504986EC0F",
+   "sender": "קופת החסד קרית אתא",
+   "text": "🌟 השבת מתקרבת, ויש מי שמחכה לעזרתנו!\nבואו נדאג שגם לשכנים שלנו תהיה שבת מכובדת ומשמחת. 🛒🍷\n\nכל תרומה היא עולם שלם! ❤️\n👉 https://nedar.im/PYvk\n\n📱 ביט: 0584409604\n🌐 kupata.co.il",
+   "ts": 1798182181000,
+   "date": "2026-12-25",
+   "time": "09:03",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.9MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1CMtHFZSww0_op6dz_2BuBJ1I7x-cGxfM/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A54532B3E1D5F9559A6B21504986EC0F_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1CMtHFZSww0_op6dz_2BuBJ1I7x-cGxfM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553087073"
+  },
+  {
+   "id": "ACDA78825C5E90EDD433CC7D4C2459FD",
+   "sender": "מוטי אייזנר",
+   "text": "יש במעבר ליד מכבסת המגהצת 2 מתפרות",
+   "ts": 1798191920000,
+   "date": "2026-12-25",
+   "time": "11:45",
+   "files": [],
+   "drive": null,
+   "phone": "972527225846"
+  },
+  {
+   "id": "AC7405936E12F67356A693D039F3CFA2",
+   "sender": "בני קרמר",
+   "text": "*מנין מנחה חדש*\nבימי שישי\nבשעה 12:30",
+   "ts": 1798192428000,
+   "date": "2026-12-25",
+   "time": "11:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "91KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC7405936E12F67356A693D039F3CFA2_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972552750802"
+  },
+  {
+   "id": "AC50013F97B688D0EDBDF716E12CEA32",
+   "sender": "בצלאל",
+   "text": "",
+   "ts": 1798192922000,
+   "date": "2026-12-25",
+   "time": "12:02",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "5KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1k0zB6geFGLMvMEul1_Aa_gdTLL74rSYq/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972585003503"
+  },
+  {
+   "id": "AC9BDF679C1804EEA158B85C382F9C1E",
+   "sender": "יצחק ומירי הסקין",
+   "text": "יש למישהו להשאיל כיסא בטיחות לרכב?",
+   "ts": 1798192944000,
+   "date": "2026-12-25",
+   "time": "12:02",
+   "files": [],
+   "drive": null,
+   "phone": "972549689858"
+  },
+  {
+   "id": "ACEB7B4F22DC288FAB980A61D0C1EB71",
+   "sender": "Simcha izikov",
+   "text": "יש לי בוסטר עוזר?",
+   "ts": 1798193025000,
+   "date": "2026-12-25",
+   "time": "12:03",
+   "files": [],
+   "drive": null,
+   "phone": "972548598914"
+  },
+  {
+   "id": "AC821616479B1181A8C9074CBD729A2C",
+   "sender": "יחיאל",
+   "text": "כן בשמחה\nבפרטי",
+   "ts": 1798193159000,
+   "date": "2026-12-25",
+   "time": "12:05",
+   "files": [],
+   "drive": null,
+   "phone": "972543377450"
+  },
+  {
+   "id": "3EB01456458977C73C3029",
+   "sender": "י בלוך",
+   "text": "שלום\nיש מישהו שנוסע לבני ברק השבת ואפשר להעביר איתו חבילה?\nתודה רבה",
+   "ts": 1798195183000,
+   "date": "2026-12-25",
+   "time": "12:39",
+   "files": [],
+   "drive": null,
+   "phone": "972534159053"
+  },
+  {
+   "id": "AC30449E277C4F2B18479EF5F4CA40F4",
+   "sender": "בני קרמר",
+   "text": "זמני התפילות פרשת ויחי",
+   "ts": 1798199359000,
+   "date": "2026-12-25",
+   "time": "13:49",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "105KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-82Rjs2K78tVv8R15j8yQxcYDBF60DQl/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-82Rjs2K78tVv8R15j8yQxcYDBF60DQl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972552750802"
+  },
+  {
+   "id": "ACE47BFA5A6CFC46DA4D30A180ED8273",
+   "sender": "יעקב קרלינסקי",
+   "text": "זמני התפילות פר' ויחי",
+   "ts": 1798202628000,
+   "date": "2026-12-25",
+   "time": "14:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "537KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1_dbksaUAlFpUhx2l86d4glX7IMqbJUfP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1_dbksaUAlFpUhx2l86d4glX7IMqbJUfP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972552748485"
   }
  ]
 }

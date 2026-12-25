@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ד'",
- "updated": "2026-12-23T06:53:08.693Z",
+ "updated": "2026-12-25T10:11:01.398Z",
  "messages": [
   {
    "id": "3EB0A564B713158D70B77F",
@@ -506,6 +506,44 @@
    "files": [],
    "drive": null,
    "phone": "972509605150"
+  },
+  {
+   "id": "AC84B9D0FC14E2040A40663B5A48DD3E",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798180845000,
+   "date": "2026-12-25",
+   "time": "08:40",
+   "files": [
+    {
+     "name": ".חוברת לימוד רמב\"ם כיתות ד-ה.pdf",
+     "size": "1.6MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/18H3pASTPz9y5AqavcbKHv2aIsKIxIYjc/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC0CF338338E4E9EB9BD15B07152B00E",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798180846000,
+   "date": "2026-12-25",
+   "time": "08:40",
+   "files": [
+    {
+     "name": "..סיפורי הרמב\"ם למורה ללא עבודות להקראה בכיתה.pdf",
+     "size": "1.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1K882ArM0r6-K75U6sm9UJQq_G0i9Ii4p/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
   }
  ]
 }

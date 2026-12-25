@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אתא שלנו גם בווצאפ 1",
- "updated": "2026-12-24T12:34:48.584Z",
+ "updated": "2026-12-25T10:09:01.830Z",
  "messages": [
   {
    "id": "A5263D1B53F49DCBA38BFB538130BF0E",
@@ -338,6 +338,57 @@
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1ZhYlzK1T1giWDjnQ1Bn5nACnzRtHHFVu/view?usp=drivesdk",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A51E25CF99EE82EFB5E9D5828DAFB571",
+   "sender": "אתא שלנו",
+   "text": "בוקר קשה בעיר. \n\nמצרף את התייחסותו של ראש העיר, יעקב פרץ: \n\nקרית אתא כואבת הבוקר את מותו של ילד בן 12, תלמיד מערכת החינוך העירונית, שנהרג אמש בתאונת הדרכים הקשה ברחוב העצמאות, שבה נפצעו גם חמישה מתלמידי העיר.\n\nאין מילים שיכולות לתאר את הכאב שבאובדן ילד. בשמי ובשם כל תושבות ותושבי קרית אתא, אני שולח את תנחומיי מעומק הלב למשפחה האבלה ונושא תפילה לרפואתם השלמה של הפצועים.\n\nצוותי החינוך והשירות הפסיכולוגי העירוני מלווים את המשפחות ואת התלמידים וימשיכו להעניק להם את התמיכה הנדרשת ככל שידרש.\n\nאני מבקש לפנות אליכם, ההורים, לשוחח עם ילדיכם על הסכנות הכרוכות ברכיבה על כלים חשמליים ולהקפיד על כללי הבטיחות בכביש - האחריות לשמירה על חיי ילדינו משותפת לכולנו.\n\nליבנו עם המשפחות בשעות קשות וכואבות אלו.\n\nיהי זכרו ברוך.",
+   "ts": 1798190323000,
+   "date": "2026-12-25",
+   "time": "11:18",
+   "files": [],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A52D91CCB8CCF51E3045341002CB1D3D",
+   "sender": "אתא שלנו",
+   "text": "תמונה מאושרת לשימוש על ידי האמא: אליאב זכרו לברכה ואימו נטלי אייזנקוט.",
+   "ts": 1798190345000,
+   "date": "2026-12-25",
+   "time": "11:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "113KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1hFfV71odD45EtZArZgLLtPj5ugbvBJaU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1hFfV71odD45EtZArZgLLtPj5ugbvBJaU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525992887"
+  },
+  {
+   "id": "A5B45187C2275FE37CA0883E652212AB",
+   "sender": "אתא שלנו",
+   "text": "",
+   "ts": 1798190345000,
+   "date": "2026-12-25",
+   "time": "11:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "211KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1j_wY0Ab3l2w1w3JiVb-N7DQ9Ao8CQO8o/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1j_wY0Ab3l2w1w3JiVb-N7DQ9Ao8CQO8o&sz=w1200"
     }
    ],
    "drive": null,

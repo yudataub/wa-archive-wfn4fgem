@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-24T09:50:45.838Z",
+ "updated": "2026-12-25T12:13:33.640Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -319,6 +319,26 @@
    ],
    "drive": null,
    "phone": "972522378396"
+  },
+  {
+   "id": "ACE446000BF2D2BFCDA8B716DB4AFDDF",
+   "sender": "Batzi Tzour",
+   "text": "",
+   "ts": 1798200797000,
+   "date": "2026-12-25",
+   "time": "14:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "296KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CTsSoKQrHdWC_77VXRVtnAes94oBen88/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CTsSoKQrHdWC_77VXRVtnAes94oBen88&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546328625"
   }
  ]
 }

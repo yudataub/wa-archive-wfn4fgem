@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "'חלקנו' - עדכונים ותוכן 23",
- "updated": "2026-12-24T17:59:28.749Z",
+ "updated": "2026-12-25T10:10:31.489Z",
  "messages": [
   {
    "id": "A56E8F77CC0D49435834ED9DC21AB103",
@@ -163,7 +163,49 @@
      "path": "https://drive.google.com/file/d/1ZIJMyVjBQN38cycEdf34kt8VG_CRapKm/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A5181EB17809F6F072F9A9483C5F0B46_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1ZIJMyVjBQN38cycEdf34kt8VG_CRapKm&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1ZIJMyVjBQN38cycEdf34kt8VG_CRapKm&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-chlknv-adkvnym-vtvkn-23-ysve6w/v/2026-12/A5181EB17809F6F072F9A9483C5F0B46_0.mp4"
+    }
+   ],
+   "drive": null,
+   "phone": "972553390473"
+  },
+  {
+   "id": "A541D414FC815A6AEDE9FD8D671BAE93",
+   "sender": "מחלקת התוכן חלקי בקהילתי",
+   "text": "🕯️ *זמני הדלקת נרות שבת קודש - פרשת ויחי* 🕯️",
+   "ts": 1798180375000,
+   "date": "2026-12-25",
+   "time": "08:32",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "6.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/12s56ed1Ar5au5PyRPQQFTqanXShuhLFU/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A541D414FC815A6AEDE9FD8D671BAE93_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=12s56ed1Ar5au5PyRPQQFTqanXShuhLFU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553390473"
+  },
+  {
+   "id": "A571B77CD7892B5CC99F28CAE43068BE",
+   "sender": "מחלקת התוכן חלקי בקהילתי",
+   "text": "",
+   "ts": 1798186494000,
+   "date": "2026-12-25",
+   "time": "10:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "151KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1hR6NDuCqkiwbxtM04pQRdUf6_NiSXsOo/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1hR6NDuCqkiwbxtM04pQRdUf6_NiSXsOo&sz=w1200"
     }
    ],
    "drive": null,

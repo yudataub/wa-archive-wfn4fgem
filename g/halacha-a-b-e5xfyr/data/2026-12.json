@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-22T11:03:31.966Z",
+ "updated": "2026-12-25T11:21:02.718Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -2121,6 +2121,188 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC47A9F8BD47A5B3F3F9AD4D585352BA",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798179743000,
+   "date": "2026-12-25",
+   "time": "08:22",
+   "files": [
+    {
+     "name": ".חוברת עבודה רמב\"ם כיתות ב-ג .pdf",
+     "size": "2.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1KDQgqNtjGJM75v4KqlQfBfZ0PKV69A48/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC5948F2D341D882D2AFDA5829AAFE24",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798179744000,
+   "date": "2026-12-25",
+   "time": "08:22",
+   "files": [
+    {
+     "name": "..ספרון \"בן הקצב\" כיתה ב קריאה וצביעה.pdf",
+     "size": "3.7MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1eSvEP8WRTmN4A8OeZvH3I-JmrCXariKP/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC5EDF40BEB7601C43773F3FE73D9581",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798179744000,
+   "date": "2026-12-25",
+   "time": "08:22",
+   "files": [
+    {
+     "name": "..סיפורי הרמב\"ם למורה ללא עבודות להקראה בכיתה.pdf",
+     "size": "1.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Hy0gYoD2StohFQcLtTpnQ-PF8tBXFiZt/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC54248AA6F0AFCE00A3A4184E430701",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798179745000,
+   "date": "2026-12-25",
+   "time": "08:22",
+   "files": [
+    {
+     "name": "..סיפרון \"בן הקצב\" ועבודות כיתה א .pdf",
+     "size": "7.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/10h770CFs54Y-QSkXCBc_OfxSuwpBk0bC/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC835521F05D8C53A8AA3FCE36434B29",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798179746000,
+   "date": "2026-12-25",
+   "time": "08:22",
+   "files": [
+    {
+     "name": "..ציורי הרמב\"ם בקובץ אחד.pdf",
+     "size": "12.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1sC_xWlkkykfQ-SAoEvGtI_IPfTbNixlB/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC62995B2D9C9EE327951DE4A95550F7",
+   "sender": "אחינעם",
+   "text": "יש משהו מיוחד של הרמבם בקרוב?",
+   "ts": 1798180257000,
+   "date": "2026-12-25",
+   "time": "08:30",
+   "files": [],
+   "drive": null,
+   "phone": "972586788467"
+  },
+  {
+   "id": "ACB7CC8C0C433E1E59038EBC4AC53BD9",
+   "sender": "Ys",
+   "text": "כ' טבת יום הפטירה",
+   "ts": 1798181608000,
+   "date": "2026-12-25",
+   "time": "08:53",
+   "files": [],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC7930A2658914A65F315EE938C5710A",
+   "sender": "אחינעם",
+   "text": "תודה",
+   "ts": 1798181629000,
+   "date": "2026-12-25",
+   "time": "08:53",
+   "files": [],
+   "drive": null,
+   "phone": "972586788467"
+  },
+  {
+   "id": "AC0107C87951D70D333D628B8DBDE37C",
+   "sender": "מרים אמסלם אני",
+   "text": "זה  גם  יום ההילולה   של  רבי  יעקב אבוחצירא",
+   "ts": 1798194720000,
+   "date": "2026-12-25",
+   "time": "12:32",
+   "files": [],
+   "drive": null,
+   "phone": "972587438106"
+  },
+  {
+   "id": "AC0CA1A4C5D7E5B54184D4DC56F2B59B",
+   "sender": "שירה אלימלך",
+   "text": "יש בינה חדשה בוואצפ מעולה לסרטונים וכו\nמי שמעוניינת זה הקישור להצטרף \nhttps://wa.me/16283032743?text=%D7%94%D7%99%D7%99%20Pammy%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20972502561032\nתיראו מה יצרה מטורף",
+   "ts": 1798194807000,
+   "date": "2026-12-25",
+   "time": "12:33",
+   "files": [],
+   "drive": null,
+   "phone": "972502561032"
+  },
+  {
+   "id": "AC2E79D06FE8D3FF53621DCAD1A4BE61",
+   "sender": "שירה אלימלך",
+   "text": "",
+   "ts": 1798194810000,
+   "date": "2026-12-25",
+   "time": "12:33",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "14.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1AzVToa_ipTpG5M3l8ttKNtGq42M8ALnu/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC2E79D06FE8D3FF53621DCAD1A4BE61_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1AzVToa_ipTpG5M3l8ttKNtGq42M8ALnu&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502561032"
+  },
+  {
+   "id": "AC5D161647F5C2C6433B69F94EC088A0",
+   "sender": "Ys",
+   "text": "קודש קודשים",
+   "ts": 1798197655000,
+   "date": "2026-12-25",
+   "time": "13:20",
+   "files": [],
    "drive": null,
    "phone": "972547426770"
   }

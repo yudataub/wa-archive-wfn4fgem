@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שערי הלכה ומשפט - כללי 3",
- "updated": "2026-12-24T18:25:59.302Z",
+ "updated": "2026-12-25T13:46:05.165Z",
  "messages": [
   {
    "id": "A58B34DBADDF1F66B5A1BBCDA25915C3",
@@ -6928,6 +6928,89 @@
    ],
    "drive": null,
    "phone": "972548037004"
+  },
+  {
+   "id": "A51478A3D145C4FDF7C73838B703C5D5",
+   "sender": "דוד בן חי",
+   "text": "שבת שלום ומבורך🌹",
+   "ts": 1798186706000,
+   "date": "2026-12-25",
+   "time": "10:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "348KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1OBuW0kO6EfbkoUGCddi8RyYRmOGaC55q/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1OBuW0kO6EfbkoUGCddi8RyYRmOGaC55q&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546201061"
+  },
+  {
+   "id": "ACE46B57560E95BB1037217C11E653A1",
+   "sender": "דוד",
+   "text": "דף שכתוב כך שם השם- צריך גניזה?",
+   "ts": 1798199049000,
+   "date": "2026-12-25",
+   "time": "13:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "78KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACE46B57560E95BB1037217C11E653A1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544967001"
+  },
+  {
+   "id": "AC3A7E1C6E60954B3D09D6E94C57BD79",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "כן",
+   "ts": 1798202803000,
+   "date": "2026-12-25",
+   "time": "14:46",
+   "files": [],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "AC19C764A0307B4A0C71E62846B71231",
+   "sender": "דוד המדאני",
+   "text": "שלום הרב האם מותר להשתמש בשבת במים חמים מדוד שמש שהתחממו ע''י חשמל בערב השבת?",
+   "ts": 1798206243000,
+   "date": "2026-12-25",
+   "time": "15:44",
+   "files": [],
+   "drive": null,
+   "phone": "972585836955"
+  },
+  {
+   "id": "AC9AE27AA8827FE8AC0EA5EB3A43D4CF",
+   "sender": "יראת ה' היא אוצרו",
+   "text": "לא",
+   "ts": 1798206258000,
+   "date": "2026-12-25",
+   "time": "15:44",
+   "files": [],
+   "drive": null,
+   "phone": "972546607527"
+  },
+  {
+   "id": "AC1945C6ED6A9464FCCE153682D91F0D",
+   "sender": "דוד המדאני",
+   "text": "גם במקרה שהיום היה חם והמים מן הסתם התחממו לפני שהדוד דלק?",
+   "ts": 1798206337000,
+   "date": "2026-12-25",
+   "time": "15:45",
+   "files": [],
+   "drive": null,
+   "phone": "972585836955"
   }
  ]
 }

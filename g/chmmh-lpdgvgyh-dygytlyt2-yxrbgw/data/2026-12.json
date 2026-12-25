@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חממה לפדגוגיה דיגיטלית2",
- "updated": "2026-12-22T13:23:41.746Z",
+ "updated": "2026-12-25T14:43:34.363Z",
  "messages": [
   {
    "id": "4AF17AE0A410D21C1D2C",
@@ -102,6 +102,26 @@
    "date": "2026-12-22",
    "time": "15:23",
    "files": [],
+   "drive": null,
+   "phone": "972508656311"
+  },
+  {
+   "id": "3A84897280B93E345A11",
+   "sender": "ורד פרידמן",
+   "text": "קישור למפגש הזום \nhttps://gordonacademy.zoom.us/j/82906585821?from=addon",
+   "ts": 1798209805000,
+   "date": "2026-12-25",
+   "time": "16:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "227KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1QrA_S8kUX81G8nvcQY_DY2TqzuZgns3q/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1QrA_S8kUX81G8nvcQY_DY2TqzuZgns3q&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972508656311"
   }

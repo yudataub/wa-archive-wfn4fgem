@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם Ai 2",
- "updated": "2026-12-24T17:07:33.760Z",
+ "updated": "2026-12-25T12:13:31.678Z",
  "messages": [
   {
    "id": "A5BED3FC9446B74ABF9A2D7E15021B05",
@@ -1491,6 +1491,91 @@
    ],
    "drive": null,
    "phone": "972585005171"
+  },
+  {
+   "id": "3EB00BCE208BEA2CA8DAFF",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*יד מחזיקה מחברת סקיצות מצוירת מול המקום האמיתי*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 25/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1798189703000,
+   "date": "2026-12-25",
+   "time": "11:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "307KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gyLvcj3JLJNGJ6CFJM3PVL_k7wGcTLiT/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gyLvcj3JLJNGJ6CFJM3PVL_k7wGcTLiT&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "AC878F3570D7EA6F0B3C7484CED7CB1A",
+   "sender": "יעלה אגאי",
+   "text": "בבית הספר שאני מלווה כבר כמה שנים, חלק מהתוכנית השנה הוא שיעורי מודלינג. אני מדגימה בכיתה איך מפתחים כשירות בינה מלאכותית, והמורים שמשתלמים אצלי צופים ומקיימים אחר כך שיח רפלקטיבי.\n\nבסרטון הזה אני משתפת איך תלמידי כיתה ה׳ עבדו בסביבת הענן של גוגל, עם דוקס, קלאסרום וג׳מיני. המטרה לא הייתה המשחק עצמו, אלא ללמוד לנהל דיאלוג עם הבינה ולהפעיל חשיבה ביקורתית.\n\nג׳מיני הציע לבחור בשבילם, אבל הם בחרו לבד, אחרי חשיבה תהליכית, שלב אחר שלב.\n\nוזו הסיבה שכשאומרים לי שאין לנו מספיק כלי בינה מלאכותית, אני מספרת שלא צריך הרבה כלים. מספיק כלי אחד, ודרך נכונה להשתמש בו.",
+   "ts": 1798199482000,
+   "date": "2026-12-25",
+   "time": "13:51",
+   "files": [],
+   "drive": null,
+   "phone": "972587878729"
+  },
+  {
+   "id": "ACA04C002B74A1DF6EAA7E40AE2B42CC",
+   "sender": "יעלה אגאי",
+   "text": "",
+   "ts": 1798199484000,
+   "date": "2026-12-25",
+   "time": "13:51",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "13.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1nq1CT_9gxvUHui8HYT9lI-770b0ojKSx/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACA04C002B74A1DF6EAA7E40AE2B42CC_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1nq1CT_9gxvUHui8HYT9lI-770b0ojKSx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587878729"
+  },
+  {
+   "id": "AC9A6CB0B92318EF6057B4639A45D14C",
+   "sender": "יעלה אגאי",
+   "text": "מוזמנים להשתמש בפרקטיקה",
+   "ts": 1798199495000,
+   "date": "2026-12-25",
+   "time": "13:51",
+   "files": [],
+   "drive": null,
+   "phone": "972587878729"
+  },
+  {
+   "id": "ACD9AB17281C49EC43FFB43875DC2D37",
+   "sender": "רביב תאשור",
+   "text": "אפשר לשתף?",
+   "ts": 1798200757000,
+   "date": "2026-12-25",
+   "time": "14:12",
+   "files": [],
+   "drive": null,
+   "phone": "972528855564"
+  },
+  {
+   "id": "AC4DE471DA6167ED701C5FE6E28A2A0C",
+   "sender": "יעלה אגאי",
+   "text": "בשמחה",
+   "ts": 1798200811000,
+   "date": "2026-12-25",
+   "time": "14:13",
+   "files": [],
+   "drive": null,
+   "phone": "972587878729"
   }
  ]
 }

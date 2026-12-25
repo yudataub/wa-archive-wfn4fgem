@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מזכי הרבים",
- "updated": "2026-12-24T08:25:13.428Z",
+ "updated": "2026-12-25T11:47:03.198Z",
  "messages": [
   {
    "id": "AC0E6682584BA3D68A69BE121B244E5C",
@@ -1743,6 +1743,68 @@
    "files": [],
    "drive": null,
    "phone": "972504696525"
+  },
+  {
+   "id": "A5183CD6A699EF9F8A032E12E78A420D",
+   "sender": "דוד חניה הפקות",
+   "text": "*מהפכת ה-AI ברשות המסים 🚨*\n\n> החל משנת 2027, רשות המסים צפויה לעבור מבדיקה מדגמית של אחוז בודד מהדוחות המוגשים לה, *לניתוח כלל הדוחות באמצעות בינה מלאכותית.*\n\nהמערכת תאתר העלמות מס ותאפשר להוציא דרישות תשלום גם ארבע שנים אחורה.\n\nהמהלך מגיע לאחר הצלחת מערכת ״חשבונית ישראל״, שעוצרת חשבוניות פיקטיביות בהיקף של 1.5 מיליארד ₪ מדי חודש.\n\nברשות המסים מקווים להגדיל את הכנסות המדינה בעשרות מיליארדי שקלים נוספים באמצעות המהלך.\n\n(שאול אמסטרדמסקי, חיות כיס)",
+   "ts": 1798147771000,
+   "date": "2026-12-24",
+   "time": "23:29",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "18.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1UjV6xyeKGcLBPqFbT2BvCtTyDePcpRvD/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5183CD6A699EF9F8A032E12E78A420D_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1UjV6xyeKGcLBPqFbT2BvCtTyDePcpRvD&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972529551584"
+  },
+  {
+   "id": "A58D5CC9457BE78340469E934A337FF7",
+   "sender": "דוד חניה הפקות",
+   "text": "שימו לב חברים 🤦🏻‍♂️",
+   "ts": 1798147778000,
+   "date": "2026-12-24",
+   "time": "23:29",
+   "files": [],
+   "drive": null,
+   "phone": "972529551584"
+  },
+  {
+   "id": "A58934BE106BECF49E181293B7A058A8",
+   "sender": "יוסף בן משה  רב/ מגשר",
+   "text": "",
+   "ts": 1798199197000,
+   "date": "2026-12-25",
+   "time": "13:46",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "102KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1ltTE3OAlfnmdcKgTRyks2bMtuPJFKqTV/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972527188781"
+  },
+  {
+   "id": "A50C0FDF6C10DAF3E5C49635E8F33FD0",
+   "sender": "יוסף בן משה  רב/ מגשר",
+   "text": "זה יעזור לי מאד.",
+   "ts": 1798199205000,
+   "date": "2026-12-25",
+   "time": "13:46",
+   "files": [],
+   "drive": null,
+   "phone": "972527188781"
   }
  ]
 }

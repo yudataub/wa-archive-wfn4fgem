@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "שיר צילצול🎼",
- "updated": "2026-12-24T15:03:25.161Z",
+ "updated": "2026-12-25T10:10:31.470Z",
  "messages": [
   {
    "id": "AC8A1CF6E95782EF0FCF84D2A2BCF8CA",
@@ -662,6 +662,36 @@
    "files": [],
    "drive": null,
    "phone": "972523900305"
+  },
+  {
+   "id": "3EB0FF8ADFEA5BB817EEC6",
+   "sender": "אביעד ביר",
+   "text": "",
+   "ts": 1798180214000,
+   "date": "2026-12-25",
+   "time": "08:30",
+   "files": [
+    {
+     "name": "חנן בן ארי ופאר טסי הלוואי - צילצול.mp3",
+     "size": "833KB",
+     "type": "audio/mpeg",
+     "path": "https://drive.google.com/file/d/1hthlRGi3k6YtVoZUVcoycRwYABzeB-NR/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972539218034"
+  },
+  {
+   "id": "ACEE8D9D8A1B98D085ED5A6315DE56F2",
+   "sender": "אלירן פרארי",
+   "text": "כבר אווירת סוף שנה?",
+   "ts": 1798187774000,
+   "date": "2026-12-25",
+   "time": "10:36",
+   "files": [],
+   "drive": null,
+   "phone": "972533345585"
   }
  ]
 }

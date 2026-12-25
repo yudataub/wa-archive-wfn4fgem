@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בראשית 2 לך לך",
- "updated": "2026-12-24T16:51:27.303Z",
+ "updated": "2026-12-25T10:34:01.862Z",
  "messages": [
   {
    "id": "ACCAC29A7415F8B492632127252579CD",
@@ -667,6 +667,38 @@
    ],
    "drive": null,
    "phone": "972526228186"
+  },
+  {
+   "id": "AC3D097DEA4A7AF598286B48AC27E811",
+   "sender": "שירה אלימלך",
+   "text": "יש בינה חדשה בוואצפ מעולה לסרטונים וכו\nמי שמעוניינת זה הקישור להצטרף \nhttps://wa.me/16283032743?text=%D7%94%D7%99%D7%99%20Pammy%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20972502561032\nתיראו מה יצרה מטורף",
+   "ts": 1798194833000,
+   "date": "2026-12-25",
+   "time": "12:33",
+   "files": [],
+   "drive": null,
+   "phone": "972502561032"
+  },
+  {
+   "id": "AC3072292767A564D0AD3253871F1229",
+   "sender": "שירה אלימלך",
+   "text": "",
+   "ts": 1798194834000,
+   "date": "2026-12-25",
+   "time": "12:33",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "14.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1zGtFRCeGAxCara1AdnGpT9szoeNVUcC7/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC3072292767A564D0AD3253871F1229_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1zGtFRCeGAxCara1AdnGpT9szoeNVUcC7&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972502561032"
   }
  ]
 }

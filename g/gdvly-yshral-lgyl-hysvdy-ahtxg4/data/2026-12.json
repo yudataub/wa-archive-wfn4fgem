@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גדולי ישראל לגיל היסודי",
- "updated": "2026-12-24T16:28:56.919Z",
+ "updated": "2026-12-25T13:08:04.488Z",
  "messages": [
   {
    "id": "AC659BA049B9BD6C15F26582415BED8C",
@@ -744,6 +744,142 @@
    ],
    "drive": null,
    "phone": "972506745692"
+  },
+  {
+   "id": "ACA88EA52E63FAE93C6A2B5C3876542A",
+   "sender": "שירן כהן",
+   "text": "אשמח בבקשה שתכניסו את רבי מאיר לקבוצה.\nתודה.",
+   "ts": 1798203909000,
+   "date": "2026-12-25",
+   "time": "15:05",
+   "files": [],
+   "drive": null,
+   "phone": "972506846361"
+  },
+  {
+   "id": "AC54C30E226A3C1359BDDEBA114E5D89",
+   "sender": "שירן כהן",
+   "text": "📇 מאיר אלבז גרעין\n+972522906694",
+   "ts": 1798203910000,
+   "date": "2026-12-25",
+   "time": "15:05",
+   "files": [],
+   "drive": null,
+   "phone": "972506846361"
+  },
+  {
+   "id": "AC4C8BA1AA8B620139E28A8D92D4703E",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798204048000,
+   "date": "2026-12-25",
+   "time": "15:07",
+   "files": [
+    {
+     "name": ".חוברת לימוד רמב\"ם כיתות ד-ה.pdf",
+     "size": "1.6MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1y5Oz-bfNJJEiOEHbb0S57Qffd3vFODjK/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC45C6367CEFE611AA8748B5E35F8C31",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798204050000,
+   "date": "2026-12-25",
+   "time": "15:07",
+   "files": [
+    {
+     "name": ".חוברת עבודה רמב\"ם כיתות ב-ג .pdf",
+     "size": "2.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1DLfi6XWGhOeVCPbfAEH6KxHLo-Unxm-d/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC549E9ABEDF8F3E21B36006728F3613",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798204051000,
+   "date": "2026-12-25",
+   "time": "15:07",
+   "files": [
+    {
+     "name": "..ספרון \"בן הקצב\" כיתה ב קריאה וצביעה.pdf",
+     "size": "3.7MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/12wOHYSnfH0PgLIe0zFS4CG3QDwb14EVt/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC6ECA0C728A05189E02FE9A154CB530",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798204051000,
+   "date": "2026-12-25",
+   "time": "15:07",
+   "files": [
+    {
+     "name": "..סיפורי הרמב\"ם למורה ללא עבודות להקראה בכיתה.pdf",
+     "size": "1.8MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1mQwpFPOeo17hS7TIZB5l6kJj5j6lsg4Y/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC36E0F93351608CB53A53146F6708A2",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798204052000,
+   "date": "2026-12-25",
+   "time": "15:07",
+   "files": [
+    {
+     "name": "..סיפרון \"בן הקצב\" ועבודות כיתה א .pdf",
+     "size": "7.3MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1lXU1lQXDUGjMtQkmpbNXS4vwGHNmne9o/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC248B84627791A5D7823497148981FD",
+   "sender": "Ys",
+   "text": "",
+   "ts": 1798204053000,
+   "date": "2026-12-25",
+   "time": "15:07",
+   "files": [
+    {
+     "name": "..ציורי הרמב\"ם בקובץ אחד.pdf",
+     "size": "12.0MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1i2OOSSXcbhEPtfqAmS2u6KDZ1HuLXnus/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972547426770"
   }
  ]
 }

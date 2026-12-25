@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ויקרא 2 ושופטים",
- "updated": "2026-12-24T21:04:02.471Z",
+ "updated": "2026-12-25T10:12:31.517Z",
  "messages": [
   {
    "id": "3EB0CA4BC776C34C668CB7",
@@ -2249,6 +2249,102 @@
    "files": [],
    "drive": null,
    "phone": "972525393128"
+  },
+  {
+   "id": "AC8B35C285F0D76633E778E2CD80F864",
+   "sender": "אריה ליפו",
+   "text": "https://youtu.be/9-Kd4k-Kf98?si=vIZxteYsXRsvharp",
+   "ts": 1798148718000,
+   "date": "2026-12-24",
+   "time": "23:45",
+   "files": [],
+   "drive": null,
+   "phone": "972586733866"
+  },
+  {
+   "id": "ACF621B418973AB524E7FD75C7481174",
+   "sender": "אריה ליפו",
+   "text": "https://youtu.be/ky2Bys3k87U?si=Mq5NEnqmTttAJc0d",
+   "ts": 1798148719000,
+   "date": "2026-12-24",
+   "time": "23:45",
+   "files": [],
+   "drive": null,
+   "phone": "972586733866"
+  },
+  {
+   "id": "ACA9CC0D09581A38EA5E65191C5FAC05",
+   "sender": "אריה ליפו",
+   "text": "https://youtu.be/AU2hEk4xwDs?si=mirNDR2vfGDaQMrM",
+   "ts": 1798148720000,
+   "date": "2026-12-24",
+   "time": "23:45",
+   "files": [],
+   "drive": null,
+   "phone": "972586733866"
+  },
+  {
+   "id": "AC0DFB700A5AD9AE6B9075D2EEE297DE",
+   "sender": "אריה ליפו",
+   "text": "https://youtu.be/MEReVGogDYA?si=ryBvORFWhTrh__0H",
+   "ts": 1798148721000,
+   "date": "2026-12-24",
+   "time": "23:45",
+   "files": [],
+   "drive": null,
+   "phone": "972586733866"
+  },
+  {
+   "id": "ACE1F582DF8BB92CB44192443306EC2E",
+   "sender": ".",
+   "text": "בוקר טוב יש למשהי דף מילוי של בגדי הכהנים?",
+   "ts": 1798179370000,
+   "date": "2026-12-25",
+   "time": "08:16",
+   "files": [],
+   "drive": null,
+   "phone": "972559743304"
+  },
+  {
+   "id": "4A1E32966E57A99A92D0",
+   "sender": "ליזה",
+   "text": "",
+   "ts": 1798179433000,
+   "date": "2026-12-25",
+   "time": "08:17",
+   "files": [
+    {
+     "name": "dress-the-priest-garments-cutout.pdf",
+     "size": "225KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1l7FjIuA_aW_pYzpMjWjKvf6HEEqHpdR6/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972502888366"
+  },
+  {
+   "id": "ACC1030B1238291179EC3F9D4DD02083",
+   "sender": ".",
+   "text": "תודה רבה",
+   "ts": 1798183867000,
+   "date": "2026-12-25",
+   "time": "09:31",
+   "files": [],
+   "drive": null,
+   "phone": "972559743304"
+  },
+  {
+   "id": "3EB032445515CBB3E76C4B",
+   "sender": "שולמית",
+   "text": "למי יש תשובות?",
+   "ts": 1798184595000,
+   "date": "2026-12-25",
+   "time": "09:43",
+   "files": [],
+   "drive": null,
+   "phone": "972542504848"
   }
  ]
 }

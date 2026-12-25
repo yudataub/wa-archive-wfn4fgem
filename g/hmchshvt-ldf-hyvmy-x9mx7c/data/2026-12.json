@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-24T04:08:42.415Z",
+ "updated": "2026-12-25T10:08:59.202Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -663,6 +663,46 @@
      "path": "https://drive.google.com/file/d/1NNUenh1wu_FG5-UC4gclOeCI4trosiT3/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1NNUenh1wu_FG5-UC4gclOeCI4trosiT3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A2E30D2A03B8D2A24AB",
+   "sender": ".",
+   "text": "״כל ימיו בעמוד והחזר״ (תמורה ה, א).",
+   "ts": 1798171640000,
+   "date": "2026-12-25",
+   "time": "06:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "126KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1bxAIAblaFB2c1KkBrkk6fx-kJ02QclTR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1bxAIAblaFB2c1KkBrkk6fx-kJ02QclTR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A30370E8B18A821205D",
+   "sender": ".",
+   "text": "״אלא שאם המיר״ (תמורה ה, ב).",
+   "ts": 1798171642000,
+   "date": "2026-12-25",
+   "time": "06:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "109KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1u8eDte7V53A6nDbPUsjGPBcCBBFemIxh/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1u8eDte7V53A6nDbPUsjGPBcCBBFemIxh&sz=w1200"
     }
    ],
    "drive": null,

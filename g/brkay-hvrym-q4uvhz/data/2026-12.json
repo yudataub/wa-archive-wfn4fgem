@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ברקאי הורים",
- "updated": "2026-12-24T18:13:05.349Z",
+ "updated": "2026-12-25T11:06:00.592Z",
  "messages": [
   {
    "id": "A5844BAA83CE7F56FEB882CC196E9DC7",
@@ -2681,7 +2681,8 @@
      "path": "https://drive.google.com/file/d/10tblCe-iGTl-fot2EL0COahi3wIuxFUN/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A585BF387D988FF81F856855BBEC2DAC_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=10tblCe-iGTl-fot2EL0COahi3wIuxFUN&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=10tblCe-iGTl-fot2EL0COahi3wIuxFUN&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-brkay-hvrym-q4uvhz/v/2026-12/A585BF387D988FF81F856855BBEC2DAC_0.mp4"
     }
    ],
    "drive": null,
@@ -2722,7 +2723,8 @@
      "path": "https://drive.google.com/file/d/1YSCoDzmzhxovsp1HBGFHqE-sw6n8CcJq/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A59DFB91824108A974BFE3C0CB449496_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1YSCoDzmzhxovsp1HBGFHqE-sw6n8CcJq&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1YSCoDzmzhxovsp1HBGFHqE-sw6n8CcJq&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-brkay-hvrym-q4uvhz/v/2026-12/A59DFB91824108A974BFE3C0CB449496_0.mp4"
     }
    ],
    "drive": null,
@@ -2743,7 +2745,8 @@
      "path": "https://drive.google.com/file/d/1vHcx-QeGo4Mpffv3prQGmOxHtwumBVAb/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A57740031FD753858BC2A3E4AAB4F687_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1vHcx-QeGo4Mpffv3prQGmOxHtwumBVAb&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1vHcx-QeGo4Mpffv3prQGmOxHtwumBVAb&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-brkay-hvrym-q4uvhz/v/2026-12/A57740031FD753858BC2A3E4AAB4F687_0.mp4"
     }
    ],
    "drive": null,
@@ -2775,7 +2778,8 @@
      "path": "https://drive.google.com/file/d/1GwOEmjAxpYTHUAC5lyodPkN3XTUsnDVR/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A5E7A9C961B10B31C118C4FB5A69C2C4_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1GwOEmjAxpYTHUAC5lyodPkN3XTUsnDVR&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1GwOEmjAxpYTHUAC5lyodPkN3XTUsnDVR&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-brkay-hvrym-q4uvhz/v/2026-12/A5E7A9C961B10B31C118C4FB5A69C2C4_0.mp4"
     }
    ],
    "drive": null,
@@ -2838,7 +2842,8 @@
      "path": "https://drive.google.com/file/d/1cNwygfKUh9k57ACw7GVbF_gwn2BxeXM9/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC9CAF2CBCC4EF28D236CA338175494E_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1cNwygfKUh9k57ACw7GVbF_gwn2BxeXM9&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1cNwygfKUh9k57ACw7GVbF_gwn2BxeXM9&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-brkay-hvrym-q4uvhz/v/2026-12/AC9CAF2CBCC4EF28D236CA338175494E_0.mp4"
     }
    ],
    "drive": null,
@@ -2859,6 +2864,27 @@
      "path": "https://drive.google.com/file/d/1cC-e5uzHimS2vQFqiv2x79NCW1gax1iC/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1cC-e5uzHimS2vQFqiv2x79NCW1gax1iC&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507333664"
+  },
+  {
+   "id": "A52BA29DDD3624BB7AC453FADC19DC3A",
+   "sender": "אברהם בורודיאנסקי",
+   "text": "",
+   "ts": 1798196742000,
+   "date": "2026-12-25",
+   "time": "13:05",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "7.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1v0YqGzqkRen9RTkb2QSHoxa3OVT36J-X/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A52BA29DDD3624BB7AC453FADC19DC3A_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1v0YqGzqkRen9RTkb2QSHoxa3OVT36J-X&sz=w1200"
     }
    ],
    "drive": null,

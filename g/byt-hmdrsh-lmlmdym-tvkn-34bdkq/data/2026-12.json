@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית המדרש למלמדים - תוכן",
- "updated": "2026-12-23T15:17:03.811Z",
+ "updated": "2026-12-25T10:09:01.717Z",
  "messages": [
   {
    "id": "3EB001F0B6ABE373BD1EB1",
@@ -80,6 +80,38 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "ACA122800404B9177110F7B076DD97A5",
+   "sender": "יהודה ויינר",
+   "text": "",
+   "ts": 1798187190000,
+   "date": "2026-12-25",
+   "time": "10:26",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "28.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1hQe4HlbWPLAMlBijhKCdvShXnZ55HgUw/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACA122800404B9177110F7B076DD97A5_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1hQe4HlbWPLAMlBijhKCdvShXnZ55HgUw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528990409"
+  },
+  {
+   "id": "AC1E6BE750A08806842E0F75A8D0B16F",
+   "sender": "יהודה ויינר",
+   "text": "*ממתק לשבת* \nצפו בדברי ראש ישיבת מרכז הרב, הרב יעקב שפירא שליט\"א על ערכם של מלמדי תינוקות בישראל מתוך הפרשה.\nשבת שלום",
+   "ts": 1798187191000,
+   "date": "2026-12-25",
+   "time": "10:26",
+   "files": [],
    "drive": null,
    "phone": "972528990409"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קריית אתא שלנו 1 | עדכוני חירום",
- "updated": "2026-12-24T20:29:01.837Z",
+ "updated": "2026-12-25T10:09:01.839Z",
  "messages": [
   {
    "id": "3ABA65D05A25EF18BEAC",
@@ -33,6 +33,46 @@
    "date": "2026-12-24",
    "time": "22:28",
    "files": [],
+   "drive": null,
+   "phone": "972504780000"
+  },
+  {
+   "id": "3A994341ACCB80764F26",
+   "sender": "Boaz Golan",
+   "text": "אליאב זכרו לברכה ואימו נטלי אייזנקוט. תושבי קריית אתא כואבים ומשתתפים בצערה העצום של המשפחה.",
+   "ts": 1798190164000,
+   "date": "2026-12-25",
+   "time": "11:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "469KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1aVk1glNznqq9mWXPm1RqYfTjf-5wVHvB/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1aVk1glNznqq9mWXPm1RqYfTjf-5wVHvB&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504780000"
+  },
+  {
+   "id": "3A4EEE2153A13B78D640",
+   "sender": "Boaz Golan",
+   "text": "",
+   "ts": 1798190165000,
+   "date": "2026-12-25",
+   "time": "11:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "118KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Bbil3wMsqGtnuhZwQP2UmOUKHnWP2Vhi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Bbil3wMsqGtnuhZwQP2UmOUKHnWP2Vhi&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972504780000"
   }

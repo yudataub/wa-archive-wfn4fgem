@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-24T19:22:00.221Z",
+ "updated": "2026-12-25T10:10:01.415Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -2421,11 +2421,31 @@
      "path": "https://drive.google.com/file/d/1YLc9rbTBz2UVjn4ZrFNay_WIoIT5sWzS/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC93980F649C14007B0CC0CE092376BB_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1YLc9rbTBz2UVjn4ZrFNay_WIoIT5sWzS&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1YLc9rbTBz2UVjn4ZrFNay_WIoIT5sWzS&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-byn-hzmnym-efw2nd/v/2026-12/AC93980F649C14007B0CC0CE092376BB_0.mp4"
     }
    ],
    "drive": null,
    "phone": "972504465495"
+  },
+  {
+   "id": "A57B2161BB6024E4A8A82AE4AA3705B5",
+   "sender": "972527632787-1460630401",
+   "text": "",
+   "ts": 1798181317000,
+   "date": "2026-12-25",
+   "time": "08:48",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "507KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/17VxsNCO4uiuPQ2NR-38JdhyfoQh2GybW/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=17VxsNCO4uiuPQ2NR-38JdhyfoQh2GybW&sz=w1200"
+    }
+   ],
+   "drive": null
   }
  ]
 }

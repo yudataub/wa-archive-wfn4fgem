@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חדשות חינוך וזכויות המורה הדתי #1",
- "updated": "2026-12-22T13:11:34.195Z",
+ "updated": "2026-12-25T10:09:01.659Z",
  "messages": [
   {
    "id": "A53ACC63092E99B8AB1F766709CD05B4",
@@ -506,6 +506,26 @@
      "path": "https://drive.google.com/file/d/1bfseRK6BOYguKSMsq8PmxqeW8X8JAejb/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1bfseRK6BOYguKSMsq8PmxqeW8X8JAejb&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972506202812"
+  },
+  {
+   "id": "A577A76F03E2B742A869848E45B12963",
+   "sender": "אוריאל פדידה",
+   "text": "*הצטרפו לחדשות חינוך וזכויות המורה הדתי*",
+   "ts": 1798187237000,
+   "date": "2026-12-25",
+   "time": "10:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "195KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1G-mcbvRrM6jtC3gPt02K0J0w9xOz7cqf/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1G-mcbvRrM6jtC3gPt02K0J0w9xOz7cqf&sz=w1200"
     }
    ],
    "drive": null,

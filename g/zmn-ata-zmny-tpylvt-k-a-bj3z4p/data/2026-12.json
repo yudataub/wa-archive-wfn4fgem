@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-24T16:58:27.419Z",
+ "updated": "2026-12-25T10:17:01.538Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -1323,6 +1323,56 @@
    ],
    "drive": null,
    "phone": "972504261741"
+  },
+  {
+   "id": "AC5E8A2C3FCBFD47ADC40667AA9492D5",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1798182712000,
+   "date": "2026-12-25",
+   "time": "09:11",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "288KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/175MMrPXpyDMSC2PBW3N2JZF-yjuVk0wR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=175MMrPXpyDMSC2PBW3N2JZF-yjuVk0wR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC3158C62F45BD228D99366C462083CD",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*\nלהבדיל - *לעילוי נשמת ליאור חיים בן לואיזה*",
+   "ts": 1798182720000,
+   "date": "2026-12-25",
+   "time": "09:12",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC131AF8215713C3395F008842807A91",
+   "sender": "בני קרמר",
+   "text": "*מנין מנחה חדש*\nבימי שישי\nבשעה 12:30",
+   "ts": 1798193382000,
+   "date": "2026-12-25",
+   "time": "12:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "91KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC131AF8215713C3395F008842807A91_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972552750802"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם",
- "updated": "2026-12-24T17:47:04.714Z",
+ "updated": "2026-12-25T14:05:33.421Z",
  "messages": [
   {
    "id": "AC25B5D44EC34BD5796FC99728FE7B2F",
@@ -6559,6 +6559,216 @@
    "files": [],
    "drive": null,
    "phone": "972507609439"
+  },
+  {
+   "id": "3A0D588725AA963DB2ED",
+   "sender": "אביטל אסרף",
+   "text": "",
+   "ts": 1798184848000,
+   "date": "2026-12-25",
+   "time": "09:47",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "52KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3A0D588725AA963DB2ED_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972556640892"
+  },
+  {
+   "id": "AC00AE91E33703662EED2F81EB72235B",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798187942000,
+   "date": "2026-12-25",
+   "time": "10:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "102KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1_Ql-CHC5hQ-RIo5krjU5a4S67haq9ida/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1_Ql-CHC5hQ-RIo5krjU5a4S67haq9ida&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC048C4CAA95B40D0E15C95458DC6E72",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798187942000,
+   "date": "2026-12-25",
+   "time": "10:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "203KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1pg8CMOdaPY5zgLREx09RHtxFRwWQi73Y/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1pg8CMOdaPY5zgLREx09RHtxFRwWQi73Y&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC338921D1519BC8FBA864FF764C8389",
+   "sender": "הילה שמר",
+   "text": "זה הצ'ופר ליום ההורים",
+   "ts": 1798187956000,
+   "date": "2026-12-25",
+   "time": "10:39",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC4F78B2CD2F82413A9BD964BBCBF8C3",
+   "sender": "הילה שמר",
+   "text": "מוזמנים להגיע לכיתתי לקחת את הפלייר",
+   "ts": 1798187990000,
+   "date": "2026-12-25",
+   "time": "10:39",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACB0F06678F04956D5C49E2C17C52413",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798193247000,
+   "date": "2026-12-25",
+   "time": "12:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "127KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1OSqGN7ZXbxYMEMc_myuMci5BkcemKfBd/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1OSqGN7ZXbxYMEMc_myuMci5BkcemKfBd&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC9780A0040500B5742CCEC34FA86495",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798195246000,
+   "date": "2026-12-25",
+   "time": "12:40",
+   "files": [
+    {
+     "name": "הודעות חשובות-.docx",
+     "size": "12KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1HrjeD6IvBIbZ-rYu6bJ75dVlqjtU8NZH/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC10B9AB140DD59E7139D14CFE6E0400",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798195263000,
+   "date": "2026-12-25",
+   "time": "12:41",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "462KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/17dSHRSZB7JA6vy_JncFcZ0UHh6eLmSTG/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=17dSHRSZB7JA6vy_JncFcZ0UHh6eLmSTG&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC6B868207193723459424E27B64B5ED",
+   "sender": "אורלי אוחנה",
+   "text": "צוות יקר, תזכירו בתפילות שלכם בשבת  את  הילד:\n שי יצחק בן מרים עזרי, אחד מהפצועים בתאונה אתמול, הוא תלמיד של מורן עודי ומצבו מורכב מאוד.\nשנזכה לבשורות טובות 🙏🏻",
+   "ts": 1798201427000,
+   "date": "2026-12-25",
+   "time": "14:23",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC2BBE6F1D41C8423EA4525BCDDE26EC",
+   "sender": "מיכל",
+   "text": "",
+   "ts": 1798201766000,
+   "date": "2026-12-25",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "331KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/13W90JuShHrLOz34yEFn4pYkWELxj8zNC/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13W90JuShHrLOz34yEFn4pYkWELxj8zNC&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545949809"
+  },
+  {
+   "id": "ACF0C4049A0C0682D0821244399C0091",
+   "sender": "חגית",
+   "text": "",
+   "ts": 1798207509000,
+   "date": "2026-12-25",
+   "time": "16:05",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "476KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1_IzL83RcH5s3el19dGjJJKhypYf7pVIV/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1_IzL83RcH5s3el19dGjJJKhypYf7pVIV&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528947885"
+  },
+  {
+   "id": "AC85DAF5B8446570E537F4B0A112F0D8",
+   "sender": "חגית",
+   "text": "",
+   "ts": 1798207511000,
+   "date": "2026-12-25",
+   "time": "16:05",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "50KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC85DAF5B8446570E537F4B0A112F0D8_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528947885"
   }
  ]
 }

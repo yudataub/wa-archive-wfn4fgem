@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת מלמדי גמרא סדורה",
- "updated": "2026-12-23T09:24:57.327Z",
+ "updated": "2026-12-25T10:11:01.460Z",
  "messages": [
   {
    "id": "AC36D9BDC66EB429398490C71530B2BA",
@@ -95,6 +95,26 @@
      "path": "https://drive.google.com/file/d/1CDczJDIq8wmEqePoOXHYTgEP89WZAByr/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1CDczJDIq8wmEqePoOXHYTgEP89WZAByr&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526071122"
+  },
+  {
+   "id": "AC94CE68978BA3443232B86194A22299",
+   "sender": "דניאל ברק ווינט",
+   "text": "",
+   "ts": 1798181521000,
+   "date": "2026-12-25",
+   "time": "08:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "118KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Mcam4UyDdoXL0W45IrmSEVUl8dQmH7cm/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Mcam4UyDdoXL0W45IrmSEVUl8dQmH7cm&sz=w1200"
     }
    ],
    "drive": null,
