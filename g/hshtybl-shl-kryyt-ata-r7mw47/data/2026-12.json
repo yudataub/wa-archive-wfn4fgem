@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "השטיבל של קריית אתא ",
- "updated": "2026-12-24T20:21:31.588Z",
+ "updated": "2026-12-26T23:01:13.031Z",
  "messages": [
   {
    "id": "A525D1EB91F908133450FC8D42EEBDBA",
@@ -466,6 +466,26 @@
      "path": "https://drive.google.com/file/d/1TOea5EUnNwQE6LDe7dl5lYqHiHCZFNt3/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1TOea5EUnNwQE6LDe7dl5lYqHiHCZFNt3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548047828"
+  },
+  {
+   "id": "A5BCA9CF27208A31A4A352857FF71D07",
+   "sender": "גיא אפיק Dj",
+   "text": "",
+   "ts": 1798326052000,
+   "date": "2026-12-27",
+   "time": "01:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "154KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/18daNRLLeHMKJfmgfbYL7GjRQPlOFI8va/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=18daNRLLeHMKJfmgfbYL7GjRQPlOFI8va&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🛍️ יד2 קריות והסביבה – מכירה ומסירה 🛍️",
- "updated": "2026-12-26T19:08:05.688Z",
+ "updated": "2026-12-26T21:13:40.542Z",
  "messages": [
   {
    "id": "A5239BCC69DF5EB7D9B96F05D0A9E70B",
@@ -3806,6 +3806,65 @@
    ],
    "drive": null,
    "phone": "972526784591"
+  },
+  {
+   "id": "3A8B7C6003B56085853D",
+   "sender": "דנה מוזס",
+   "text": "עגלת ביבה ״טאי טאי״,סט מלא של אמבטיה+טיולון עם כל האביזרים❣️❣️❣️\nעגלה נוחה וקלה לשימוש מגיל לידה כחדשה לגמרי❣️❣️❣️בקושי שומשה,ללא כתמים! כולל פגוש קידמי נוסף בניילון המשמש כמגש לבקבוק/כוס וכו׳❣️\n*גגון מתארך!\n*אמבטיה חדשה!\n*טיולון עם שכיבה מלאה כולל כיסוי לרגליים!\nרק-750שח❣️❣️❣️\nאיסוף מקרית אתא.\n0509535820,דנה.",
+   "ts": 1798319584000,
+   "date": "2026-12-26",
+   "time": "23:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "135KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1e92ru1C_xsMlqcPIn6H3lKDaUC01sj7E/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1e92ru1C_xsMlqcPIn6H3lKDaUC01sj7E&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509535820"
+  },
+  {
+   "id": "3AE1EF5EF65FB406B39E",
+   "sender": "דנה מוזס",
+   "text": "",
+   "ts": 1798319584000,
+   "date": "2026-12-26",
+   "time": "23:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "272KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14_9vKhJM6I4F0x98z1FDLPPNg_8pIA8l/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14_9vKhJM6I4F0x98z1FDLPPNg_8pIA8l&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509535820"
+  },
+  {
+   "id": "AC70D56277153ECFF5DABFD9BE6155DF",
+   "sender": "תחייכו תשמחו",
+   "text": "",
+   "ts": 1798319599000,
+   "date": "2026-12-26",
+   "time": "23:13",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "23KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC70D56277153ECFF5DABFD9BE6155DF_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972537540299"
   }
  ]
 }

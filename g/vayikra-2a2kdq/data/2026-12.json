@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ויקרא 2 ושופטים",
- "updated": "2026-12-26T19:02:05.592Z",
+ "updated": "2026-12-26T22:43:42.776Z",
  "messages": [
   {
    "id": "3EB0CA4BC776C34C668CB7",
@@ -2411,6 +2411,36 @@
    "files": [],
    "drive": null,
    "phone": "972547841216"
+  },
+  {
+   "id": "AC7ECD0E1687D184BBF4CA65F3236CBD",
+   "sender": "😊",
+   "text": "איפה יש מחוון ?",
+   "ts": 1798323964000,
+   "date": "2026-12-27",
+   "time": "00:26",
+   "files": [],
+   "drive": null,
+   "phone": "972509029595"
+  },
+  {
+   "id": "AC101D236393B9D7940CBD42D6709D59",
+   "sender": "חנה שרה קיי",
+   "text": "",
+   "ts": 1798325025000,
+   "date": "2026-12-27",
+   "time": "00:43",
+   "files": [
+    {
+     "name": "vaikra_mehvan_corrected.pdf",
+     "size": "407KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1LStDUqO6Tr82XCZLueYMYRJGapZfL7i8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972552422630"
   }
  ]
 }
