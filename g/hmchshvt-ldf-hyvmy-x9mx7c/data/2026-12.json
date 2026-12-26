@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-25T10:08:59.202Z",
+ "updated": "2026-12-26T15:39:35.160Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -703,6 +703,46 @@
      "path": "https://drive.google.com/file/d/1u8eDte7V53A6nDbPUsjGPBcCBBFemIxh/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1u8eDte7V53A6nDbPUsjGPBcCBBFemIxh&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A807B049E0C59C2BF9F",
+   "sender": ".",
+   "text": "״כסות לילה משום דמצטער״ (רש״י תמורה ו, א).",
+   "ts": 1798299552000,
+   "date": "2026-12-26",
+   "time": "17:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "151KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CCEnFxiVeS0FK77XR5wIoBtjmq5qFLaa/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CCEnFxiVeS0FK77XR5wIoBtjmq5qFLaa&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A313A5B697346E7BA3C",
+   "sender": ".",
+   "text": "״והשכים לשחר ובצרו״ (תמורה ו, א).",
+   "ts": 1798299553000,
+   "date": "2026-12-26",
+   "time": "17:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "152KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sDdrWBKTQTtEB7HXg1zQBdA8TO9KGszS/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sDdrWBKTQTtEB7HXg1zQBdA8TO9KGszS&sz=w1200"
     }
    ],
    "drive": null,

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מבצע נטילה מבצע מתחזקים ארצי של החמ\"ד",
- "updated": "2026-12-23T19:38:39.891Z",
+ "updated": "2026-12-26T20:38:39.444Z",
  "messages": [
   {
    "id": "A5E5824E48E1439322E444917B0D4695",
@@ -439,6 +439,36 @@
    "ts": 1798054701000,
    "date": "2026-12-23",
    "time": "21:38",
+   "files": [],
+   "drive": null,
+   "phone": "972545405619"
+  },
+  {
+   "id": "AC84DB06756FC6A9214E12DCD6C3702D",
+   "sender": "רננה וסרטיל",
+   "text": "",
+   "ts": 1798317491000,
+   "date": "2026-12-26",
+   "time": "22:38",
+   "files": [
+    {
+     "name": "DOC-20261225-WA0027.pptx",
+     "size": "44.2MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1E0CvfLUunA2NFUWUmKi57VkeuVaimZfe/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972545405619"
+  },
+  {
+   "id": "AC94A3079A5F04E889287BFD6E975624",
+   "sender": "רננה וסרטיל",
+   "text": "שגרירי הנטילה עברו בין הכיתות עם נטלה קערה ומגבת ובעזרת המצגת הדגימו איך נוטלים וחילקו לתלמידים את הטבלה למעקב אחרי הנטילה בבית",
+   "ts": 1798317491000,
+   "date": "2026-12-26",
+   "time": "22:38",
    "files": [],
    "drive": null,
    "phone": "972545405619"

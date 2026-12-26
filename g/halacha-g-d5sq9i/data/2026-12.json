@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ג'",
- "updated": "2026-12-23T19:53:40.140Z",
+ "updated": "2026-12-26T21:07:10.376Z",
  "messages": [
   {
    "id": "A5C191874EA033F880BFCCD80BBAA081",
@@ -480,6 +480,36 @@
    "files": [],
    "drive": null,
    "phone": "972503242808"
+  },
+  {
+   "id": "3EB0B50F674A016A9EC290",
+   "sender": "טחובר",
+   "text": "",
+   "ts": 1798319179000,
+   "date": "2026-12-26",
+   "time": "23:06",
+   "files": [
+    {
+     "name": "כשרות_המזון_ואיסור_תולעים_לכיתה_ג__(4).pdf",
+     "size": "10.5MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1r2FHGXNSzdPjYkVLvem02q2Hax7eAeBM/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524578936"
+  },
+  {
+   "id": "3EB078C1023D4855B01329",
+   "sender": "טחובר",
+   "text": "👆יחידה 10  בחוברת הלכות בהירות",
+   "ts": 1798319216000,
+   "date": "2026-12-26",
+   "time": "23:06",
+   "files": [],
+   "drive": null,
+   "phone": "972524578936"
   }
  ]
 }

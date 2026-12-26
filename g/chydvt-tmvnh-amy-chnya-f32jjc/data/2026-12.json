@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חידות תמונה - עמי חניא",
- "updated": "2026-12-25T10:09:29.182Z",
+ "updated": "2026-12-26T16:04:05.595Z",
  "messages": [
   {
    "id": "3EB06786E6A69D53FE69E0",
@@ -1079,6 +1079,27 @@
      "path": "https://drive.google.com/file/d/12VaQFK38HuKDC8c_ArXEd59zzxKTHlBZ/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=12VaQFK38HuKDC8c_ArXEd59zzxKTHlBZ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB0315224A8E37DF3E93B",
+   "sender": "עמי חניא",
+   "text": "היום היום היום היום היום!!!\n\n🪄 אציו, מעריצי הארי פוטר!\n\nהערב נגלה מי מכם ראוי לקבל מצטיין בבגרויות הקסם ומי יצטרך להסתפק ב\"קדחת\". 😂\n\n⚡ חידון הארי פוטר של OrQuiz!\n\n📆 מוצאי שבת פרשת ויחי, 26.12.26, ט\"ז בטבת\n🕗 מתחילים ב-18:45 בדיוק!\n\nתביאו את כדורי הבדולח שלכם!\n\n🦉 לקבוצת העדכונים:\n\n🔗 להתחברות לחידון:\nhttps://orquiz-game.clap.co.il/player.html?code=0000\n\nניפגש ברציף תשע ושלושה רבעים! 🚂",
+   "ts": 1798301048000,
+   "date": "2026-12-26",
+   "time": "18:04",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "537KB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1cJpKZqenfSD0YA7-77ZiAPQ0xepTFvCK/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB0315224A8E37DF3E93B_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1cJpKZqenfSD0YA7-77ZiAPQ0xepTFvCK&sz=w1200"
     }
    ],
    "drive": null,

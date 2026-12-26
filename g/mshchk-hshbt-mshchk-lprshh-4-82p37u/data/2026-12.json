@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משחק השבת - משחק לפרשה 4",
- "updated": "2026-12-22T15:57:07.682Z",
+ "updated": "2026-12-26T16:07:29.985Z",
  "messages": [
   {
    "id": "3EB01550856878474582A8",
@@ -126,6 +126,27 @@
    "date": "2026-12-22",
    "time": "17:56",
    "files": [],
+   "drive": null,
+   "phone": "972546702328"
+  },
+  {
+   "id": "3EB09A662D743DD122A043",
+   "sender": "עמי חניא",
+   "text": "היום היום היום היום היום!!!\n\n🪄 אציו, מעריצי הארי פוטר!\n\nהערב נגלה מי מכם ראוי לקבל מצטיין בבגרויות הקסם ומי יצטרך להסתפק ב\"קדחת\". 😂\n\n⚡ חידון הארי פוטר של OrQuiz!\n\n📆 מוצאי שבת פרשת ויחי, 26.12.26, ט\"ז בטבת\n🕗 מתחילים ב-18:45 בדיוק!\n\nתביאו את כדורי הבדולח שלכם!\n\n🦉 לקבוצת העדכונים:\n\n🔗 להתחברות לחידון:\nhttps://orquiz-game.clap.co.il/player.html?code=0000\n\nניפגש ברציף תשע ושלושה רבעים! 🚂",
+   "ts": 1798301245000,
+   "date": "2026-12-26",
+   "time": "18:07",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "537KB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1p0N50f432fTbKbCJUNnI2Eu7HiWq2wiK/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB09A662D743DD122A043_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1p0N50f432fTbKbCJUNnI2Eu7HiWq2wiK&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972546702328"
   }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-25T12:13:33.640Z",
+ "updated": "2026-12-26T19:19:35.930Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -339,6 +339,46 @@
    ],
    "drive": null,
    "phone": "972546328625"
+  },
+  {
+   "id": "ACD4BD7A59709B2EEACD53C537D52184",
+   "sender": "יובל",
+   "text": "שבוע טוב וסליחה על השעה",
+   "ts": 1798312718000,
+   "date": "2026-12-26",
+   "time": "21:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "302KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1X9ld68FSlzSYjNDhqLSZGEsDydPaGDF-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1X9ld68FSlzSYjNDhqLSZGEsDydPaGDF-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702322"
+  },
+  {
+   "id": "ACBA928B283A9CE5A2C01F39E6102D44",
+   "sender": "יובל",
+   "text": "",
+   "ts": 1798312764000,
+   "date": "2026-12-26",
+   "time": "21:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "302KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1wMu5hZzTTjcikNtcVcOYT1WHB4qpubJL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1wMu5hZzTTjcikNtcVcOYT1WHB4qpubJL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702322"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חנן פורת - דמות",
- "updated": "2026-12-25T10:09:31.542Z",
+ "updated": "2026-12-26T18:30:04.960Z",
  "messages": [
   {
    "id": "A597F6063DCEE04D72304B1AF5256B4C",
@@ -2837,6 +2837,47 @@
    "files": [],
    "drive": null,
    "phone": "972502322329"
+  },
+  {
+   "id": "A565435BB6DCBF26CED8FBA433C3A5CA",
+   "sender": "הראל מקייס",
+   "text": "דף קריאה נחמד שהכנתי לבי''ס שלי לכבוד שבוע השפה העברית",
+   "ts": 1798307887000,
+   "date": "2026-12-26",
+   "time": "19:58",
+   "files": [
+    {
+     "name": "אותיות פורחות - סיפור מנוקד לילדים.pdf",
+     "size": "581KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1inMu4fZx10gpqLmbFuU1XxzQVUkacNdV/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972524591311"
+  },
+  {
+   "id": "ACB995138F6DAB6125C1362581B509AA",
+   "sender": "Alon Cohen",
+   "text": "נפלא ביותר הרב הראל 👏",
+   "ts": 1798309743000,
+   "date": "2026-12-26",
+   "time": "20:29",
+   "files": [],
+   "drive": null,
+   "phone": "972502322329"
+  },
+  {
+   "id": "A5A7262E502ED973E0B2AA4D36FB34AD",
+   "sender": "הראל מקייס",
+   "text": "בעקבות הסיפור הזה👆🏼",
+   "ts": 1798309784000,
+   "date": "2026-12-26",
+   "time": "20:29",
+   "files": [],
+   "drive": null,
+   "phone": "972524591311"
   }
  ]
 }

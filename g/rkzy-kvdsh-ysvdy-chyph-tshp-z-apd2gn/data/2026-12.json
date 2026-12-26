@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רכזי קודש יסודי חיפה תשפ\"ז✨",
- "updated": "2026-12-24T16:57:27.401Z",
+ "updated": "2026-12-26T20:31:37.772Z",
  "messages": [
   {
    "id": "ACB81472DC3453B5CC46BE25111E460E",
@@ -932,6 +932,79 @@
    "files": [],
    "drive": null,
    "phone": "972533334930"
+  },
+  {
+   "id": "ACD9367F97BB76CF28D23F908A6FA51B",
+   "sender": "אביטל שיחי",
+   "text": "שבוע טוב",
+   "ts": 1798316278000,
+   "date": "2026-12-26",
+   "time": "22:17",
+   "files": [],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "ACBA77D451D9AFAC6398FEF61D70BBA0",
+   "sender": "אביטל שיחי",
+   "text": "",
+   "ts": 1798316289000,
+   "date": "2026-12-26",
+   "time": "22:18",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "9.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1EfwAvgn5OeOBfDiimfD7GpKiI_t_LzRx/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/ACBA77D451D9AFAC6398FEF61D70BBA0_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1EfwAvgn5OeOBfDiimfD7GpKiI_t_LzRx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "AC573B1A6B8AD75A3E7ECE26C2A84B79",
+   "sender": "אביטל שיחי",
+   "text": "הכינוס בשישי האחרון",
+   "ts": 1798316290000,
+   "date": "2026-12-26",
+   "time": "22:18",
+   "files": [],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "AC1429EBD65E984D7297B60AA9F4E615",
+   "sender": "אביטל שיחי",
+   "text": "בשורות טובות לעם ישראל 🙏🙏🙏",
+   "ts": 1798316357000,
+   "date": "2026-12-26",
+   "time": "22:19",
+   "files": [],
+   "drive": null,
+   "phone": "972509678800"
+  },
+  {
+   "id": "AC2EFDFD0868AC2F1F2306AB1EE16623",
+   "sender": "ישעיה סלנט",
+   "text": "",
+   "ts": 1798317085000,
+   "date": "2026-12-26",
+   "time": "22:31",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "63KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC2EFDFD0868AC2F1F2306AB1EE16623_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526645009"
   }
  ]
 }

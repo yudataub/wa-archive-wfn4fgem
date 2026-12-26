@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אלו מציאות - פורום אור לגמרא",
- "updated": "2026-12-25T10:09:01.879Z",
+ "updated": "2026-12-26T15:58:29.818Z",
  "messages": [
   {
    "id": "AC9E90A6732543FE5F3D269483F9F8C3",
@@ -38,6 +38,37 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972586336040"
+  },
+  {
+   "id": "AC365EDB37A9F829CB222BF0BF21CE5A",
+   "sender": "זלמן סלמנדר",
+   "text": "",
+   "ts": 1798300489000,
+   "date": "2026-12-26",
+   "time": "17:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "161KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13JglOSflpJcgKL8jh6EfyeH41VOXgQra/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13JglOSflpJcgKL8jh6EfyeH41VOXgQra&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972586336040"
+  },
+  {
+   "id": "ACC7433DFAA1C05A690D9C2CD6CD6656",
+   "sender": "זלמן סלמנדר",
+   "text": "לא, זאת אינה הוראת משרד החינוך, אלא מתלמידי הגר\"א!",
+   "ts": 1798300702000,
+   "date": "2026-12-26",
+   "time": "17:58",
+   "files": [],
    "drive": null,
    "phone": "972586336040"
   }
