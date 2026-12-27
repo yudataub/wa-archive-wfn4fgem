@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "יד 2 ופרסומות רכסים והסביבה",
- "updated": "2026-12-26T22:43:12.764Z",
+ "updated": "2026-12-26T23:38:43.552Z",
  "messages": [
   {
    "id": "4AD5D0ABCC6130108E22",
@@ -17483,7 +17483,8 @@
      "path": "https://drive.google.com/file/d/1QLDJeAyavfys7FZ0DA_YyNFJivU6tfwn/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/2AF442FB151FBDB6C849_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1QLDJeAyavfys7FZ0DA_YyNFJivU6tfwn&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1QLDJeAyavfys7FZ0DA_YyNFJivU6tfwn&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-yd-2-vprsvmvt-rksym-vhsb-z5aken-3/v/2026-12/2AF442FB151FBDB6C849_0.mp4"
     }
    ],
    "drive": null,
@@ -17519,6 +17520,17 @@
    ],
    "drive": null,
    "phone": "972526808006"
+  },
+  {
+   "id": "AC66D711C92B1523DC89573EAC1E322F",
+   "sender": "אבי",
+   "text": "איפה?",
+   "ts": 1798328327000,
+   "date": "2026-12-27",
+   "time": "01:38",
+   "files": [],
+   "drive": null,
+   "phone": "972543340919"
   }
  ]
 }

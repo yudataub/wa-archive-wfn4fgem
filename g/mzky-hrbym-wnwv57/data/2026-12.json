@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מזכי הרבים",
- "updated": "2026-12-26T23:05:13.090Z",
+ "updated": "2026-12-26T23:12:43.195Z",
  "messages": [
   {
    "id": "AC0E6682584BA3D68A69BE121B244E5C",
@@ -1815,6 +1815,132 @@
    "date": "2026-12-27",
    "time": "01:05",
    "files": [],
+   "drive": null,
+   "phone": "972527200640"
+  },
+  {
+   "id": "A5786033C988C72705AD980AC19D8552",
+   "sender": "שמואל קורייב",
+   "text": "",
+   "ts": 1798326719000,
+   "date": "2026-12-27",
+   "time": "01:11",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "63.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1tg_QXo9PRu_xwRLijqCedE0Vs4abLQJh/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5786033C988C72705AD980AC19D8552_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1tg_QXo9PRu_xwRLijqCedE0Vs4abLQJh&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527200640"
+  },
+  {
+   "id": "A584B3F0BE76C446BEEBEEE217146D44",
+   "sender": "שמואל קורייב",
+   "text": "",
+   "ts": 1798326719000,
+   "date": "2026-12-27",
+   "time": "01:11",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "9.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1tkU-aGiufmUjf-VjNywwrZu7A4P-HAPw/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A584B3F0BE76C446BEEBEEE217146D44_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1tkU-aGiufmUjf-VjNywwrZu7A4P-HAPw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527200640"
+  },
+  {
+   "id": "A5311DFF7DA20DD520B413999A0715DC",
+   "sender": "שמואל קורייב",
+   "text": "",
+   "ts": 1798326746000,
+   "date": "2026-12-27",
+   "time": "01:12",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "71.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/18fZAOh-MzNVwQ9boa9Th1yC4QBYs_n0R/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5311DFF7DA20DD520B413999A0715DC_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=18fZAOh-MzNVwQ9boa9Th1yC4QBYs_n0R&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527200640"
+  },
+  {
+   "id": "A54A3BDECD7C42AACABDDBE96A07BFB9",
+   "sender": "שמואל קורייב",
+   "text": "",
+   "ts": 1798326746000,
+   "date": "2026-12-27",
+   "time": "01:12",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "75.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1xeafrFKqdFWni7qGm0rM4aIe1b2FDcrc/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A54A3BDECD7C42AACABDDBE96A07BFB9_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1xeafrFKqdFWni7qGm0rM4aIe1b2FDcrc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527200640"
+  },
+  {
+   "id": "A5531DFED90A76BF1FC74A906CBA72D7",
+   "sender": "שמואל קורייב",
+   "text": "",
+   "ts": 1798326746000,
+   "date": "2026-12-27",
+   "time": "01:12",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "50.0MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1_1hoD9dRnbM3ahQiw2v3qUY4aS2_jlaC/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A5531DFED90A76BF1FC74A906CBA72D7_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1_1hoD9dRnbM3ahQiw2v3qUY4aS2_jlaC&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527200640"
+  },
+  {
+   "id": "A53C8F9FAA1A03E79C2097139A8ED0C1",
+   "sender": "שמואל קורייב",
+   "text": "",
+   "ts": 1798326747000,
+   "date": "2026-12-27",
+   "time": "01:12",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "8.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1GItHSLQ1faSsX5weLkOw09D3GQoVzc5-/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/A53C8F9FAA1A03E79C2097139A8ED0C1_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1GItHSLQ1faSsX5weLkOw09D3GQoVzc5-&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972527200640"
   }
