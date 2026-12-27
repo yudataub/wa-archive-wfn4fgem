@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מכון הדרכה ברורה☆הרב אלחנן כלאף",
- "updated": "2026-12-21T18:59:54.054Z",
+ "updated": "2026-12-27T08:09:47.029Z",
  "messages": [
   {
    "id": "AC3BA716E6EFE563F1E0859A7C756187",
@@ -92,6 +92,25 @@
    "date": "2026-12-21",
    "time": "20:59",
    "files": [],
+   "drive": null,
+   "phone": "972527818887"
+  },
+  {
+   "id": "AC450D841D89D60C40FE9C5FC825F759",
+   "sender": "אלעד קהת",
+   "text": "",
+   "ts": 1798358962000,
+   "date": "2026-12-27",
+   "time": "10:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "68KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC450D841D89D60C40FE9C5FC825F759_1.jpg",
+     "skipped": ""
+    }
+   ],
    "drive": null,
    "phone": "972527818887"
   }

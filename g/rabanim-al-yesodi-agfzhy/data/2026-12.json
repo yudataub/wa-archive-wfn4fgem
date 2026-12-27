@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני העל-יסודי",
- "updated": "2026-12-26T17:31:32.617Z",
+ "updated": "2026-12-27T17:01:55.965Z",
  "messages": [
   {
    "id": "3A3F17504DB1C311DA8C",
@@ -1627,6 +1627,128 @@
    ],
    "drive": null,
    "phone": "972506095150"
+  },
+  {
+   "id": "AC85DB6E1EB0A4CCA2882CF81DCFC1CD",
+   "sender": "יצחק סידה",
+   "text": "",
+   "ts": 1798358017000,
+   "date": "2026-12-27",
+   "time": "09:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "159KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19-eDVE3Ce1k-l4Vqc3o8Ji6YWdrlJ4np/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19-eDVE3Ce1k-l4Vqc3o8Ji6YWdrlJ4np&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527654339"
+  },
+  {
+   "id": "AC22400518213A129F9815E36191F8A3",
+   "sender": "יצחק סידה",
+   "text": "",
+   "ts": 1798358018000,
+   "date": "2026-12-27",
+   "time": "09:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "186KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1i0iMwBxmeOdIKsRUfZPVByz6RQp0QZJS/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1i0iMwBxmeOdIKsRUfZPVByz6RQp0QZJS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972527654339"
+  },
+  {
+   "id": "AC580BF914C98A6E24947D33C414B200",
+   "sender": "יצחק סידה",
+   "text": "ישיבה ראשונה ל\"מעלין בקודש\".",
+   "ts": 1798358018000,
+   "date": "2026-12-27",
+   "time": "09:53",
+   "files": [],
+   "drive": null,
+   "phone": "972527654339"
+  },
+  {
+   "id": "4A833826ACD55BE42995",
+   "sender": "שירה עם שלם",
+   "text": "",
+   "ts": 1798359719000,
+   "date": "2026-12-27",
+   "time": "10:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "245KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Yr8JeiSSrcE0MgCtSGmIIEYHR_4Qyasg/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Yr8JeiSSrcE0MgCtSGmIIEYHR_4Qyasg&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972532805918"
+  },
+  {
+   "id": "ACFE696E73947AA2BFB4960FA8FE87F5",
+   "sender": "יזהר פינטוס",
+   "text": "נא העבירו לצוות בית הספר. קישור יישלח בשבוע הבא",
+   "ts": 1798371976000,
+   "date": "2026-12-27",
+   "time": "13:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "258KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/116xYt5mWl2m8JCuPQujFWYb1vss1ylOC/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=116xYt5mWl2m8JCuPQujFWYb1vss1ylOC&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508808857"
+  },
+  {
+   "id": "AC64A3C3345232C286D2612370F2047E",
+   "sender": "יזהר פינטוס",
+   "text": "👆🏽אמנם זהו מפגש במקור של מחוז ירושלים, אבל מוזמנים אנשי חינוך מכל הארץ, בבחינת \"נר לאחד- נר למאה\"",
+   "ts": 1798374879000,
+   "date": "2026-12-27",
+   "time": "14:34",
+   "files": [],
+   "drive": null,
+   "phone": "972508808857"
+  },
+  {
+   "id": "AC4F2E5630C9B9A1AAA5B517F424F197",
+   "sender": "אבי'ה אלבה",
+   "text": "אל תגיד לא ידעתי... יש לך אפשרות להירשם לכנס ושאר המפגשים בזום.📝 *להרשמה:* \n צריך ב *שני הקישורים* הבאים:\n1.במערכת מצפן של משה\"ח - יש להקליד את מס' הפתרון 210362 https://poh.education.gov.il/professional-development/compass-system/ (הוראות להרשמה במערכת מצפן ניתן למצוא בקישור https://drive.google.com/file/d/10utjml-9V1VMWk6bKCNyefH4dlBjR5WR/view )\n\n2.הרשמה ותשלום 30 ש\"ח להשתלמות דרך מכללת הרצוג בקישור -\nhttps://rashim3.herzog.ac.il/Portals/ex/registration/rabanimasoretpz",
+   "ts": 1798390899000,
+   "date": "2026-12-27",
+   "time": "19:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "159KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1G5GM1IbubGfDosuc0usDZi_rpsVWBdWy/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1G5GM1IbubGfDosuc0usDZi_rpsVWBdWy&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542653170"
   }
  ]
 }

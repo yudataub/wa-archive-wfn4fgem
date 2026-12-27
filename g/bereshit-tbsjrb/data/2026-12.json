@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בראשית 2 לך לך",
- "updated": "2026-12-26T20:25:07.490Z",
+ "updated": "2026-12-27T20:57:01.420Z",
  "messages": [
   {
    "id": "ACCAC29A7415F8B492632127252579CD",
@@ -722,6 +722,55 @@
    "files": [],
    "drive": null,
    "phone": "972584960699"
+  },
+  {
+   "id": "3EB0D5D3D1DDB55A86A525",
+   "sender": "בית מדרש בלכתך",
+   "text": "ניסיתי דרך הקישור ששלחת ואחרי שמלאתי את הפרטים וניסיתי להצטרף לקבוצה לי שהקישור הצטרפות התאפס.\nיש דרך נוספת?",
+   "ts": 1798402041000,
+   "date": "2026-12-27",
+   "time": "22:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "13KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3EB0D5D3D1DDB55A86A525_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972586325250"
+  },
+  {
+   "id": "3EB0817B4A46B1F069252B",
+   "sender": "יהונתן מילר",
+   "text": "",
+   "ts": 1798404975000,
+   "date": "2026-12-27",
+   "time": "22:56",
+   "files": [
+    {
+     "name": "ציורים לכל פרשת המבול.pdf",
+     "size": "539KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1xaOgF7XDVgq0eEloroTcPG235hMJBoDu/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972542035900"
+  },
+  {
+   "id": "ACF3A7CA7090E1787D8E41BE2D02E300",
+   "sender": "אחינעם",
+   "text": "יש באביטה של החומשים דפי צביעה ויצירות חמודות",
+   "ts": 1798405021000,
+   "date": "2026-12-27",
+   "time": "22:57",
+   "files": [],
+   "drive": null,
+   "phone": "972586788467"
   }
  ]
 }

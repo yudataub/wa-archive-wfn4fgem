@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "זמנ-אתא זמני תפילות -ק\"א🏛️",
- "updated": "2026-12-25T10:17:01.538Z",
+ "updated": "2026-12-27T11:22:30.161Z",
  "messages": [
   {
    "id": "AC26E088D39991AA98EBB3347E427D2A",
@@ -1373,6 +1373,68 @@
    ],
    "drive": null,
    "phone": "972552750802"
+  },
+  {
+   "id": "ACF1EC9D5AEB93B98D6710FEECD25AA0",
+   "sender": "יניב",
+   "text": "",
+   "ts": 1798351612000,
+   "date": "2026-12-27",
+   "time": "08:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "200KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1UPrWeeR5QQBg8McoaxIjYmPVBUE2Pe8H/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1UPrWeeR5QQBg8McoaxIjYmPVBUE2Pe8H&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544482293"
+  },
+  {
+   "id": "AC555CF6E5661DCFD26E940D57C538FB",
+   "sender": "מרדכי",
+   "text": "",
+   "ts": 1798356142000,
+   "date": "2026-12-27",
+   "time": "09:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "268KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/10DJEgku2cV06J1PUc7xiVF7bCnN4eA4K/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=10DJEgku2cV06J1PUc7xiVF7bCnN4eA4K&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC958901263FAC0A58118251827A9824",
+   "sender": "מרדכי",
+   "text": "*לרפואת הרב ברוך אבוחצירא*\n*לרפואת הרבנית עמליה בת רג'ינה*\nלהבדיל - *לעילוי נשמת ליאור חיים בן לואיזה*",
+   "ts": 1798356152000,
+   "date": "2026-12-27",
+   "time": "09:22",
+   "files": [],
+   "drive": null,
+   "phone": "972522822589"
+  },
+  {
+   "id": "AC8A54DC9667C1D068466807F0025C28",
+   "sender": "שלום בוצחק",
+   "text": "📢📣📢📣\n\n*חברים יקרים שימו לב ❤️* \n*תפילת מנחה  ולאחר מכן תפילת ערבית, תתקיים בבית הכנסת-\"אוהל מאיר\"*\n\n*בשעה 16:30*\n\n*ברוכים הבאים!*",
+   "ts": 1798370542000,
+   "date": "2026-12-27",
+   "time": "13:22",
+   "files": [],
+   "drive": null,
+   "phone": "972504261741"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חדשות ארגון ה - AI - קבוצה 3",
- "updated": "2026-12-23T10:32:44.758Z",
+ "updated": "2026-12-27T08:21:49.496Z",
  "messages": [
   {
    "id": "3EB0BA8D905E0B0C8D22EA",
@@ -110,6 +110,38 @@
    "date": "2026-12-23",
    "time": "12:32",
    "files": [],
+   "drive": null,
+   "phone": "972524847047"
+  },
+  {
+   "id": "AC4D1B51F64FEF7BC4D3AD4464F55827",
+   "sender": "ליאור אברהם",
+   "text": "הסוכן האישי שלכם בעבודה: 44 פקודות מוכנות להעתקה 🤖\n\nסוכנים כגון: Instinct, Muse, Duet ודומיהם כבר לא רק עונים על שאלות. הם מתכננים, כותבים, מסכמים פגישות, מכינים קבצי קול ואפילו סרטונים.\nאבל רגע לפני שמדביקים להם מסמך מהעבודה, צריך לדעת מה מותר ומה אסור.\n\n*בכתבה החדשה:*\n✅ רמזור פשוט: מה מותר להדביק לסוכן ומה לא\n✅ פקודות לעובדים ולמנהלים: תכנון, כתיבה, מחקר וניהול צוות\n✅ איך עובדים עם סוכן אישי בלי לחבר אותו לארגון ובלי לסכן מידע\n✅ בודק חינמי: האם האתר של הארגון שלכם מוכן לסוכני AI\n\n*ולחברי המועדון 🎁: מדריך PDF מעוצב עם כל 44 הפקודות וכפתור העתקה לכל אחת.*\n\nלכתבה המלאה:\nhttps://israel-ai.org/blog/personal-ai-agent-work-commands-guide\n\nלהצטרפות לקבוצה של ארגון ה - AI הישראלי, \nלחצו כאן: https://israel-ai.org/follow/index.html",
+   "ts": 1798359679000,
+   "date": "2026-12-27",
+   "time": "10:21",
+   "files": [],
+   "drive": null,
+   "phone": "972524847047"
+  },
+  {
+   "id": "AC4A1B2D28D90E8778FAF7250B7D7A5D",
+   "sender": "ליאור אברהם",
+   "text": "",
+   "ts": 1798359685000,
+   "date": "2026-12-27",
+   "time": "10:21",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "11.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1If6ucPodpEWqqqXPKyXmRqblqRDBQwF4/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC4A1B2D28D90E8778FAF7250B7D7A5D_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1If6ucPodpEWqqqXPKyXmRqblqRDBQwF4&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972524847047"
   }

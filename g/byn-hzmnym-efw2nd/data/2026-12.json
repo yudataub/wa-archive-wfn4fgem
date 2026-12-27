@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-25T10:10:01.415Z",
+ "updated": "2026-12-27T14:40:34.344Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -2446,6 +2446,88 @@
     }
    ],
    "drive": null
+  },
+  {
+   "id": "AC9C6B8E4E534A4155B202CF53D6072A",
+   "sender": "משה",
+   "text": "",
+   "ts": 1798354961000,
+   "date": "2026-12-27",
+   "time": "09:02",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "305KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1WZUVUUX300gfRapk_PirDab1Vasc-rYj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1WZUVUUX300gfRapk_PirDab1Vasc-rYj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972512994206"
+  },
+  {
+   "id": "3EB0B70A2515D1215B85C8",
+   "sender": "סוכן אחוותא",
+   "text": "מחפשים מקום גדול, נעים וכשר למהדרין לכל המשפחה?\n\n📅 *התאריכים הפנויים הקרובים:*\n• שבת פרשת בא — 15.1.2027 (ח׳ שבט) · אפשר גם מחמישי\n• שבת פרשת בשלח — 22.1.2027 (ט״ו שבט) · אפשר גם מחמישי\n• שבת פרשת יתרו — 29.1.2027 (כ״ב שבט) · אפשר גם מחמישי\n• שבת פרשת משפטים — 5.2.2027 (כ״ט שבט) · אפשר גם מחמישי\n\n🏡 *ביישוב החרדי במיצד בגוש עציון*\n🛏️ 10 חדרי שינה\n👨‍👩‍👧‍👦 עד 60 אורחים\n🍽️ חדר אוכל ומטבח מאובזר\n🌄 נוף פתוח למדבר יהודה\n🕍 בתי כנסת ועירוב ביישוב\n\n📞 להזמנות: 053-5523266\n📞 מספר נוסף (מענה אוטומטי): 03-3829068\n🌐 achvata.com\n\n✨ אחוותא – יש מקום לכולם",
+   "ts": 1798359523000,
+   "date": "2026-12-27",
+   "time": "10:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "234KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1o4_5Fy0GzdtzSxeXoaURrKFgpaXeQlTO/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1o4_5Fy0GzdtzSxeXoaURrKFgpaXeQlTO&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972535523266"
+  },
+  {
+   "id": "3EB0A5A39D75D2DB7575CF",
+   "sender": "לאה שטרית",
+   "text": "https://wa.me/16283032743?text=%D7%94%D7%99%D7%99%20Pammy%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20972509769716",
+   "ts": 1798359533000,
+   "date": "2026-12-27",
+   "time": "10:18",
+   "files": [],
+   "drive": null,
+   "phone": "972509769716"
+  },
+  {
+   "id": "3EB0B0FB4A073DA30D1ED3",
+   "sender": "לאה שטרית",
+   "text": "בוט שמכין סרטונים.\nכנסו ותהנו...\nעובד מדהים\nעל הווצאפ\nפשוט רושמים לו איזה סרטון רוצים, ממתינים ומקבלים תוצאה מושלמת",
+   "ts": 1798359534000,
+   "date": "2026-12-27",
+   "time": "10:18",
+   "files": [],
+   "drive": null,
+   "phone": "972509769716"
+  },
+  {
+   "id": "A5A01B94EB718F3EA79A3092066AD88F",
+   "sender": "בן ישי שיפוצים",
+   "text": "",
+   "ts": 1798382408000,
+   "date": "2026-12-27",
+   "time": "16:40",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "507KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1E_QHDMnN3gWEOjlhBEdXPJkQIME-LgvX/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1E_QHDMnN3gWEOjlhBEdXPJkQIME-LgvX&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525516470"
   }
  ]
 }

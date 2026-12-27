@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מועדון Brainers עדכונים 5",
- "updated": "2026-12-24T14:03:24.091Z",
+ "updated": "2026-12-27T14:00:03.557Z",
  "messages": [
   {
    "id": "2ADA7509583A8997DCA1",
@@ -289,6 +289,26 @@
      "path": "https://drive.google.com/file/d/1pPT8fM_RDroW3SA-kxLk77HXPwfb48X5/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1pPT8fM_RDroW3SA-kxLk77HXPwfb48X5&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972522879192"
+  },
+  {
+   "id": "3EB081AEE95B040C01E95A",
+   "sender": "לי ברקוביץ׳",
+   "text": "*עלתה לאתר המועדון הדרכה קצרה חדשה*\n\nבריינרים יקרים, עלתה הדרכה קצרה שבה מאיה צדקה אלברג מראה איך *הופכים קובץ PDF, וורד או טמפלט משעמם לכלי אינטראקטיבי עם Claude.* במקום חוברת שמורידים ושוכחים, מקבלים שאלון עם תוצאה אישית ומעקב יומי, והכול נבנה בשיחה רגילה.\n\n*מה קורה תכלס בהדרכה?*\n✅ מבקשים מ-Claude לעבור על החומרים שלכם ולהציע רעיונות לכלים אינטראקטיביים\n✅ רואים דוגמה אמיתית: חוברת עבודה וטמפלט בנושן שהפכו למבחן אנרגיה עם תוכנית הרגלים אישית\n✅ נותנים ל-Claude להיכנס לדמות של לקוח, לעבור את הכלי בעצמו ולתקן מה שלא עובד\n✅ מעלים את הכלי לאינטרנט בחינם עם Netlify ומקבלים לינק שעובד גם בנייד\n\n*עם מה יוצאים?*\nכלי אינטראקטיבי מחומר שכבר יש לכם, עם לינק שאפשר לשלוח לכל אחד.\n\nבסוף הצפייה אל תשכחו למלא את השאלון הקצר שמתחת לסרטון.\nכך נדע אם ההדרכה חסכה לכם זמן או כסף, ונעשה עוד הדרכות כאלה 🤩\n\n*לצפייה בהדרכה:*\nhttps://go.brainai.co.il/T-InteractivePDF\n\n*צוות המועדון & עדן ביבס* 💙\n#בינה_אנושית_בעולם_מלאכותי",
+   "ts": 1798379974000,
+   "date": "2026-12-27",
+   "time": "15:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "125KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1X5sMyYiomE3LqBl4ZxIUPWT4qz8sCoZ0/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1X5sMyYiomE3LqBl4ZxIUPWT4qz8sCoZ0&sz=w1200"
     }
    ],
    "drive": null,

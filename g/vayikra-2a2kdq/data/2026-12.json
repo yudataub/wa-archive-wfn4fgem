@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "ויקרא 2 ושופטים",
- "updated": "2026-12-26T22:43:42.776Z",
+ "updated": "2026-12-27T14:46:34.450Z",
  "messages": [
   {
    "id": "3EB0CA4BC776C34C668CB7",
@@ -2441,6 +2441,196 @@
    ],
    "drive": null,
    "phone": "972552422630"
+  },
+  {
+   "id": "AC678981634C857117F5DFA1C40C6140",
+   "sender": "סיגל ליפשיץ",
+   "text": "בוקר טוב מחפשת מבחן בנביא על פרקים ו - ט\nתודה",
+   "ts": 1798347502000,
+   "date": "2026-12-27",
+   "time": "06:58",
+   "files": [],
+   "drive": null,
+   "phone": "972584734037"
+  },
+  {
+   "id": "ACDD7D84DEC1847E4AFC5AAB72D48141",
+   "sender": "נחמה כהנא",
+   "text": "יש סרטונים על הפרקים בספר שופטים?",
+   "ts": 1798368878000,
+   "date": "2026-12-27",
+   "time": "12:54",
+   "files": [],
+   "drive": null,
+   "phone": "972528109941"
+  },
+  {
+   "id": "AC0F9FD184F593C51C649737EDFBD83B",
+   "sender": "אביבה אריאל",
+   "text": "בקובץ שבפרטי הקבוצה. יש לשונית לשופטים.",
+   "ts": 1798369091000,
+   "date": "2026-12-27",
+   "time": "12:58",
+   "files": [],
+   "drive": null,
+   "phone": "972547661481"
+  },
+  {
+   "id": "AC8A7A4F309DE7EFCA2ED70FF57F769B",
+   "sender": "נחמה כהנא",
+   "text": "לא מצאתי בתאורה הקבוצה חומרים לשופטים",
+   "ts": 1798369674000,
+   "date": "2026-12-27",
+   "time": "13:07",
+   "files": [],
+   "drive": null,
+   "phone": "972528109941"
+  },
+  {
+   "id": "AC489E20FB2C092FB118D95F58F939A0",
+   "sender": "נחמה כהנא",
+   "text": "רק ויקרא",
+   "ts": 1798369681000,
+   "date": "2026-12-27",
+   "time": "13:08",
+   "files": [],
+   "drive": null,
+   "phone": "972528109941"
+  },
+  {
+   "id": "3EB01C7A18F548C02D397A",
+   "sender": "ישראל יוקל",
+   "text": "יש בקובץ המשותף, בלשונית נפרדת. אם אינך מוצאת, פני אלי בפרטי.",
+   "ts": 1798370217000,
+   "date": "2026-12-27",
+   "time": "13:16",
+   "files": [],
+   "drive": null,
+   "phone": "972542261101"
+  },
+  {
+   "id": "ACECAA7E7C2E029F58749813077E1A5F",
+   "sender": "שרה אפללו",
+   "text": "",
+   "ts": 1798376445000,
+   "date": "2026-12-27",
+   "time": "15:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "153KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1SP0ffBW2KTD6Pf1dMcNoaJDXnqIv2r6Z/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SP0ffBW2KTD6Pf1dMcNoaJDXnqIv2r6Z&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528119745"
+  },
+  {
+   "id": "ACF039F50FE449553BDDB13720A19919",
+   "sender": "שרה אפללו",
+   "text": "פעילות הכנת כרזות בכיתה לסיום פרשת שמיני.",
+   "ts": 1798376447000,
+   "date": "2026-12-27",
+   "time": "15:00",
+   "files": [],
+   "drive": null,
+   "phone": "972528119745"
+  },
+  {
+   "id": "AC1080D7C5274115714603D0A4B77130",
+   "sender": "נועה😊",
+   "text": "אשמח למצגת בנושא מאכלות אסורים",
+   "ts": 1798376577000,
+   "date": "2026-12-27",
+   "time": "15:02",
+   "files": [],
+   "drive": null,
+   "phone": "972504226406"
+  },
+  {
+   "id": "AC4E9FB7D938B9968804DECF320EB24F",
+   "sender": "אביבה אריאל",
+   "text": "יש גם בקובץ בתיאור הקבוצה וגם בחומרי ההוראה בפורטל",
+   "ts": 1798376666000,
+   "date": "2026-12-27",
+   "time": "15:04",
+   "files": [],
+   "drive": null,
+   "phone": "972547661481"
+  },
+  {
+   "id": "ACD86492680C691EC03F0F6EDD216B76",
+   "sender": "רינת שמע",
+   "text": "מה היתה המשימה?",
+   "ts": 1798379531000,
+   "date": "2026-12-27",
+   "time": "15:52",
+   "files": [],
+   "drive": null,
+   "phone": "972543099241"
+  },
+  {
+   "id": "AC8634D0B60A19D8472D678A02FE8739",
+   "sender": "😊",
+   "text": "תודה",
+   "ts": 1798381991000,
+   "date": "2026-12-27",
+   "time": "16:33",
+   "files": [],
+   "drive": null,
+   "phone": "972509029595"
+  },
+  {
+   "id": "AC7FE2C9C5A3698447DF438E070C5FE4",
+   "sender": "שרה אפללו",
+   "text": "",
+   "ts": 1798382406000,
+   "date": "2026-12-27",
+   "time": "16:40",
+   "files": [
+    {
+     "name": "תמונות  לכרזות פרשת שמיני_20261225_071123_0000.pdf",
+     "size": "17.7MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1rJ4wjiec4JPPnIgz1ufHNENnRt9SymG_/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528119745"
+  },
+  {
+   "id": "ACA8E739D5A039638D27B56AC4BBB237",
+   "sender": "שרה אפללו",
+   "text": "",
+   "ts": 1798382407000,
+   "date": "2026-12-27",
+   "time": "16:40",
+   "files": [
+    {
+     "name": "סיום שמיני הכנת כרזה.pdf",
+     "size": "30KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/193EXtopSJKN4brkkFb8b4qaXNwHR1XKv/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528119745"
+  },
+  {
+   "id": "AC12FCA40F87A74D0A708C01CA94C855",
+   "sender": "Zohara",
+   "text": "מקסים \nתודה ךך",
+   "ts": 1798382775000,
+   "date": "2026-12-27",
+   "time": "16:46",
+   "files": [],
+   "drive": null,
+   "phone": "972527186804"
   }
  ]
 }

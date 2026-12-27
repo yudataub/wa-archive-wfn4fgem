@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית מדרש 👨‍💻",
- "updated": "2026-12-25T10:12:31.420Z",
+ "updated": "2026-12-27T15:52:05.573Z",
  "messages": [
   {
    "id": "AC0495A8D0856AFBBAF82BFEFF3814A0",
@@ -176,6 +176,48 @@
    "ts": 1798184072000,
    "date": "2026-12-25",
    "time": "09:34",
+   "files": [],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "AC94A8DF06E877881D5899DD144BE795",
+   "sender": "יעקב בקר",
+   "text": "",
+   "ts": 1798386677000,
+   "date": "2026-12-27",
+   "time": "17:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "169KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1I9LFRmn0GPfvbsMF0-RqZgyRlnbIMo5c/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1I9LFRmn0GPfvbsMF0-RqZgyRlnbIMo5c&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "ACE6FDCD4C09018A0843FEB9CDA042F7",
+   "sender": "יעקב בקר",
+   "text": "אישתו של ישראל אורנשטיין",
+   "ts": 1798386677000,
+   "date": "2026-12-27",
+   "time": "17:51",
+   "files": [],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "ACA18F2D1DEB5E2BE841157FC6711AAA",
+   "sender": "יעקב בקר",
+   "text": "חברינו מבית המדרש\nאיתו נפטרה",
+   "ts": 1798386725000,
+   "date": "2026-12-27",
+   "time": "17:52",
    "files": [],
    "drive": null,
    "phone": "972549991157"

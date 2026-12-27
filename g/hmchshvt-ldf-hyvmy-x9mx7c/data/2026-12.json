@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-26T15:39:35.160Z",
+ "updated": "2026-12-27T04:10:15.102Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -743,6 +743,25 @@
      "path": "https://drive.google.com/file/d/1sDdrWBKTQTtEB7HXg1zQBdA8TO9KGszS/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1sDdrWBKTQTtEB7HXg1zQBdA8TO9KGszS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A665CBAE0CB85A513A7",
+   "sender": ".",
+   "text": "״בני נח אין מצווין אלא על מחוסר אבר״ (תמורה ז, א).",
+   "ts": 1798344600000,
+   "date": "2026-12-27",
+   "time": "06:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "85KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3A665CBAE0CB85A513A7_1.jpg",
+     "skipped": ""
     }
    ],
    "drive": null,

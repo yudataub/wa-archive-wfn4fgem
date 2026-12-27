@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-26T20:47:39.873Z",
+ "updated": "2026-12-27T14:43:34.393Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -949,6 +949,77 @@
    "files": [],
    "drive": null,
    "phone": "972502833330"
+  },
+  {
+   "id": "ACFBC06890A8FEEFC50EA63931AD04E3",
+   "sender": "דניאל",
+   "text": "שיעור על הכנות לכבוד שבת:\nתחנה 1 איתי- לימוד על התכנים בצורה מעמיקה.\nתחנה 2 לידי- דף עבודה על החומר הנלמד.\nתחנה 3 מרחב: תפזורת על מושגים שונים.\nתחנה 4 מרחב: משימה של הכנת משחק בינגו לכיתה.",
+   "ts": 1798382519000,
+   "date": "2026-12-27",
+   "time": "16:41",
+   "files": [],
+   "drive": null,
+   "phone": "972547559290"
+  },
+  {
+   "id": "AC8014B8C504D8943DFFA96A3DFC969B",
+   "sender": "דניאל",
+   "text": "",
+   "ts": 1798382566000,
+   "date": "2026-12-27",
+   "time": "16:42",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "155KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1AFHbNlwMPzuweOdAqoDdVkCOtBkfSMAJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1AFHbNlwMPzuweOdAqoDdVkCOtBkfSMAJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547559290"
+  },
+  {
+   "id": "ACCC8E79C66C70D112813B7EE149937D",
+   "sender": "דניאל",
+   "text": "",
+   "ts": 1798382586000,
+   "date": "2026-12-27",
+   "time": "16:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "188KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ojG_rX9NCw_LKpb0cPCUdGlR0Nl6alsT/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ojG_rX9NCw_LKpb0cPCUdGlR0Nl6alsT&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547559290"
+  },
+  {
+   "id": "ACC33DDAE857E2ECC2AD5C47BE9EB355",
+   "sender": "דניאל",
+   "text": "",
+   "ts": 1798382605000,
+   "date": "2026-12-27",
+   "time": "16:43",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "216KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1F-7ZPbnBp3koqJCU9iWstOqpofy-JSwQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1F-7ZPbnBp3koqJCU9iWstOqpofy-JSwQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547559290"
   }
  ]
 }
