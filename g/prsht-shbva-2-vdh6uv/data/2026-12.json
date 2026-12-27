@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "פרשת שבוע 2🌻",
- "updated": "2026-12-27T20:31:30.940Z",
+ "updated": "2026-12-27T22:09:03.986Z",
  "messages": [
   {
    "id": "3EB0E59185DEBAB11933D5",
@@ -2873,6 +2873,82 @@
    "date": "2026-12-27",
    "time": "22:31",
    "files": [],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "3EB0B5A6427BA925FF9318",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1798405918000,
+   "date": "2026-12-27",
+   "time": "23:11",
+   "files": [
+    {
+     "name": "פרשת שמות-מנוקד-כרמית ג.pdf",
+     "size": "374KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1F0LkDx5eEunVslXKHcjyMOLIkjiHCe4e/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "3EB0A9D7979A6C1637FFF0",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1798406033000,
+   "date": "2026-12-27",
+   "time": "23:13",
+   "files": [
+    {
+     "name": "פרשת שמות- כתב רש'י וחידון א-ב- כרמית גרמאי.pdf",
+     "size": "380KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1-hjhHGdExu8A4FOqMmD9BagRMgNLlLD4/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "3EB0FA916AD05A858BE227",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1798406314000,
+   "date": "2026-12-27",
+   "time": "23:18",
+   "files": [
+    {
+     "name": "פרשת שמות- חידון א-ב- כרמית גרמאי.pdf",
+     "size": "374KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1VFFFV6vNjAbKLDbXPYSN4Ur6zeEcEuK0/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523908252"
+  },
+  {
+   "id": "3EB0DD8C47675D8DD572B4",
+   "sender": "\"הודו לה‘ כי טוב\"",
+   "text": "",
+   "ts": 1798409325000,
+   "date": "2026-12-28",
+   "time": "00:08",
+   "files": [
+    {
+     "name": "פרשת שמות- ללא ניקוד-כרמית גרמאי.pdf",
+     "size": "393KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1MON4npV19_G_kuPlpfTSXhvOUQ0_EhQP/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
    "drive": null,
    "phone": "972523908252"
   }

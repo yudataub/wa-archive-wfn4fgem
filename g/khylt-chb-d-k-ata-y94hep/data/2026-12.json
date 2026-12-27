@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת חב\"ד ק.אתא",
- "updated": "2026-12-27T20:59:31.454Z",
+ "updated": "2026-12-27T21:38:02.264Z",
  "messages": [
   {
    "id": "AC2DE8A4B255264D467FCED4BB72938B",
@@ -3310,7 +3310,8 @@
      "path": "https://drive.google.com/file/d/1M3cFGs8oklJ0DA_9TtH1VwHFyWWzpFfk/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC486F3EA8C4F3B97A624658546FC3DB_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1M3cFGs8oklJ0DA_9TtH1VwHFyWWzpFfk&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1M3cFGs8oklJ0DA_9TtH1VwHFyWWzpFfk&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-khylt-chb-d-k-ata-y94hep-2/v/2026-12/AC486F3EA8C4F3B97A624658546FC3DB_0.mp4"
     }
    ],
    "drive": null,
@@ -3379,6 +3380,27 @@
    "files": [],
    "drive": null,
    "phone": "972546328697"
+  },
+  {
+   "id": "AC5B7658DCC27AAF93455B15A1753AC7",
+   "sender": "תומר וירט",
+   "text": "",
+   "ts": 1798407469000,
+   "date": "2026-12-27",
+   "time": "23:37",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/19fzH-R9fzcHyCy1Vl-5wNROdO7__c0-N/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC5B7658DCC27AAF93455B15A1753AC7_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=19fzH-R9fzcHyCy1Vl-5wNROdO7__c0-N&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507146770"
   }
  ]
 }

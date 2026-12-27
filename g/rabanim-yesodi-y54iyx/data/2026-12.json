@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רבני בי\"ס",
- "updated": "2026-12-27T19:07:58.804Z",
+ "updated": "2026-12-27T21:57:03.199Z",
  "messages": [
   {
    "id": "3BB1FA7D1F734AF0587F",
@@ -5175,7 +5175,8 @@
      "path": "https://drive.google.com/file/d/1Qyqwo68BQSBEOV3DAEMAAvl4QKaDXlgh/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC5788F59DFA19C19E25ADDDAC4C4B82_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1Qyqwo68BQSBEOV3DAEMAAvl4QKaDXlgh&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1Qyqwo68BQSBEOV3DAEMAAvl4QKaDXlgh&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-rabanim-yesodi-y54iyx-3/v/2026-12/AC5788F59DFA19C19E25ADDDAC4C4B82_0.mp4"
     }
    ],
    "drive": null,
@@ -5296,6 +5297,17 @@
    "files": [],
    "drive": null,
    "phone": "972542398465"
+  },
+  {
+   "id": "3EB034E31BC0127A50BEC6",
+   "sender": "הרב שמואל כ\"ץ",
+   "text": "אני שולח את המצגת על הרב חנן פורת ז\"ל וט\"ו בשבט פעם נוספת , נפלו שגיאות בדפי העבודה, תיקנתי הכל.\n\nhttps://docs.google.com/presentation/d/1Pokj8naux3SrG8q6QotznjiqG1b85cMF/edit?usp=sharing&ouid=104637392439041079330&rtpof=true&sd=true\nבהצלחה",
+   "ts": 1798408617000,
+   "date": "2026-12-27",
+   "time": "23:56",
+   "files": [],
+   "drive": null,
+   "phone": "972586522072"
   }
  ]
 }
