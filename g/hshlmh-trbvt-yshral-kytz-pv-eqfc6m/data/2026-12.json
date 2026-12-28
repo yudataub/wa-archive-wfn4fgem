@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "השלמה תרבות ישראל קיץ-פו'",
- "updated": "2026-12-23T18:22:08.557Z",
+ "updated": "2026-12-28T21:52:16.675Z",
  "messages": [
   {
    "id": "AC7BE0C1665493872DEA8CE940AE71FE",
@@ -266,6 +266,59 @@
    "files": [],
    "drive": null,
    "phone": "972543255501"
+  },
+  {
+   "id": "3EB07A24443AC046CDA47A",
+   "sender": "תהילה",
+   "text": "משהו יודע מה הקוד למבחן גמה בתומקס?",
+   "ts": 1798494628000,
+   "date": "2026-12-28",
+   "time": "23:50",
+   "files": [],
+   "drive": null,
+   "phone": "972504005681"
+  },
+  {
+   "id": "ACA2C4A522E4E8932CA7BDF08C63F01F",
+   "sender": "י.ש.ר",
+   "text": "",
+   "ts": 1798494715000,
+   "date": "2026-12-28",
+   "time": "23:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "219KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1_2HNO5t3p6gXfuJi2gzN5JFAWtjfdQHg/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1_2HNO5t3p6gXfuJi2gzN5JFAWtjfdQHg&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "ACA0BFD2AF64E087A5279518E73308C7",
+   "sender": "י.ש.ר",
+   "text": "הירוק",
+   "ts": 1798494723000,
+   "date": "2026-12-28",
+   "time": "23:52",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "3EB04B9337666A43A42408",
+   "sender": "תהילה",
+   "text": "תודה רבה",
+   "ts": 1798494738000,
+   "date": "2026-12-28",
+   "time": "23:52",
+   "files": [],
+   "drive": null,
+   "phone": "972504005681"
   }
  ]
 }

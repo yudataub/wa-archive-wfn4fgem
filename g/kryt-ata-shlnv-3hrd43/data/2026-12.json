@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קרית אתא שלנו",
- "updated": "2026-12-28T21:04:45.642Z",
+ "updated": "2026-12-28T22:55:18.039Z",
  "messages": [
   {
    "id": "AC35BA2B536593861B21A945FC7DC7F1",
@@ -32452,7 +32452,8 @@
      "path": "https://drive.google.com/file/d/1CTvjYKditCyxNg1VMbyMqYcEKdjg2XNL/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A52D647424C76471A613213389F4E1F2_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1CTvjYKditCyxNg1VMbyMqYcEKdjg2XNL&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1CTvjYKditCyxNg1VMbyMqYcEKdjg2XNL&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-kryt-ata-shlnv-3hrd43-4/v/2026-12/A52D647424C76471A613213389F4E1F2_0.mp4"
     }
    ],
    "drive": null,
@@ -33456,7 +33457,8 @@
      "path": "https://drive.google.com/file/d/1CFaHNQJci_NxPOR_4NznqgL2sRPgWeA6/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACA3B6505FED4C23DE473173F895067F_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1CFaHNQJci_NxPOR_4NznqgL2sRPgWeA6&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1CFaHNQJci_NxPOR_4NznqgL2sRPgWeA6&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-kryt-ata-shlnv-3hrd43-4/v/2026-12/ACA3B6505FED4C23DE473173F895067F_0.mp4"
     }
    ],
    "drive": null,
@@ -33742,6 +33744,104 @@
    "files": [],
    "drive": null,
    "phone": "972533074441"
+  },
+  {
+   "id": "AC6FF1FDF0C729B689307B40242DF821",
+   "sender": "Ariel",
+   "text": "😅",
+   "ts": 1798497968000,
+   "date": "2026-12-29",
+   "time": "00:46",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/18YI37y5O2dsmd_-WBE3ElUZet6tzqnZ-/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC6FF1FDF0C729B689307B40242DF821_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=18YI37y5O2dsmd_-WBE3ElUZet6tzqnZ-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548536652"
+  },
+  {
+   "id": "AC47A613C9D8E08488CA9EF1B1FC59E2",
+   "sender": "אורי",
+   "text": "למה נראה לך זה מעניין אותם?\nרק לקחת ארנונה הם יודעים.",
+   "ts": 1798498391000,
+   "date": "2026-12-29",
+   "time": "00:53",
+   "files": [],
+   "drive": null,
+   "phone": "972527150290"
+  },
+  {
+   "id": "A5D657E99BFC05C26E189EA7E038EBFE",
+   "sender": "אבי פייבלזון אלקטרומיקס",
+   "text": "תתפלא אבל יצא לי הרבה פעמים לדווח להם בוואצאפ על הרבה מפגעים וזה טופל מהר מאוד",
+   "ts": 1798498446000,
+   "date": "2026-12-29",
+   "time": "00:54",
+   "files": [],
+   "drive": null,
+   "phone": "972537173783"
+  },
+  {
+   "id": "A50FBC19F0D886E406008946761DE8F2",
+   "sender": "אבי פייבלזון אלקטרומיקס",
+   "text": "📇 מוקד עירוני קרית אתא וואצאפ\n+972523744102\n+972 52-374-4109",
+   "ts": 1798498458000,
+   "date": "2026-12-29",
+   "time": "00:54",
+   "files": [],
+   "drive": null,
+   "phone": "972537173783"
+  },
+  {
+   "id": "ACCE1ADA493709BA95F7FCB43C776331",
+   "sender": "אורי",
+   "text": "לי יצא גם הרבה פעמים ולא יצא מזה כלום.",
+   "ts": 1798498469000,
+   "date": "2026-12-29",
+   "time": "00:54",
+   "files": [],
+   "drive": null,
+   "phone": "972527150290"
+  },
+  {
+   "id": "3A54FF279C39ACBD80D8",
+   "sender": "רומן",
+   "text": "חברים אנשים ישנים לא בשעות לילה",
+   "ts": 1798498475000,
+   "date": "2026-12-29",
+   "time": "00:54",
+   "files": [],
+   "drive": null,
+   "phone": "972546162350"
+  },
+  {
+   "id": "3A0654436ACAAF0F741C",
+   "sender": "רומן",
+   "text": "לילה טוב לכולם",
+   "ts": 1798498486000,
+   "date": "2026-12-29",
+   "time": "00:54",
+   "files": [],
+   "drive": null,
+   "phone": "972546162350"
+  },
+  {
+   "id": "ACAB4E1D8420060CBB9BBB965C42E8DE",
+   "sender": "אורי",
+   "text": "אולי למדא יש קשרים😉",
+   "ts": 1798498498000,
+   "date": "2026-12-29",
+   "time": "00:54",
+   "files": [],
+   "drive": null,
+   "phone": "972527150290"
   }
  ]
 }
