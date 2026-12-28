@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "כלים שלובים | AI ודיגיטל בהוראה 2# 🛟",
- "updated": "2026-12-27T17:48:07.367Z",
+ "updated": "2026-12-28T06:58:59.066Z",
  "messages": [
   {
    "id": "A56B5EDFB9EC5158A1BD0024EE032351",
@@ -109,6 +109,36 @@
    "date": "2026-12-27",
    "time": "19:48",
    "files": [],
+   "drive": null,
+   "phone": "972507115008"
+  },
+  {
+   "id": "3EB036F6EF7FFAD7DCE08A",
+   "sender": "שני",
+   "text": "תודה למי שלקח חלק בוובינר אמש🦋\nועל הפידבקים המדהימים, אכן היה מרתק!\nמצרפת קישור להקלטה🎥 למי שרוצה לצפות ולהחכים https://youtu.be/TQ_sD3gpasA\n\n- קישור הצטרפות לקהילה שלנו👥\n\n- מידע מורחב על ההשתלמות המוסדית 'כלים שלובים'👩‍💻\nhttps://drive.google.com/file/d/1rPHaQeyIiKrvlzFb4RsxEXdLiQTckyGm/view?usp=sharing\nצרו קשר: נדב 073-3656081",
+   "ts": 1798441109000,
+   "date": "2026-12-28",
+   "time": "08:58",
+   "files": [],
+   "drive": null,
+   "phone": "972507115008"
+  },
+  {
+   "id": "3EB0E48839AECCA80D149B",
+   "sender": "שני",
+   "text": "מצרפת חבילת סקילים מאריאל, \nבמפגש הוא הסביר כיצד מתקינים אותם ואיך ניתן לייצר חבילה באופן עצמאי. \nתצפו בהקלטה ואתם מסודרים 🫶🏼🦋",
+   "ts": 1798441113000,
+   "date": "2026-12-28",
+   "time": "08:58",
+   "files": [
+    {
+     "name": "Ariel_ziv-custom-gemini-skills.zip",
+     "size": "25KB",
+     "type": "application/x-zip-compressed",
+     "path": "https://drive.google.com/file/d/1B8ysEmvGpGTIN9StgNoR_AMxzcke5pAS/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
    "drive": null,
    "phone": "972507115008"
   }

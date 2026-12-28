@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רעיונות פוגשים בינה",
- "updated": "2026-12-27T20:11:42.868Z",
+ "updated": "2026-12-28T08:23:30.741Z",
  "messages": [
   {
    "id": "AC57E644FE9FCC0314F43E4C823EC187",
@@ -4668,6 +4668,79 @@
    "files": [],
    "drive": null,
    "phone": "972523011287"
+  },
+  {
+   "id": "AC3A01B581E88A83C7A0A0969CAB4CE7",
+   "sender": "טלי",
+   "text": "",
+   "ts": 1798438913000,
+   "date": "2026-12-28",
+   "time": "08:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "195KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Ccx7nSp0QP4A65dHV4njE9NaFM9C-t59/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ccx7nSp0QP4A65dHV4njE9NaFM9C-t59&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542323242"
+  },
+  {
+   "id": "ACFF881F2CA5556CB88C14D033639BC9",
+   "sender": "טלי",
+   "text": "",
+   "ts": 1798438919000,
+   "date": "2026-12-28",
+   "time": "08:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "237KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/13Af6Q1XwPGNbcbgP-pnajU3RK6v1gqJU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=13Af6Q1XwPGNbcbgP-pnajU3RK6v1gqJU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542323242"
+  },
+  {
+   "id": "A500C03A21C1DEA3F537F64113087D45",
+   "sender": "תמר חמאדה",
+   "text": "מתזכרת להעלות ברכות לשנה החדשה \n\nhttps://muse.ai/s/lvkh-tkhrvt-brkvt-lshnh-hkhdshh-uxf7gd8khxaxj2/xjj3I1GdY64TaEk7ZNeFEVLnVIHbopKO6kTBIINdHCQ",
+   "ts": 1798444624000,
+   "date": "2026-12-28",
+   "time": "09:57",
+   "files": [],
+   "drive": null,
+   "phone": "972505848342"
+  },
+  {
+   "id": "ACF98642F4F791EEAEEEF07360C8D394",
+   "sender": "מיסון שואח",
+   "text": "https://sites.google.com/tzfonet.org.il/year2027/full-page-embed?authuser=2",
+   "ts": 1798446168000,
+   "date": "2026-12-28",
+   "time": "10:22",
+   "files": [],
+   "drive": null,
+   "phone": "972526854550"
+  },
+  {
+   "id": "A5D90D7777E62D5186B7C326A5CB6840",
+   "sender": "תמר חמאדה",
+   "text": "להעלות ללוח 🙏",
+   "ts": 1798446188000,
+   "date": "2026-12-28",
+   "time": "10:23",
+   "files": [],
+   "drive": null,
+   "phone": "972505848342"
   }
  ]
 }

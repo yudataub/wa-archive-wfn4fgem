@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ג'",
- "updated": "2026-12-27T12:40:01.304Z",
+ "updated": "2026-12-28T18:35:42.839Z",
  "messages": [
   {
    "id": "A5C191874EA033F880BFCCD80BBAA081",
@@ -565,6 +565,47 @@
    "files": [],
    "drive": null,
    "phone": "972527906233"
+  },
+  {
+   "id": "AC65CBC4EFE539AD527B418768CCD53A",
+   "sender": "הודיה קליגר",
+   "text": "מחפשת בוחן על הלכות בשר וחלב",
+   "ts": 1798478289000,
+   "date": "2026-12-28",
+   "time": "19:18",
+   "files": [],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "3EB04A259F01F08D9F2E4B",
+   "sender": "מתנאל",
+   "text": "",
+   "ts": 1798482914000,
+   "date": "2026-12-28",
+   "time": "20:35",
+   "files": [
+    {
+     "name": "בוחן הלכה - ג.docx",
+     "size": "21KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1G-LanFigHSuDEuiCINU9lPRJE7Md8D1p/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972503242808"
+  },
+  {
+   "id": "AC46C87DE370005005CEC4F02D6FE92A",
+   "sender": "הודיה קליגר",
+   "text": "תודה אני מחפשת רק לבשר וחלב",
+   "ts": 1798482931000,
+   "date": "2026-12-28",
+   "time": "20:35",
+   "files": [],
+   "drive": null,
+   "phone": "972584006075"
   }
  ]
 }

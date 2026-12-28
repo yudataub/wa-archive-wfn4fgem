@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חשבון תשפ\"ז🍭🥰",
- "updated": "2026-12-23T13:30:44.922Z",
+ "updated": "2026-12-28T08:30:01.042Z",
  "messages": [
   {
    "id": "AC9C220D1C44CA78FC365F1DEFCE2D50",
@@ -216,6 +216,36 @@
      "skipped": ""
     }
    ],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "ACA2C76599602E14AE24BB3759B732CA",
+   "sender": "מלכה טרבלסי",
+   "text": "",
+   "ts": 1798446594000,
+   "date": "2026-12-28",
+   "time": "10:29",
+   "files": [
+    {
+     "name": "אתגר הכוכבים - מכתב להורים.pdf",
+     "size": "190KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/19zy0dPmvpboiQcjtVcqv4hILaEOnAu-Y/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528686062"
+  },
+  {
+   "id": "ACB211C689DE576990D121425BEC5A78",
+   "sender": "מלכה טרבלסי",
+   "text": "🎥 ההקלטות של וובינר אתגר הכוכבים עלו!\n\nלכל מי שלא הספיק להצטרף, או שרוצה לראות שוב את ההקלטה, ניתן לצפות בהקלטה המלאה בקישורים המצורפים:\n\nבעברית:\nhttps://www.youtube.com/watch?v=uBysn6nLZBI\n\nبالعربية:\nhttps://www.youtube.com/watch?v=WRF4J3D2eRQ\n\n🌟 ולמי שעדיין לא נרשם לתחרות: \nההרשמה פתוחה עד 21.1, והתחרות נפתחת ב-18 בינואר.\n👈 my.edu.gov.il/skillz/15000\n\nיש לכם שאלות נוספות? \nכתבו כאן, נשמח לעזור 💬",
+   "ts": 1798446594000,
+   "date": "2026-12-28",
+   "time": "10:29",
+   "files": [],
    "drive": null,
    "phone": "972528686062"
   }

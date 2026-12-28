@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מתמחי תשפ״ז-הודעות ועדכונים מכללת שאנן",
- "updated": "2026-12-21T12:11:42.952Z",
+ "updated": "2026-12-28T09:39:02.328Z",
  "messages": [
   {
    "id": "3A3ED39B6E7861A83066",
@@ -151,6 +151,25 @@
    "date": "2026-12-21",
    "time": "14:11",
    "files": [],
+   "drive": null,
+   "phone": "972506924904"
+  },
+  {
+   "id": "4A05B60BDEFA161D971D",
+   "sender": "Adi Zvieli",
+   "text": "למתמחים *במחוז צפון* בלבד👆🏻🌸 למעוניינים!!",
+   "ts": 1798450719000,
+   "date": "2026-12-28",
+   "time": "11:38",
+   "files": [
+    {
+     "name": "נקודת מפגש  מתמחים - הזמנה לוובינר.pdf",
+     "size": "3.6MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1bcMRSJvOcNxikDBbIblWv7sdQFOrrGgZ/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
    "drive": null,
    "phone": "972506924904"
   }

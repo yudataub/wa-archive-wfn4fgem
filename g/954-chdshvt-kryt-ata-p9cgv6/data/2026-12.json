@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "954- חדשות קרית אתא 🔟",
- "updated": "2026-12-27T10:57:22.586Z",
+ "updated": "2026-12-28T10:46:04.070Z",
  "messages": [
   {
    "id": "3EB0F01405F6E4EE13A829",
@@ -213,6 +213,26 @@
    "files": [],
    "drive": null,
    "phone": "972545918048"
+  },
+  {
+   "id": "A5A1DD108827C30D311631913742F2B6",
+   "sender": "לוין",
+   "text": "*עיריית קריית אתא מרחיבה את מערך המיגון: ארבע מיגוניות חדשות הוצבו בעיר*\nhttps://954.co.il/?p=22044\n*הצטרפו לקבוצת החדשות בקריית אתא*",
+   "ts": 1798454758000,
+   "date": "2026-12-28",
+   "time": "12:45",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "742KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1T_L-g4pdRVNjc3Qp18thQQChJbKSR-zV/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1T_L-g4pdRVNjc3Qp18thQQChJbKSR-zV&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972542240130"
   }
  ]
 }

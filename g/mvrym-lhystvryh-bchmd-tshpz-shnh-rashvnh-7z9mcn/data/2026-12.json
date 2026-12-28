@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מורים להיסטוריה בחמד תשפז - שנה ראשונה",
- "updated": "2026-12-15T15:15:50.315Z",
+ "updated": "2026-12-28T20:02:14.323Z",
  "messages": [
   {
    "id": "AC6A743711CEC71C56288D39D6EDE96B",
@@ -112,6 +112,80 @@
    "files": [],
    "drive": null,
    "phone": "972586396675"
+  },
+  {
+   "id": "ACC74DE410D4EED16C7BF28425921B3B",
+   "sender": "אילת השחר מליק",
+   "text": "ערב טוב. מחפשת מערך שיעורים על הנאורות..",
+   "ts": 1798477312000,
+   "date": "2026-12-28",
+   "time": "19:01",
+   "files": [],
+   "drive": null,
+   "phone": "972556882012"
+  },
+  {
+   "id": "ACD9142AA48C26EB2523570AB1DD132F",
+   "sender": "בת חן",
+   "text": "",
+   "ts": 1798482054000,
+   "date": "2026-12-28",
+   "time": "20:20",
+   "files": [
+    {
+     "name": "סיכום מעולה נאורות ולאומיות תשפו- להדפסה.docx",
+     "size": "177KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1RNk27E-rY4iH1FpQhktb2WTckY41_1WK/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507101059"
+  },
+  {
+   "id": "3EB03AF489132E43117D6E",
+   "sender": "אילת השחר מליק",
+   "text": "תודה רבה",
+   "ts": 1798482145000,
+   "date": "2026-12-28",
+   "time": "20:22",
+   "files": [],
+   "drive": null,
+   "phone": "972556882012"
+  },
+  {
+   "id": "AC21898BCC3C94D03B8721FEFF6606DE",
+   "sender": "יהונתן קלין",
+   "text": "https://drive.google.com/drive/folders/1ZC2348aNLXpj4Cv2ymhrptiagr42J-7i",
+   "ts": 1798483201000,
+   "date": "2026-12-28",
+   "time": "20:40",
+   "files": [],
+   "drive": null,
+   "phone": "972527253338"
+  },
+  {
+   "id": "ACECB8B50F0AA28B5B54954184F9A953",
+   "sender": "יהונתן קלין",
+   "text": "https://canva.link/fb8mjob4b0vtkyb",
+   "ts": 1798483202000,
+   "date": "2026-12-28",
+   "time": "20:40",
+   "files": [],
+   "drive": null,
+   "phone": "972527253338"
+  },
+  {
+   "id": "AC06EFB189DE20D8DC0B1F6A6E5461F3",
+   "sender": "אילת השחר מליק",
+   "text": "תודה רבה",
+   "ts": 1798488129000,
+   "date": "2026-12-28",
+   "time": "22:02",
+   "files": [],
+   "drive": null,
+   "phone": "972556882012"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גורדון החשאית",
- "updated": "2026-12-26T21:13:10.539Z",
+ "updated": "2026-12-28T19:52:44.194Z",
  "messages": [
   {
    "id": "A53E84340B606C2508584A27CDF81496",
@@ -2028,6 +2028,988 @@
    "files": [],
    "drive": null,
    "phone": "972543255501"
+  },
+  {
+   "id": "ACB50BC06B03571A02071FA8E8123533",
+   "sender": "חיים",
+   "text": "מה המייל של לוזון?",
+   "ts": 1798449693000,
+   "date": "2026-12-28",
+   "time": "11:21",
+   "files": [],
+   "drive": null,
+   "phone": "972529091080"
+  },
+  {
+   "id": "AC2D57980585FD4AD1468698D09AAA9D",
+   "sender": "נתן בר יוחאי",
+   "text": "pinhasluzon@gmail.com",
+   "ts": 1798449736000,
+   "date": "2026-12-28",
+   "time": "11:22",
+   "files": [],
+   "drive": null,
+   "phone": "972507641139"
+  },
+  {
+   "id": "AC18A8D23030C14F4591153110230260",
+   "sender": "ראובן",
+   "text": "באיזה. תאריך צריכים להגיע למכללה שוב בסמסטר הבא ?",
+   "ts": 1798450063000,
+   "date": "2026-12-28",
+   "time": "11:27",
+   "files": [],
+   "drive": null,
+   "phone": "972538250754"
+  },
+  {
+   "id": "AC15B0E966CC4B36E3446E52D450E777",
+   "sender": "י.ש.ר",
+   "text": "לא זכור שנקבו תאריך",
+   "ts": 1798451922000,
+   "date": "2026-12-28",
+   "time": "11:58",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "3EB000CF0CD51AE1D6A932",
+   "sender": "נחמן משרד",
+   "text": "בדרך כלל זה ביום הראשון בסימסטר וגם באחרון",
+   "ts": 1798451955000,
+   "date": "2026-12-28",
+   "time": "11:59",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3EB003B659CE6617C5CDB3",
+   "sender": "נחמן משרד",
+   "text": "אז לדעתי זה ב19/01",
+   "ts": 1798451959000,
+   "date": "2026-12-28",
+   "time": "11:59",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "AC7C8E1A1508B11BFD11A59ADD90E457",
+   "sender": "אשר פוטש",
+   "text": "מתי המבחן של אנגלית בטומקס?",
+   "ts": 1798452038000,
+   "date": "2026-12-28",
+   "time": "12:00",
+   "files": [],
+   "drive": null,
+   "phone": "972534309803"
+  },
+  {
+   "id": "3AB4B6AD37A59EC9E59E",
+   "sender": "מאיר פרידמן",
+   "text": "מחר",
+   "ts": 1798452059000,
+   "date": "2026-12-28",
+   "time": "12:00",
+   "files": [],
+   "drive": null,
+   "phone": "972504343545"
+  },
+  {
+   "id": "AC4C01B601BE75D785AF06A7BBED9CF6",
+   "sender": "י.ש.ר",
+   "text": "יש קוד זמני לתרגול בתומאקס?",
+   "ts": 1798454791000,
+   "date": "2026-12-28",
+   "time": "12:46",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "3AC8942D12F8F4E7B746",
+   "sender": ".",
+   "text": "בצבע ירוק",
+   "ts": 1798455062000,
+   "date": "2026-12-28",
+   "time": "12:51",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3A75FB899F553F5546A1",
+   "sender": ".",
+   "text": "",
+   "ts": 1798455063000,
+   "date": "2026-12-28",
+   "time": "12:51",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "219KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1-wiK6-Av6nPW5FTWapCqxXskzwxYDAyv/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1-wiK6-Av6nPW5FTWapCqxXskzwxYDAyv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3AC3242A1C05F7146B7C",
+   "sender": ".",
+   "text": "",
+   "ts": 1798455428000,
+   "date": "2026-12-28",
+   "time": "12:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "143KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1U5EKkJOjQfyLArouHsGZhCIsEYwh8h7T/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1U5EKkJOjQfyLArouHsGZhCIsEYwh8h7T&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3A30225A019F5BB80EE0",
+   "sender": ".",
+   "text": "",
+   "ts": 1798455430000,
+   "date": "2026-12-28",
+   "time": "12:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "156KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1J_4ZaNPwB3inOXQEN1ySHCpT8K9HWgm_/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1J_4ZaNPwB3inOXQEN1ySHCpT8K9HWgm_&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3AE245487A0AFD9DEFEF",
+   "sender": ".",
+   "text": "קורסים של סמסטר ב",
+   "ts": 1798455435000,
+   "date": "2026-12-28",
+   "time": "12:57",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3A485268830E18546F57",
+   "sender": "מאיר פרידמן",
+   "text": "רק קוט ואנגלית זה לימודים השאר זה א סינכרוני",
+   "ts": 1798456350000,
+   "date": "2026-12-28",
+   "time": "13:12",
+   "files": [],
+   "drive": null,
+   "phone": "972504343545"
+  },
+  {
+   "id": "3A3FCD15946CFD73556B",
+   "sender": ".",
+   "text": "",
+   "ts": 1798463169000,
+   "date": "2026-12-28",
+   "time": "15:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "38KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3A3FCD15946CFD73556B_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3A74E54406870CE3231F",
+   "sender": ".",
+   "text": "בזה יש מבחן בתומקס ועבודה",
+   "ts": 1798463169000,
+   "date": "2026-12-28",
+   "time": "15:06",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3A86AAB79F9C8BC5EBCD",
+   "sender": ".",
+   "text": "",
+   "ts": 1798463176000,
+   "date": "2026-12-28",
+   "time": "15:06",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "23KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1RrxRWUdeCFQCHgmUOmulWX9GRzq_Bg8M/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "A50B1E7139AEB29CF823D77CDB18803E",
+   "sender": "נחמן משרד",
+   "text": "הזוי",
+   "ts": 1798463516000,
+   "date": "2026-12-28",
+   "time": "15:11",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3A447D865E6A1B1DE89F",
+   "sender": ".",
+   "text": "מגזימים",
+   "ts": 1798463526000,
+   "date": "2026-12-28",
+   "time": "15:12",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "A5C0EE12578B4AB9031B703717F6B9FD",
+   "sender": "נחמן משרד",
+   "text": "עוד מחקר?\nשיגעו אותנו עם המחקרים",
+   "ts": 1798463534000,
+   "date": "2026-12-28",
+   "time": "15:12",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A58E80419E0909155B658B3F16A1C030",
+   "sender": "נחמן משרד",
+   "text": "ממש הגזימו בלי סוף עבודה",
+   "ts": 1798463542000,
+   "date": "2026-12-28",
+   "time": "15:12",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3A97D9CCCC29CF55CDE0",
+   "sender": ".",
+   "text": "שרביט אמר שיכול להיות שאפשר לעשות עבודה בלי תומקס",
+   "ts": 1798463547000,
+   "date": "2026-12-28",
+   "time": "15:12",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "A5D765E7D57FFE8E9ABEDFB58E47F485",
+   "sender": "נחמן משרד",
+   "text": "שבעים זה ציון ממש נמוך זה יפגע בכל המומצע של העבודה",
+   "ts": 1798463572000,
+   "date": "2026-12-28",
+   "time": "15:12",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3A41A74845697EC27D91",
+   "sender": ".",
+   "text": "70 30",
+   "ts": 1798463596000,
+   "date": "2026-12-28",
+   "time": "15:13",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3AB1EDCFEEA4867EEF6F",
+   "sender": ".",
+   "text": "עבודה פלוס מבחן",
+   "ts": 1798463604000,
+   "date": "2026-12-28",
+   "time": "15:13",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "A526E8D7BE509A55ABF207D016A7ACF9",
+   "sender": "נחמן משרד",
+   "text": "שיגעו אותנו עם הטומקס",
+   "ts": 1798463776000,
+   "date": "2026-12-28",
+   "time": "15:16",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A563550F8E983446EF9275EC5A2F3A1B",
+   "sender": "נחמן משרד",
+   "text": "זה אומר שיש לנו 3 טומקס בפעם הבאה",
+   "ts": 1798463784000,
+   "date": "2026-12-28",
+   "time": "15:16",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A54B74EAEDD959C61E110ACCF1345981",
+   "sender": "נחמן משרד",
+   "text": "מוגזם לגמרי",
+   "ts": 1798463787000,
+   "date": "2026-12-28",
+   "time": "15:16",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3ACB36FFCE149B880DC9",
+   "sender": ".",
+   "text": "",
+   "ts": 1798463973000,
+   "date": "2026-12-28",
+   "time": "15:19",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "19KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1nGrzYqcl4TuCDwS_X4K6E6HY3uR5wvDq/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "4A11376DAD9ABA27D8A4",
+   "sender": ".",
+   "text": "",
+   "ts": 1798464010000,
+   "date": "2026-12-28",
+   "time": "15:20",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "82KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/4A11376DAD9ABA27D8A4_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "A5AA02100353F185F3F4DDD91DC1CE89",
+   "sender": "נחמן משרד",
+   "text": "חכמי המזרח עבר לא סינכרוני?",
+   "ts": 1798464055000,
+   "date": "2026-12-28",
+   "time": "15:20",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3AFDE944007E96DA363C",
+   "sender": ".",
+   "text": "תמיד היה",
+   "ts": 1798464067000,
+   "date": "2026-12-28",
+   "time": "15:21",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "A54F374AE85FBFB2D73AF7179BBAC893",
+   "sender": "נחמן משרד",
+   "text": "כי דובר שזה יהיה בטומקס",
+   "ts": 1798464663000,
+   "date": "2026-12-28",
+   "time": "15:31",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A56DF219614086356E9FD2191415BEA1",
+   "sender": "נחמן משרד",
+   "text": "אההה זה א-סינכרובי עם מבחן בטומקס",
+   "ts": 1798464694000,
+   "date": "2026-12-28",
+   "time": "15:31",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "ACC8D4397AFB2D3163F8BB658961CF40",
+   "sender": "דרך חיים לדור העתיד",
+   "text": "מיזם של שנאור עד מתי אפשר להגיש משהו דיבר איתו?",
+   "ts": 1798468334000,
+   "date": "2026-12-28",
+   "time": "16:32",
+   "files": [],
+   "drive": null,
+   "phone": "972556662205"
+  },
+  {
+   "id": "AC358C3227526F91C3A7B82B41A6BFB5",
+   "sender": "ראובן",
+   "text": "מי יודע איפו המבחן דמה נמצא ?",
+   "ts": 1798470482000,
+   "date": "2026-12-28",
+   "time": "17:08",
+   "files": [],
+   "drive": null,
+   "phone": "972538250754"
+  },
+  {
+   "id": "ACAA11A0E29A84537579E697DD0EE39F",
+   "sender": "ראובן",
+   "text": "של אנגלית",
+   "ts": 1798470484000,
+   "date": "2026-12-28",
+   "time": "17:08",
+   "files": [],
+   "drive": null,
+   "phone": "972538250754"
+  },
+  {
+   "id": "ACB1CE6B3D558652BB0FB2DADC772A84",
+   "sender": "איציק הנדל",
+   "text": "בשיעור שלפני שבועיים",
+   "ts": 1798470625000,
+   "date": "2026-12-28",
+   "time": "17:10",
+   "files": [],
+   "drive": null,
+   "phone": "972548443157"
+  },
+  {
+   "id": "AC0A76DA54B1771BADF47C1F4E38A09C",
+   "sender": "נתן בר יוחאי",
+   "text": "אפשר להעלות את זה לפה?",
+   "ts": 1798470963000,
+   "date": "2026-12-28",
+   "time": "17:16",
+   "files": [],
+   "drive": null,
+   "phone": "972507641139"
+  },
+  {
+   "id": "AC894CDCF3BFBFEAB900084CD5DBD31B",
+   "sender": "מנחם",
+   "text": "גם אני אשמח",
+   "ts": 1798471006000,
+   "date": "2026-12-28",
+   "time": "17:16",
+   "files": [],
+   "drive": null,
+   "phone": "972584973225"
+  },
+  {
+   "id": "ACB8C0B79202B2B3B8D46980F479B084",
+   "sender": "ראובן",
+   "text": "הכונה הקוד הנסיוני שאיתו נכנסים לטומקס",
+   "ts": 1798471536000,
+   "date": "2026-12-28",
+   "time": "17:25",
+   "files": [],
+   "drive": null,
+   "phone": "972538250754"
+  },
+  {
+   "id": "AC20F4DBF4A362C7FAABBFF45408AC00",
+   "sender": "י.ש.ר",
+   "text": "👆",
+   "ts": 1798471990000,
+   "date": "2026-12-28",
+   "time": "17:33",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "AC650DC58D54C1A34FDE871232FD0EDC",
+   "sender": "י.ש.ר",
+   "text": "הצהוב חובה הירוק תרגול",
+   "ts": 1798472017000,
+   "date": "2026-12-28",
+   "time": "17:33",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "A5EBBB7A48CEDFE3556BE1143217A384",
+   "sender": "נחמן משרד",
+   "text": "חובה להתחבר 24 שעות לפני לטומקס\nשלא יפסלו אתכם\nוזה די מורכב, אז ממליץ למי שיכול שיעשה בהקדם",
+   "ts": 1798476078000,
+   "date": "2026-12-28",
+   "time": "18:41",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3A7C6DEDADA109C3D69E",
+   "sender": ".",
+   "text": "להיכנס דרך הקוד הצהוב",
+   "ts": 1798476104000,
+   "date": "2026-12-28",
+   "time": "18:41",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "3A57B32EB8464EC4A123",
+   "sender": ".",
+   "text": "?",
+   "ts": 1798476106000,
+   "date": "2026-12-28",
+   "time": "18:41",
+   "files": [],
+   "drive": null,
+   "phone": "972529669596"
+  },
+  {
+   "id": "ACF6C8AEB73FDFD93ADEF08FBCD422B8",
+   "sender": "י.ש.ר",
+   "text": "באיזו שעה המבחן בדיוק",
+   "ts": 1798476119000,
+   "date": "2026-12-28",
+   "time": "18:41",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "AC2C1F78AEF1BABF86BEA8F26B639136",
+   "sender": "י.ש.ר",
+   "text": "כן",
+   "ts": 1798476132000,
+   "date": "2026-12-28",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "A510DA984C1BF836443AE5F8C7788BFB",
+   "sender": "נחמן משרד",
+   "text": "הצהוב. כן",
+   "ts": 1798476139000,
+   "date": "2026-12-28",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "AC52B4D5D24D5F1F13565518BF79D887",
+   "sender": "י.ש.ר",
+   "text": "כן",
+   "ts": 1798476142000,
+   "date": "2026-12-28",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "A5A85E04A66800CCA1F1A737D954B933",
+   "sender": "נחמן משרד",
+   "text": "בשעה 2",
+   "ts": 1798476148000,
+   "date": "2026-12-28",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A5266567172ABF53A5FF0ACEB60FC870",
+   "sender": "נחמן משרד",
+   "text": "זה אומר שעד 2 בלילה חייה להתחבר עם הקוד הצהוב",
+   "ts": 1798476161000,
+   "date": "2026-12-28",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "ACDF5AEEAF2B408B93710FED85C916F6",
+   "sender": "בועז",
+   "text": "תכנסו קצת לפני כדאי",
+   "ts": 1798476165000,
+   "date": "2026-12-28",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972556696949"
+  },
+  {
+   "id": "A55B91BB91790F708C986BC76CD3722A",
+   "sender": "נחמן משרד",
+   "text": "ממליץ חצי שעה קודם כבר להתחבר",
+   "ts": 1798476181000,
+   "date": "2026-12-28",
+   "time": "18:43",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A5C0C72A72993A900B94323047C45BDA",
+   "sender": "נחמן משרד",
+   "text": "חבל להיפסל על טכני",
+   "ts": 1798476190000,
+   "date": "2026-12-28",
+   "time": "18:43",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "AC163206E12E1DFFB083E55D2758F129",
+   "sender": "י.ש.ר",
+   "text": "מתי שלחו פעם קודמת קוד אמיתי",
+   "ts": 1798476233000,
+   "date": "2026-12-28",
+   "time": "18:43",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "AC0C556C634DB6BC108BCF63E0498C42",
+   "sender": "י. ליברמן",
+   "text": "24 שעות עברו מזמן.\nבטוח שזו הדרישה?",
+   "ts": 1798476581000,
+   "date": "2026-12-28",
+   "time": "18:49",
+   "files": [],
+   "drive": null,
+   "phone": "972539590199"
+  },
+  {
+   "id": "A5AE80D9E7E06FCBDCAB1E95B50A334C",
+   "sender": "נחמן משרד",
+   "text": "או 12",
+   "ts": 1798478938000,
+   "date": "2026-12-28",
+   "time": "19:28",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "AC9C4C2A3D1575201B02EBF5150808B9",
+   "sender": "יהודה",
+   "text": "בין 12 שעות  ל24 שעות לפני המבחן...",
+   "ts": 1798479242000,
+   "date": "2026-12-28",
+   "time": "19:34",
+   "files": [],
+   "drive": null,
+   "phone": "972509190015"
+  },
+  {
+   "id": "A5D08187A4BAB4BB44890A471B0FFB49",
+   "sender": "נחמן משרד",
+   "text": "",
+   "ts": 1798480084000,
+   "date": "2026-12-28",
+   "time": "19:48",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "74KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A5D08187A4BAB4BB44890A471B0FFB49_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A50AD407D1FB3E46B3A14C2F4FFAAEE4",
+   "sender": "נחמן משרד",
+   "text": "זה צחי בלאו כתב במייל",
+   "ts": 1798480098000,
+   "date": "2026-12-28",
+   "time": "19:48",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "ACADBEF417BCEF584F18046DD1E9AD80",
+   "sender": "חיים",
+   "text": "מה המזהה של הדמו חובה?",
+   "ts": 1798482611000,
+   "date": "2026-12-28",
+   "time": "20:30",
+   "files": [],
+   "drive": null,
+   "phone": "972529091080"
+  },
+  {
+   "id": "ACDAC67D58FAA8B5CAEE37D26EEE0F2D",
+   "sender": "י.ש.ר",
+   "text": "הצהוב",
+   "ts": 1798482645000,
+   "date": "2026-12-28",
+   "time": "20:30",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "ACA5F377E52A2CDF8EBF9ACE440EB4B8",
+   "sender": "חיים",
+   "text": "זה אותו מספר מסמסטר קודם, נכון?",
+   "ts": 1798482666000,
+   "date": "2026-12-28",
+   "time": "20:31",
+   "files": [],
+   "drive": null,
+   "phone": "972529091080"
+  },
+  {
+   "id": "ACE1D598A59DB303277371ABCC3BDFDF",
+   "sender": "י.ש.ר",
+   "text": "יש לעוד חברים תקלה בתומאקס??",
+   "ts": 1798483116000,
+   "date": "2026-12-28",
+   "time": "20:38",
+   "files": [],
+   "drive": null,
+   "phone": "972543255501"
+  },
+  {
+   "id": "AC4106484EDFD6F1E64AFCFC1B5D4ED6",
+   "sender": "איציק הנדל",
+   "text": "אני נכנסתי והכל הלך חלק ב\"ה",
+   "ts": 1798483772000,
+   "date": "2026-12-28",
+   "time": "20:49",
+   "files": [],
+   "drive": null,
+   "phone": "972548443157"
+  },
+  {
+   "id": "A58482711427797EBF02B28032895BBF",
+   "sender": "נחמן משרד",
+   "text": "כןבעב קצת קשה\nבסוף הסתדר",
+   "ts": 1798483792000,
+   "date": "2026-12-28",
+   "time": "20:49",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "3EB0D9C9EE8AD64850B577",
+   "sender": "י. ליברמן",
+   "text": "https://us05web.zoom.us/j/7591686790?pwd=4n1t5qiHmmNQk22uYNT8C8tSErtFmV.1",
+   "ts": 1798485941000,
+   "date": "2026-12-28",
+   "time": "21:25",
+   "files": [],
+   "drive": null,
+   "phone": "972539590199"
+  },
+  {
+   "id": "A54DCB24C1671CE340428608070147E0",
+   "sender": "נחמן משרד",
+   "text": "",
+   "ts": 1798486058000,
+   "date": "2026-12-28",
+   "time": "21:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "71KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/A54DCB24C1671CE340428608070147E0_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "A59DE56D33D8AAD02AFEA1B50CA70907",
+   "sender": "נחמן משרד",
+   "text": "קליר פותח מחר את המבחן שלו",
+   "ts": 1798486067000,
+   "date": "2026-12-28",
+   "time": "21:27",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "AC1B1340F6FC35CA134B6E08E171988D",
+   "sender": "חיים",
+   "text": "למה קיבלתי את המייל הזה?\nאני בכלל לא אצלו...\nזה טעות?",
+   "ts": 1798486107000,
+   "date": "2026-12-28",
+   "time": "21:28",
+   "files": [],
+   "drive": null,
+   "phone": "972529091080"
+  },
+  {
+   "id": "AC2729022844B724923BC2F2B35B1139",
+   "sender": "אליעזר נאור",
+   "text": "זה אסניכרוני לכולם",
+   "ts": 1798486127000,
+   "date": "2026-12-28",
+   "time": "21:28",
+   "files": [],
+   "drive": null,
+   "phone": "972552560578"
+  },
+  {
+   "id": "AC7E046C2771BDFCD0CA065C431F0A38",
+   "sender": "נתן בר יוחאי",
+   "text": "גם אני",
+   "ts": 1798486587000,
+   "date": "2026-12-28",
+   "time": "21:36",
+   "files": [],
+   "drive": null,
+   "phone": "972507641139"
+  },
+  {
+   "id": "AC3CF222E0E47AAB252B7C698D3A89AA",
+   "sender": "נתן בר יוחאי",
+   "text": "שטויות",
+   "ts": 1798486590000,
+   "date": "2026-12-28",
+   "time": "21:36",
+   "files": [],
+   "drive": null,
+   "phone": "972507641139"
+  },
+  {
+   "id": "ACD24F38B383BD7831ED45905BD9605B",
+   "sender": "נתן בר יוחאי",
+   "text": "תן לו ששילח",
+   "ts": 1798486593000,
+   "date": "2026-12-28",
+   "time": "21:36",
+   "files": [],
+   "drive": null,
+   "phone": "972507641139"
+  },
+  {
+   "id": "A562C77DCEC78E8FFEDF30CBF501B6AD",
+   "sender": "נחמן משרד",
+   "text": "זה לא טעות\nעולם אצלו ב א-סינכרוני",
+   "ts": 1798487155000,
+   "date": "2026-12-28",
+   "time": "21:45",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
+  },
+  {
+   "id": "AC418274DF0180015BBC51257E6E1D66",
+   "sender": "נתן בר יוחאי",
+   "text": "איזה קורס יש לי אצלו",
+   "ts": 1798487458000,
+   "date": "2026-12-28",
+   "time": "21:50",
+   "files": [],
+   "drive": null,
+   "phone": "972507641139"
+  },
+  {
+   "id": "AC4F4379E61578F8532A9FCF33070B1A",
+   "sender": "נתן בר יוחאי",
+   "text": "",
+   "ts": 1798487527000,
+   "date": "2026-12-28",
+   "time": "21:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "92KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC4F4379E61578F8532A9FCF33070B1A_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507641139"
+  },
+  {
+   "id": "AC164E03E6CF4EE55F47E3CEA9C60942",
+   "sender": "אליעזר נאור",
+   "text": "",
+   "ts": 1798487556000,
+   "date": "2026-12-28",
+   "time": "21:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "95KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC164E03E6CF4EE55F47E3CEA9C60942_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972552560578"
+  },
+  {
+   "id": "A55C616FA908A59FCE623B879FFD57FB",
+   "sender": "נחמן משרד",
+   "text": "מבוא למדרש",
+   "ts": 1798487561000,
+   "date": "2026-12-28",
+   "time": "21:52",
+   "files": [],
+   "drive": null,
+   "phone": "972549752528"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-27T12:08:30.842Z",
+ "updated": "2026-12-28T16:25:39.968Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -412,6 +412,97 @@
    "files": [],
    "drive": null,
    "phone": "972526808633"
+  },
+  {
+   "id": "AC64946C476D77BF975A3A62C4BF7B0D",
+   "sender": "מוריה טל",
+   "text": "",
+   "ts": 1798443158000,
+   "date": "2026-12-28",
+   "time": "09:32",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "256KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1KgI35YlQ88xDJV9zn8ZV6gCQEHuKDHcP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1KgI35YlQ88xDJV9zn8ZV6gCQEHuKDHcP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548835520"
+  },
+  {
+   "id": "AC68978E93DAB11C3989523C9A988C5C",
+   "sender": "מוריה טל",
+   "text": "",
+   "ts": 1798443159000,
+   "date": "2026-12-28",
+   "time": "09:32",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "246KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sCad3BMXpFKSK7YyweiDXCbfiGOXE-tc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sCad3BMXpFKSK7YyweiDXCbfiGOXE-tc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548835520"
+  },
+  {
+   "id": "AC574F1E497CD2AB496D355144FA05BD",
+   "sender": "נתנאל",
+   "text": "רגע לפני חגיגות השנה האזרחית החדשה, בואו נדבר על מה שקורה מחוץ לבית ועל התפקיד שלנו כהורים.\n\n*מוזמנים ומוזמנות להרצאה חינאמית להורים למתבגרים ואנשי חינוך* \n\nבהרצאה נעסוק בתרבות הבילוי של בנות ובני הנוער, בהשלכות המלחמה, באלימות ובשימוש בחומרים ממכרים. נקבל כלים מעשיים לזיהוי מצבי מצוקה ולשיח פתוח עם המתבגרות והמתבגרים שלנו.\n\n🎙️ בהנחיית עו״ס שלומי פורקוש וצוותו, עם 25 שנות ניסיון בתחום הנוער וההתמכרויות.\n\n📅 יום שלישי | 29.12 | 20:00\n💻 בזום | ללא עלות.\n\n*במסגרת חודש המודעות הלאומי למאבק בשימוש בסמים ובאלכוהול.*\n\nמצ\"ב קישור למפגש בזום\nניתן להעביר להורים ואנשי מקצוע.\n\nhttps://us06web.zoom.us/j/89498649830?pwd=YZseHhRWTitIU2INuToPEDJDTtToaF.1&jst=2",
+   "ts": 1798475050000,
+   "date": "2026-12-28",
+   "time": "18:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "216KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CS-Uqz3XYLMnvHukyOUZX927tSG17opU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CS-Uqz3XYLMnvHukyOUZX927tSG17opU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528965501"
+  },
+  {
+   "id": "ACAB84DCA4913380F976F6DDED907F6C",
+   "sender": "נתנאל",
+   "text": "",
+   "ts": 1798475051000,
+   "date": "2026-12-28",
+   "time": "18:24",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "182KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1bJzFjP4BKqfKpXirkYjC4lDx8NGvarXi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1bJzFjP4BKqfKpXirkYjC4lDx8NGvarXi&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528965501"
+  },
+  {
+   "id": "AC1F6453F519ECEC0A184B243B4F6110",
+   "sender": "נתנאל",
+   "text": "לא שולח בדרך כלל הודעות כאלה אבל כל מי שעוסק בחינוך ובפרט בבלתי פורמאלי ממליץ להיכנס המון מידע חשוב ורלוונטי  וזה בחינם שווה להיכנס",
+   "ts": 1798475123000,
+   "date": "2026-12-28",
+   "time": "18:25",
+   "files": [],
+   "drive": null,
+   "phone": "972528965501"
   }
  ]
 }

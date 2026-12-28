@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-27T04:10:15.102Z",
+ "updated": "2026-12-28T04:10:25.577Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -762,6 +762,46 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3A665CBAE0CB85A513A7_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AAFDD9C3F65B62DC475",
+   "sender": ".",
+   "text": "״ואת בהמתה לפי חרב״ (רש״י תמורה ח, א).",
+   "ts": 1798431000000,
+   "date": "2026-12-28",
+   "time": "06:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "119KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1PSxgeEYb5B_u7LYdaTX64vMY_YVtyA7C/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1PSxgeEYb5B_u7LYdaTX64vMY_YVtyA7C&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA335197C249242F5A2",
+   "sender": ".",
+   "text": "״באו בכורות תמימין מחוצה לארץ״ (רש״י תמורה ח, ב).",
+   "ts": 1798431001000,
+   "date": "2026-12-28",
+   "time": "06:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "151KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1gkf45scNUeBHH5QRPK4ZO7noDuIQuqhK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1gkf45scNUeBHH5QRPK4ZO7noDuIQuqhK&sz=w1200"
     }
    ],
    "drive": null,

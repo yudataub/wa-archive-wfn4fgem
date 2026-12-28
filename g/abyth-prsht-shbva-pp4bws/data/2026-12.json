@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אביטה - פרשת שבוע",
- "updated": "2026-12-26T17:45:09.167Z",
+ "updated": "2026-12-28T19:21:13.470Z",
  "messages": [
   {
    "id": "3EB0C3B36D7BEA67148E8F",
@@ -11,6 +11,26 @@
    "date": "2026-12-26",
    "time": "19:45",
    "files": [],
+   "drive": null,
+   "phone": "972587708987"
+  },
+  {
+   "id": "3EB0B6441693D1C401B606",
+   "sender": "אביטה",
+   "text": "שלום וברכה,\nשיעורים ל-כ' וכ\"ד טבת - *הרמב\"ם, רבי יעקב אבוחצירא, האדמו\"ר הזקן*\n\n📙 *הרמב\"ם*\nhttps://abita.co.il/lessons/הרמבם\n\n📗 *רבי יעקב אבוחצירא*\nhttps://abita.co.il/lessons/רבי-יעקב-אבוחצירא\n\n📕 *האדמו\"ר הזקן*\nhttps://abita.co.il/lessons/האדמור-הזקן\n\n📣 *להצטרפות לקבוצה השקטה של אביטה*",
+   "ts": 1798485662000,
+   "date": "2026-12-28",
+   "time": "21:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "139KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1jXSSRKbr4avXYEUAr1ILBkgjwoP0uqgD/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1jXSSRKbr4avXYEUAr1ILBkgjwoP0uqgD&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972587708987"
   }

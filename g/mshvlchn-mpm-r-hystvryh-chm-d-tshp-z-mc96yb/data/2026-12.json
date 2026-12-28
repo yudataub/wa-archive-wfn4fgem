@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משולחן מפמ\"ר היסטוריה חמ\"ד תשפ\"ז",
- "updated": "2026-12-27T17:46:27.013Z",
+ "updated": "2026-12-28T17:03:10.692Z",
  "messages": [
   {
    "id": "AC8DE8B24304FCBDF2EC9CBE369A5A15",
@@ -369,6 +369,59 @@
    "ts": 1798393563000,
    "date": "2026-12-27",
    "time": "19:46",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "3EB095790925BC85633459",
+   "sender": "יוסי לונדין",
+   "text": "https://www.youtube.com/watch?v=nyBv3ZRbhoE\nהקלטת הסיור- \"לאורך הקו העירוני\"- לרגל 60 שנה לשחרור ירושלים עם אבי דסקל",
+   "ts": 1798454565000,
+   "date": "2026-12-28",
+   "time": "12:42",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "ACC16CAB741274465732A351116F67C1",
+   "sender": "יוסי לונדין",
+   "text": "",
+   "ts": 1798476815000,
+   "date": "2026-12-28",
+   "time": "18:53",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "210KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1qvBmmKKs484PGyVMqnPSPCZQVBkfQO20/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1qvBmmKKs484PGyVMqnPSPCZQVBkfQO20&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "AC265D9CC67BA3753F6BBF4B0D6C0B74",
+   "sender": "יוסי לונדין",
+   "text": "כולם מוזמנים מחר בערב",
+   "ts": 1798476818000,
+   "date": "2026-12-28",
+   "time": "18:53",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "ACF7C6916506EC42C47223AB7E23A42B",
+   "sender": "יוסי לונדין",
+   "text": "קישור לזום: https://edu-il.zoom.us/j/82383781663",
+   "ts": 1798477380000,
+   "date": "2026-12-28",
+   "time": "19:03",
    "files": [],
    "drive": null,
    "phone": "972526071630"

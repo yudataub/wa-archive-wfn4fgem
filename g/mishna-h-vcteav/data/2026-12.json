@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה כתה ה מפמ\"ר",
- "updated": "2026-12-24T15:26:25.647Z",
+ "updated": "2026-12-28T07:06:29.345Z",
  "messages": [
   {
    "id": "3A1DADC29B19E14B2470",
@@ -610,6 +610,17 @@
      "thumb": "https://drive.google.com/thumbnail?id=1Of1j5MJdlE8prqABhTNfYwwjGNp-dpQR&sz=w1200"
     }
    ],
+   "drive": null,
+   "phone": "972527710613"
+  },
+  {
+   "id": "AC4049962A7F14C15B7F2F544CDC5932",
+   "sender": "אלקנה שטראוס",
+   "text": "כן. בתיאור הקבוצה יש קישור",
+   "ts": 1798441585000,
+   "date": "2026-12-28",
+   "time": "09:06",
+   "files": [],
    "drive": null,
    "phone": "972527710613"
   }

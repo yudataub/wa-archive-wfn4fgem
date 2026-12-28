@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-27T14:43:34.393Z",
+ "updated": "2026-12-28T19:56:44.256Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -1020,6 +1020,48 @@
    ],
    "drive": null,
    "phone": "972547559290"
+  },
+  {
+   "id": "3EB01A45B315310BB91742",
+   "sender": "אלחנן שטראוס",
+   "text": "יש בעיה בטפסי דיווח? זה לא נותן לי למלא",
+   "ts": 1798456083000,
+   "date": "2026-12-28",
+   "time": "13:08",
+   "files": [],
+   "drive": null,
+   "phone": "972507788680"
+  },
+  {
+   "id": "AC9954E58E4402CC4D542FD8541255C8",
+   "sender": "אברהם פויכטונגר",
+   "text": "בודק..",
+   "ts": 1798469160000,
+   "date": "2026-12-28",
+   "time": "16:46",
+   "files": [],
+   "drive": null,
+   "phone": "972523003393"
+  },
+  {
+   "id": "AC2C709B7D1660B605F4226099983207",
+   "sender": "אסתר אלנדב",
+   "text": "סיכום סוגי הקדיש והתוכן בכרטיסיות משחק ובתפזורת.",
+   "ts": 1798487796000,
+   "date": "2026-12-28",
+   "time": "21:56",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "117KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1MMINkcD0ksenXDAUZw_EP9CIy7rmhFrL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1MMINkcD0ksenXDAUZw_EP9CIy7rmhFrL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544318837"
   }
  ]
 }
