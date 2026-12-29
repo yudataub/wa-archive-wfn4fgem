@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נפלאות הבינה - הסדנאות",
- "updated": "2026-12-28T08:21:00.860Z",
+ "updated": "2026-12-29T13:41:52.052Z",
  "messages": [
   {
    "id": "3EB0A8719BB4AAC396A5F6",
@@ -615,6 +615,27 @@
      "type": "image/jpeg",
      "path": "media/2026-12/3EB0DE323202B662FF04F8_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
+  },
+  {
+   "id": "3EB03A6E1F4C25A048B862",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*מעבר משנת 2026 לשנת 2027 - בכל נושא*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 29/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1798551693000,
+   "date": "2026-12-29",
+   "time": "15:41",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.6MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1wwkHyjGklN_YV4yqv5Bv9Uhr0bS55iJw/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/3EB03A6E1F4C25A048B862_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1wwkHyjGklN_YV4yqv5Bv9Uhr0bS55iJw&sz=w1200"
     }
    ],
    "drive": null,

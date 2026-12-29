@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "עמית פרי קבוצת עבודה",
- "updated": "2026-12-28T13:30:36.832Z",
+ "updated": "2026-12-29T15:34:23.874Z",
  "messages": [
   {
    "id": "3A79DCC11B3C66343634",
@@ -666,6 +666,263 @@
    "files": [],
    "drive": null,
    "phone": "972556641500"
+  },
+  {
+   "id": "3EB0EF4E20F1393A2B27F2",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1798540760000,
+   "date": "2026-12-29",
+   "time": "12:39",
+   "files": [
+    {
+     "name": "מפגש מצולם - דיון קבוצתי.html",
+     "size": "18KB",
+     "type": "text/html",
+     "path": "https://drive.google.com/file/d/17NvqTbkLtb9GB6O4Sj3irGGYMtmmgVZB/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "3EB0EE0A7277CE66F8E9DA",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1798540774000,
+   "date": "2026-12-29",
+   "time": "12:39",
+   "files": [
+    {
+     "name": "מערך שיעור - רבי חנינא בן דוסא - מטלה מסכמת.docx",
+     "size": "51KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1wzykZZz4ZWckWevHTBAZ4zuSzACbIaQb/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "3AA1C666D2DC24C5972E",
+   "sender": "אורי בן שימול",
+   "text": "אתה מדהים ר יהודה",
+   "ts": 1798544134000,
+   "date": "2026-12-29",
+   "time": "13:35",
+   "files": [],
+   "drive": null,
+   "phone": "972538306225"
+  },
+  {
+   "id": "3A930DF404AB5FAD83F2",
+   "sender": "נריה",
+   "text": "אמת !\nאשריך רמה גובהה מאוד",
+   "ts": 1798544148000,
+   "date": "2026-12-29",
+   "time": "13:35",
+   "files": [],
+   "drive": null,
+   "phone": "972556641500"
+  },
+  {
+   "id": "3AD9067614215B35DDD6",
+   "sender": "נריה",
+   "text": "מתי יושבים?",
+   "ts": 1798550650000,
+   "date": "2026-12-29",
+   "time": "15:24",
+   "files": [],
+   "drive": null,
+   "phone": "972556641500"
+  },
+  {
+   "id": "A58A3C19B6E7760320FC25D457739F32",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "16:30 כבר אפשר מצידי.",
+   "ts": 1798551586000,
+   "date": "2026-12-29",
+   "time": "15:39",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "3AE144E5F4D66C59E6A8",
+   "sender": "נריה",
+   "text": "",
+   "ts": 1798554134000,
+   "date": "2026-12-29",
+   "time": "16:22",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "15KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1ipcHjQwi9I35MIMhH2BXtGsI7ghNazhg/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972556641500"
+  },
+  {
+   "id": "3AD670068849D55AAC3B",
+   "sender": "אורי בן שימול",
+   "text": "מבחינתי אפשר להתחיל עכשיו\nיהודה?",
+   "ts": 1798554154000,
+   "date": "2026-12-29",
+   "time": "16:22",
+   "files": [],
+   "drive": null,
+   "phone": "972538306225"
+  },
+  {
+   "id": "A56849770BEC660936D32845C61D6935",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "בסדר אני ישלח ב 16:30\nאת הזום של משרד  החינוך",
+   "ts": 1798554202000,
+   "date": "2026-12-29",
+   "time": "16:23",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "3EB086EE4A4A104824A819",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "https://edu-il.zoom.us/j/3904624337",
+   "ts": 1798554494000,
+   "date": "2026-12-29",
+   "time": "16:28",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "3A0C6184A73AF1756B1A",
+   "sender": "אורי בן שימול",
+   "text": "תאשר אותנו יהודה רק",
+   "ts": 1798554609000,
+   "date": "2026-12-29",
+   "time": "16:30",
+   "files": [],
+   "drive": null,
+   "phone": "972538306225"
+  },
+  {
+   "id": "A5D3D593517A22B182D7790BAE89C186",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "אני לא רואה את הבקשות",
+   "ts": 1798554827000,
+   "date": "2026-12-29",
+   "time": "16:33",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "3AE59F23F2FBC0D370B5",
+   "sender": "נריה",
+   "text": "",
+   "ts": 1798554843000,
+   "date": "2026-12-29",
+   "time": "16:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "215KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zAHwbETVumBMGZHF_sfT8LmZe464Caln/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zAHwbETVumBMGZHF_sfT8LmZe464Caln&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972556641500"
+  },
+  {
+   "id": "4A23792C011075BC2098",
+   "sender": "אורי בן שימול",
+   "text": "",
+   "ts": 1798554857000,
+   "date": "2026-12-29",
+   "time": "16:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "57KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/4A23792C011075BC2098_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972538306225"
+  },
+  {
+   "id": "3A6151CDEAC4B8EF9A91",
+   "sender": "אורי בן שימול",
+   "text": "בטעות יצאתי",
+   "ts": 1798556297000,
+   "date": "2026-12-29",
+   "time": "16:58",
+   "files": [],
+   "drive": null,
+   "phone": "972538306225"
+  },
+  {
+   "id": "3AD83C6065CBDF1A994F",
+   "sender": "אורי בן שימול",
+   "text": "אשמח שתחזירו אותי",
+   "ts": 1798556302000,
+   "date": "2026-12-29",
+   "time": "16:58",
+   "files": [],
+   "drive": null,
+   "phone": "972538306225"
+  },
+  {
+   "id": "3EB042062190660C4973FE",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1798557903000,
+   "date": "2026-12-29",
+   "time": "17:25",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "76KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3EB042062190660C4973FE_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "3EB032C3FFA6DFC3361C30",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "",
+   "ts": 1798558441000,
+   "date": "2026-12-29",
+   "time": "17:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "22KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3EB032C3FFA6DFC3361C30_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "3EB0ECB53DB1E7B9BE86E1",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "שימו לב למחוק חלק מזה - זה מסגיר אותנו יותר מדאי",
+   "ts": 1798558456000,
+   "date": "2026-12-29",
+   "time": "17:34",
+   "files": [],
+   "drive": null
   }
  ]
 }

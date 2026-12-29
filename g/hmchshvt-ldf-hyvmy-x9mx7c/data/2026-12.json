@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-28T04:10:25.577Z",
+ "updated": "2026-12-29T04:08:32.174Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -802,6 +802,26 @@
      "path": "https://drive.google.com/file/d/1gkf45scNUeBHH5QRPK4ZO7noDuIQuqhK/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1gkf45scNUeBHH5QRPK4ZO7noDuIQuqhK&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AD66F9A4BB60847F437",
+   "sender": ".",
+   "text": "״לא קפיד אלא דלא יחליף מידי דהקדש״ (רש״י תמורה ט, א).",
+   "ts": 1798517314000,
+   "date": "2026-12-29",
+   "time": "06:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "147KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1SyxdVXGoj08N6R4S9kNwEBywpi5vBRzx/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SyxdVXGoj08N6R4S9kNwEBywpi5vBRzx&sz=w1200"
     }
    ],
    "drive": null,

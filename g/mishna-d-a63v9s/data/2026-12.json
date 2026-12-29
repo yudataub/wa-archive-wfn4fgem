@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משנה מפמ\"ר ד'",
- "updated": "2026-12-24T15:26:25.683Z",
+ "updated": "2026-12-29T20:25:28.795Z",
  "messages": [
   {
    "id": "ACA8C7C7C3EA61BB4E0A763BD9B9B70A",
@@ -184,6 +184,56 @@
    ],
    "drive": null,
    "phone": "972527710613"
+  },
+  {
+   "id": "ACE895CAD7379937CF94F4529115B41C",
+   "sender": "אסתר אלנדב",
+   "text": "ערב טוב אני רוצה לערוך את המבחן של פרק א' ואין לי מחוון באתר.. אפשר לשלוח כאן? או שאין",
+   "ts": 1798573045000,
+   "date": "2026-12-29",
+   "time": "21:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "234KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1CyqjwEymGriMQmOkuOGxsmCUg1mlfZ6t/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1CyqjwEymGriMQmOkuOGxsmCUg1mlfZ6t&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972544318837"
+  },
+  {
+   "id": "AC205C7350C31F4A59DD92C970B72486",
+   "sender": "אסתר אלנדב",
+   "text": "",
+   "ts": 1798573087000,
+   "date": "2026-12-29",
+   "time": "21:38",
+   "files": [
+    {
+     "name": "מבחן מסכם במשנה סוכה פרק א כיתה ד.pdf",
+     "size": "581KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1SiSXvhq_Q1csIuH9fkkXNr0nsYoYMbTA/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972544318837"
+  },
+  {
+   "id": "AC8E22C5A97BAC2D86F182E18C511573",
+   "sender": "Dvora Lea Weinfeld",
+   "text": "איפה הקישורים האלו נמצאים",
+   "ts": 1798575913000,
+   "date": "2026-12-29",
+   "time": "22:25",
+   "files": [],
+   "drive": null,
+   "phone": "972584769770"
   }
  ]
 }

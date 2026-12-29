@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מבצע נטילה מבצע מתחזקים ארצי של החמ\"ד",
- "updated": "2026-12-28T08:49:31.409Z",
+ "updated": "2026-12-29T16:42:55.068Z",
  "messages": [
   {
    "id": "A5E5824E48E1439322E444917B0D4695",
@@ -582,6 +582,68 @@
    "files": [],
    "drive": null,
    "phone": "972545567287"
+  },
+  {
+   "id": "ACA17D4BB0406FA7D80FC90F721CED52",
+   "sender": "חגית הכהן",
+   "text": "אם יש משהו שהכין *פלייר עדכון להורים* על המבצע?\nאשמח לראות לקבל רעיונות...",
+   "ts": 1798561366000,
+   "date": "2026-12-29",
+   "time": "18:22",
+   "files": [],
+   "drive": null,
+   "phone": "972506730975"
+  },
+  {
+   "id": "AC2F6AE8E566622D4948262C28C8AD15",
+   "sender": "רחל הסל",
+   "text": "",
+   "ts": 1798561716000,
+   "date": "2026-12-29",
+   "time": "18:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "199KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1AzL6pw5G53PEzoPa9ZV2ILV57sjICI9D/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1AzL6pw5G53PEzoPa9ZV2ILV57sjICI9D&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547888630"
+  },
+  {
+   "id": "AC35986D35855FD3E760FA6426623491",
+   "sender": "רחל הסל",
+   "text": "",
+   "ts": 1798561716000,
+   "date": "2026-12-29",
+   "time": "18:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "208KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1UiN-5-YXNeUU5QYT86AmfXLJGgQ_1ULd/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1UiN-5-YXNeUU5QYT86AmfXLJGgQ_1ULd&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972547888630"
+  },
+  {
+   "id": "AC401E37429B42E78DFACD9EA34F72C7",
+   "sender": "חגית הכהן",
+   "text": "מקסים.\nתודה!!",
+   "ts": 1798562556000,
+   "date": "2026-12-29",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972506730975"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חומרים על חומש דברים",
- "updated": "2026-12-28T19:19:13.408Z",
+ "updated": "2026-12-29T12:16:13.516Z",
  "messages": [
   {
    "id": "3A0425904A6AA6DC0A5C",
@@ -3198,6 +3198,125 @@
    "files": [],
    "drive": null,
    "phone": "972547228856"
+  },
+  {
+   "id": "ACBD039F216CD5E76EC34EBABB47E763",
+   "sender": "שרה",
+   "text": "שלום וברכה \nחלקים בחומש דברים שאין עליהם התייחסות באתר ללמוד וללמד .. מה דינם ?",
+   "ts": 1798524566000,
+   "date": "2026-12-29",
+   "time": "08:09",
+   "files": [],
+   "drive": null,
+   "phone": "972504457443"
+  },
+  {
+   "id": "AC93A00B025AB640A99F1825CF59A4E7",
+   "sender": "Yair Lieberman",
+   "text": "למה הכוונה?\nהמתווים מפרטים הכל",
+   "ts": 1798525209000,
+   "date": "2026-12-29",
+   "time": "08:20",
+   "files": [],
+   "drive": null,
+   "phone": "972547228856"
+  },
+  {
+   "id": "ACD8E6337035EFD932D6133FA6C7CDF4",
+   "sender": "שרה",
+   "text": "תחילת פרשת עקב \nמתחיל באתר בפרק ח",
+   "ts": 1798527615000,
+   "date": "2026-12-29",
+   "time": "09:00",
+   "files": [],
+   "drive": null,
+   "phone": "972504457443"
+  },
+  {
+   "id": "ACDD2B8EC77EAE84C8F1C72354AD45EC",
+   "sender": "שרה",
+   "text": "",
+   "ts": 1798527624000,
+   "date": "2026-12-29",
+   "time": "09:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "193KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1mfiyjFSKdoH72UTPZbBeo8UpWsWUIokL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1mfiyjFSKdoH72UTPZbBeo8UpWsWUIokL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504457443"
+  },
+  {
+   "id": "ACB0976FEFB42F39265027517B9A1854",
+   "sender": "שרה",
+   "text": "בפועל זה מפרק ז פסוק יב",
+   "ts": 1798527646000,
+   "date": "2026-12-29",
+   "time": "09:00",
+   "files": [],
+   "drive": null,
+   "phone": "972504457443"
+  },
+  {
+   "id": "AC18B2D7B7D0430B0F85CC1465256138",
+   "sender": "שרה",
+   "text": "אני רואה כעת במתווה הכללי שיש התייחסות לפס יב - טז ויז - כה",
+   "ts": 1798527776000,
+   "date": "2026-12-29",
+   "time": "09:02",
+   "files": [],
+   "drive": null,
+   "phone": "972504457443"
+  },
+  {
+   "id": "AC0B39F34F040753AD51C43FA6DA36D7",
+   "sender": "שרה",
+   "text": "תודה",
+   "ts": 1798527836000,
+   "date": "2026-12-29",
+   "time": "09:03",
+   "files": [],
+   "drive": null,
+   "phone": "972504457443"
+  },
+  {
+   "id": "AC01A9532B6FEC7703ECDD71E705A90E",
+   "sender": "Yair Lieberman",
+   "text": "אכן, במתווה של פרק ז",
+   "ts": 1798527934000,
+   "date": "2026-12-29",
+   "time": "09:05",
+   "files": [],
+   "drive": null,
+   "phone": "972547228856"
+  },
+  {
+   "id": "AC6C19FAB744E97F838CA4F3B4FB7511",
+   "sender": "אתי",
+   "text": "גם אני..בבקשה",
+   "ts": 1798535877000,
+   "date": "2026-12-29",
+   "time": "11:17",
+   "files": [],
+   "drive": null,
+   "phone": "972526478257"
+  },
+  {
+   "id": "AC3C45707845D513A24BEEE000850DEF",
+   "sender": "ליאת יקיר",
+   "text": "שלום, הצטרפתי רק היום, אשמח לקבל חומרים למבחן הארצי  בכיתות ו דברים...קצת מידע",
+   "ts": 1798546571000,
+   "date": "2026-12-29",
+   "time": "14:16",
+   "files": [],
+   "drive": null,
+   "phone": "972543309097"
   }
  ]
 }

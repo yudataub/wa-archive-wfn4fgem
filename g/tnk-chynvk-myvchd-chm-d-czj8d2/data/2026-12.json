@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "תנך חינוך מיוחד חמ\"ד",
- "updated": "2026-12-14T20:28:47.774Z",
+ "updated": "2026-12-29T06:50:51.924Z",
  "messages": [
   {
    "id": "ACE0D386F73937D43417D22D7A163AF9",
@@ -13,6 +13,37 @@
    "files": [],
    "drive": null,
    "phone": "972506502406"
+  },
+  {
+   "id": "AC433CF462FE328C12C5365E165B3684",
+   "sender": "אילנה אפרת אברמוביץ",
+   "text": "מספר המקומות מוגבל.....",
+   "ts": 1798527035000,
+   "date": "2026-12-29",
+   "time": "08:50",
+   "files": [],
+   "drive": null,
+   "phone": "972585914371"
+  },
+  {
+   "id": "AC6942BE309F312DBA003646C53AA35C",
+   "sender": "אילנה אפרת אברמוביץ",
+   "text": "",
+   "ts": 1798527036000,
+   "date": "2026-12-29",
+   "time": "08:50",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "185KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14_Va0TcAJq8EMczYM5imxpU3RMa9nKg4/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14_Va0TcAJq8EMczYM5imxpU3RMa9nKg4&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972585914371"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ו'",
- "updated": "2026-12-24T06:59:08.114Z",
+ "updated": "2026-12-29T19:13:27.440Z",
  "messages": [
   {
    "id": "A5F68FFA85DD524571179AB3195DBDF6",
@@ -357,6 +357,191 @@
    ],
    "drive": null,
    "phone": "972508738650"
+  },
+  {
+   "id": "AC41257794C6F0F4243D013B536C6CB6",
+   "sender": "Ortal Gol",
+   "text": "אפשר לשלוח שוב בבקשה",
+   "ts": 1798536637000,
+   "date": "2026-12-29",
+   "time": "11:30",
+   "files": [],
+   "drive": null,
+   "phone": "972528754172"
+  },
+  {
+   "id": "AC66AC398E0E488684C33CE50D09D348",
+   "sender": "Ortal Gol",
+   "text": "וגם זה",
+   "ts": 1798536640000,
+   "date": "2026-12-29",
+   "time": "11:30",
+   "files": [],
+   "drive": null,
+   "phone": "972528754172"
+  },
+  {
+   "id": "AC6A469A1D3659F59137665C084F5F6B",
+   "sender": "Ortal Gol",
+   "text": "וזה🙏🏻",
+   "ts": 1798536645000,
+   "date": "2026-12-29",
+   "time": "11:30",
+   "files": [],
+   "drive": null,
+   "phone": "972528754172"
+  },
+  {
+   "id": "AC09240569E76B60E99607BED7047DAB",
+   "sender": "Ortal Gol",
+   "text": "תודה מראש",
+   "ts": 1798536650000,
+   "date": "2026-12-29",
+   "time": "11:30",
+   "files": [],
+   "drive": null,
+   "phone": "972528754172"
+  },
+  {
+   "id": "ACEB5BB5CB765D1F88BB6DE6A9FC72EC",
+   "sender": "מירי עמר",
+   "text": "*פריסת תוכנית הלימודים עלתה לאתר!*📜\n\nמוזמנים להיעזר בעוד הרבה חומרים וכלי עזר רבים שמתעדכנים כל העת באתר 💻🎯\n\nhttps://pop.education.gov.il/tchumey_daat/toshba/elementary/pedagogy/curriculum/",
+   "ts": 1798537317000,
+   "date": "2026-12-29",
+   "time": "11:41",
+   "files": [],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "AC5FF1790564026FE33F0474585F7286",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1798537318000,
+   "date": "2026-12-29",
+   "time": "11:41",
+   "files": [
+    {
+     "name": "פריסה שנתית בהלכה כיתה ו תשפז.pdf",
+     "size": "548KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1DJ4XL6X2F06Q36UypePpz-zFbJzMjHJj/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "ACDF2A43577BB86A4A48DC4EE1A23AFE",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1798537318000,
+   "date": "2026-12-29",
+   "time": "11:41",
+   "files": [
+    {
+     "name": "תוכנית לימודים מפורטת כיתה ו לפי קצע החדש.pdf",
+     "size": "89KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1xCl5h37t6kWZiRlFbEwR1826lRMngUDW/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "AC4BC3C99BFBC5009E1D6461CEA80893",
+   "sender": "Ortal Gol",
+   "text": "תודה רבה",
+   "ts": 1798537608000,
+   "date": "2026-12-29",
+   "time": "11:46",
+   "files": [],
+   "drive": null,
+   "phone": "972528754172"
+  },
+  {
+   "id": "AC64B8BBEF898AB71B50389DBD19C25F",
+   "sender": "Ortal Gol",
+   "text": "אפשר גם את זה בבקשה? תודה🙏🏻",
+   "ts": 1798538205000,
+   "date": "2026-12-29",
+   "time": "11:56",
+   "files": [],
+   "drive": null,
+   "phone": "972528754172"
+  },
+  {
+   "id": "AC6FB8ED4524901AE70696F723D68785",
+   "sender": "מירי עמר",
+   "text": "",
+   "ts": 1798538271000,
+   "date": "2026-12-29",
+   "time": "11:57",
+   "files": [
+    {
+     "name": "מדריך-למורה-כיתה-ו.docx",
+     "size": "15.9MB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1dW-SxP0FQeWGzcvPY2l0L-wtTIVKSiv9/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972509345612"
+  },
+  {
+   "id": "ACFC85EF86874142A6C38A715AF06EF0",
+   "sender": "אדמית",
+   "text": "",
+   "ts": 1798538278000,
+   "date": "2026-12-29",
+   "time": "11:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "161KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/19FfAcpATpzdY5eb-2vdZqrfS12XdP19X/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=19FfAcpATpzdY5eb-2vdZqrfS12XdP19X&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508567448"
+  },
+  {
+   "id": "AC084FE8DF5793E07A99503207A241D4",
+   "sender": "אדמית",
+   "text": "",
+   "ts": 1798538280000,
+   "date": "2026-12-29",
+   "time": "11:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "160KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Oxso_tlGq5kuC3n-oFnDFJ8XkJApqIcL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Oxso_tlGq5kuC3n-oFnDFJ8XkJApqIcL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972508567448"
+  },
+  {
+   "id": "ACDE2499B5C18B63B5F6E6AA5CEFA59B",
+   "sender": "עינב",
+   "text": "היי מדוע לא נפתח לי עבדתי בזה שבועיים וזהו נתקע ...\nהאם יש קישור אחר שאוכל להקרין קיצור שולחן ערוך",
+   "ts": 1798571606000,
+   "date": "2026-12-29",
+   "time": "21:13",
+   "files": [],
+   "drive": null,
+   "phone": "972526280611"
   }
  ]
 }

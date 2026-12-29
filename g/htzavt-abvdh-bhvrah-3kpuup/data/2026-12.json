@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-28T16:25:39.968Z",
+ "updated": "2026-12-29T17:10:55.538Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -503,6 +503,46 @@
    "files": [],
    "drive": null,
    "phone": "972528965501"
+  },
+  {
+   "id": "AC43FD5CD80954AF4ABA8755283D32C6",
+   "sender": "יובל",
+   "text": "*מחפשים מדריכת מעגלים להחלפה לחל\"ד*\nבאיזור בית שאן ועפולה.\nתנאים טובים מאוד! 🙌 \nמוזמנת להרשם בקישור המצורף-\nhttps://forms.gle/DAW9PoJetnXo4qCRA",
+   "ts": 1798539687000,
+   "date": "2026-12-29",
+   "time": "12:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "193KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1MDJaEbd-HHNNx_JPe_oOULvXCqUdHAOR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1MDJaEbd-HHNNx_JPe_oOULvXCqUdHAOR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546702322"
+  },
+  {
+   "id": "ACEB965DB33FDFCC79424092B8A6EFA1",
+   "sender": "dvirasif",
+   "text": "החורף הגיע ואיתו השפעת….עזרו לנו להפיץ שוב בקבוצות רלוונטיות ובסטטוסים שלכם",
+   "ts": 1798564232000,
+   "date": "2026-12-29",
+   "time": "19:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "265KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1LriHIliRrdNGplNqu3gPIUS0Mzv1Akrl/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1LriHIliRrdNGplNqu3gPIUS0Mzv1Akrl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509898576"
   }
  ]
 }

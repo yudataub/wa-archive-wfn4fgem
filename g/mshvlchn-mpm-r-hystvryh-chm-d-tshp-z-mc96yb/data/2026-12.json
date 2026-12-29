@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משולחן מפמ\"ר היסטוריה חמ\"ד תשפ\"ז",
- "updated": "2026-12-28T17:03:10.692Z",
+ "updated": "2026-12-29T19:36:57.865Z",
  "messages": [
   {
    "id": "AC8DE8B24304FCBDF2EC9CBE369A5A15",
@@ -422,6 +422,92 @@
    "ts": 1798477380000,
    "date": "2026-12-28",
    "time": "19:03",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "AC959C2BDE064320E688CB95532BCA97",
+   "sender": "יוסי לונדין",
+   "text": "",
+   "ts": 1798554532000,
+   "date": "2026-12-29",
+   "time": "16:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "210KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1zxjRNydY1NZ9tsNxAPJ-pAXhWDeSnm4-/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1zxjRNydY1NZ9tsNxAPJ-pAXhWDeSnm4-&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "AC9C0E6C8B9EE9E89D6C376E68333E04",
+   "sender": "יוסי לונדין",
+   "text": "https://edu-il.zoom.us/j/7639652635?omn=88439286211",
+   "ts": 1798554535000,
+   "date": "2026-12-29",
+   "time": "16:28",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "ACB16EDEDA270608C48767A4E6D6D24E",
+   "sender": "יוסי לונדין",
+   "text": "שימו לב כתובת זום מעודכנת לשיחה הערב👆",
+   "ts": 1798554550000,
+   "date": "2026-12-29",
+   "time": "16:29",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "3EB084124FF123D5D7553A",
+   "sender": "יוסי לונדין",
+   "text": "מזכירים בעוד עשר דקות👆",
+   "ts": 1798566594000,
+   "date": "2026-12-29",
+   "time": "19:49",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "3EB01C506469E8474C54F2",
+   "sender": "יוסי לונדין",
+   "text": "מתחילים",
+   "ts": 1798567193000,
+   "date": "2026-12-29",
+   "time": "19:59",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "3EB02537AD6DFD895227",
+   "sender": "יוסי לונדין",
+   "text": "📇 רועי וינטרוב Weintraub\n+972545220789",
+   "ts": 1798572997000,
+   "date": "2026-12-29",
+   "time": "21:36",
+   "files": [],
+   "drive": null,
+   "phone": "972526071630"
+  },
+  {
+   "id": "3EB0F1C60E4F9DC9BE742C",
+   "sender": "יוסי לונדין",
+   "text": "תודה לכל המשתתפים למי שמעוניין ליצור קשר עם רועי",
+   "ts": 1798572999000,
+   "date": "2026-12-29",
+   "time": "21:36",
    "files": [],
    "drive": null,
    "phone": "972526071630"

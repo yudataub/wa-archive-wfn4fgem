@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "גמרא כתה ו' מפמ\"ר בחמ\"ד",
- "updated": "2026-12-27T06:35:17.684Z",
+ "updated": "2026-12-29T18:03:04.065Z",
  "messages": [
   {
    "id": "AC0B37F0ADB0F69E4228DE416C11F062",
@@ -516,6 +516,48 @@
    "date": "2026-12-27",
    "time": "08:35",
    "files": [],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "AC13E4385B85F4335AFDFF73EB6B1FE2",
+   "sender": "יעקב ביתן",
+   "text": "הסרטון מוכן, בפורמט אנכי ובאורך 47.5 שניות. שילבתי את תמונת האפליקציה, השיר שצירפת וכתוביות בעברית, עם פרסום ל״לצאת מהקופסה״ בסיום.\n\nתיקנתי גם את הדיבוב והטקסט הכתוב.\n\n*גרסה באיכות גבוהה:* https://pammy.ai/download/f/f503deb57da2495c9bed4dddb81f715af9bade116e584058b6768a5f345dbd44/zman-vesiman.mp4\nהסרטון בצ׳אט הוא עותק קל יותר, כך שאפשר לצפות בו כאן בוואטסאפ.\n_הקישורים תקפים למשך 30 ימים._\n\n🪙 זה השתמש ב-30 קרדיטים: נותרו 914.\n\n💡 רוצה שאכין גם פוסט קצר לקידום האפליקציה?",
+   "ts": 1798567209000,
+   "date": "2026-12-29",
+   "time": "20:00",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "10.5MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1fQ9uJTaOq-aLINC1qDacUwh0mgA-KBIU/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC13E4385B85F4335AFDFF73EB6B1FE2_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1fQ9uJTaOq-aLINC1qDacUwh0mgA-KBIU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972539474314"
+  },
+  {
+   "id": "AC6186335CB7B4C3121BC1CB40F35AED",
+   "sender": "יעקב ביתן",
+   "text": "",
+   "ts": 1798567377000,
+   "date": "2026-12-29",
+   "time": "20:02",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "14.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1ziYmXvy53J3_8eDKE7-h_hqXyHPpJKjL/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC6186335CB7B4C3121BC1CB40F35AED_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1ziYmXvy53J3_8eDKE7-h_hqXyHPpJKjL&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972539474314"
   }

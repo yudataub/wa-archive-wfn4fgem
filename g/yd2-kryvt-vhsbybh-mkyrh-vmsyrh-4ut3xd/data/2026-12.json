@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "🛍️ יד2 קריות והסביבה – מכירה ומסירה 🛍️",
- "updated": "2026-12-28T19:40:14.033Z",
+ "updated": "2026-12-29T15:33:23.862Z",
  "messages": [
   {
    "id": "A5239BCC69DF5EB7D9B96F05D0A9E70B",
@@ -4330,6 +4330,46 @@
    ],
    "drive": null,
    "phone": "972537540299"
+  },
+  {
+   "id": "AC96BF7C8FC81B4AAE592B6419A809CA",
+   "sender": "תחייכו תשמחו",
+   "text": "🔌 למכירה – ראש מטען Type-C ⚡\n\n🖤 צבע שחור\n⚡ הספק 20W\n✨ חדש לגמרי, לא שומש!\nℹ️ לא מקורי, לא של סמסונג.\n\n💰 מחיר: 60 ₪\n\n📩 לפרטים נוספים – לפנות בפרטי.",
+   "ts": 1798549995000,
+   "date": "2026-12-29",
+   "time": "15:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "225KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ckygPe11F-pPOYvXhtECyx3zz2H0ekEW/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ckygPe11F-pPOYvXhtECyx3zz2H0ekEW&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972537540299"
+  },
+  {
+   "id": "3ACB7C871C1CACDFD6C3",
+   "sender": "דנה מוזס",
+   "text": "מכשיר תמי 4 דגם-פרימו תקין ושמור,מים חמים/קרים וללא נזילות❣️ועוד סט של נורת UV וסנן חדשים❣️\nהכל יחד רק-650שח בלבד!!!\nאיסוף מקרית אתא.\n0509535820,דנה.",
+   "ts": 1798558398000,
+   "date": "2026-12-29",
+   "time": "17:33",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "211KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1IcJTUx-G_unBmCu2S7fbN321OanB37ek/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1IcJTUx-G_unBmCu2S7fbN321OanB37ek&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972509535820"
   }
  ]
 }

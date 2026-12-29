@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה כתה ג'",
- "updated": "2026-12-28T18:35:42.839Z",
+ "updated": "2026-12-29T18:01:56.342Z",
  "messages": [
   {
    "id": "A5C191874EA033F880BFCCD80BBAA081",
@@ -604,6 +604,99 @@
    "date": "2026-12-28",
    "time": "20:35",
    "files": [],
+   "drive": null,
+   "phone": "972584006075"
+  },
+  {
+   "id": "AC359BB880C262658BB6CBA0DD1738BD",
+   "sender": "רחלי❤️",
+   "text": "יש ספר הלכה לתלמיד סרוק?",
+   "ts": 1798563145000,
+   "date": "2026-12-29",
+   "time": "18:52",
+   "files": [],
+   "drive": null,
+   "phone": "972503699749"
+  },
+  {
+   "id": "ACB5DE502CB26E5826416FE6C209400F",
+   "sender": "אבישג גריידי",
+   "text": "אני חושבת בוויזדי",
+   "ts": 1798564422000,
+   "date": "2026-12-29",
+   "time": "19:13",
+   "files": [],
+   "drive": null,
+   "phone": "972587333639"
+  },
+  {
+   "id": "AC1C5E3E8BCEA7B96AB072552C3A3684",
+   "sender": "רחלי❤️",
+   "text": "צריך סיסמה?",
+   "ts": 1798565893000,
+   "date": "2026-12-29",
+   "time": "19:38",
+   "files": [],
+   "drive": null,
+   "phone": "972503699749"
+  },
+  {
+   "id": "A5320AE3645996188A0387EFDBDFFE68",
+   "sender": "ברכיה ארז",
+   "text": "כן",
+   "ts": 1798566712000,
+   "date": "2026-12-29",
+   "time": "19:51",
+   "files": [],
+   "drive": null,
+   "phone": "972528348446"
+  },
+  {
+   "id": "3EB076CAC2079A223B69C4",
+   "sender": "רבקה ווייס",
+   "text": "",
+   "ts": 1798566941000,
+   "date": "2026-12-29",
+   "time": "19:55",
+   "files": [
+    {
+     "name": "מבחן בשר חלב מנוקד.docx",
+     "size": "141KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1SLBUaiDbr3qUJLVzaBS0K6KT-UqtflD6/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972527906233"
+  },
+  {
+   "id": "3EB0A8AD6B17BEC233529A",
+   "sender": "רבקה ווייס",
+   "text": "👆",
+   "ts": 1798567002000,
+   "date": "2026-12-29",
+   "time": "19:56",
+   "files": [],
+   "drive": null,
+   "phone": "972527906233"
+  },
+  {
+   "id": "AC34DF171093C4DFA5D8C9D7800A339A",
+   "sender": "הודיה קליגר",
+   "text": "עשיתי גם היום אם משהו רוצה...",
+   "ts": 1798567297000,
+   "date": "2026-12-29",
+   "time": "20:01",
+   "files": [
+    {
+     "name": "בוחן בהלכות בשר וחלב - כיתה ג (כתב יד מלא)-fd4eea4a.pdf",
+     "size": "284KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1TmkGebsqdfupBv2uksmzIrK9uxcyKfhu/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
    "drive": null,
    "phone": "972584006075"
   }

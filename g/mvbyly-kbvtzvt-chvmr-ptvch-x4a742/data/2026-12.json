@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מובילי קבוצות \"חומר פתוח\"",
- "updated": "2026-12-18T10:24:32.076Z",
+ "updated": "2026-12-29T17:17:55.620Z",
  "messages": [
   {
    "id": "3EB026457AB94D3ABE7101",
@@ -483,6 +483,26 @@
    "date": "2026-12-18",
    "time": "12:24",
    "files": [],
+   "drive": null,
+   "phone": "972544477081"
+  },
+  {
+   "id": "3EB0AA21F0DCE70F8E8A13",
+   "sender": "חפציה",
+   "text": "ירידה מסוימת בהרבה מדדים. עליה בנכנסים - רובה כניסות של בוטים (33% מסין).\nאבל תראו כמה רשומים! קרובים למספר עגול",
+   "ts": 1798564671000,
+   "date": "2026-12-29",
+   "time": "19:17",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "140KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1X-NexEbWnpbNdJxqzy-sUKKOZ5hu_6hi/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1X-NexEbWnpbNdJxqzy-sUKKOZ5hu_6hi&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972544477081"
   }

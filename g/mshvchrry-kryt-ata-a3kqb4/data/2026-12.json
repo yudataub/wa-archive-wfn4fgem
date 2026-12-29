@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משוחררי קרית אתא",
- "updated": "2026-12-28T09:44:32.452Z",
+ "updated": "2026-12-29T13:01:51.385Z",
  "messages": [
   {
    "id": "3EB04A710337C4E03E77CA",
@@ -314,6 +314,26 @@
    "date": "2026-12-28",
    "time": "11:44",
    "files": [],
+   "drive": null,
+   "phone": "972528114222"
+  },
+  {
+   "id": "ACAB051B7A3C29A5BA883BDC42252BBA",
+   "sender": "רכזת חיילים משוחררים",
+   "text": "\"כביש 90\" בחודש פברואר בתאריכים 21-27.2\nמסע ישראלי לאורך הכביש הארוך במדינה, מתחילים בקריית שמונה ומסיימים באילת!\nאם אתם חיילים משוחררים עד גיל 25 או בוגרי שירות לאומי ואתם רוצים להכיר, לחוות, ולהתנדב במסע ציוני יהודי מקומכם איתנו!\nשבוע נודד בחברה הישראלית עם קבוצת איכות.\nלהרשמה לחצו כאן\n https://rishum.app/tabor-hadracha",
+   "ts": 1798549285000,
+   "date": "2026-12-29",
+   "time": "15:01",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1w3Qh50TO8uQuun5WQchXFvjQchJmtVgM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1w3Qh50TO8uQuun5WQchXFvjQchJmtVgM&sz=w1200"
+    }
+   ],
    "drive": null,
    "phone": "972528114222"
   }

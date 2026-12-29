@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם",
- "updated": "2026-12-28T18:45:42.856Z",
+ "updated": "2026-12-29T19:20:35.304Z",
  "messages": [
   {
    "id": "AC25B5D44EC34BD5796FC99728FE7B2F",
@@ -8751,6 +8751,314 @@
    "ts": 1798483546000,
    "date": "2026-12-28",
    "time": "20:45",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "4A6887E87B84245B3CA0",
+   "sender": "אביטל אסרף",
+   "text": "",
+   "ts": 1798529178000,
+   "date": "2026-12-29",
+   "time": "09:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "80KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/4A6887E87B84245B3CA0_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972556640892"
+  },
+  {
+   "id": "AC49515D9262D31D74E5D5997CB4BE7B",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798543086000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "149KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1XnQGq8uoRtwxxPxByrlORe82qWNh965d/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1XnQGq8uoRtwxxPxByrlORe82qWNh965d&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC85873C3AD8A279F188ED0DF0DE5EF4",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798543086000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "250KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1RcfKJKNb873yzofZKrcinOWkadMUOASJ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1RcfKJKNb873yzofZKrcinOWkadMUOASJ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC9AFAB0068BF32A920AF607B46757AF",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798543086000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "272KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1m-BJzxxn6dn8yB9PMJo2IkehzH_kSkWK/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1m-BJzxxn6dn8yB9PMJo2IkehzH_kSkWK&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "ACBE3152B135BC281B33292E3F6A915C",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798543086000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "171KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1oOGb6NEai93-0TK4ushBbBSmh3RYkIFn/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1oOGb6NEai93-0TK4ushBbBSmh3RYkIFn&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC44EA9CDEF60561F9782ABE92618373",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798543087000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "139KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1BodwkrT95O4uvrIYeSSNmtayJiLSelLI/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1BodwkrT95O4uvrIYeSSNmtayJiLSelLI&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "ACA62854E980593F034C84D41CD55B40",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798543087000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "130KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1tIWgk1rtdTUjatKTsiCVOFmgEoTVKNUj/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1tIWgk1rtdTUjatKTsiCVOFmgEoTVKNUj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "ACA901AB7BC798DAE738F21EA897B90A",
+   "sender": "אורלי אוחנה",
+   "text": "מפגש מנהיגות צעירה בלשכת ראש העיר.\nתודה רבה לג'ולי היקרה שעשתה הכנה משמעותית וייחודית לתלמידים ❤️",
+   "ts": 1798543142000,
+   "date": "2026-12-29",
+   "time": "13:19",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC5E7B307E3A614FC65503766539147B",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798543858000,
+   "date": "2026-12-29",
+   "time": "13:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "127KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1WBCNTgANHiorUxRTGxxDPaY6DiMFYZJU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1WBCNTgANHiorUxRTGxxDPaY6DiMFYZJU&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC031467E077DD3254787B0BF69E2DDD",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798543868000,
+   "date": "2026-12-29",
+   "time": "13:31",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "126KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1a33IZxreiygqvrWPPWHwl9dSWPFrIxeT/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1a33IZxreiygqvrWPPWHwl9dSWPFrIxeT&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACFA40827E4A7FF59094330E8BF1FE2B",
+   "sender": "הילה שמר",
+   "text": "נא לשלוח להורים🙏❤️",
+   "ts": 1798543884000,
+   "date": "2026-12-29",
+   "time": "13:31",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC02423D8D31C480EC94378200B24179",
+   "sender": "הילה שמר",
+   "text": "המשימות נמצאות כעת בקלאסרום.",
+   "ts": 1798543908000,
+   "date": "2026-12-29",
+   "time": "13:31",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACBAB043E08174A8D33F6E648E3A9822",
+   "sender": "אורלי אוחנה",
+   "text": "מחנכות יקרות, תעדכנו את ההורים שהפעילות \"מה הסיפור שלך\" תתקיים ביום ראשון בעזרת ה' ולא בחמישי.",
+   "ts": 1798553961000,
+   "date": "2026-12-29",
+   "time": "16:19",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC304987DD8AE689346DB53551919CB9",
+   "sender": "מיכל",
+   "text": "נראה שהיה מקסים",
+   "ts": 1798556531000,
+   "date": "2026-12-29",
+   "time": "17:02",
+   "files": [],
+   "drive": null,
+   "phone": "972545949809"
+  },
+  {
+   "id": "ACEB35534418B4506146DDA769546F77",
+   "sender": "אורלי אוחנה",
+   "text": "☝️לקרוא היטב בבקשה",
+   "ts": 1798559552000,
+   "date": "2026-12-29",
+   "time": "17:52",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC0FB9898183C460DE14CC04D9F72925",
+   "sender": "אורלי אוחנה",
+   "text": "",
+   "ts": 1798560923000,
+   "date": "2026-12-29",
+   "time": "18:15",
+   "files": [
+    {
+     "name": "שינוי מערכת יום רביעי.docx",
+     "size": "13KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/13NQNNhlVrMtm72VE8w_p5zbwQKMRW07Z/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "AC4A4B411EE3C5C8116AC515A9209FCE",
+   "sender": "אורלי אוחנה",
+   "text": "☝️מעודכן",
+   "ts": 1798560928000,
+   "date": "2026-12-29",
+   "time": "18:15",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "ACEF5100220ECE0C8F07879111B4697B",
+   "sender": "מלי",
+   "text": "מילוי מקום במקום חדוה\n1..א1- רבקי\n2.ג3- נועה\n3.ג3- חנה ש\n4.א1- רבקי\n5. ב1- שמואל",
+   "ts": 1798569711000,
+   "date": "2026-12-29",
+   "time": "20:41",
+   "files": [],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "AC582BE1603376918DBD457D03971D83",
+   "sender": "מלי",
+   "text": "מילוי מקום למחר יום רביעי במקום חדוה\n1..א1- רבקי\n2.ג3- נועה\n3.ג3- חנה ש\n4.א1- רבקי\n5. ב1- שמואל",
+   "ts": 1798569738000,
+   "date": "2026-12-29",
+   "time": "20:42",
+   "files": [],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "ACE6DC5FC673F1140B2F9D9370BE2AB8",
+   "sender": "אורלי אוחנה",
+   "text": "ערב טוב❤️\nשרים ביחד עם המורה חנה בשעה 8:30- כל כיתות הבנות.\nבשעה 12:15- כיתות הבנים.",
+   "ts": 1798572007000,
+   "date": "2026-12-29",
+   "time": "21:20",
    "files": [],
    "drive": null,
    "phone": "972507864721"
