@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד קריית אתא (חדש)",
- "updated": "2026-12-30T19:12:09.089Z",
+ "updated": "2026-12-30T21:35:14.167Z",
  "messages": [
   {
    "id": "ACB56F6F24E9E0DD8170B3398E67CDF8",
@@ -16718,7 +16718,8 @@
      "path": "https://drive.google.com/file/d/1GKUrpoMzgmYwM0WSS0Fdl0bhElCwbJru/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/AC75F6C99AA88FB334EE1F7B804BD2B2_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1GKUrpoMzgmYwM0WSS0Fdl0bhElCwbJru&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1GKUrpoMzgmYwM0WSS0Fdl0bhElCwbJru&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-kryyt-ata-chd-jwxib4-3/v/2026-12/AC75F6C99AA88FB334EE1F7B804BD2B2_0.mp4"
     }
    ],
    "drive": null,
@@ -17245,7 +17246,8 @@
      "path": "https://drive.google.com/file/d/1rnlogirY2sKvoD8RLmRXCO4685ZTMtuZ/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/A558F4121FD12AFBF925718C3B9CE2F7_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1rnlogirY2sKvoD8RLmRXCO4685ZTMtuZ&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1rnlogirY2sKvoD8RLmRXCO4685ZTMtuZ&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-kryyt-ata-chd-jwxib4-3/v/2026-12/A558F4121FD12AFBF925718C3B9CE2F7_0.mp4"
     }
    ],
    "drive": null,
@@ -17266,7 +17268,8 @@
      "path": "https://drive.google.com/file/d/1FrrynciyvI2pohoWulptKqja8os1Bnkb/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/ACAF48086F641749DD9F6CC286B5C91A_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=1FrrynciyvI2pohoWulptKqja8os1Bnkb&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=1FrrynciyvI2pohoWulptKqja8os1Bnkb&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-kryyt-ata-chd-jwxib4-3/v/2026-12/ACAF48086F641749DD9F6CC286B5C91A_0.mp4"
     }
    ],
    "drive": null,
@@ -17542,6 +17545,26 @@
    ],
    "drive": null,
    "phone": "97246225511"
+  },
+  {
+   "id": "AC96633BE50A6AC12723AB087DC5BE5C",
+   "sender": "צורית דמתי",
+   "text": "https://wa.me/972526078909?s=p",
+   "ts": 1798666507000,
+   "date": "2026-12-30",
+   "time": "23:35",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "111KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1rv7tJiXWRx7Mf-jj7WmJptyvLgn7GDN6/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1rv7tJiXWRx7Mf-jj7WmJptyvLgn7GDN6&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545583552"
   }
  ]
 }

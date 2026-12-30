@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לוח החסד של רכסים",
- "updated": "2026-12-30T21:01:43.543Z",
+ "updated": "2026-12-30T21:26:14.026Z",
  "messages": [
   {
    "id": "AC9A6A891DE6D1664B05CD1F6410874E",
@@ -10426,7 +10426,8 @@
      "path": "https://drive.google.com/file/d/16PQhiA3NgRlgYyM9IUnHkiKlNJMZ-nRZ/view?usp=drivesdk",
      "skipped": "",
      "spool": "2026-12/3A01A4DC777A0402CAB7_0.mp4",
-     "thumb": "https://drive.google.com/thumbnail?id=16PQhiA3NgRlgYyM9IUnHkiKlNJMZ-nRZ&sz=w1200"
+     "thumb": "https://drive.google.com/thumbnail?id=16PQhiA3NgRlgYyM9IUnHkiKlNJMZ-nRZ&sz=w1200",
+     "mirror": "https://yudataub.github.io/wa-vid-lvch-hchsd-shl-rksym-tjakqr/v/2026-12/3A01A4DC777A0402CAB7_0.mp4"
     }
    ],
    "drive": null,
@@ -10588,6 +10589,39 @@
    ],
    "drive": null,
    "phone": "972527678114"
+  },
+  {
+   "id": "AC1876A75AEE2F1FDC4E88EFAC9B9044",
+   "sender": "יוסי מוזס",
+   "text": "מחר תביאו לפיקוח ויטרינרי",
+   "ts": 1798665747000,
+   "date": "2026-12-30",
+   "time": "23:22",
+   "files": [],
+   "drive": null,
+   "phone": "972527632787"
+  },
+  {
+   "id": "ACF338360F68554E047D6812EE8B2280",
+   "sender": "אסתי שולמן",
+   "text": "מישהו פנוי עכשיו לנסיעה לבי\"ח כרמל?",
+   "ts": 1798665830000,
+   "date": "2026-12-30",
+   "time": "23:23",
+   "files": [],
+   "drive": null,
+   "phone": "972545852027"
+  },
+  {
+   "id": "A5698F97E110866395D48A89757CC6F8",
+   "sender": "יהודה סופר | נדל\"ן",
+   "text": "@31774235205704",
+   "ts": 1798665970000,
+   "date": "2026-12-30",
+   "time": "23:26",
+   "files": [],
+   "drive": null,
+   "phone": "972537161715"
   }
  ]
 }

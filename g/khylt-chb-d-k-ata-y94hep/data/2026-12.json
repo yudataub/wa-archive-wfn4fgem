@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת חב\"ד ק.אתא",
- "updated": "2026-12-30T20:29:42.987Z",
+ "updated": "2026-12-30T21:37:44.231Z",
  "messages": [
   {
    "id": "AC2DE8A4B255264D467FCED4BB72938B",
@@ -3891,6 +3891,124 @@
      "path": "https://drive.google.com/file/d/1LJoU5xclvZT1xABrIRi8RHg9sS6nj6KA/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1LJoU5xclvZT1xABrIRi8RHg9sS6nj6KA&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "AC0C51BD24F484635368C94D87680263",
+   "sender": "Ronen I Tayar 2",
+   "text": "",
+   "ts": 1798666650000,
+   "date": "2026-12-30",
+   "time": "23:37",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "44KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC0C51BD24F484635368C94D87680263_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "AC2011AB863215789B52C0ECD7F21CE3",
+   "sender": "Ronen I Tayar 2",
+   "text": "",
+   "ts": 1798666650000,
+   "date": "2026-12-30",
+   "time": "23:37",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "231KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1KQrsDVxO3_87Ggm52G5S-QiLCgmVn-ub/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1KQrsDVxO3_87Ggm52G5S-QiLCgmVn-ub&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "AC79E57DD93CB3684A10B34DE186E0D0",
+   "sender": "Ronen I Tayar 2",
+   "text": "",
+   "ts": 1798666650000,
+   "date": "2026-12-30",
+   "time": "23:37",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "480KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/111obIV-Tskw5V5YKkUqXfxo7fgEhyFcH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=111obIV-Tskw5V5YKkUqXfxo7fgEhyFcH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "AC8DBDBA80157FD426102BDC105694F3",
+   "sender": "Ronen I Tayar 2",
+   "text": "",
+   "ts": 1798666650000,
+   "date": "2026-12-30",
+   "time": "23:37",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "74KB",
+     "type": "image/webp",
+     "path": "media/2026-12/AC8DBDBA80157FD426102BDC105694F3_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "AC92DFA9717D16C878CDBF3977D5D14F",
+   "sender": "Ronen I Tayar 2",
+   "text": "",
+   "ts": 1798666650000,
+   "date": "2026-12-30",
+   "time": "23:37",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "222KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1dKVCQ5RhePisTYbqFSYpX1UrJdjSQLqc/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1dKVCQ5RhePisTYbqFSYpX1UrJdjSQLqc&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546328697"
+  },
+  {
+   "id": "ACA2035AC155B67CF3CAE85FC030B698",
+   "sender": "Ronen I Tayar 2",
+   "text": "",
+   "ts": 1798666650000,
+   "date": "2026-12-30",
+   "time": "23:37",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "480KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1Oebj3E8lABQxIVgRX_IyUaVNEfBP3zku/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Oebj3E8lABQxIVgRX_IyUaVNEfBP3zku&sz=w1200"
     }
    ],
    "drive": null,
