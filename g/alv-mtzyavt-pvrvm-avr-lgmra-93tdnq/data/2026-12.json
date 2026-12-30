@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "אלו מציאות - פורום אור לגמרא",
- "updated": "2026-12-28T10:56:04.429Z",
+ "updated": "2026-12-30T06:55:43.401Z",
  "messages": [
   {
    "id": "AC9E90A6732543FE5F3D269483F9F8C3",
@@ -87,6 +87,26 @@
      "path": "https://drive.google.com/file/d/1KbO8IhZXFv4-DE6P1FLqG6GZcrwMOprQ/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1KbO8IhZXFv4-DE6P1FLqG6GZcrwMOprQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972586336040"
+  },
+  {
+   "id": "AC542A32C5787787C6F49D8A9E7FA965",
+   "sender": "זלמן סלמנדר",
+   "text": "",
+   "ts": 1798613728000,
+   "date": "2026-12-30",
+   "time": "08:55",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "110KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1GEOfzi4HyWScSWbtZvG_UaV2PlEpVOFU/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1GEOfzi4HyWScSWbtZvG_UaV2PlEpVOFU&sz=w1200"
     }
    ],
    "drive": null,

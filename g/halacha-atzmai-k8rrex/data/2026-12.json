@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-29T21:22:59.788Z",
+ "updated": "2026-12-30T07:54:44.407Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -1095,6 +1095,66 @@
    "files": [],
    "drive": null,
    "phone": "972527710613"
+  },
+  {
+   "id": "AC213AEB2D391ABE235EFD492FDDD4D1",
+   "sender": "שמעון מולה",
+   "text": "",
+   "ts": 1798617280000,
+   "date": "2026-12-30",
+   "time": "09:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "180KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Ch2keX3d1Ukaqt8HOCvnnPHsrrLjEOBI/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Ch2keX3d1Ukaqt8HOCvnnPHsrrLjEOBI&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546505091"
+  },
+  {
+   "id": "ACAA4D1006AE5FEEF5DCF58845D3C773",
+   "sender": "שמעון מולה",
+   "text": "פעילות כתב סתרים כיתה ה ברכות השחר",
+   "ts": 1798617280000,
+   "date": "2026-12-30",
+   "time": "09:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "222KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1O5hmkbHw7Dzij_ogYaK0DduQDqJ_E5a3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1O5hmkbHw7Dzij_ogYaK0DduQDqJ_E5a3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546505091"
+  },
+  {
+   "id": "ACB505CB0E22782A370B47DE4A31C351",
+   "sender": "שמעון מולה",
+   "text": "",
+   "ts": 1798617280000,
+   "date": "2026-12-30",
+   "time": "09:54",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "160KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1ZPC3rDJx_RPYna2ssrU2ltQey_7szTym/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1ZPC3rDJx_RPYna2ssrU2ltQey_7szTym&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972546505091"
   }
  ]
 }

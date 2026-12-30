@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-29T04:08:32.174Z",
+ "updated": "2026-12-30T05:15:45.698Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -822,6 +822,45 @@
      "path": "https://drive.google.com/file/d/1SyxdVXGoj08N6R4S9kNwEBywpi5vBRzx/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1SyxdVXGoj08N6R4S9kNwEBywpi5vBRzx&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3A672CCA831E8B5D8ED1",
+   "sender": ".",
+   "text": "״מדאחרים לא״ (תמורה י, א).",
+   "ts": 1798607722000,
+   "date": "2026-12-30",
+   "time": "07:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "96KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/3A672CCA831E8B5D8ED1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AF52AC5E9A46616D902",
+   "sender": ".",
+   "text": "״מותרת בגיזה״ (תמורה י, ב).",
+   "ts": 1798607725000,
+   "date": "2026-12-30",
+   "time": "07:15",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "113KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1LUNbh6wG6hCsrQhAmavs-cFsGTjS6n7T/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1LUNbh6wG6hCsrQhAmavs-cFsGTjS6n7T&sz=w1200"
     }
    ],
    "drive": null,

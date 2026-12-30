@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רכזי קודש יסודי חיפה תשפ\"ז✨",
- "updated": "2026-12-29T16:11:24.527Z",
+ "updated": "2026-12-30T17:29:07.365Z",
  "messages": [
   {
    "id": "ACB81472DC3453B5CC46BE25111E460E",
@@ -1295,6 +1295,36 @@
    "time": "18:11",
    "files": [],
    "drive": null
+  },
+  {
+   "id": "AC4AC9ACF558F724A8D133BA98F97F57",
+   "sender": "לירז אוחיון",
+   "text": "*רכזים ורכזות יקרים*\nכל מי שנרשמ/ה להשתלמות יש להיכנס למצפן ולשלם דמי השתתפות🙏\nההשתלמות תופיע לכם בפתרונות הלמידה שלכם לשנת תשפ\"ז\nhttps://poh.education.gov.il/professional-development/compass-system/\nהמשך יום מבורך🪷",
+   "ts": 1798634456000,
+   "date": "2026-12-30",
+   "time": "14:40",
+   "files": [],
+   "drive": null,
+   "phone": "972549688729"
+  },
+  {
+   "id": "AC123ADD2765645CEA665ADF3A407EF7",
+   "sender": "נעמה",
+   "text": "",
+   "ts": 1798651736000,
+   "date": "2026-12-30",
+   "time": "19:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "49KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC123ADD2765645CEA665ADF3A407EF7_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972504399009"
   }
  ]
 }

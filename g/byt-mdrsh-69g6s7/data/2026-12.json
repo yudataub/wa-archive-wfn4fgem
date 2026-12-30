@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית מדרש 👨‍💻",
- "updated": "2026-12-29T06:04:21.158Z",
+ "updated": "2026-12-30T08:59:20.386Z",
  "messages": [
   {
    "id": "AC0495A8D0856AFBBAF82BFEFF3814A0",
@@ -243,6 +243,47 @@
    "files": [],
    "drive": null,
    "phone": "972549991157"
+  },
+  {
+   "id": "AC34DF02302C42C506BCC12DBC7592CC",
+   "sender": "יעקב בקר",
+   "text": "",
+   "ts": 1798616797000,
+   "date": "2026-12-30",
+   "time": "09:46",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "317KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1NVE48ZeFEOsAV1LNIBzpQkH4E76RbMjM/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1NVE48ZeFEOsAV1LNIBzpQkH4E76RbMjM&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "ACE4956E362A285273B4A82C6EF645AB",
+   "sender": "יעקב בקר",
+   "text": "מחר ההרצאה של מכון צומת החברים מתבקשים להגיע בשעה 10 \nתודה",
+   "ts": 1798616879000,
+   "date": "2026-12-30",
+   "time": "09:47",
+   "files": [],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "A542E0F64A466F69BFBFF8760E42E365",
+   "sender": "יהודה טאוב דירות אירוח בקרי אתא",
+   "text": "📅 היום העברי – אפליקציה חינמית לאנדרואיד\nהתאריך העברי תמיד מול העיניים, זמני היום לפי עיר, ומי מגדולי ישראל נפטר היום, עם קישור לחומרי לימוד עליו.\nhttps://www.kol-toda.co.il/teacher-tools/hayom/",
+   "ts": 1798621149000,
+   "date": "2026-12-30",
+   "time": "10:59",
+   "files": [],
+   "drive": null
   }
  ]
 }

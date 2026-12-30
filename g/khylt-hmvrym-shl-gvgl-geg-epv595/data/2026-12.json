@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "קהילת המורים של גוגל GEG",
- "updated": "2026-12-29T17:48:33.907Z",
+ "updated": "2026-12-30T17:53:26.889Z",
  "messages": [
   {
    "id": "ACAC8385B07A0A5F96F40BCD309A8DAB",
@@ -78,6 +78,26 @@
      "type": "image/jpeg",
      "path": "media/2026-12/ACB23BA6CF623D186558E2EE6530DC10_1.jpg",
      "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972525121007"
+  },
+  {
+   "id": "ACF26ED23A0A888ECFC5587F5C0FC2DD",
+   "sender": "עומרי אירם",
+   "text": "*סדנה למתקדמים: מבחן מקוון שעוזר לכם לבדוק*\r\n\r\nאיך נראה מבחן שמגיע אליכם עם הצעה לניקוד ולמשוב לכל תשובה? 😃\r\n\r\nמחר, יום חמישי, 31.12, בשעה 20:00, חפציה, מורה מהקהילה שלנו, תראה לנו איך בונים מבחן כזה:\r\n\r\n1️⃣ מעתיקים קובץ Google Sheets מוכן ומכניסים אליו את השאלות\r\n2️⃣ התלמידים עונים באתר\r\n3️⃣ ג'מיני מציע ניקוד ומשוב לכל תשובה, ואתם קובעים את הציון\r\n\r\nהבדיקה לא מהירה יותר, אבל היא יסודית יותר. שם התלמיד לא נשלח ל-Gemini.\r\n\r\nהסדנה מתאימה למי שכבר מרגיש בנוח עם Google Sheets ו-Gemini. ההשתתפות בחינם.\r\n\r\nנרשמים כאן, והקישור למפגש מגיע מיד במייל 👇\r\nhttps://events.gegisrael.com/s/mx7m5\r\n\r\nקהילת אנשי החינוך של Google ❤️",
+   "ts": 1798653175000,
+   "date": "2026-12-30",
+   "time": "19:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "105KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1SOP2g8YTuHSYah9j2OrAbjo5bqHOEJZq/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SOP2g8YTuHSYah9j2OrAbjo5bqHOEJZq&sz=w1200"
     }
    ],
    "drive": null,

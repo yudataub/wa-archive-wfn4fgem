@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הלכה א-ב מפמ\"ר",
- "updated": "2026-12-28T18:36:42.854Z",
+ "updated": "2026-12-30T17:16:37.163Z",
  "messages": [
   {
    "id": "ACC24E17363BDB928227B795FB7E7F44",
@@ -2640,6 +2640,124 @@
    ],
    "drive": null,
    "phone": "972524425552"
+  },
+  {
+   "id": "AC7A5A51078B69B5010AEE6A8B1522BD",
+   "sender": "אדוה לוז😊",
+   "text": "יש למישהי קטע על הרמב״ם? יום פטירתו היןפ?",
+   "ts": 1798619285000,
+   "date": "2026-12-30",
+   "time": "10:28",
+   "files": [],
+   "drive": null,
+   "phone": "972546227238"
+  },
+  {
+   "id": "AC4E74A5C65E41D5BA0F43E14C0621CE",
+   "sender": "מתנאל",
+   "text": "יש עובדות בהידברות, יש סרטון ai של ענפים על יום כיפור",
+   "ts": 1798620880000,
+   "date": "2026-12-30",
+   "time": "10:54",
+   "files": [],
+   "drive": null,
+   "phone": "972503242808"
+  },
+  {
+   "id": "ACB87153865F2860B8E47EB770D5B9D7",
+   "sender": "Ys",
+   "text": "https://drive.google.com/drive/folders/1pqSZuml_e3FR0d-gz2CPrVLHASDu77eq",
+   "ts": 1798625270000,
+   "date": "2026-12-30",
+   "time": "12:07",
+   "files": [],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC157397814A464C1E735FCDCC067F65",
+   "sender": "Ys",
+   "text": "https://drive.google.com/drive/folders/1oeMw0B5AYr4PCwWFfduyt_X9lrW4cHLN",
+   "ts": 1798625271000,
+   "date": "2026-12-30",
+   "time": "12:07",
+   "files": [],
+   "drive": null,
+   "phone": "972547426770"
+  },
+  {
+   "id": "AC5EFA32C65C5084760385C2B970F9B0",
+   "sender": "רפאל ג'יל טייב",
+   "text": "",
+   "ts": 1798625514000,
+   "date": "2026-12-30",
+   "time": "12:11",
+   "files": [
+    {
+     "name": "כ׳ בטבת - הילולות הרמב״ם ורבי יעקב אבוחצירא - רפאל טייב.pdf",
+     "size": "10.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1Vasrqeo8th0QHM98FX1XivA_lQfatQU3/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528063022"
+  },
+  {
+   "id": "ACB15EB6040C9F92642527FC9AF4A44F",
+   "sender": "אוהד אהרון",
+   "text": "מחפש השתלמות קלילה *מתוקשבת בלבד* עדיף בנושא הקודש או כלים פדגוגיים למורה.",
+   "ts": 1798650318000,
+   "date": "2026-12-30",
+   "time": "19:05",
+   "files": [],
+   "drive": null,
+   "phone": "972526228186"
+  },
+  {
+   "id": "ACDF4430A0E080F7ABD09AAAFD789FCB",
+   "sender": "אורטל",
+   "text": "יש במכללת חמדת הדרום, תראה באתר",
+   "ts": 1798650398000,
+   "date": "2026-12-30",
+   "time": "19:06",
+   "files": [],
+   "drive": null,
+   "phone": "972548635533"
+  },
+  {
+   "id": "3A63E607A2373B592219",
+   "sender": "ספיר כהן",
+   "text": "כוורת",
+   "ts": 1798650721000,
+   "date": "2026-12-30",
+   "time": "19:12",
+   "files": [],
+   "drive": null,
+   "phone": "972547489029"
+  },
+  {
+   "id": "ACA90657070146228476AAA07069DFCE",
+   "sender": "מרים ארנסט",
+   "text": "הכוורת",
+   "ts": 1798650920000,
+   "date": "2026-12-30",
+   "time": "19:15",
+   "files": [],
+   "drive": null,
+   "phone": "972545672208"
+  },
+  {
+   "id": "ACE461B3F11D3919DA4335F396D108CD",
+   "sender": "מרים ארנסט",
+   "text": "כנס לאתר הכוורת משרד החינוך\nלמעלה יש הרשמה.\nמצרפים מלווה למידה לכל משתלם.",
+   "ts": 1798650969000,
+   "date": "2026-12-30",
+   "time": "19:16",
+   "files": [],
+   "drive": null,
+   "phone": "972545672208"
   }
  ]
 }

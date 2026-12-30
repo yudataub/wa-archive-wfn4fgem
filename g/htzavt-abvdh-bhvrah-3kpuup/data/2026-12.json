@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הצעות עבודה בהוראה",
- "updated": "2026-12-29T17:10:55.538Z",
+ "updated": "2026-12-30T08:22:19.753Z",
  "messages": [
   {
    "id": "3A1EB2C34CADA220C75A",
@@ -543,6 +543,45 @@
    ],
    "drive": null,
    "phone": "972509898576"
+  },
+  {
+   "id": "AC418B44131F83A040BE1ACE74A8AC7B",
+   "sender": "מוריה טל",
+   "text": "",
+   "ts": 1798618923000,
+   "date": "2026-12-30",
+   "time": "10:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "146KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1KXefZAhb_FMBYyaRw271N5M7XvcXzJew/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1KXefZAhb_FMBYyaRw271N5M7XvcXzJew&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972548835520"
+  },
+  {
+   "id": "ACCF68D550BCE113433A33C7E9C334EA",
+   "sender": "מוריה טל",
+   "text": "",
+   "ts": 1798618924000,
+   "date": "2026-12-30",
+   "time": "10:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "86KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/ACCF68D550BCE113433A33C7E9C334EA_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972548835520"
   }
  ]
 }

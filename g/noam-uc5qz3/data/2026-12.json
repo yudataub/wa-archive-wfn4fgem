@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם",
- "updated": "2026-12-29T19:20:35.304Z",
+ "updated": "2026-12-30T18:01:57.097Z",
  "messages": [
   {
    "id": "AC25B5D44EC34BD5796FC99728FE7B2F",
@@ -9062,6 +9062,474 @@
    "files": [],
    "drive": null,
    "phone": "972507864721"
+  },
+  {
+   "id": "4AB6C6916A01F4AAFE39",
+   "sender": "אביטל אסרף",
+   "text": "",
+   "ts": 1798614524000,
+   "date": "2026-12-30",
+   "time": "09:08",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "73KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/4AB6C6916A01F4AAFE39_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972556640892"
+  },
+  {
+   "id": "AC30D0528260E250F3A86D2D43EE6F0C",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798630611000,
+   "date": "2026-12-30",
+   "time": "13:36",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "127KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/18VcJXb3mOatF_yqS7z8O6ccTRXTmNQBR/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=18VcJXb3mOatF_yqS7z8O6ccTRXTmNQBR&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACA2EBEA72FC8A7B07FB34D4EC4D19CF",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798630684000,
+   "date": "2026-12-30",
+   "time": "13:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "125KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Y2b5ElNFiAMJvuF_z1jmHGb0StzfSJAE/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Y2b5ElNFiAMJvuF_z1jmHGb0StzfSJAE&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC3DCF92D2C49A4956B467057A12ADAD",
+   "sender": "הילה שמר",
+   "text": "נא לשלוח להורים.\nהמשימות נמצאות בקלאסרום.",
+   "ts": 1798630724000,
+   "date": "2026-12-30",
+   "time": "13:38",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC6B6A25338FCC35D226790A854B9B6C",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633783000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "124KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1fMNzu1EsEBBhzvqgtmU9mB8kkM_dpbHa/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1fMNzu1EsEBBhzvqgtmU9mB8kkM_dpbHa&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACB320262C8D726185283BE9E011D27C",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633783000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "123KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Q8Li4tNyrwKhspKPH4B9CaOCGqGgmDYw/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Q8Li4tNyrwKhspKPH4B9CaOCGqGgmDYw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC03418E22BF9EAA6C5CBFE717393D3D",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633784000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "8.8MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1AE7gtB2H5HbA2p8iGItvXPZe6uXoqG3r/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC03418E22BF9EAA6C5CBFE717393D3D_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1AE7gtB2H5HbA2p8iGItvXPZe6uXoqG3r&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC2893C7397AE446304EC8A556594B7B",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633784000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "29.2MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1a4zi7msz3wrWhYTelo-nwxOULQwnCEHv/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC2893C7397AE446304EC8A556594B7B_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1a4zi7msz3wrWhYTelo-nwxOULQwnCEHv&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC2988619900F9B7CCC446A1CB878451",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633784000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/15IiZU_YAMoMmc5FCqUkQ8ypO28SpkIdw/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC2988619900F9B7CCC446A1CB878451_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=15IiZU_YAMoMmc5FCqUkQ8ypO28SpkIdw&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC630ED81D398A9C37F0BD61E50175F7",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633784000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.4MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1CRBB3xdWBnPEC_GTKDwUQeWaNDfFkMjj/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC630ED81D398A9C37F0BD61E50175F7_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1CRBB3xdWBnPEC_GTKDwUQeWaNDfFkMjj&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC71857EA718F01A367D96AFD57C409D",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633784000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "129KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1fLDVBSevLlrYGe0HehCzP5hljXOs10AP/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1fLDVBSevLlrYGe0HehCzP5hljXOs10AP&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC7F61DB26754CCDDE234D181CCA367D",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633784000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "133KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1dGV6xKHFREnJWPxl7R5BHmk7OgLooaht/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1dGV6xKHFREnJWPxl7R5BHmk7OgLooaht&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC0E921188319C63A61BDCDBF8B35222",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633785000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1UB4V92l7cw8qNt9Uzjyn-WeOzUvL3ij8/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC0E921188319C63A61BDCDBF8B35222_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1UB4V92l7cw8qNt9Uzjyn-WeOzUvL3ij8&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC3D402A9B6933BB80313531FD1C5D4B",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633785000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "138KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1yYO934jyGlRi0Q1b-H2kIKS7apwdN5e9/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1yYO934jyGlRi0Q1b-H2kIKS7apwdN5e9&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC90D94C2F9914BEFE53F4B4DF0E2206",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633785000,
+   "date": "2026-12-30",
+   "time": "14:29",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "48.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1LKwgKQvfN4tqRiPwT-F4Kanid4lQkNLa/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC90D94C2F9914BEFE53F4B4DF0E2206_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1LKwgKQvfN4tqRiPwT-F4Kanid4lQkNLa&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC53D48D61BF069E9F25E73B97E71C71",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633806000,
+   "date": "2026-12-30",
+   "time": "14:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "253KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1GBIdeRBSWTeDFdNXlvcS1WpDZC7qDSk3/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1GBIdeRBSWTeDFdNXlvcS1WpDZC7qDSk3&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC934E8D350E5916FB345E2EB948FC4C",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633806000,
+   "date": "2026-12-30",
+   "time": "14:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "366KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/14EbwBDBmRES5uIOx2QWSsiHKWHOg_uAl/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=14EbwBDBmRES5uIOx2QWSsiHKWHOg_uAl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACDF8BD3B0EBEF4FE37BFD7CBF576FE5",
+   "sender": "הילה שמר",
+   "text": "",
+   "ts": 1798633806000,
+   "date": "2026-12-30",
+   "time": "14:30",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "296KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/11eRxnyaGmqsCm7W0VjLUQZO34NWP4QTE/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=11eRxnyaGmqsCm7W0VjLUQZO34NWP4QTE&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC18CB3F04DAC9A0CF7A1E0F3C025E1A",
+   "sender": "הילה שמר",
+   "text": "יישר כח לחנה היקרה, \nהבנות מאוד נהנו מהפעילות שירה🙏❤️",
+   "ts": 1798633847000,
+   "date": "2026-12-30",
+   "time": "14:30",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "ACCE1763FF53FB17D78FE26186195638",
+   "sender": "הילה שמר",
+   "text": "יישר כח לקרן שיצרה עם הבנות מילים באמצעות חבלים בשיעור חינוך גופני!🙏👏❤️",
+   "ts": 1798633977000,
+   "date": "2026-12-30",
+   "time": "14:32",
+   "files": [],
+   "drive": null,
+   "phone": "972534596413"
+  },
+  {
+   "id": "AC91AF9048D31C3E335FC7A19EA834B8",
+   "sender": "מלי",
+   "text": "מצטרפת לכל התודות!",
+   "ts": 1798635140000,
+   "date": "2026-12-30",
+   "time": "14:52",
+   "files": [],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "ACE0C0950F608E1A60C733F2C23201CE",
+   "sender": "מלי",
+   "text": "",
+   "ts": 1798635149000,
+   "date": "2026-12-30",
+   "time": "14:52",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "70KB",
+     "type": "image/webp",
+     "path": "media/2026-12/ACE0C0950F608E1A60C733F2C23201CE_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "ACB9A7AEA8474BBCD5BA29FBDAC3B131",
+   "sender": "אורלי אוחנה",
+   "text": "מחנכות יקרות, \nנא לשלוח אליי מס' תלמידים שישתתפו במיזם \"מה הסיפור שלך?\" ביום ראשון.",
+   "ts": 1798644528000,
+   "date": "2026-12-30",
+   "time": "17:28",
+   "files": [],
+   "drive": null,
+   "phone": "972507864721"
+  },
+  {
+   "id": "ACB1170ABD0C61896C82245F5449FCE5",
+   "sender": "מלי",
+   "text": "",
+   "ts": 1798651838000,
+   "date": "2026-12-30",
+   "time": "19:30",
+   "files": [
+    {
+     "name": "יום חמישי מילוי מקום.docx",
+     "size": "12KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1Vn1-98aUx4JVizgt2MZeDRB9rNIXZz51/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "AC8834A60C4269B5674AFE71A35FC048",
+   "sender": "מלי",
+   "text": "ערב טוב ומבורך\nמחר, יום חמישי, שלוש מורות לא תגענה לביהס.\nמצורפת המערכת המעודכנת למחר.\nתודה לכל אחת ואחת מכן  על ההתגייסות והרצון לעזור.\nכל מי שיש לה שאלות/ תהיות או בקשות מוזמנת לפנות לאורלי המנהלת.\nאנחנו ניסינו לעשות את המיטב!",
+   "ts": 1798652016000,
+   "date": "2026-12-30",
+   "time": "19:33",
+   "files": [],
+   "drive": null,
+   "phone": "972522376845"
+  },
+  {
+   "id": "ACF83B2F13658D4EE1D9ABE06F72454B",
+   "sender": "מלי",
+   "text": "",
+   "ts": 1798653692000,
+   "date": "2026-12-30",
+   "time": "20:01",
+   "files": [
+    {
+     "name": "יום חמישי ממ.docx",
+     "size": "12KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1sGEH75A1Ua9NPdeS4zJz0zq2gKMFljLr/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972522376845"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "מתמחי תשפ״ז-הודעות ועדכונים מכללת שאנן",
- "updated": "2026-12-28T09:39:02.328Z",
+ "updated": "2026-12-30T11:59:02.006Z",
  "messages": [
   {
    "id": "3A3ED39B6E7861A83066",
@@ -167,6 +167,44 @@
      "size": "3.6MB",
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1bcMRSJvOcNxikDBbIblWv7sdQFOrrGgZ/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506924904"
+  },
+  {
+   "id": "3EB002DDAA4F98B95589EA",
+   "sender": "Adi Zvieli",
+   "text": "איגרת משוב אמצע שנתי מתמחים תשפז.pdf",
+   "ts": 1798629228000,
+   "date": "2026-12-30",
+   "time": "13:13",
+   "files": [
+    {
+     "name": "איגרת משוב אמצע שנתי מתמחים תשפז.pdf",
+     "size": "166KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1-LTEbklwfEHzBW4caHJblt-BRIEDH2e0/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972506924904"
+  },
+  {
+   "id": "3EB05F6F4B42C66C0BAE6D",
+   "sender": "Adi Zvieli",
+   "text": "איגרת לגננות רגילות וגננות חמ",
+   "ts": 1798631936000,
+   "date": "2026-12-30",
+   "time": "13:58",
+   "files": [
+    {
+     "name": "איגרת משוב אמצע שנתי גננות תשפז.docx",
+     "size": "46KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/1CJkbfzRl6XOoJtAe0NOD8iL6akz2q33T/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
      "skipped": ""
     }
    ],
