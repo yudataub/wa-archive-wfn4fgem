@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הרב חנן פורת",
- "updated": "2026-12-30T10:27:00.348Z",
+ "updated": "2026-12-31T06:01:09.342Z",
  "messages": [
   {
    "id": "AC4B1F670137BD6822FB0051D6F0CD0E",
@@ -1111,6 +1111,26 @@
    "files": [],
    "drive": null,
    "phone": "972538814252"
+  },
+  {
+   "id": "AC9E4CFF96715C1CDA4BD7F5C3BA3D77",
+   "sender": "Zohar",
+   "text": "יש למישהו דפי עבודה על הכרזות של הוצאת החמ\"ד על הרב חנן פורת זצ\"ל ?",
+   "ts": 1798696859000,
+   "date": "2026-12-31",
+   "time": "08:00",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "126KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/18F9p-jp9bpMs9o6YsaXV82LAVYa8pJcQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=18F9p-jp9bpMs9o6YsaXV82LAVYa8pJcQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528308161"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "נחל אליהו - שיעורי הגר\"א דיסקין",
- "updated": "2026-12-26T18:57:41.572Z",
+ "updated": "2026-12-31T14:30:21.170Z",
  "messages": [
   {
    "id": "ACBD250FAD563FDE8AD06606EBB66A34",
@@ -144,6 +144,25 @@
      "size": "1.5MB",
      "type": "application/pdf",
      "path": "https://drive.google.com/file/d/1-SpkCFaGkfaDyUhITLFtIUu_J59fhm72/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972512266924"
+  },
+  {
+   "id": "AC9D2236884B97CB14719FA9B67AECF3",
+   "sender": "להגדיל תורה",
+   "text": "",
+   "ts": 1798727392000,
+   "date": "2026-12-31",
+   "time": "16:29",
+   "files": [
+    {
+     "name": "גליון 803 - פרשת שמות תשפז.pdf",
+     "size": "4.1MB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/16AdYQSb5NZfT6GjO8zKtMciGt5k_X5Bt/view?usp=drivesdk",
      "skipped": ""
     }
    ],

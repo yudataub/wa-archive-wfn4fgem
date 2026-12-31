@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "לומד עצמאי בהלכה",
- "updated": "2026-12-30T07:54:44.407Z",
+ "updated": "2026-12-31T20:58:55.024Z",
  "messages": [
   {
    "id": "AC11DBB16EB0E6CA52D90C3E763AF7B0",
@@ -1155,6 +1155,104 @@
    ],
    "drive": null,
    "phone": "972546505091"
+  },
+  {
+   "id": "AC143AFFB92220D8D3621E00C9B59814",
+   "sender": "רמי",
+   "text": "",
+   "ts": 1798750728000,
+   "date": "2026-12-31",
+   "time": "22:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "126KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1WaDxkSCS6kZ-G-kfC-KpH_ibYn4e2poS/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1WaDxkSCS6kZ-G-kfC-KpH_ibYn4e2poS&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528463331"
+  },
+  {
+   "id": "AC43AFB5606D96A8D50C73E4EA62CAF1",
+   "sender": "רמי",
+   "text": "כתב סתרים ברכות השחר, בית ספר אלומות",
+   "ts": 1798750728000,
+   "date": "2026-12-31",
+   "time": "22:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "93KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC43AFB5606D96A8D50C73E4EA62CAF1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528463331"
+  },
+  {
+   "id": "AC54771A04F525E680868828D49FFD5D",
+   "sender": "רמי",
+   "text": "",
+   "ts": 1798750728000,
+   "date": "2026-12-31",
+   "time": "22:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "119KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1lEO3EKxBMchZikCd63gei6SdBlq62I1F/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1lEO3EKxBMchZikCd63gei6SdBlq62I1F&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528463331"
+  },
+  {
+   "id": "ACBCDEED864E2BFCFAA000422186EC4C",
+   "sender": "רמי",
+   "text": "",
+   "ts": 1798750728000,
+   "date": "2026-12-31",
+   "time": "22:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "100KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1EC8qNS14kzZlyTlIUKpWfUuuN0sC5ZSC/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1EC8qNS14kzZlyTlIUKpWfUuuN0sC5ZSC&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528463331"
+  },
+  {
+   "id": "AC494911BFFEB174AC0F851BAADD9B2F",
+   "sender": "רמי",
+   "text": "",
+   "ts": 1798750729000,
+   "date": "2026-12-31",
+   "time": "22:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "69KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/AC494911BFFEB174AC0F851BAADD9B2F_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972528463331"
   }
  ]
 }

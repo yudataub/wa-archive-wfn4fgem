@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "המחשות לדף היומי",
- "updated": "2026-12-30T05:15:45.698Z",
+ "updated": "2026-12-31T04:13:09.978Z",
  "messages": [
   {
    "id": "3AEBBB8B5477F5B8B40A",
@@ -861,6 +861,26 @@
      "path": "https://drive.google.com/file/d/1LUNbh6wG6hCsrQhAmavs-cFsGTjS6n7T/view?usp=drivesdk",
      "skipped": "",
      "thumb": "https://drive.google.com/thumbnail?id=1LUNbh6wG6hCsrQhAmavs-cFsGTjS6n7T&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972587445550"
+  },
+  {
+   "id": "3AA887D50E4024AC67A4",
+   "sender": ".",
+   "text": "״שכולה עולה״ (תמורה יא, ב).",
+   "ts": 1798690385000,
+   "date": "2026-12-31",
+   "time": "06:13",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "157KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1sV_zcIGCex0Jn4nv8Hqza2qCq4Wsq0EY/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1sV_zcIGCex0Jn4nv8Hqza2qCq4Wsq0EY&sz=w1200"
     }
    ],
    "drive": null,

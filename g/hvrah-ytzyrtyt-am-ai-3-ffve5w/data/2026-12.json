@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "הוראה יצירתית עם ai 3️⃣",
- "updated": "2026-12-30T10:21:30.200Z",
+ "updated": "2026-12-31T13:06:47.348Z",
  "messages": [
   {
    "id": "A589596DC1F52F3ACF8F281943F03910",
@@ -927,6 +927,26 @@
    "files": [],
    "drive": null,
    "phone": "40753352734"
+  },
+  {
+   "id": "3EB08FD6CA275B712B71E3",
+   "sender": "שירה רוט זליקוביץ",
+   "text": "היום בפרומפט היומי\r\n*לוח חזון לשנת 2027*\r\nרוצים את הפרומפט?\r\nהיכנסו לפרומפט היומי, זה פורסם בתאריך 31/12/2026\r\nhttps://www.lomdot.org/dailyprompt\r\nלעוד תכנים הצטרפו לקבוצה שלי - הוראה יצירתית עם AI\r\n✨ שירה",
+   "ts": 1798722402000,
+   "date": "2026-12-31",
+   "time": "15:06",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "630KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1tVse9gehTPN5UlMO_pZTbYsc0RMj2Jza/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1tVse9gehTPN5UlMO_pZTbYsc0RMj2Jza&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972523930628"
   }
  ]
 }

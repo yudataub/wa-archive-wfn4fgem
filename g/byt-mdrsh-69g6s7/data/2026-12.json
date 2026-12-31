@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בית מדרש 👨‍💻",
- "updated": "2026-12-30T08:59:20.386Z",
+ "updated": "2026-12-31T06:05:39.376Z",
  "messages": [
   {
    "id": "AC0495A8D0856AFBBAF82BFEFF3814A0",
@@ -284,6 +284,37 @@
    "time": "10:59",
    "files": [],
    "drive": null
+  },
+  {
+   "id": "ACB21399E8C1CCF0B4C6D83EF05F5C7D",
+   "sender": "יעקב בקר",
+   "text": "",
+   "ts": 1798697076000,
+   "date": "2026-12-31",
+   "time": "08:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "317KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1nUaJIa12q5kE6YqT973-3Xspm9_Y8C0O/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1nUaJIa12q5kE6YqT973-3Xspm9_Y8C0O&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972549991157"
+  },
+  {
+   "id": "AC781033F8A5673A1FFE9BED77781003",
+   "sender": "יעקב בקר",
+   "text": "היום הגיע והרצאת הרב שי ממכון צומת היום ב 10\nהחברים מתבקשים להגיע בזמן\nתודה",
+   "ts": 1798697130000,
+   "date": "2026-12-31",
+   "time": "08:05",
+   "files": [],
+   "drive": null,
+   "phone": "972549991157"
   }
  ]
 }

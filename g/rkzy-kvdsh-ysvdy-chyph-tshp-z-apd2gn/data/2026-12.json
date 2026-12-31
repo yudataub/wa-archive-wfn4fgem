@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "רכזי קודש יסודי חיפה תשפ\"ז✨",
- "updated": "2026-12-30T17:29:07.365Z",
+ "updated": "2026-12-31T20:02:53.988Z",
  "messages": [
   {
    "id": "ACB81472DC3453B5CC46BE25111E460E",
@@ -1325,6 +1325,471 @@
    ],
    "drive": null,
    "phone": "972504399009"
+  },
+  {
+   "id": "AC0BCB91A47733E21BCE264349CA97C7",
+   "sender": "עמרם דוד",
+   "text": "מתי ניתן יהיה לשלם?",
+   "ts": 1798707846000,
+   "date": "2026-12-31",
+   "time": "11:04",
+   "files": [],
+   "drive": null,
+   "phone": "972507502450"
+  },
+  {
+   "id": "ACFB58FEAA5E76ABA10695E8C5CC3584",
+   "sender": "לירז אוחיון",
+   "text": "כנראה שיש תקלה באתר,\nאנסה לבדוק.",
+   "ts": 1798710819000,
+   "date": "2026-12-31",
+   "time": "11:53",
+   "files": [],
+   "drive": null,
+   "phone": "972549688729"
+  },
+  {
+   "id": "ACE2C083043699F58BD8EB55CC26F535",
+   "sender": "ליזה שרעבי",
+   "text": "האם יש עדכון לגבי המבחן של כיתה ו? המבחן חיצוני?",
+   "ts": 1798729314000,
+   "date": "2026-12-31",
+   "time": "17:01",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "AC3E3FAFEFFA4FB26A2E8C48F22FA7E6",
+   "sender": "ליזה שרעבי",
+   "text": "והאם יש מיקוד למבחן או בינתיים לפי תוכנית הלימודים בפורטל?",
+   "ts": 1798729373000,
+   "date": "2026-12-31",
+   "time": "17:02",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "AC6068E12D157AD755068F82245EC2A8",
+   "sender": "לירז אוחיון",
+   "text": "נכון ליזה יקרה\nבתנ\"ך טרם יצא מיקוד,\nבתושבע כבר יש מפרט🙏",
+   "ts": 1798729419000,
+   "date": "2026-12-31",
+   "time": "17:03",
+   "files": [],
+   "drive": null,
+   "phone": "972549688729"
+  },
+  {
+   "id": "ACF505C1BA8B306D9B28BC93B7FD8A09",
+   "sender": "ליזה שרעבי",
+   "text": "זה מבחן חיצוני או פנימי?",
+   "ts": 1798729445000,
+   "date": "2026-12-31",
+   "time": "17:04",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "AC1771FFA4E9CAEDFEE3C7ACDF1DAB34",
+   "sender": "ליזה שרעבי",
+   "text": "אשמח לקבל רשימת פסוקים שהם צריכים לזכור",
+   "ts": 1798729711000,
+   "date": "2026-12-31",
+   "time": "17:08",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "ACBA3149B6C37B8F8827E7A24ED2C97D",
+   "sender": "אוראל דרורי",
+   "text": "בנוגע למבחן:",
+   "ts": 1798735355000,
+   "date": "2026-12-31",
+   "time": "18:42",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC168245B3416744D8B47B800BD9A135",
+   "sender": "אוראל דרורי",
+   "text": "",
+   "ts": 1798735356000,
+   "date": "2026-12-31",
+   "time": "18:42",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "119KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1nZW3GEWkvoPye_Uf3Ir3b4k9vMftT9JH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1nZW3GEWkvoPye_Uf3Ir3b4k9vMftT9JH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC9395A2A0D5F6507E1261B77AC17CDA",
+   "sender": "אוראל דרורי",
+   "text": "רשימת הפסוקים",
+   "ts": 1798735408000,
+   "date": "2026-12-31",
+   "time": "18:43",
+   "files": [
+    {
+     "name": "dvarim-mivhan-2020-psukim.pdf",
+     "size": "177KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1zYij22TIc-3byJgagN3gwPqtocj-NmlR/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC15E76A62A552061749634D8157227F",
+   "sender": "ליזה שרעבי",
+   "text": "תודה רבה",
+   "ts": 1798735421000,
+   "date": "2026-12-31",
+   "time": "18:43",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "ACD3F312493CA2E508B8A54148119157",
+   "sender": "ליזה שרעבי",
+   "text": "איפה אפשר למצוא מבחנים משנים קודמות? אפשר קישור?",
+   "ts": 1798735530000,
+   "date": "2026-12-31",
+   "time": "18:45",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "ACBDD83D44FA216CF36FB4208F61EC3E",
+   "sender": "אוראל דרורי",
+   "text": "",
+   "ts": 1798736262000,
+   "date": "2026-12-31",
+   "time": "18:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "126KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1NRLNGA7TGC0AJNV8kb2NsR1N52_f0G20/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1NRLNGA7TGC0AJNV8kb2NsR1N52_f0G20&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "ACCC133B1D3173BE5866D17F44410806",
+   "sender": "אוראל דרורי",
+   "text": "",
+   "ts": 1798736679000,
+   "date": "2026-12-31",
+   "time": "19:04",
+   "files": [
+    {
+     "name": "מידע- מבחן חיצוני בתנ_ך לכיתות ו.pdf",
+     "size": "42KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1G9lLADoIfS38RUZ9v1L_VCPw8VdJtOEE/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "ACAB78D25A9E41E805A666BDE1F65F06",
+   "sender": "אוראל דרורי",
+   "text": "מעלה שוב עקב שאלות:",
+   "ts": 1798737717000,
+   "date": "2026-12-31",
+   "time": "19:21",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC700DB6731CA1545AFFD3B1E0856716",
+   "sender": "אוראל דרורי",
+   "text": "",
+   "ts": 1798737726000,
+   "date": "2026-12-31",
+   "time": "19:22",
+   "files": [
+    {
+     "name": "דגשים על המבחן החיצוני.pdf",
+     "size": "46KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1GuCVyVuRxrJ8AQOIrv5I9a4IImtyuqDq/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "ACB66442268B7F7A56090CEDD68AE687",
+   "sender": "אוראל דרורי",
+   "text": "",
+   "ts": 1798737726000,
+   "date": "2026-12-31",
+   "time": "19:22",
+   "files": [
+    {
+     "name": "מבחני תנך קודמים .pdf",
+     "size": "41KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1io84VVKsCHt6CdyyAx838u2zx0kPvs6t/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "ACAC759380096983E6C5EAE4F9F1A50C",
+   "sender": "אוראל דרורי",
+   "text": "שימו לב, אין מה להיערך במיוחד למבחן, אלא מלמדים *כרגיל.* נסו כמה שיותר להקפיד על עמידה בהספקים והקניית המיומנויות השונות. \nבהצלחה בע\"ה",
+   "ts": 1798737799000,
+   "date": "2026-12-31",
+   "time": "19:23",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "3EB0BDB68648400DA297A4",
+   "sender": "אוראל דרורי",
+   "text": "",
+   "ts": 1798739790000,
+   "date": "2026-12-31",
+   "time": "19:56",
+   "files": [
+    {
+     "name": "מבחני עבר בתנך כיתות ו.pdf",
+     "size": "42KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1ke5cmbvZ7CKfMyY-qYUPn5pkVeIjTRA3/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "3EB00C09DDE01CA9F6BC5D",
+   "sender": "אוראל דרורי",
+   "text": "",
+   "ts": 1798739792000,
+   "date": "2026-12-31",
+   "time": "19:56",
+   "files": [
+    {
+     "name": "ברושור המבחן החיצוני בתנך כיתות ו.pdf",
+     "size": "45KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1j3_blcCRSBXvhaoPaCf-nPZixROeOopp/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "3EB039A3E6FE20E5D5A8BA",
+   "sender": "אוראל דרורי",
+   "text": "מעודכן. סליחה.",
+   "ts": 1798739795000,
+   "date": "2026-12-31",
+   "time": "19:56",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "ACB88E8C8FB8735CD50E0969A79EDE6A",
+   "sender": "רעות",
+   "text": "מה העידכון?",
+   "ts": 1798739807000,
+   "date": "2026-12-31",
+   "time": "19:56",
+   "files": [],
+   "drive": null,
+   "phone": "972558817278"
+  },
+  {
+   "id": "AC89F0EEFC80AFC7B0B78E3C0A78A580",
+   "sender": "רעות",
+   "text": "מה שונה מלפני כמה דקות?",
+   "ts": 1798739813000,
+   "date": "2026-12-31",
+   "time": "19:56",
+   "files": [],
+   "drive": null,
+   "phone": "972558817278"
+  },
+  {
+   "id": "3EB0CF9B147478BE975171",
+   "sender": "אוראל דרורי",
+   "text": "במבחן החיצוני שיתקיים השנה, החלק של שינון הפסוקים בעל-פה וכתב רש\"י - יורד מהמבחן. \n*איו צורך לשנות את תוכנית הלמידה. המבחן מתאים את עצמו לתוכנית הלימודים ולא להיפך.*",
+   "ts": 1798739815000,
+   "date": "2026-12-31",
+   "time": "19:56",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC064770D7B8BF5C403A11849DD941A5",
+   "sender": "ליזה שרעבי",
+   "text": "אז לא צריך לזכור פסוקים בעל פה?",
+   "ts": 1798740358000,
+   "date": "2026-12-31",
+   "time": "20:05",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "3EB06704124FCC9891F95E",
+   "sender": "אוראל דרורי",
+   "text": "למבחן עצמו לא צריך",
+   "ts": 1798740377000,
+   "date": "2026-12-31",
+   "time": "20:06",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC61DAFD054440D087DBDF367717929D",
+   "sender": "ליזה שרעבי",
+   "text": "",
+   "ts": 1798740377000,
+   "date": "2026-12-31",
+   "time": "20:06",
+   "files": [
+    {
+     "name": "פסוקים רשי.pdf",
+     "size": "444KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1AVt8Hhj9RDedCH4FvZ7nB6lI4mDfFiK8/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "AC1575C2DE06C2173BC4E62EEE944DBE",
+   "sender": "ליזה שרעבי",
+   "text": "זה?",
+   "ts": 1798740383000,
+   "date": "2026-12-31",
+   "time": "20:06",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "3EB0FB9933249421747DD2",
+   "sender": "אוראל דרורי",
+   "text": "כן",
+   "ts": 1798740386000,
+   "date": "2026-12-31",
+   "time": "20:06",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC894BB022AAA7A56D049DB765697B44",
+   "sender": "ליזה שרעבי",
+   "text": "",
+   "ts": 1798740397000,
+   "date": "2026-12-31",
+   "time": "20:06",
+   "files": [
+    {
+     "name": "dvarim-mivhan-2020-psukim.pdf",
+     "size": "177KB",
+     "type": "application/pdf",
+     "path": "https://drive.google.com/file/d/1l2i-78rlHuSkbv5BGt37Pku9-knrrL9G/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "AC7E7389ADDF5AC51A84D822C29775FF",
+   "sender": "ליזה שרעבי",
+   "text": "וזה?",
+   "ts": 1798740401000,
+   "date": "2026-12-31",
+   "time": "20:06",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "3EB02E7239096AB86DC81E",
+   "sender": "אוראל דרורי",
+   "text": "פסוקים לשינון בעל-פה וכתב רש\"י ירדו מהמבחן.\nועם זאת, כן צריך ללמדם כחלק מתוכנית הלימודים של כיתה ו'. \nצריך לזכור שהלמידה היא *כרגיל*. המבחן משרת את הלמידה ולא להפך.",
+   "ts": 1798740474000,
+   "date": "2026-12-31",
+   "time": "20:07",
+   "files": [],
+   "drive": null,
+   "phone": "972526452568"
+  },
+  {
+   "id": "AC1E49A1C484419AD31DD0CE242875D3",
+   "sender": "ליזה שרעבי",
+   "text": "אפשר קישור לקבוצת תנך?",
+   "ts": 1798744108000,
+   "date": "2026-12-31",
+   "time": "21:08",
+   "files": [],
+   "drive": null,
+   "phone": "972583283047"
+  },
+  {
+   "id": "ACBC85E3B0583CC0AB50486DEC1529D5",
+   "sender": "ישעיה סלנט",
+   "text": "סעיף 2",
+   "ts": 1798747364000,
+   "date": "2026-12-31",
+   "time": "22:02",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "114KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1d2MiLuDZA8coePo-mbwMkqRzmMZklBLL/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1d2MiLuDZA8coePo-mbwMkqRzmMZklBLL&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972526645009"
   }
  ]
 }

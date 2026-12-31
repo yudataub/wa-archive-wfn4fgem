@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "חנן פורת - דמות",
- "updated": "2026-12-29T11:27:36.672Z",
+ "updated": "2026-12-31T07:59:41.429Z",
  "messages": [
   {
    "id": "A597F6063DCEE04D72304B1AF5256B4C",
@@ -3161,6 +3161,37 @@
    "files": [],
    "drive": null,
    "phone": "972528987298"
+  },
+  {
+   "id": "ACB653C2F82B5C4689C03959F0C35691",
+   "sender": "Zohar",
+   "text": "יש למישהו דפי עבודה על הכרזות של הוצאת החמ\"ד על הרב חנן פורת זצ\"ל ?",
+   "ts": 1798703755000,
+   "date": "2026-12-31",
+   "time": "09:55",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "126KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1SBKx8g5eczkgldePeUz0uI9jeq2qOKPp/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SBKx8g5eczkgldePeUz0uI9jeq2qOKPp&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528308161"
+  },
+  {
+   "id": "3ABC484E3C46EC59AE21",
+   "sender": "שיר",
+   "text": "זה הגיע עם חוברת שאלות על כל כרזה",
+   "ts": 1798703959000,
+   "date": "2026-12-31",
+   "time": "09:59",
+   "files": [],
+   "drive": null,
+   "phone": "972549750769"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "בין הזמנים 🏖",
- "updated": "2026-12-30T17:56:37.912Z",
+ "updated": "2026-12-31T17:59:51.955Z",
  "messages": [
   {
    "id": "AC55E0F5ABF63307536AD98A3151725D",
@@ -2672,6 +2672,38 @@
    "files": [],
    "drive": null,
    "phone": "972523595740"
+  },
+  {
+   "id": "AC947AD00332F0D2EDE1A06B4AEA7DD9",
+   "sender": "יוני",
+   "text": "",
+   "ts": 1798720554000,
+   "date": "2026-12-31",
+   "time": "14:35",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "10.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1_2slVaY5DRu23nTbD8i1YUqkTES4Au88/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2026-12/AC947AD00332F0D2EDE1A06B4AEA7DD9_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1_2slVaY5DRu23nTbD8i1YUqkTES4Au88&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972504465495"
+  },
+  {
+   "id": "AC4B5EC9BB81596D2E63615FD0B35850",
+   "sender": "ברק",
+   "text": "ספונטניים ? הרווחתם\n🌿 פנוי לסופ״ש הזה! 🌿\nרגעים קסומים בגלבוע, מושב אביטל\nצימר משפחתי עם ג׳קוזי, בריכה מוצנעת, חצר ומשחקים לילדים, מותאם לשומרי שבת, ליד עמק המעיינות.\n052-3595740\n עד 8/9 נפשות\nhttps://muse.ai/s/rg-ym-qsvmym-bglbv-nxc7zx0hyxexacl/4_U2NY38OhJlldz5C0dLW2vye6vE1IjlC6AR8LDoJUA",
+   "ts": 1798739976000,
+   "date": "2026-12-31",
+   "time": "19:59",
+   "files": [],
+   "drive": null,
+   "phone": "972555616148"
   }
  ]
 }

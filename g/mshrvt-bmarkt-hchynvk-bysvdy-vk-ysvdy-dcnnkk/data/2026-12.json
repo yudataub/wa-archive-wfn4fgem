@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משרות במערכת החינוך (ביסודי וק. יסודי)#️⃣🔍",
- "updated": "2026-12-30T18:49:38.770Z",
+ "updated": "2026-12-31T19:18:23.300Z",
  "messages": [
   {
    "id": "ACFB470DC33DCD3125211FC6919C9993",
@@ -1758,6 +1758,68 @@
    ],
    "drive": null,
    "phone": "972533115187"
+  },
+  {
+   "id": "AC413A4F7890622B6C960F3C8A44B64B",
+   "sender": "רבקה מישאל",
+   "text": "שימו לב\nחלק מהקופונים של אשמורת התוקף שלהם פג היום.",
+   "ts": 1798731458000,
+   "date": "2026-12-31",
+   "time": "17:37",
+   "files": [],
+   "drive": null,
+   "phone": "972533204250"
+  },
+  {
+   "id": "AC309B2CF7953EB6E4681A8888BF5C86",
+   "sender": "gitty hertzel",
+   "text": "",
+   "ts": 1798743137000,
+   "date": "2026-12-31",
+   "time": "20:52",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "122KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1i7zxqjXlNt9l51ThrR5HkIqGKezjOLUl/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1i7zxqjXlNt9l51ThrR5HkIqGKezjOLUl&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528990010"
+  },
+  {
+   "id": "AC0064F8FBD2A246346C43EF5277FA5E",
+   "sender": "חרדים בחינוך",
+   "text": "✨ *ידע טוב לא נשאר במקום אחד*\n\nאנשי החינוך במגזר החרדי נותנים מעצמם יום-יום – והגיע הזמן לחזק ולהעריך את הציבור שלנו *באמת.* \nבמוצ״ש הזה, חרדים בחינוך מרחיבים את המעגל ומחברים את הידע לעוד אנשים – כי גם להם מגיע להתפנק.\n\nוהיום, בדיוק כשמתכוננים לשבת – השפע נכנס הביתה:\n*שובר 2,000 ₪ לאושר עד*\nקניות לשבת ולבית, בראש שקט וברוחב לב.\n\nשלישי – מפתח למלון 🔑\nאתמול – שולחן ערוך לשניים 🍽️\n*היום – עגלה מלאה לשבת* 🛒\nמחר – החשיפה האחרונה. 🎁\n\n⏳ *מוצ״ש ב-9 בדיוק | האתגר הגדול*\n——————\n*חרדים בחינוך*\n משהו חדש מתחיל 💥",
+   "ts": 1798744339000,
+   "date": "2026-12-31",
+   "time": "21:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "211KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1a_HRlTyMHQ1G9USDVoxyx4VBV5-KdcvH/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1a_HRlTyMHQ1G9USDVoxyx4VBV5-KdcvH&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972533115187"
+  },
+  {
+   "id": "ACD02A229E1AED4F33A8887F2B3BF0F7",
+   "sender": "tali",
+   "text": "אפשר הסבר לפשוטי העם?",
+   "ts": 1798744686000,
+   "date": "2026-12-31",
+   "time": "21:18",
+   "files": [],
+   "drive": null,
+   "phone": "972527446899"
   }
  ]
 }
