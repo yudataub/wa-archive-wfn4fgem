@@ -1,0 +1,48 @@
+{
+ "month": "2027-01",
+ "group": "'חלקנו' - עדכונים ותוכן 23",
+ "updated": "2027-01-01T10:49:17.222Z",
+ "messages": [
+  {
+   "id": "A5EF223DABDEE9979B27BA2A0FC1053E",
+   "sender": "מחלקת התוכן חלקי בקהילתי",
+   "text": "🕯️ *זמני הדלקת נרות פרשת שמות* 🕯️",
+   "ts": 1798787914000,
+   "date": "2027-01-01",
+   "time": "09:18",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "8.7MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1HCl3czsjCcUZkE-XN017LcXg0pgu6j5i/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2027-01/A5EF223DABDEE9979B27BA2A0FC1053E_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1HCl3czsjCcUZkE-XN017LcXg0pgu6j5i&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553390473"
+  },
+  {
+   "id": "A52A82CAE1A3F18B29B4A8B02642D902",
+   "sender": "מחלקת התוכן חלקי בקהילתי",
+   "text": "",
+   "ts": 1798800553000,
+   "date": "2027-01-01",
+   "time": "12:49",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "118KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1Mm6xMv5u_L_sODoV4kkRr6mv5DxnojOg/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1Mm6xMv5u_L_sODoV4kkRr6mv5DxnojOg&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972553390473"
+  }
+ ]
+}

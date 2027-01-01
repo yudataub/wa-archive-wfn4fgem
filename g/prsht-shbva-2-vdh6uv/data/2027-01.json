@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "group": "פרשת שבוע 2🌻",
- "updated": "2026-12-31T23:51:58.493Z",
+ "updated": "2027-01-01T04:17:32.758Z",
  "messages": [
   {
    "id": "A5D5AA3239BAAA4B416F80051DF81D44",
@@ -13,6 +13,75 @@
    "files": [],
    "drive": null,
    "phone": "972527693680"
+  },
+  {
+   "id": "3EB08CBD0BD32A2FBB8780",
+   "sender": "אפי",
+   "text": "",
+   "ts": 1798776982000,
+   "date": "2027-01-01",
+   "time": "06:16",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "299KB",
+     "type": "image/jpeg",
+     "path": "https://drive.google.com/file/d/1cuRMoNwnflOwlDZF7-c5m_LDebS81qEQ/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1cuRMoNwnflOwlDZF7-c5m_LDebS81qEQ&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972543118860"
+  },
+  {
+   "id": "3EB0C85099FCDE66CA832A",
+   "sender": "אפי",
+   "text": "",
+   "ts": 1798776983000,
+   "date": "2027-01-01",
+   "time": "06:16",
+   "files": [
+    {
+     "name": "פרשה ובדיחה אדישות.docx",
+     "size": "15KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "https://docs.google.com/document/d/14r-y4oxvUNphqZsGNhDVdPa_r3ASt5JD/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543118860"
+  },
+  {
+   "id": "3EB091D6D89573514815F0",
+   "sender": "אפי",
+   "text": "https://drive.google.com/drive/folders/1WIPChVC-HrFt4JgoHZrksRSq5iBvLeOu?usp=sharing",
+   "ts": 1798777031000,
+   "date": "2027-01-01",
+   "time": "06:17",
+   "files": [],
+   "drive": null,
+   "phone": "972543118860"
+  },
+  {
+   "id": "3EB03A864EF6609CE44E91",
+   "sender": "אפי",
+   "text": "",
+   "ts": 1798777036000,
+   "date": "2027-01-01",
+   "time": "06:17",
+   "files": [
+    {
+     "name": "מאדישות_לפעולה.pptx",
+     "size": "18.0MB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "https://docs.google.com/presentation/d/1HsX4uLNa6Dg4KSp2zSQfRJ6Xp9ISyWwI/edit?usp=drivesdk&ouid=104874145963086136272&rtpof=true&sd=true",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972543118860"
   }
  ]
 }
