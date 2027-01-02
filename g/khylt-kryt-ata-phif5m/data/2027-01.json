@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "group": "קהילת קרית אתא",
- "updated": "2027-01-01T23:06:21.880Z",
+ "updated": "2027-01-02T00:38:53.261Z",
  "messages": [
   {
    "id": "AC992E62489235B390C87D0E4E10AC9B",
@@ -115,6 +115,668 @@
    "files": [],
    "drive": null,
    "phone": "972549146655"
+  },
+  {
+   "id": "AC1F55BB241DC1FB88340F8B1DC78777",
+   "sender": "לב",
+   "text": "הלילה אף אחד לא ישן פה",
+   "ts": 1798845012000,
+   "date": "2027-01-02",
+   "time": "01:10",
+   "files": [],
+   "drive": null,
+   "phone": "972537281557"
+  },
+  {
+   "id": "A5909F8300986752987B5A2F84C090FD",
+   "sender": "המתוקים של אבישג",
+   "text": "אוייי לא שוב פעם🤦‍♀️",
+   "ts": 1798845029000,
+   "date": "2027-01-02",
+   "time": "01:10",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "AC1CDDE1CF1B6247DC0B4D9905AFAEC4",
+   "sender": "ליעוז",
+   "text": "מה שנכון נכון",
+   "ts": 1798845045000,
+   "date": "2027-01-02",
+   "time": "01:10",
+   "files": [],
+   "drive": null,
+   "phone": "972504504520"
+  },
+  {
+   "id": "AC5CD281A879B6677A5A0A93B7C72F2B",
+   "sender": "Kovalio",
+   "text": "לעוד מישהו יש תקלה בשירות hot?",
+   "ts": 1798845045000,
+   "date": "2027-01-02",
+   "time": "01:10",
+   "files": [],
+   "drive": null,
+   "phone": "972523246731"
+  },
+  {
+   "id": "3A4C644E0F6FE6F6DBDA",
+   "sender": "לוז",
+   "text": "",
+   "ts": 1798845164000,
+   "date": "2027-01-02",
+   "time": "01:12",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "137KB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/10RA7-U9OSx3Im15USIIiAah2AfF4rk5c/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2027-01/3A4C644E0F6FE6F6DBDA_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=10RA7-U9OSx3Im15USIIiAah2AfF4rk5c&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972528012675"
+  },
+  {
+   "id": "A51DEF62A5EB137D10238C310E924C53",
+   "sender": "המתוקים של אבישג",
+   "text": "עכשיו סגרו טיסות גם 🤦‍♀️ואמא שלי בחו\"ל 😱",
+   "ts": 1798845235000,
+   "date": "2027-01-02",
+   "time": "01:13",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "AC492469734DEE4ADDCF33B67AA486B6",
+   "sender": "מיכל",
+   "text": "בתום הערכת מצב הוחלט על שינוי במדיניות ההתגוננות של פיקוד העורף.\n\nבמסגרת השינויים כלל אזורי הארץ יעברו מפעילות מלאה לפעילות הכרחית - ללא קיום פעילות חינוכית וחברתית, ללא התקהלויות וללא פעילות במקומות העבודה למעט משק חיוני.\n\nהמדיניות בתוקף החל מיום שבת, 02 בינואר 2027, בשעה 01:00 ועד ליום ראשון, 03 בינואר 2027, בשעה 20:00.\n\nפיקוד העורף ממשיך לקיים הערכת מצב שוטפת. ככל שיהיו שינויים במדיניות ההתגוננות הציבור יעודכן על כך בפלטפורמות הרשמיות של פיקוד העורף ושל דובר צה\"ל.",
+   "ts": 1798845255000,
+   "date": "2027-01-02",
+   "time": "01:14",
+   "files": [],
+   "drive": null,
+   "phone": "972547029885"
+  },
+  {
+   "id": "A54CC10A1D7E072D61BB92D7EA656CA0",
+   "sender": "אשר חברוני עיסוי שיקומי אורטופדי רפואה משלימה משולבת",
+   "text": "אז לא הבנתי הערתי סתם את הילדים ורצנו למקלט",
+   "ts": 1798846002000,
+   "date": "2027-01-02",
+   "time": "01:26",
+   "files": [],
+   "drive": null,
+   "phone": "972527004699"
+  },
+  {
+   "id": "AC1008A8651663E11B9121364B022E3E",
+   "sender": "לב",
+   "text": "הלילה אף אחד לא ישן",
+   "ts": 1798846281000,
+   "date": "2027-01-02",
+   "time": "01:31",
+   "files": [],
+   "drive": null,
+   "phone": "972537281557"
+  },
+  {
+   "id": "ACBCF7D08CEA6FC11448AF9897830F11",
+   "sender": "לב",
+   "text": "וואי וואי",
+   "ts": 1798846286000,
+   "date": "2027-01-02",
+   "time": "01:31",
+   "files": [],
+   "drive": null,
+   "phone": "972537281557"
+  },
+  {
+   "id": "ACD4D72FA3F6B3AEAA9280F507B5C322",
+   "sender": "ליעוז",
+   "text": "לילה לבן הולך להיות",
+   "ts": 1798846296000,
+   "date": "2027-01-02",
+   "time": "01:31",
+   "files": [],
+   "drive": null,
+   "phone": "972504504520"
+  },
+  {
+   "id": "A50E1E463C44629F4300778EADB932CA",
+   "sender": "המתוקים של אבישג",
+   "text": "יואוווו אוףףף",
+   "ts": 1798846340000,
+   "date": "2027-01-02",
+   "time": "01:32",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "ACA056E2EBB6D534659B2CF96ECD1DA8",
+   "sender": "רפאל ואקנין",
+   "text": "",
+   "ts": 1798846363000,
+   "date": "2027-01-02",
+   "time": "01:32",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "88KB",
+     "type": "image/webp",
+     "path": "media/2027-01/ACA056E2EBB6D534659B2CF96ECD1DA8_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584005595"
+  },
+  {
+   "id": "ACBF22829F211A47F1BDF5E3F0506968",
+   "sender": "לב",
+   "text": "עוד פעם כמו פעם שעברה לא נתת להם עוגה",
+   "ts": 1798846570000,
+   "date": "2027-01-02",
+   "time": "01:36",
+   "files": [],
+   "drive": null,
+   "phone": "972537281557"
+  },
+  {
+   "id": "AC0150E92BD76D64A16E7064AA36517D",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "בומים מטורפים",
+   "ts": 1798846646000,
+   "date": "2027-01-02",
+   "time": "01:37",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "A56AEF823FFA7EB2C1F737CAFCD40652",
+   "sender": "המתוקים של אבישג",
+   "text": "שישרפו כבר גמרוו אותנו",
+   "ts": 1798846682000,
+   "date": "2027-01-02",
+   "time": "01:38",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "AC71E4694632951AEF64434AF5B49EB2",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "רק התחיל",
+   "ts": 1798846708000,
+   "date": "2027-01-02",
+   "time": "01:38",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "ACA7E48592239B0B2056530DC01AAEC9",
+   "sender": "לב",
+   "text": "כן",
+   "ts": 1798846732000,
+   "date": "2027-01-02",
+   "time": "01:38",
+   "files": [],
+   "drive": null,
+   "phone": "972537281557"
+  },
+  {
+   "id": "AC8FB560EE49F3A622669B9746959438",
+   "sender": "רפאל ואקנין",
+   "text": "",
+   "ts": 1798846743000,
+   "date": "2027-01-02",
+   "time": "01:39",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "36KB",
+     "type": "image/webp",
+     "path": "media/2027-01/AC8FB560EE49F3A622669B9746959438_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584005595"
+  },
+  {
+   "id": "ACF367E0C3B5443AF018D59394F55A47",
+   "sender": "Mboungou",
+   "text": "תיעוד למה חשוב להישאר במקלטים",
+   "ts": 1798847334000,
+   "date": "2027-01-02",
+   "time": "01:48",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "5.3MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1tkrOw1vxW2UufeAdNz5wJrdC6nMJOEEz/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2027-01/ACF367E0C3B5443AF018D59394F55A47_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1tkrOw1vxW2UufeAdNz5wJrdC6nMJOEEz&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525238077"
+  },
+  {
+   "id": "ACC8F6D7CF86D02CD92A7EBA011F55B5",
+   "sender": "Mboungou",
+   "text": "",
+   "ts": 1798847451000,
+   "date": "2027-01-02",
+   "time": "01:50",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "6.1MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1P0vZxtie3xhPOUgdb7NHMsFnk-rzIr5N/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2027-01/ACC8F6D7CF86D02CD92A7EBA011F55B5_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1P0vZxtie3xhPOUgdb7NHMsFnk-rzIr5N&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525238077"
+  },
+  {
+   "id": "AC4038534E726151E0D33A3CB805BDBB",
+   "sender": "Mboungou",
+   "text": "עוד אחד",
+   "ts": 1798847504000,
+   "date": "2027-01-02",
+   "time": "01:51",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "3.4MB",
+     "type": "video/mp4",
+     "path": "https://drive.google.com/file/d/1Y3qYFZvG6bU5Zx9lWhp0PmMWkTfgoaGE/view?usp=drivesdk",
+     "skipped": "",
+     "spool": "2027-01/AC4038534E726151E0D33A3CB805BDBB_0.mp4",
+     "thumb": "https://drive.google.com/thumbnail?id=1Y3qYFZvG6bU5Zx9lWhp0PmMWkTfgoaGE&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972525238077"
+  },
+  {
+   "id": "3AC096E97645B4D61802",
+   "sender": "רונית גבאי",
+   "text": "איזה בומים",
+   "ts": 1798847613000,
+   "date": "2027-01-02",
+   "time": "01:53",
+   "files": [],
+   "drive": null,
+   "phone": "972546602619"
+  },
+  {
+   "id": "AC649B3789EAB88F3F8206981C68598B",
+   "sender": "Mboungou",
+   "text": "דרך אגב זה מכוון לקריות",
+   "ts": 1798847626000,
+   "date": "2027-01-02",
+   "time": "01:53",
+   "files": [],
+   "drive": null,
+   "phone": "972525238077"
+  },
+  {
+   "id": "A56C18D851144BEB8296025B8145F40D",
+   "sender": "המתוקים של אבישג",
+   "text": "מממש חזקים מפחידדד",
+   "ts": 1798847834000,
+   "date": "2027-01-02",
+   "time": "01:57",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "AC7988E3B16CD8AFFFDA7E548D6FA8C4",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "מאוד מפחיד",
+   "ts": 1798847878000,
+   "date": "2027-01-02",
+   "time": "01:57",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "A5B5BD93558D79E9BBE6A99A65AFE2E0",
+   "sender": "המתוקים של אבישג",
+   "text": "לא נגמרר איימחשימםםםם🤦‍♀️",
+   "ts": 1798847897000,
+   "date": "2027-01-02",
+   "time": "01:58",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "AC3A63674F39E7F4979A842111B69FC6",
+   "sender": "לב",
+   "text": "",
+   "ts": 1798847919000,
+   "date": "2027-01-02",
+   "time": "01:58",
+   "files": [
+    {
+     "name": "הודעה קולית.ogg",
+     "size": "26KB",
+     "type": "audio/ogg; codecs=opus",
+     "path": "https://drive.google.com/file/d/1ZYoJ8vDIAPDe60Ej1_79Pd-lagzeKgr-/view?usp=drivesdk",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972537281557"
+  },
+  {
+   "id": "ACE7EB02A30CD63CDBDA1883BA2E310A",
+   "sender": "ישי דהן",
+   "text": "חברים הבונים החזקים שאתם שומעים אלה מיירטים שלנו ..",
+   "ts": 1798848180000,
+   "date": "2027-01-02",
+   "time": "02:03",
+   "files": [],
+   "drive": null,
+   "phone": "972544605285"
+  },
+  {
+   "id": "AC17E9120265557A8CEE13C648CC5189",
+   "sender": "ישי דהן",
+   "text": "הבומים",
+   "ts": 1798848192000,
+   "date": "2027-01-02",
+   "time": "02:03",
+   "files": [],
+   "drive": null,
+   "phone": "972544605285"
+  },
+  {
+   "id": "AC7DF6B787E3D4724429C37F31D5BC4D",
+   "sender": "Shlomo Kalman",
+   "text": "לכולם יש",
+   "ts": 1798848253000,
+   "date": "2027-01-02",
+   "time": "02:04",
+   "files": [],
+   "drive": null,
+   "phone": "972548104904"
+  },
+  {
+   "id": "A5EDEC954439DBDC1047380E985E3676",
+   "sender": "המתוקים של אבישג",
+   "text": "בומים מטורפיםםם",
+   "ts": 1798848815000,
+   "date": "2027-01-02",
+   "time": "02:13",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "A55BAA44441803D2670F8C526031B33B",
+   "sender": "המתוקים של אבישג",
+   "text": "איזה פחדד🤦‍♀️",
+   "ts": 1798848825000,
+   "date": "2027-01-02",
+   "time": "02:13",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "ACF0DF03F2BED2E35F1C6EF8619AA797",
+   "sender": "רחל  מעתוק",
+   "text": "ממש מפחיד",
+   "ts": 1798848838000,
+   "date": "2027-01-02",
+   "time": "02:13",
+   "files": [],
+   "drive": null,
+   "phone": "972524300981"
+  },
+  {
+   "id": "3A906D99E6E2AF9525B3",
+   "sender": "🌟נועה ציורי פנים וצמות 🌟",
+   "text": "לא נותנים לעשן סיגריה 😂",
+   "ts": 1798848854000,
+   "date": "2027-01-02",
+   "time": "02:14",
+   "files": [],
+   "drive": null,
+   "phone": "972502062911"
+  },
+  {
+   "id": "ACEEFF0CE7E006A9D608D5CB82C864C0",
+   "sender": "רחל  מעתוק",
+   "text": "כן זה ארצי",
+   "ts": 1798848864000,
+   "date": "2027-01-02",
+   "time": "02:14",
+   "files": [],
+   "drive": null,
+   "phone": "972524300981"
+  },
+  {
+   "id": "3AB7527235916607D58B",
+   "sender": "רונית גבאי",
+   "text": "לא מפסיק",
+   "ts": 1798848870000,
+   "date": "2027-01-02",
+   "time": "02:14",
+   "files": [],
+   "drive": null,
+   "phone": "972546602619"
+  },
+  {
+   "id": "ACC1BED9C51CC75669B1D63FD51224F8",
+   "sender": "רחל  מעתוק",
+   "text": "מתקפת סיידר על הוט",
+   "ts": 1798848887000,
+   "date": "2027-01-02",
+   "time": "02:14",
+   "files": [],
+   "drive": null,
+   "phone": "972524300981"
+  },
+  {
+   "id": "3ADE016FF9710C5DFC04",
+   "sender": "רונית גבאי",
+   "text": "לילה לבן",
+   "ts": 1798848894000,
+   "date": "2027-01-02",
+   "time": "02:14",
+   "files": [],
+   "drive": null,
+   "phone": "972546602619"
+  },
+  {
+   "id": "A550E07D876A5E035F275E96C70EE63A",
+   "sender": "המתוקים של אבישג",
+   "text": "פתחו מקלטים ציבוריים שמעתי שיש אזורים פה שעוד לא פתחו",
+   "ts": 1798848903000,
+   "date": "2027-01-02",
+   "time": "02:15",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "AC56FFACB81A4FCEA433A66422F7F5F1",
+   "sender": "רפאל ואקנין",
+   "text": "",
+   "ts": 1798848958000,
+   "date": "2027-01-02",
+   "time": "02:15",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "487KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1aAVYAwhLnRQoS6g-tn1WC3whD-IC-Pba/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1aAVYAwhLnRQoS6g-tn1WC3whD-IC-Pba&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972584005595"
+  },
+  {
+   "id": "AC06A258E80E48A40042184B8E5F49C5",
+   "sender": "רפאל ואקנין",
+   "text": "",
+   "ts": 1798848961000,
+   "date": "2027-01-02",
+   "time": "02:16",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "98KB",
+     "type": "image/webp",
+     "path": "media/2027-01/AC06A258E80E48A40042184B8E5F49C5_1.webp",
+     "skipped": ""
+    }
+   ],
+   "drive": null,
+   "phone": "972584005595"
+  },
+  {
+   "id": "A550FFD24AA0F0E834D55A53A8836938",
+   "sender": "המתוקים של אבישג",
+   "text": "אפשר לצאת ?",
+   "ts": 1798849251000,
+   "date": "2027-01-02",
+   "time": "02:20",
+   "files": [],
+   "drive": null,
+   "phone": "972532406993"
+  },
+  {
+   "id": "AC3CB5BA7E206D781477E4C8C76FC6E4",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "40 דקות בממד",
+   "ts": 1798849272000,
+   "date": "2027-01-02",
+   "time": "02:21",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "ACFD68FD6CDC14D9C0B987B30C8EE63F",
+   "sender": "חגית אברג'ל",
+   "text": "כן",
+   "ts": 1798849282000,
+   "date": "2027-01-02",
+   "time": "02:21",
+   "files": [],
+   "drive": null,
+   "phone": "972526926098"
+  },
+  {
+   "id": "ACD9AE70345A76205EEEE738EBE7B66A",
+   "sender": "ליבי",
+   "text": "לא אמרו לצאת",
+   "ts": 1798849342000,
+   "date": "2027-01-02",
+   "time": "02:22",
+   "files": [],
+   "drive": null,
+   "phone": "972546489636"
+  },
+  {
+   "id": "AC35012CA5596427183CBF6F775FE33B",
+   "sender": "emilyy782",
+   "text": "יש אישור יציאה",
+   "ts": 1798849388000,
+   "date": "2027-01-02",
+   "time": "02:23",
+   "files": [],
+   "drive": null,
+   "phone": "972559909393"
+  },
+  {
+   "id": "A5DE89F64F1CC07C3EE1AD087C64A4E7",
+   "sender": "Orna Salama",
+   "text": "",
+   "ts": 1798849431000,
+   "date": "2027-01-02",
+   "time": "02:23",
+   "files": [
+    {
+     "name": "מדבקה.webp",
+     "size": "487KB",
+     "type": "image/webp",
+     "path": "https://drive.google.com/file/d/1SFm2gIp6kfIv9Bp4DwPf4Zjw0gQMs70n/view?usp=drivesdk",
+     "skipped": "",
+     "thumb": "https://drive.google.com/thumbnail?id=1SFm2gIp6kfIv9Bp4DwPf4Zjw0gQMs70n&sz=w1200"
+    }
+   ],
+   "drive": null,
+   "phone": "972545585873"
+  },
+  {
+   "id": "ACC3E3367E2E4612D29FE8CA28365670",
+   "sender": "👣",
+   "text": "אפשר לצאת? כי אני יוצאת 😂",
+   "ts": 1798850263000,
+   "date": "2027-01-02",
+   "time": "02:37",
+   "files": [],
+   "drive": null,
+   "phone": "972523201279"
+  },
+  {
+   "id": "AC7201A1F9C8B979FAF70242FEF87FDE",
+   "sender": "Maayan Shachar 💕💋",
+   "text": "כן",
+   "ts": 1798850278000,
+   "date": "2027-01-02",
+   "time": "02:37",
+   "files": [],
+   "drive": null,
+   "phone": "972528872526"
+  },
+  {
+   "id": "ACD9829E27A4656CEEEB76A6BBE6E2AF",
+   "sender": "Maor Ori Malianker",
+   "text": "חחחח",
+   "ts": 1798850316000,
+   "date": "2027-01-02",
+   "time": "02:38",
+   "files": [],
+   "drive": null,
+   "phone": "972546815016"
+  },
+  {
+   "id": "AC83EB7D5C60906004368DA63C07979D",
+   "sender": "Maor Ori Malianker",
+   "text": "את מזמינה אותי לצאת?",
+   "ts": 1798850330000,
+   "date": "2027-01-02",
+   "time": "02:38",
+   "files": [],
+   "drive": null,
+   "phone": "972546815016"
   }
  ]
 }
